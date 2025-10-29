@@ -1,1 +1,1 @@
-Welcome to the threadbare wiki!
+Welcome to Threadbare's Haberdashery Handbook!
