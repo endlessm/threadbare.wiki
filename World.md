@@ -5,7 +5,7 @@ StoryWeaver
 -----------
 
 ![Concept art of warrior-kind figure, wearing a thimbal for a hat, holding a
-needle for a sword and a button for a shield.](img/story-weaver.jpg)
+needle for a sword and a button for a shield.](images/story-weaver.jpg)
 
 Main character.
 
