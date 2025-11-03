@@ -54,7 +54,7 @@ Please note that they are squares, even if the drawing inside is in a top-down p
 
 When drawing an asset, consider its size and proportions in relation with the other elements and entities in the world. Here is the height in pixels of some of them:
 
-<img width="1814" height="453" alt="asset-size-references" src="https://github.com/user-attachments/assets/7af922c3-c08f-4af6-ad33-11329e21edf9" />
+<img  alt="asset-size-references" src="https://github.com/user-attachments/assets/7af922c3-c08f-4af6-ad33-11329e21edf9" />
 
 Image size: there is no restriction for the image size, however we tend to use powers of two like 64x64 or 128x128. You can leave transparent pixels around your assets.
 
