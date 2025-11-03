@@ -26,15 +26,15 @@ Nowadays, pixel art is a visual style, not a hardware limitation. Some games try
 
 Top-down like isometric Zelda games. Imagine that the camera is in a diagonal floating above the characters. Something flat on the floor should be about 3 times wider than it is taller. Take for instance the character shadows:
 
-<img width="1009" height="710" alt="handbook_perspective_shadows" src="https://github.com/user-attachments/assets/be917b4f-5529-4074-90cf-01b7a4d24929" />
+<img height="710" alt="handbook_perspective_shadows" src="https://github.com/user-attachments/assets/be917b4f-5529-4074-90cf-01b7a4d24929" />
 
 This is why in the Godot Editor the character collisions are approximated with a capsule shape covering their shadow, placed between the characters feet:
 
-<img width="1057" height="638" alt="handbook_perspective_capsule" src="https://github.com/user-attachments/assets/261f7aa5-0d4d-4691-87cf-efb6fd06903e" />
+<img height="638" alt="handbook_perspective_capsule" src="https://github.com/user-attachments/assets/261f7aa5-0d4d-4691-87cf-efb6fd06903e" />
 
 Fake perspective. There is no 3D calculation involved. The perspective is an illusion, achieved using Y-sorting in the Godot Engine: The game entities are ordered according to their Y position. So if node A has its pivot point above node B, A will be behind B.
 
-<img width="826" height="474" alt="handbook_perspective_ysort" src="https://github.com/user-attachments/assets/60ed1b0f-f118-4862-b003-54c4b96c6d01" />
+<img height="474" alt="handbook_perspective_ysort" src="https://github.com/user-attachments/assets/60ed1b0f-f118-4862-b003-54c4b96c6d01" />
 
 Please make sure that the characters and props you create have their origin of coordinates at their contact point with the ground. For a character this would be between their feet.
 
@@ -42,11 +42,11 @@ Please make sure that the characters and props you create have their origin of c
 
 Tiles are 64 x 64 pixels size. The default tileset has the following 16 tiles format. It is often called "reduced" for being a reduced version of the 47 tiles format.
 
-<img width="268" height="268" alt="handbook_tiles_reduced" src="https://github.com/user-attachments/assets/2ae3af24-5c7e-4b8b-9158-38f23569c8f5" />
+<img height="268" alt="handbook_tiles_reduced" src="https://github.com/user-attachments/assets/2ae3af24-5c7e-4b8b-9158-38f23569c8f5" />
 
 Elevations have 2 more rows, leading to 24 tiles:
 
-<img width="267" height="398" alt="handbook_tiles_elevation" src="https://github.com/user-attachments/assets/feae6a22-a203-413e-8570-c6698edd5dba" />
+<img height="398" alt="handbook_tiles_elevation" src="https://github.com/user-attachments/assets/feae6a22-a203-413e-8570-c6698edd5dba" />
 
 Please note that they are squares, even if the drawing inside is in a top-down perspective, just like characters and props.
 
@@ -62,7 +62,7 @@ Image size: there is no restriction for the image size, however we tend to use p
 
 Draw things like looking at them from above! The main character can be simplified to 2 circles, one above the other. The one for the head is bigger than the body because it's cartoony, and it emphasizes the top-down perspective. The hands are also two little circles.
 
-<img width="776" height="422" alt="handbook_character" src="https://github.com/user-attachments/assets/12419341-5ad9-45ee-ac07-570dd7354dff" />
+<img height="422" alt="handbook_character" src="https://github.com/user-attachments/assets/12419341-5ad9-45ee-ac07-570dd7354dff" />
 
 * Characters are usually drawn in a 192x192 pixels canvas to have enough space.
 * Characters and props have 2 pixels wide outline.
@@ -71,16 +71,16 @@ Draw things like looking at them from above! The main character can be simplifie
 
 Colors are not taken from a limited palette like in retro games, so feel free to pick any color. But the rendering of objects is usually done with 3 colors: the main fill color, a light variant and a dark variant. This is called cel shading.
 
-<img width="802" height="656" alt="handbook_celshading" src="https://github.com/user-attachments/assets/d6cef9ae-b6bc-405f-ab8d-838b44cfc68e" />
+<img height="656" alt="handbook_celshading" src="https://github.com/user-attachments/assets/d6cef9ae-b6bc-405f-ab8d-838b44cfc68e" />
 
 No soft shading! Use only 3 colors
 
-<img width="512" height="222" alt="no-soft-shading" src="https://github.com/user-attachments/assets/bfbdb542-3d78-47cb-a8d4-42b2450e7828" />
+<img height="222" alt="no-soft-shading" src="https://github.com/user-attachments/assets/bfbdb542-3d78-47cb-a8d4-42b2450e7828" />
 
 
 No dithering! Dithering is a method for pixel artwork with a limited palette to create blending shades with few colors. Threadbare doesn't use dithering.
 
-<img width="512" height="222" alt="no-dithering-shading" src="https://github.com/user-attachments/assets/2598e411-1f8a-490f-8c60-e612e27e8476" />
+<img height="222" alt="no-dithering-shading" src="https://github.com/user-attachments/assets/2598e411-1f8a-490f-8c60-e612e27e8476" />
 
 Top lighting: When you do the 3-colors cel shading, imagine the sun is lighting the objects from above.
 
