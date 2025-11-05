@@ -47,3 +47,15 @@ By [@AnaluciaAriasDamian](https://github.com/AnaluciaAriasDamian)
 ## Create assets for Storybook
 By [@Gatorrante](https://github.com/Gatorrante) and [@panconqueso04](https://github.com/panconqueso04)
 - https://github.com/endlessm/threadbare/issues/782#issuecomment-3289813339
+
+## Write lore snippet for new enemy
+By [Omar071201](https://github.com/Omar071201) in issue https://github.com/endlessm/threadbare/issues/1021
+
+- Enemy Name: Mothsache, a combination of moth and mustache due to the movement of its mouth in the sprites.
+
+- Enemy Preferred Habitat: Mothsache prefers warm forest climates near well-lit areas; it has purple eyes and fur around its neck. It hates cold places and intruders in its territory.
+
+- Description of its Abilities and Interests: Mothsache attacks with its claws and detects its enemies with its antennae. It approaches the player and uses its claws like scissors. Upon being defeated, Mothsache falls unconscious.
+
+
+
