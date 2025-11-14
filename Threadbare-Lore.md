@@ -1,6 +1,8 @@
 # Threadbare's Lore
 
-TBD
+The world of Threadbare is inhabited by characters, creatures, and enemies. Check [[World]].
+
+[[The-Void]].
 
 ## Style Guides
 
