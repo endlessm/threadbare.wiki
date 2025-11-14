@@ -1,4 +1,4 @@
-# Threadbare's Lore
+## Threadbare's Lore
 
 The world of Threadbare is inhabited by characters, creatures, and enemies. Check [[World]].
 
