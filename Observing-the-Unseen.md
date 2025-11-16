@@ -6,3 +6,9 @@ This Threadbare Narrative Exemplar is designed to provide support for narrative 
 **Theme(s):** Memory, decay, community collapse, unseen threats
 
 ----
+
+## Observing the Unseen - The Scientific Observations of Professor Alfeus Allpatch
+
+- **Type:** Scientific Observations
+- **Date/Location:** Threadbare
+- **Source:** ‘Observing the Unseen’ by Professor Alfeus Allpatch of the Observatory of the Obscure, Fray’s End
