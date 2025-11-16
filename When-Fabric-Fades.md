@@ -6,3 +6,7 @@ This Threadbare Narrative Exemplar is designed to provide support for narrative 
 **Theme(s):** Memory, decay, community collapse, unseen threats
 
 ----
+
+- **Type:** Medical Report
+- **Date/Location:** Threadbare
+- **Source:** ‘When Fabric Fades - Weaveologies of Void Contact’ by Dr. Lint Reweaver of The Institute of Material Integrity, Frays End University, Fray’s End.
