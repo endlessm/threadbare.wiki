@@ -133,6 +133,19 @@ func _run() -> void:
 			print(path)
 ```
 
+Also is worth checking for duplicated assets. Some dups are OK, and the automation to create StoryQuests ends up with duplicated assets. In Linux, the `fdupes` command line tool is helpful:
+
+```
+$ fdupes -r scenes/
+scenes/game_elements/props/decoration/bush/components/Bush_Green_Small.png
+scenes/quests/story_quests/renya_beyond_sorrow/1_moscas/bush/components/Bush_Green_Small.png
+
+scenes/game_elements/props/decoration/bush/components/Bush_Purple_Small.png
+scenes/quests/story_quests/renya_beyond_sorrow/1_moscas/bush/components/Bush_Purple_Small.png
+
+(...)
+```
+
 ## Giving credit to multiple learners
 
 Add `Co-authored-by: NAME <EMAIL>` lines. For the email we can generate noreply addresses from Github. Use this command:
