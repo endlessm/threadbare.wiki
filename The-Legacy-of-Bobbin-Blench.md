@@ -8,6 +8,10 @@
 
 ## The Legacy of Bobbin Blench - The Historical Account of Noria NeedleNest, High KnitWitch of the Clothborne Coven
 
+- **Type:** Historical
+- **Date/Location:** Loomlit, Lucent Lakes, Threadbare
+- **Source:** ‘The Legacy of Bobbin Blench’ by Noria NeedleNest, High Knitwitch of the Clothborne Coven, Fray’s End
+
 It all began with a Festival of Light. Oh, the irony.
  
 In the shadowy depths of Threadbare, nestled among the Forgotten Forests, lie the puddled remains of the Lucent Lakes. Long ago, before the darkness crept across this land, an island rose gently from the waters of Lake Lucid, the largest and most majestic of these bodies of water. Perched atop it was the intrepid village of Loomlit, its resplendent glow shimmering across the ripples of the lake’s surface and into the sky, like the aurora borealis. 
