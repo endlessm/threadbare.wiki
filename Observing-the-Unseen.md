@@ -35,3 +35,11 @@ Some eye witness accounts suggest the Bloom appears to move in the direction of 
 
 ### Rate of Propagation and Sociocultural Correlation
 Over the past hundred years, a marked increase in Void phenomena has been documented, particularly in regions of artistic decline and spiritual neglect. Statistical thread mapping (see WeaveChart 19b) suggests a correlation coefficient of 0.93 between cultural abandonment and Void growth velocity. Preliminary theories posit that The Void is not an external invader, but rather a self-propagating consequence of collective carelessness and community abandon, the fraying of communal threads through disuse, indifference, and the loss of shared story.
+
+### Marginalia & Notes
+- **Observation:** Wisp luminosity within a 10-span radius of active Creep is reduced by 47%. (See Candlelight Calibration Trials, Loomlight)
+- **Recommendation:** Reintroduction of cultural rituals like storytelling, song-circles, and communal weaving has shown localized reversals of Creep activity in 3 of 12 documented cases.
+- **Unverified Phenomenon:** Reports of “Reverse Bloom” events, in which collective remembrance reignites extinguished light, remain anecdotal but warrant investigation.
+
+_See Field Report 221b: “The Night the Threads Remembered,” An anonymous submission from Parable Pass._
+
