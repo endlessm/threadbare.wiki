@@ -1,3 +1,4 @@
 - [[Frith-Fraywalker’s-Letter]]
 - [[The-Legacy-of-Bobbin-Blench]]
-- 
+- [[Observing-the-Unseen]]
+- [[When-Fabric-Fades]]
