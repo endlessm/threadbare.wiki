@@ -30,3 +30,17 @@ Recent Void incursions rising from the southern regions of Threadbare have resul
 - **Outcome:** Subject appears to have fully unraveled within 72 hours. 
 
 Note - My team cannot remember who the subject was or what they looked like. Furniture in the room is also gone, and there appears to be blistering on the wall. Containment protocols failed. Medical camp abandoned.
+
+### Case 44B: Aerosolized Exposure (Void Blister Rupture)
+
+### Case 44C: Prolonged Proximity (Void Bloom Event)
+
+### Conclusions
+
+The Void appears to unravel people and creatures, disassembles matter one stitch at a time, memory, and meaning alike become void.
+
+While it appears to act as an organism, or toxin, it presents more as a curse, or as absence given form.
+
+Traditional medicine cannot counter this; only reweaving, acts of memory, care, and connection show any measurable resistance in early exposures.
+
+Further research requires containment protocols that prevent emotional detachment during observation. Apathy appears to hasten spread, while reading to patients appears to slow it down.
