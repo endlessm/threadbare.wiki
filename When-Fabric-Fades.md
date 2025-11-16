@@ -33,7 +33,26 @@ Note - My team cannot remember who the subject was or what they looked like. Fur
 
 ### Case 44B: Aerosolized Exposure (Void Blister Rupture)
 
+- **Patient:** Lantern Lighter, female, aged 229.
+- **Location:** Medical Camp - Parable Pass. 
+- **Exposure:** Inhalation of vapor from ruptured Void Blister.
+- **Initial Presentation:** Immediate vertigo and loss of temporal orientation. Subject described “trying to remember something important, but then it was gone”. 
+- **Neurological Findings:** Rhythmic brain activity fading, replaced by irregular blank intervals. Memory recall tests failed progressively until the subject ceased responding to stimuli altogether. Even books, as ward storytelling sessions seemed to be slowing progression of deterioration.
+- **Outcome:** Patient gone when we returned from lunch, along with half the room. Containment protocols enacted and failed. Medical Camp abandoned.
+
 ### Case 44C: Prolonged Proximity (Void Bloom Event)
+
+- **Patient:** Quinn Quiltpatcher - Baker. 
+- **Location:** Found near the fringes of Bloom eruption at Forgotten Forests.
+- **Condition on Discovery:** Form entirely transparent, as though made of night. Skin translucent, faintly glowing threads visible beneath the surface, oscillating before fading completely.
+- **Observations:** Systematic unweaving observed, patient diminished. Instruments recorded a gradual loss of mass without material breakdown. Instruments lost, location unknown.
+- **Interpretation:** Complete severance from Memory, Imagination, and Spirit Threads, entity ceased to exist in both memory and record. Only name tag remained legible, though no such name appears in census archives.
+- **Outcome:** Unmade. Erased?
+
+Note: Three of the team have disappeared. Possibly quit. Though I can’t remember which ones, and so cannot contact them. 
+
+Containment protocols failed. Medical Camp abandoned.
+
 
 ### Conclusions
 
