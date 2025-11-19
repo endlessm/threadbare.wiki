@@ -57,5 +57,13 @@ By [Omar071201](https://github.com/Omar071201) in issue https://github.com/endle
 
 - Description of its Abilities and Interests: Mothsache attacks with its claws and detects its enemies with its antennae. It approaches the player and uses its claws like scissors. Upon being defeated, Mothsache falls unconscious.
 
+## Create concept art for third Elder
+By [@CristhianCastro685](https://github.com/CristhianCastro685)
 
+![Image](https://github.com/user-attachments/assets/45221def-6243-4e24-be18-082ca32c9e9d)
 
+The first is a sketch depicting a wizard with a more divine and mystical appearance, something like a god or a monk. He is in a meditative position and floating, with multiple arms, two of which hold spheres representing the portals through which the protagonist could travel to the stories, and he also has a book where he would compile all the existing stories. As a detail, his belt has a clock, representing this old man's power over space-time.
+
+![Image](https://github.com/user-attachments/assets/f7b8444f-5795-4f12-bed5-56366a0a81b4)
+
+The second represents a more monstrous-looking creature, with tentacles all over its body that form its appearance, such as a tentacle that simulates an old man's beard. Each tentacle, which represents a limb, also has elements such as the portals, the book, and the clock, which also represent his control over space-time.
