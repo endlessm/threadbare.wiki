@@ -3,8 +3,10 @@ This is the artwork contributed to Threadbare. Concept art, sound effects, music
 ## Enemy Concept Art: Bee-Moth Hybrid
 
 By [@Omar071201](https://github.com/Omar071201) and [@Anghelinna](https://github.com/Anghelinna)
-- https://github.com/endlessm/threadbare/issues/1012#issuecomment-3234785325
-- https://github.com/endlessm/threadbare/issues/1012#issuecomment-3235662795
+
+![Image](https://github.com/user-attachments/assets/ada0ce72-8ac5-4ada-8b20-aa43afbeecde)
+
+![Image](https://github.com/user-attachments/assets/38355c8c-d7b8-4df4-8264-279eec864676)
 
 **Note:** The enemy has been integrated in the game already!
 
