@@ -2,7 +2,8 @@
 
 The world of Threadbare is inhabited by characters, creatures, and enemies. Check [[World]] for concept art and a brief description.
 
-[[The-Void]].
+- [[The-Void]].
+- [[Contributed-artwork]].
 
 ## Style Guides
 
