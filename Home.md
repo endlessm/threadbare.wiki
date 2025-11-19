@@ -14,3 +14,7 @@ Useful links for learners and mentors:
 Useful links for maintainers:
 
 - [[Reviewing-a-StoryQuest-submission]]
+
+Threadbare - Godot tips:
+
+- [[Record-a-playthrough]]
