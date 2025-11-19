@@ -6,10 +6,14 @@ By [@Omar071201](https://github.com/Omar071201) and [@Anghelinna](https://github
 - https://github.com/endlessm/threadbare/issues/1012#issuecomment-3234785325
 - https://github.com/endlessm/threadbare/issues/1012#issuecomment-3235662795
 
+**Note:** The enemy has been integrated in the game already!
+
 ## Broken bridge tiles
 
 By [@159adrian](https://github.com/159adrian)
 - https://github.com/endlessm/threadbare/issues/334#issuecomment-3246666459
+
+**Note:** This has been integrated in the game already!
 
 ## Mock up a game inventory screen
 
@@ -26,6 +30,8 @@ By [@DonSeja06](https://github.com/DonSeja06)
 By [@russell-cj](https://github.com/russell-cj) and [@lesy-carolina](https://github.com/lesy-carolina) (work in progress, in Spanish)
 - https://github.com/endlessm/threadbare/issues/1026#issuecomment-3240810220
 
+**Note:** These levels are being integrated in a third "placeholder" quest as combat levels 4, 5, and 6.
+
 ## New background music for Threadbare
 
 By [@ValePS81](https://github.com/ValePS81)
@@ -35,6 +41,8 @@ By [@ValePS81](https://github.com/ValePS81)
 
 By [@159adrian](https://github.com/159adrian)
 - https://github.com/endlessm/threadbare/issues/171#issuecomment-3300127565
+
+**Note:** This has been integrated in the game already!
 
 ## Enemy attack sound effect
 By [@Anghelinna](https://github.com/Anghelinna)
@@ -47,6 +55,8 @@ By [@AnaluciaAriasDamian](https://github.com/AnaluciaAriasDamian)
 ## Create assets for Storybook
 By [@Gatorrante](https://github.com/Gatorrante) and [@panconqueso04](https://github.com/panconqueso04)
 - https://github.com/endlessm/threadbare/issues/782#issuecomment-3289813339
+
+**Note:** This has been integrated in the game already!
 
 ## Write lore snippet for new enemy
 By [Omar071201](https://github.com/Omar071201) in issue https://github.com/endlessm/threadbare/issues/1021
