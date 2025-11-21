@@ -46,6 +46,8 @@ These can be used as a light in dark places, as well as granting the
 Storyweavers a single wish. The choice of wishes depends on the story they are
 currently a part of.
 
+See [[The-Legacy-of-Bobbin-Blench]].
+
 Enemies
 =======
 
