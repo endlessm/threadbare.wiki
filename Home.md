@@ -18,3 +18,4 @@ Useful links for maintainers:
 Threadbare - Godot tips:
 
 - [[Record-a-playthrough]]
+- [[How-to-make-a-StoryQuest-where-you-only-collect-1-or-2-threads]]
