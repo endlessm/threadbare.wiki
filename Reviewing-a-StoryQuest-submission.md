@@ -1,6 +1,12 @@
 The [[StoryQuest-submission]] PRs can be massive, and the GitHub website may not handle it. So here are commands to review the submission locally and help learners with their PRs.
 
-To checkout a PR locally:
+To checkout a PR locally, the best way is to do it using the `gh` command (specific to GitHub):
+
+```
+gh pr checkout Game-Lab-5-0-UTP-Group-4-Team-4:main
+```
+
+Although it is possible to do it using Git only:
 
 ```
 git fetch origin pull/946/head:nocturnos-main
