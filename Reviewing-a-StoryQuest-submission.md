@@ -1,5 +1,7 @@
 The [[StoryQuest-submission]] PRs can be massive, and the GitHub website may not handle it. So here are commands to review the submission locally and help learners with their PRs.
 
+## Local checkout
+
 To checkout a PR locally, the best way is to do it using the `gh` command (specific to GitHub):
 
 ```
@@ -17,6 +19,8 @@ Where `946` is the PR number and `nocturnos-main` is the local name that it will
 
 Now `nocturnos-main` is a branch tracking the PR (most likely the
 fork's main), and we can compare it with upstream main.
+
+## Checking for files changed
 
 Use the [triple dot](https://git-scm.com/book/it/v2/Git-Tools-Revision-Selection#r_triple_dot) to mimic what the "Files Changed" tab in GitHub shows:
 
@@ -39,7 +43,7 @@ git diff main... --stat --diff-filter=M
 This would spot, for instance, if `project.godot` was modified in the PR.
 
 But more accurately, what you probably want for a storyquest submission PR is to check that it
-only contains new files added to a directory inside `scenes/quests/story_quests/`. So the `--diff-filter=a`
+only contains new files added to a directory inside `scenes/quests/story_quests/`. So the `--diff-filter=a` would exclude added files, the output should be empty:
 
 ```
 git diff main... --stat --diff-filter=a
