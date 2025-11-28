@@ -79,3 +79,7 @@ The first is a sketch depicting a wizard with a more divine and mystical appeara
 ![Image](https://github.com/user-attachments/assets/f7b8444f-5795-4f12-bed5-56366a0a81b4)
 
 The second represents a more monstrous-looking creature, with tentacles all over its body that form its appearance, such as a tentacle that simulates an old man's beard. Each tentacle, which represents a limb, also has elements such as the portals, the book, and the clock, which also represent his control over space-time.
+
+## Create concept for a fishing mini-game
+
+[GDD - FISHING MINIGAME.pdf](https://github.com/user-attachments/files/23811785/GDD.-.FISHING.MINIGAME.pdf)
