@@ -87,3 +87,19 @@ By [lesy-carolina](https://github.com/lesy-carolina)
 https://github.com/endlessm/threadbare/issues/1052#issuecomment-3587492978
 
 [GDD - FISHING MINIGAME.pdf](https://github.com/user-attachments/files/23811785/GDD.-.FISHING.MINIGAME.pdf)
+
+## Draw concept art for Fray's End farmer
+
+By [JMNK19](https://github.com/JMNK19)
+
+Base Body: The standard appearance.
+
+![Image](https://github.com/user-attachments/assets/2bbcd990-8e12-4a8d-be37-314b645ae264)
+
+With Tool: Adding the tool to the bearded character.
+
+![Image](https://github.com/user-attachments/assets/f8a7dfe0-0d56-4169-85c0-d347571e50f3)
+
+Full Set: Adding the hat variation.
+
+![Image](https://github.com/user-attachments/assets/4df6c86b-4f8f-4792-8953-943e4d69a3a4)
