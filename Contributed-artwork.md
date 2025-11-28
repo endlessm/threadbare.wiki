@@ -92,6 +92,8 @@ https://github.com/endlessm/threadbare/issues/1052#issuecomment-3587492978
 
 By [JMNK19](https://github.com/JMNK19)
 
+https://github.com/endlessm/threadbare/issues/1004#issuecomment-3587323002
+
 Base Body: The standard appearance.
 
 ![Image](https://github.com/user-attachments/assets/2bbcd990-8e12-4a8d-be37-314b645ae264)
