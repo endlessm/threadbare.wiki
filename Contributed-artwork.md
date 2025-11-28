@@ -82,4 +82,8 @@ The second represents a more monstrous-looking creature, with tentacles all over
 
 ## Create concept for a fishing mini-game
 
+By [lesy-carolina](https://github.com/lesy-carolina)
+
+https://github.com/endlessm/threadbare/issues/1052#issuecomment-3587492978
+
 [GDD - FISHING MINIGAME.pdf](https://github.com/user-attachments/files/23811785/GDD.-.FISHING.MINIGAME.pdf)
