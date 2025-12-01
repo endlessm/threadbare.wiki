@@ -156,6 +156,26 @@ scenes/quests/story_quests/renya_beyond_sorrow/1_moscas/bush/components/Bush_Pur
 (...)
 ```
 
+## Checking for big files
+
+If possible, large asset files (WAVs, PNGs) should be compressed. This command will output the 9 biggest files in the StoryQuest:
+
+```
+$ find scenes/quests/story_quests/after_the_tremor  -type f -print0 | xargs -0 du -shc | sort -h | tail -n 10
+428K	scenes/quests/story_quests/after_the_tremor/music/sounds/soccerkick.wav
+992K	scenes/quests/story_quests/after_the_tremor/music/sounds/tremor.wav
+1,9M	scenes/quests/story_quests/after_the_tremor/music/enteaparece.ogg
+2,4M	scenes/quests/story_quests/after_the_tremor/3_combat/2_cinematicacombate/tile/magecity.png
+5,6M	scenes/quests/story_quests/after_the_tremor/music/sounds/beach.wav
+15M	scenes/quests/story_quests/after_the_tremor/music/batallainicio.wav
+19M	scenes/quests/story_quests/after_the_tremor/music/minijuego3.wav
+31M	scenes/quests/story_quests/after_the_tremor/music/minijuego1.wav
+55M	scenes/quests/story_quests/after_the_tremor/music/minijuego2.wav
+132M	total
+```
+
+Adjust the last `-n 10` argument of `tail` to check for more, if the smallest is bigger than 1 MB.
+
 ## Giving credit to multiple learners
 
 Add `Co-authored-by: NAME <EMAIL>` lines. For the email we can generate noreply addresses from Github. Use this command:
