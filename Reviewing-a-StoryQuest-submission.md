@@ -176,6 +176,19 @@ $ find scenes/quests/story_quests/after_the_tremor  -type f -print0 | xargs -0 d
 
 Adjust the last `-n 10` argument of `tail` to check for more, if the smallest is bigger than 1 MB.
 
+For PNGs, you can use [Curtail](https://flathub.org/en/apps/com.github.huluti.Curtail) and got 75% compression.
+
+<img width="692" height="182" alt="Captura desde 2025-12-01 16-28-43" src="https://github.com/user-attachments/assets/4a6870a3-3a11-47b0-9c0b-3b5e24de3b3b" />
+
+For audio, is better to compress by converting from WAV to OGG. Here are good values for `oggenc` (`brew install vorbis-tools`):
+
+```
+oggenc \
+-a 'Pfannkuchn' \
+-t 'minijuego1' \
+scenes/quests/story_quests/after_the_tremor/music/minijuego1.wav
+```
+
 ## Giving credit to multiple learners
 
 Add `Co-authored-by: NAME <EMAIL>` lines. For the email we can generate noreply addresses from Github. Use this command:
