@@ -184,7 +184,6 @@ For audio, is better to compress by converting from WAV to OGG. Here are good va
 
 ```
 oggenc \
--a 'Pfannkuchn' \
 -t 'minijuego1' \
 scenes/quests/story_quests/after_the_tremor/music/minijuego1.wav
 ```
