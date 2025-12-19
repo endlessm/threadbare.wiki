@@ -27,6 +27,7 @@ Inside, the video file is **recording.ogv**:
 
 <img alt="Captura desde 2025-11-03 11-46-22" src="https://github.com/user-attachments/assets/2714083c-b549-4d3e-be8d-fa78d376ddc9" />
 
+Caveat: as of this writing, the mouse cursor is not recorded.
 
 ### 4. (Optional) Convert the recording video
 
