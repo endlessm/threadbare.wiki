@@ -24,7 +24,7 @@ Nowadays, pixel art is a visual style, not a hardware limitation. Some games try
 
 ### Threadbare's Perspective
 
-Top-down like isometric Zelda games. Imagine that the camera is in a diagonal floating above the characters. Something flat on the floor should be about 3 times wider than it is taller. Take for instance the character shadows:
+Top-down like isometric Zelda games. Imagine that the camera is in a diagonal floating above the characters. Something flat on the floor should be about 2/3 times wider than it is taller. Take for instance the character shadows:
 
 <img height="710" alt="handbook_perspective_shadows" src="https://github.com/user-attachments/assets/be917b4f-5529-4074-90cf-01b7a4d24929" />
 
