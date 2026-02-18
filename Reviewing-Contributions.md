@@ -90,10 +90,7 @@ address more feedback themself.
 
 ## Merge strategy
 
-If the pull request is formatted as a series of 1 or more cleanly-separated
-commits with well-structured commit messages, prefer to create a merge commit.
-
-Otherwise, ensure that the pull request title and description matches our style
+Ensure that the pull request title and description matches our style
 guide, and that all contributors are identified either as commit authors or with
 `Co-authored-by` tags, then use the **Squash and merge** strategy, which uses
 the pull request's title and description as the squashed commit message.
