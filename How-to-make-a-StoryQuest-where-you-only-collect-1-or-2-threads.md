@@ -1,14 +1,12 @@
-Currently, the game assumes that all quests contain 3 threads (`CollectibleItem` nodes). But you may want to create a quest that only has 1 or 2 threads: perhaps you want to have a stealth challenge, a combat challenge, but no sequence challenge. We [plan to change the game to make this easier](https://github.com/endlessm/threadbare/issues/1234); in the meantime, you can work around this limitation by adding a line of code to your challenge's closing dialogue.
+When you create a new StoryQuest from our template, it contains 3 threads (`CollectibleItem` nodes) that the player collects during your quest. But you may want to create a quest that only has 1 or 2 threads: perhaps you want to have a stealth challenge, a combat challenge, but no sequence challenge.
 
-## Summary
+To do this, double-click your quest's `quest.tres` resource; then in the Inspector, change the `Threads to Collect` field:
 
-In a dialogue file, you can award the player an extra thread, as if they had collected it, with a line like this:
+<img width="376.5" height="455.5" alt="Godot FileSystem tab, with the ’quest.tres’ file inside ‘scenes/quests/story_quests/stella’ selected" src="https://github.com/user-attachments/assets/0961886b-d765-4378-b5e4-68234dfdce8c" /> <img width="524" height="450.5" alt="Godot Inspector tab for a Quest resource, with mouse cursor pointing at ‘Threads to Collect’" src="https://github.com/user-attachments/assets/14a1ee11-6101-4495-9cc5-c5d1201c79fd" />
 
-```
-do GameState.add_collected_item(InventoryItem.with_type(InventoryItem.ItemType.SPIRIT))
-```
+This tells the game how many slots to show in the top-right corner of the screen as the player plays your quest.
 
-Place this in the outro dialogue of your quest.
+Now remove the challenge(s) you don't want and relink the scenes around them.
 
 ## Step-by-step for a 2-thread quest
 
@@ -28,38 +26,8 @@ This makes it so that when you complete the combat challenge, you are taken dire
 
 Now that you've unlinked the puzzle from your quest, you can remove the entire `3_sequence_puzzle` folder from your quest folder.
 
-### Award an extra thread in the closing dialogue
+### Change the "Threads to Collect" field
 
-- Open your quest's outro scene
-- Click the `Cinematic` node
-- Click the `Dialogue` property to open it in the dialogue editor
-- Somewhere in your dialogue (perhaps just after `~ start`), add the following line:
-  ```
-  do GameState.add_collected_item(InventoryItem.with_type(InventoryItem.ItemType.SPIRIT))
-  ```
-  When this line of dialogue is reached, the extra thread will be awarded, just as if it had been collected in the game.
-
-## Going further
-
-### 1-thread quest
-
-If you want to have a quest where the player only collects 1 thread, you can award 2 items in the outro dialogue:
-
-```
-do GameState.add_collected_item(InventoryItem.with_type(InventoryItem.ItemType.IMAGINATION))
-do GameState.add_collected_item(InventoryItem.with_type(InventoryItem.ItemType.SPIRIT))
-```
-
-### 0-thread quest
-
-You can even award 3 threads in the outro dialogue!
-
-```
-do GameState.add_collected_item(InventoryItem.with_type(InventoryItem.ItemType.MEMORY))
-do GameState.add_collected_item(InventoryItem.with_type(InventoryItem.ItemType.IMAGINATION))
-do GameState.add_collected_item(InventoryItem.with_type(InventoryItem.ItemType.SPIRIT))
-```
-
-### Awarding the extra thread(s) somewhere else
-
-If you prefer, you could award the extra threads in your intro scene's dialogue, or in the dialogue that plays after the player collects a different `CollectibleItem` in your quest. But don't award the extra thread in dialogue anywhere else in a scene: this doesn't work properly when the game is saved and loaded.
+- Open your quest's `quest.tres` file
+- Change the `Threads to Collect` field to `2`
+- Press <kbd>Ctrl + S</kbd>, or <kbd>⌘ + S</kbd> on macOS, to save your quest's `quest.tres`
