@@ -43,7 +43,7 @@ judgement.
 
 ## Style, legal, and attribution
 
-Pull requests should follow the guidelines laid out in the [[Contributing|contribution guidelines]]. In brief:
+Pull requests should follow the guidelines laid out in the [[contribution guidelines|Contributing]]. In brief:
 
 - In-game text and dialogue should be written in US English, with the exception
   of StoryQuests.
