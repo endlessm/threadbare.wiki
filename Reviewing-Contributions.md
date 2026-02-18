@@ -2,7 +2,7 @@
 SPDX-FileCopyrightText: The Threadbare Authors
 SPDX-License-Identifier: MPL-2.0
 -->
-[[Contributing|We welcome contributions to Threadbare!]]
+[[We welcome contributions to Threadbare!|Contributing]]
 This document sets out the process of reviewing a contribution.
 
 ## Anyone can review a pull request
