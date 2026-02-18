@@ -1,5 +1,3 @@
-# Threadbare Audio Style Guide
-
 ## Audio file formats
 
 ### Sound effects
