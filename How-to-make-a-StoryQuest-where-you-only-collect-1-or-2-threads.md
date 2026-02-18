@@ -1,3 +1,5 @@
+## Overview
+
 When you create a new StoryQuest from our template, it contains 3 threads (`CollectibleItem` nodes) that the player collects during your quest. But you may want to create a quest that only has 1 or 2 threads: perhaps you want to have a stealth challenge, a combat challenge, but no sequence challenge.
 
 To do this, double-click your quest's `quest.tres` resource; then in the Inspector, change the `Threads to Collect` field:
