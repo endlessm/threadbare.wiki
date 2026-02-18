@@ -6,6 +6,7 @@ Welcome to Threadbare's Haberdashery Handbook!
 Useful links for all contributors:
 
 - [Code of conduct](https://github.com/Endless-Access-Community/.github/blob/main/CODE_OF_CONDUCT.md)
+- [[Content Guidelines]]
 
 Useful links for learners and mentors:
 
