@@ -1,2 +1,2 @@
-- [[The-Void-Pack]]
-- [[Library-Pack]]
+- [[The Void Pack]]
+- [[Library Pack]]
