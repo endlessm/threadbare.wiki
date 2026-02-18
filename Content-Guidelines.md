@@ -2,8 +2,6 @@
 SPDX-FileCopyrightText: The Threadbare Authors
 SPDX-License-Identifier: MPL-2.0
 -->
-# Content Guidelines for Threadbare
-
 Threadbare is a game for people aged 13 and older. We hope for it to be
 experienced, enjoyed, and extended at home, in the classroom, and beyond, and
 the content of the game reflects this goal. This document lays out guidelines
