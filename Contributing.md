@@ -2,8 +2,6 @@
 SPDX-FileCopyrightText: The Threadbare Authors
 SPDX-License-Identifier: MPL-2.0
 -->
-# Contributing to Threadbare
-
 We welcome contributions to Threadbare! This document lays out some of the
 requirements for a contribution to be expected. There is a corresponding
 document for [[Reviewing Contributions]].
