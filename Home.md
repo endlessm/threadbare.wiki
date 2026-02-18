@@ -1,6 +1,6 @@
 Welcome to Threadbare's Haberdashery Handbook!
 
-- [[Threadbare-Lore]]
+- [[Threadbare Lore]]
 - [[StoryQuests]]
 
 Useful links for all contributors:
@@ -10,13 +10,13 @@ Useful links for all contributors:
 
 Useful links for learners and mentors:
 
-- [[StoryQuest-submission]]
+- [[StoryQuest submission]]
 
 Useful links for maintainers:
 
-- [[Reviewing-a-StoryQuest-submission]]
+- [[Reviewing a StoryQuest submission]]
 
 Threadbare - Godot tips:
 
-- [[Record-a-playthrough]]
-- [[How-to-make-a-StoryQuest-where-you-only-collect-1-or-2-threads]]
+- [[Record a playthrough]]
+- [[How to make a StoryQuest where you only collect 1 or 2 threads]]
