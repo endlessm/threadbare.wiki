@@ -19,7 +19,7 @@ It is important to ensure that your learners know that their work will be made a
 * Their contributions will be recorded against their GitHub user profile, which includes their username and any personal information they have publicly shared on their GitHub profile such as full name, email address, etc.  
 * Original code contributions are made under the [MPL-2](https://www.mozilla.org/en-US/MPL/2.0/) license, permitting free reuse of the work.  
 * Original asset contributions are made under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/deed.en) license permitting free reuse of the work provided that the original author is credited and that the work remains in the open.
-* Third-party assets and code used in the StoryQuest must be under a [compatible license](https://github.com/endlessm/threadbare/blob/main/docs/LICENSING.md).
+* Third-party assets and code used in the StoryQuest must be under a [[Licensing|compatible license]].
 
 # Submission criteria
 
@@ -84,4 +84,3 @@ Code review by @-potter--p
 ```
 
 The description and attribution should correspond *only* to what is new in the current submission. If you are submitting a PR that further builds out a StoryQuest that was previously submitted and accepted, you should not repeat the description/attribution for the work that was previously included.
-
