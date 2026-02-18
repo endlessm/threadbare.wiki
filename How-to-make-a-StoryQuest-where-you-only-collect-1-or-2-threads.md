@@ -2,7 +2,7 @@ When you create a new StoryQuest from our template, it contains 3 threads (`Coll
 
 To do this, double-click your quest's `quest.tres` resource; then in the Inspector, change the `Threads to Collect` field:
 
-<img width="376.5" height="455.5" alt="Godot FileSystem tab, with the ’quest.tres’ file inside ‘scenes/quests/story_quests/stella’ selected" src="https://github.com/user-attachments/assets/0961886b-d765-4378-b5e4-68234dfdce8c" /> <img width="524" height="450.5" alt="Godot Inspector tab for a Quest resource, with mouse cursor pointing at ‘Threads to Collect’" src="https://github.com/user-attachments/assets/14a1ee11-6101-4495-9cc5-c5d1201c79fd" />
+<img width="376.5" height="455.5" alt="Godot FileSystem tab, with the ’quest.tres’ file inside ‘scenes/quests/story_quests/stella’ selected" src="https://github.com/user-attachments/assets/0961886b-d765-4378-b5e4-68234dfdce8c" /> <img width="330.5" height="450.5" alt="Godot Inspector tab for a Quest resource, with mouse cursor pointing at ‘Threads to Collect’" src="https://github.com/user-attachments/assets/01c5a8ed-6d0c-4dc1-9424-56cb842af70d" />
 
 This tells the game how many slots to show in the top-right corner of the screen as the player plays your quest.
 
