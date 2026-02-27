@@ -16,6 +16,10 @@ We have different `TileSet` resources for different kinds of landscape features,
 | void_chromakey.tres | The Void, a starry backdrop of nothingness. This TileSet must be used together with a shader; see below. |
 | water.tres | It's wet. |
 
+> [!TIP]
+> If you are making a StoryQuest, the [Create StoryQuest from Template…](https://github.com/endlessm/threadbare/discussions/599) tool makes copies of all the tilesets listed above into the `tiles/` subfolder of your StoryQuest folder.
+
+
 # TileSet-specific notes
 
 ## Water and Bridges
