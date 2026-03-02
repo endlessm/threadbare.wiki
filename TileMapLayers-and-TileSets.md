@@ -57,7 +57,7 @@ When the land is raised, bear in mind that the fake perspective means that the (
 
 ## Cliff shadows
 
-TODO
+Consistently add shadows below cliffs. Add a `Shadows` `TileMapLayer`, with the `shadows.tres` TileSet. One per cliff elevation.
 
 ## Void
 
