@@ -59,6 +59,8 @@ When the land is raised, bear in mind that the fake perspective means that the (
 
 Consistently add shadows below cliffs. Add a `Shadows` `TileMapLayer`, with the `shadows.tres` TileSet. One per cliff elevation.
 
+![cliff-shadows](https://github.com/user-attachments/assets/8db78c9b-e727-4ce3-a82b-1c3493adf18d)
+
 ## Void
 
 The PNG asset for the `void_chromakey.tres` TileSet looks like this:
