@@ -16,7 +16,16 @@ Note: The asset creation for StoryQuests are more flexible and can have their ow
 
 ### Image file format
 
-Please use PNG for all image assets.
+Please use PNG for all image assets. The art style of Threadbare (small sprites with a limited colour palette) tends to compress well, and lossless compression preserves fine details in the images.
+
+> [!TIP]
+> Godot recompresses image assets when the game is exported; by default, it uses lossless WebP. Larger images that use a more detailed art style may not compress so well. For these, we adjust the import setting so that these images are exported with lossy WebP compression.
+
+Image assets should be no larger than 4096×4096 pixels. This is enough for 21 frames of 192×192 in a single row, and 441 frames if arranged in multiple rows.
+
+> [!TIP]
+> [Many mobile device GPUs are limited to 4096×4096 textures, while some older desktop and laptop GPUs do not support textures above 8192×8192.](https://docs.godotengine.org/en/latest/tutorials/3d/3d_rendering_limitations.html#texture-size-limits) Godot imposes a hard limit of 16384×16384 pixels on textures.
+
 
 ### Threadbare's take on Pixel Art
 
