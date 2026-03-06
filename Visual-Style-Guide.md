@@ -10,7 +10,7 @@ The overall style of Threadbare is:
 
 This can be hard to explain in words. The best reference are the existing assets!
 
-Initially based on artist Pixel Frog and his asset pack "Tiny Swords". Further developed by Pixel Frog himself exclusively for Threadbare.
+Initially based on artist Pixel Frog and his asset pack "Tiny Swords", further developed by Pixel Frog himself for Threadbare.
 
 Note: The asset creation for StoryQuests are more flexible and can have their own aesthetic, so they don't have to follow these guides. Still these guides can be a good reference for the StoryQuests.
 
