@@ -96,6 +96,8 @@ We prefer to use the Signals tab next to the Inspector tab for connecting to sig
 - Unbind (drop) signal arguments if you don't need them.
 - Tick options like Deferred, One Shot.
 
+See the [Godot Documentation](https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html#connecting-a-signal-in-the-editor) for a step-by-step tutorial.
+
 ## Pull request descriptions
 
 Pull requests should have:
