@@ -77,6 +77,25 @@ Now, coding style checks will be enforced when you run `git commit`.
 [pre-commit]: https://pre-commit.com/
 [uv]: https://docs.astral.sh/uv/
 
+## Godot conventions
+
+### Use Unique Names to reference nodes in scripts
+
+We prefer to reference nodes in scripts by their [Unique Name](https://docs.godotengine.org/en/latest/tutorials/scripting/scene_unique_nodes.html#scene-unique-nodes). In the Scene tree dock, right-click on the node and select **Access as Unique Name** in the context menu. Suppose we have a node named "HitBox" of type Area2D. With unique name, dragging and dropping the node from the Scene tree to the Script will paste `%HitBox`, and doing drag & drop while the `Ctrl` key is pressed will paste the line:
+
+```
+@onready var hit_box: Area2D = %HitBox
+```
+
+Which is very useful.
+
+### Connect signals to callbacks through the editor interface
+
+We prefer to use the Signals tab next to the Inspector tab for connecting to signals. Thus, avoid connecting through the script like: (bad example follows) `hit_box.body_entered.connect(_on_body_entered)`. When connecting through the editor interface you can select the node who's script the callback will be added. Plus there are a number of tricks:
+- Add extra call arguments. For example, the same `_on_button_pressed()` callback can be used by multiple buttons.
+- Unbind (drop) signal arguments if you don't need them.
+- Tick options like Deferred, One Shot.
+
 ## Pull request descriptions
 
 Pull requests should have:
