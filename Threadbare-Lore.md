@@ -13,5 +13,5 @@ You are welcome to contribute to the game lore! Here are our style guides.
 - [[Audio Style Guide]]
 - [[Narrative Style Guide]]
 
-**Note:** [[StoryQuests]] don't have to follow these guides, they can have their own aesthetic. Still, the information in these guides can be a good reference for the StoryQuests.
+**Note:** [[StoryQuests]] don't have to follow these guides, they can have their own aesthetic. Still, the information in these guides can be a good reference for the StoryQuests because they apply well to the existing systems and mechanics.
 
