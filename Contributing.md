@@ -77,7 +77,7 @@ Now, coding style checks will be enforced when you run `git commit`.
 [pre-commit]: https://pre-commit.com/
 [uv]: https://docs.astral.sh/uv/
 
-## Godot conventions
+## Threadbare's Godot conventions
 
 ### Use Unique Names to reference nodes in scripts
 
