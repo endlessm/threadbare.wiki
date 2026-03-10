@@ -98,6 +98,19 @@ We prefer to use the Signals tab next to the Inspector tab for connecting to sig
 
 See the [Godot Documentation](https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html#connecting-a-signal-in-the-editor) for a step-by-step tutorial.
 
+### Use scene file + components/ subfolder structure
+
+To make it easy to find the the `.tscn` file, leave it as the only file in the folder and move all related scripts or resources to a `components/` subfolder. Example:
+
+- scenes/game_elements/characters/npcs/cat/cat.tscn
+- scenes/game_elements/characters/npcs/cat/components/cat.png
+- scenes/game_elements/characters/npcs/cat/components/cat.tres
+- scenes/game_elements/characters/npcs/cat/components/pet_interaction.gd
+
+Exceptions:
+- For reusable assets, use the `assets/first_party/` or `assets/third_party/` folders instead.
+- For reusable scripts, use the `scenes/game_logic/` folder instead.
+
 ## Pull request descriptions
 
 Pull requests should have:
