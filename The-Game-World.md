@@ -21,7 +21,7 @@ The foundational themes and game design principles that define everything in Thr
 
 ### Characters
 - **StoryWeaver** — The player character. A weaver of stories and rebuilder of the world.
-- **The Elders** — Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
+- [[The Elders]] — Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
 - **Inkkeepers** — Scattered purveyors of fine inks, dyes, and the odd weapon upgrade.
 
 ### Creatures
