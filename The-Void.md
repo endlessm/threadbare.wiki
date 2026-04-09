@@ -1,4 +1,84 @@
-- [[Frith-Fraywalker’s-Letter]]
-- [[The-Legacy-of-Bobbin-Blench]]
-- [[Observing-the-Unseen]]
-- [[When-Fabric-Fades]]
+# The Void
+
+> *"The Void is not the beast at the gate, but the gate left unlocked, the watch unkept, the beacon unlit, the alarm unsung."*
+> — Frith Fraywalker
+
+The Void is the central threat of Threadbare. It is not a monster, a storm, a thief, or a tyrant. It is the **absence of culture, community, and care** — the loss of memory, the fading of imagination, the unraveling of spirit.
+
+The Void does not think, feel, or plan. It does not hunt or scheme. It simply fills the spaces left by forgetting, indifference, and disconnection — and once it takes hold, it is nearly impossible to stop.
+
+---
+
+## What is The Void?
+
+*"The Void is not an other... The Void is us."* — Frith Fraywalker
+
+The Void is the consequence of collective neglect. It grows wherever culture is abandoned, stories are forgotten, communities collapse, and people stop caring for one another. It is described variously as:
+
+- An entropic force that unmakes matter, meaning, and memory
+- A psychocultural consequence of artistic decline and spiritual neglect
+- The absence of Memory, Imagination, and Spirit made physical
+
+See the [[Core Pillars]] for the game's thematic framework.
+
+---
+
+## How The Void Spreads
+
+Scientific study of The Void (see [[Observing the Unseen]]) has identified three primary stages of propagation:
+
+| Stage | Description |
+|---|---|
+| **Void Creep** | Thin filaments spreading through the world-fabric, desaturating and unraveling matter |
+| **Void Blisters** | Bulbous swellings along Creep lines, filled with ink-black substance; rupture to spread new Creep |
+| **Void Bloom** | Catastrophic petal-like expansions from a central rupture; areas are voided within minutes |
+
+Statistical analysis shows a correlation of 0.93 between cultural abandonment and Void growth velocity. The Void appears to be drawn towards living mass — particularly people and creatures.
+
+---
+
+## What The Void Does to People
+
+Contact with The Void causes progressive "unweaving" — the physical and metaphysical unraveling of a person, erasing their body, their memory, and even others' memories of them.
+
+Cases documented in [[When Fabric Fades]]:
+- **Void Creep contact** — Desaturation, transparency, numbness, unraveling within 72 hours
+- **Void Blister exposure** — Memory loss, progressive neurological fading
+- **Void Bloom proximity** — Complete severance from Memory, Imagination, and Spirit; total erasure
+
+---
+
+## How The Void is Resisted
+
+The Void is not invincible. Evidence from field reports suggests it can be slowed, halted, or even reversed through acts of memory, connection, and creativity:
+
+- Reading to patients appears to slow deterioration
+- Storytelling, song circles, and communal weaving have shown localised reversals of Creep activity
+- "Reverse Bloom" events — in which collective remembrance reignites extinguished light — have been reported but remain unverified
+
+*"The very act of writing these words is one of defiance... To care, to connect, to create — these are the tenets of rebellion."* — Frith Fraywalker
+
+---
+
+## In-World Lore Documents
+
+These primary sources provide different perspectives on The Void — personal, historical, scientific, and medical:
+
+| Document | Narrator | Perspective |
+|---|---|---|
+| [[Frith Fraywalker's Letter]] | Frith Fraywalker, Elder | Personal, first-hand account from inside The Void |
+| [[The Legacy of Bobbin Blench]] | Noria NeedleNest, High KnitWitch | Historical: how neglect invited The Void to Loomlit |
+| [[Observing the Unseen]] | Prof. Alfeus Allpatch | Scientific: the mechanics of Void propagation |
+| [[When Fabric Fades]] | Dr. Lint Reweaver | Medical: effects of Void contact on individuals |
+
+---
+
+## The Void in the Game
+
+- The **Void Runner** (introduced in [[The Void Pack]]) is a tense gameplay sequence in which the StoryWeaver must outrun The Void. Being caught means unraveling.
+- **InkDrinkers** are creatures that swarm from The Void to drain ink from books, spreading its influence.
+- The **void_chromakey.tres** TileSet creates The Void's distinctive starfield backdrop in levels (see [[TileMapLayers and TileSets]]).
+
+---
+
+*Part of [[The Game World]] | See also: [[Core Pillars]], [[The Void Pack]], [[World]]*
