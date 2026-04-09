@@ -12,7 +12,7 @@ The Handbook is organised into five Core Threads that bind this project together
 
 ---
 
-### 🧵 Fabric One — The World of Threadbare
+### 🧵 Fabric One - The World of Threadbare
 *Explore the lore, characters, creatures, and story of Threadbare.*
 
 Discover the world of Threadbare: its history, its landscape, its people, and the creeping threat of The Void. Start here if you want to understand what Threadbare *is* before anything else.
@@ -21,7 +21,7 @@ Discover the world of Threadbare: its history, its landscape, its people, and th
 
 ---
 
-### 🎮 Fabric Two — Playing Threadbare
+### 🎮 Fabric Two - Playing Threadbare
 *Learn how to play Threadbare: mechanics, controls, and quests.*
 
 Everything a player needs to know — how the game works, how to move through the world, and how LoreQuests and StoryQuests are structured.
@@ -30,7 +30,7 @@ Everything a player needs to know — how the game works, how to move through th
 
 ---
 
-### ✍️ Fabric Three — Creating a StoryQuests
+### ✍️ Fabric Three - Creating a StoryQuests
 *Create and contribute your own story to the Threadbare world.*
 
 A guided journey for learners, educators, and mentors through the process of designing, building, and submitting a StoryQuest — from first ideas to merged pull request.
@@ -39,7 +39,7 @@ A guided journey for learners, educators, and mentors through the process of des
 
 ---
 
-### ⚙️ Fabric Four — Behind the Scenes
+### ⚙️ Fabric Four - Behind the Scenes
 *Technical reference for developers and contributors working on the codebase.*
 
 Godot conventions, code style, asset production, level design tools, and the full technical reference for anyone building or extending Threadbare.
@@ -48,7 +48,7 @@ Godot conventions, code style, asset production, level design tools, and the ful
 
 ---
 
-### 🌐 Fabric Five — Community & Governance
+### 🌐 Fabric Five - Community & Governance
 *How the Threadbare community works, and how we work together.*
 
 Licensing, the code of conduct, the review process, and guidance for maintainers and programme coordinators.
