@@ -1,4 +1,4 @@
-# 🧵 Core Thread 1 — The Game World
+# 🧵 Core Fabric One — The Game World
 
 > *"To care, to connect, to create — these are the tenets of rebellion."*
 > — Frith Fraywalker, Elder of the Eternal Loom
