@@ -35,7 +35,7 @@ The foundational themes and game design principles that define everything in Thr
 
 ---
 
-##Denizens of Threadbare
+## Denizens of Threadbare
 
 ### Characters
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
