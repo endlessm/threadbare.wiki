@@ -1,8 +1,9 @@
 # 🎮 Core Thread 2 — Playing the Game
 
-Threadbare is currently in **pre-alpha**. New releases are published every 2–3 weeks. This section covers everything you need to know to play and navigate the game.
+Threadbare is currently in **pre-alpha**. New releases are published every 3–4 weeks. 
+This section covers everything you need to know to play and navigate the game.
 
-▶️ [Play the current pre-alpha release](https://github.com/endlessm/threadbare) | [Play development versions](https://github.com/endlessm/threadbare)
+▶️ [Play the current pre-alpha release](https://github.com/endlessm/threadbare) | [Play development versions](https://play.threadbare.game/branches/)
 
 ---
 
