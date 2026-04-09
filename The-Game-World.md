@@ -20,16 +20,21 @@ The foundational themes and game design principles that define everything in Thr
 ## The World
 
 ### Characters
-- **StoryWeaver** — The player character. A weaver of stories and rebuilder of the world.
-- [[The Elders]] — Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
-- **Inkkeepers** — Scattered purveyors of fine inks, dyes, and the odd weapon upgrade.
+- [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
+- [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
+- [[KnitWitches]] - Magical allies that can knit your progress into time and space, allowing the StoryWeaver to continue when unwoven.
+- [[Inkkeepers]] - Purveyors of fine inks, dyes, and the odd trinket.
+- [[The Musicion]] - A mysterious musician wandering the Song Sanctuaries. 
 
 ### Creatures
-- **Memory Moths** — Tiny flying creatures with pages for wings, carrying the missing parts of unfinished stories to StoryWeavers.
-- **Wish Wisps** — Mysterious glowing creatures born of Hope and Possibility. Carrying a single potent wish, they serve as companions and guardians across Threadbare.
+- [[Wish Wisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
+- [[Hushrooms]] - Sentient funghi that warn the StoryWeaver of danger nearby.
+- [[Memory Moths]] - Tiny flying creatures with pages for wings, carrying the missing parts of unfinished stories to StoryWeavers.
 
 ### Enemies
-- **InkDrinkers** — Mosquito-like creatures that swarm from The Void to drain the ink from books, leaving them blank and empty — draining the Spirit of the world.
+- [[InkDrinkers]] - Mosquito-like creatures that swarm from The Void to drain the ink from books, leaving them blank and empty — draining the Spirit of the world.
+- [[Storyvores]] - Savage, goblin-like creatures made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories in any form.
+
 
 ➡️ [[World]]
 
