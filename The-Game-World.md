@@ -1,19 +1,19 @@
-# 🧵 Core Fabric One — The Game World
+# 🧵 Core Fabric One — The World of Threadbare
 
-> *"To care, to connect, to create — these are the tenets of rebellion."*
+> *"To care, to connect, to create - these are the tenets of rebellion."*
 > — Frith Fraywalker, Elder of the Eternal Loom
 
-Threadbare is set in a world unraveling at the seams. A creeping, invisible force known as **The Void** — born of forgetting, indifference, and the slow collapse of culture and community — is draining the fabric of reality itself. Memory fades. Stories vanish. People are unmade.
+Threadbare is set in a world unravelling at the seams. A creeping, invisible force known as [[The Void]] - born of forgetting, indifference, and the slow collapse of culture and community - is draining the fabric of reality itself. Memory fades. Stories vanish. People are unmade.
 
-The StoryWeaver — that's you — must journey through this fraying world, recovering lost knowledge, weaving new stories, and rebuilding what has been lost. The weapons of this world are not swords and shields, but **Memory, Imagination, and Spirit**.
+The StoryWeaver - that's you - must journey through this fraying world, recovering lost knowledge, weaving new stories, and rebuilding what has been lost. The weapons of this world are not swords and shields, but **Memory, Imagination, and Spirit**.
 
 ---
 
-## The Core Pillars
+## The three Core Threads of Threadbare
 
 The foundational themes and game design principles that define everything in Threadbare.
 
-➡️ [[Core Pillars]]
+➡️ [[Core Threads]]
 
 ---
 
