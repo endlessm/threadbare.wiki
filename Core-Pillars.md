@@ -1,4 +1,4 @@
-# Core Pillars
+# Core Threads
 
 Core Pillars are the foundational aspects of Threadbare, sitting at the intersection of its narrative themes and game mechanics. Every element of the game — every character, enemy, mechanic, quest, and piece of lore — should connect to one or more of these pillars.
 
@@ -6,10 +6,11 @@ They are the north star for all contributors. When you're not sure whether somet
 
 ---
 
-## The Three Core Pillars
+## The Three Core Threads
 
 ### 🧠 Memory
-*"What is forgotten is lost forever — unless someone remembers."*
+*"What is forgotten is lost forever - unless someone remembers."*
+- Ulbus the unburdened - The Meadows of Memory's End
 
 Memory is the thread that holds the world together. The Void advances by erasing memory: names fade, stories vanish, histories are forgotten. Cultures collapse not with a bang but with a slow, creeping amnesia.
 
