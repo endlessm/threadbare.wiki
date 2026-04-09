@@ -1,0 +1,93 @@
+# 🧵 Core Thread 1 — The Game World
+
+> *"To care, to connect, to create — these are the tenets of rebellion."*
+> — Frith Fraywalker, Elder of the Eternal Loom
+
+Threadbare is set in a world unraveling at the seams. A creeping, invisible force known as **The Void** — born of forgetting, indifference, and the slow collapse of culture and community — is draining the fabric of reality itself. Memory fades. Stories vanish. People are unmade.
+
+The StoryWeaver — that's you — must journey through this fraying world, recovering lost knowledge, weaving new stories, and rebuilding what has been lost. The weapons of this world are not swords and shields, but **Memory, Imagination, and Spirit**.
+
+---
+
+## The Core Pillars
+
+The foundational themes and game design principles that define everything in Threadbare.
+
+➡️ [[Core Pillars]]
+
+---
+
+## The World
+
+### Characters
+- **StoryWeaver** — The player character. A weaver of stories and rebuilder of the world.
+- **The Elders** — Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
+- **Inkkeepers** — Scattered purveyors of fine inks, dyes, and the odd weapon upgrade.
+
+### Creatures
+- **Memory Moths** — Tiny flying creatures with pages for wings, carrying the missing parts of unfinished stories to StoryWeavers.
+- **Wish Wisps** — Mysterious glowing creatures born of Hope and Possibility. Carrying a single potent wish, they serve as companions and guardians across Threadbare.
+
+### Enemies
+- **InkDrinkers** — Mosquito-like creatures that swarm from The Void to drain the ink from books, leaving them blank and empty — draining the Spirit of the world.
+
+➡️ [[World]]
+
+---
+
+## Locations
+
+- **Fray's End** — The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
+- **The Lucent Lakes** — Ancient home of the Wisps. Once a place of light, festivals, and community. Now largely consumed by The Void.
+- **The Eternal Loom** — Where the Elders are confined, tending to the last books of Threadbare.
+- **The Lost Library** — Repository of ancient knowledge and stories.
+- **The Forgotten Forests** — Dark woodland regions on the fringes of Void influence.
+- **Parable Pass** — A crossing point referenced in accounts of Void events.
+- **The Song Sanctuaries** — Places of music, story, and cultural memory — now under threat.
+
+---
+
+## The Void
+
+The central threat of Threadbare. Not a monster, not a storm, not a tyrant — but the absence of culture, memory, and care made manifest.
+
+➡️ [[The Void]]
+
+### Lore Exemplars — Understanding The Void
+
+These in-world documents illuminate the nature of The Void through the eyes of Threadbare's characters. Each is written by Stephen Reid, Creative Director of Threadbare, as a narrative exemplar for contributors.
+
+| Document | Type | Author (in-world) | Theme |
+|---|---|---|---|
+| [[Frith Fraywalker's Letter]] | Personal letter | Frith Fraywalker, Elder of the Eternal Loom | The Void as absence of community and care |
+| [[The Legacy of Bobbin Blench]] | Historical account | Noria NeedleNest, High KnitWitch | The slow decay of culture and memory |
+| [[Observing the Unseen]] | Scientific observations | Professor Alfeus Allpatch | The physical mechanics of Void propagation |
+| [[When Fabric Fades]] | Medical report | Dr. Lint Reweaver | The effects of Void contact on people |
+
+---
+
+## Adventure Packs
+
+Adventure Packs are the major content expansions for Threadbare, each introducing new lore, new locations, and new mechanics.
+
+➡️ [[Adventure Packs]]
+
+| Pack | Status | New Mechanics |
+|---|---|---|
+| [[The Void Pack]] | First release | The Void Runner, The Grappling Hook |
+| Library Pack | In development | TBC |
+
+---
+
+## Style Guides for Lore Contributors
+
+If you are creating new lore, characters, or narrative content for Threadbare, these guides will help you match the world's voice and aesthetic.
+
+- [[Narrative Style Guide]] — How characters in Threadbare speak and write
+- [[Visual Style Guide]] — The art direction, pixel style, and visual conventions
+- [[Audio Style Guide]] — Sound effect and music formats and conventions
+- [[Content Guidelines]] — What themes and content are appropriate for Threadbare
+
+---
+
+*← [[Home]] | Next: [[Playing the Game]] →*
