@@ -19,6 +19,20 @@ The foundational themes and game design principles that define everything in Thr
 
 ## The World
 
+### Regions
+- [[The Forgotten Forests]] - Dark woodland regions on the fringes of Void influence.
+- [[Parable Pass]] - A crossing point referenced in accounts of Void events.
+- [[The Song Sanctuaries]] - Places of music, story, and cultural memory — now under threat.
+- [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now largely consumed by The Void.
+
+### Towns and Cities
+- [[Fray's End]] - The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
+- [[Linenville]] - TBC
+
+### Key Locations
+- [[The Eternal Loom]] - Where the Elders are confined, tending to the last books of Threadbare.
+- [[The Lost Library]] - Repository of ancient knowledge and stories.
+
 ### Characters
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
 - [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
@@ -37,18 +51,6 @@ The foundational themes and game design principles that define everything in Thr
 
 
 ➡️ [[World]]
-
----
-
-## Locations
-
-- **Fray's End** — The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
-- **The Lucent Lakes** — Ancient home of the Wisps. Once a place of light, festivals, and community. Now largely consumed by The Void.
-- **The Eternal Loom** — Where the Elders are confined, tending to the last books of Threadbare.
-- **The Lost Library** — Repository of ancient knowledge and stories.
-- **The Forgotten Forests** — Dark woodland regions on the fringes of Void influence.
-- **Parable Pass** — A crossing point referenced in accounts of Void events.
-- **The Song Sanctuaries** — Places of music, story, and cultural memory — now under threat.
 
 ---
 
