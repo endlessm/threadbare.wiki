@@ -17,7 +17,7 @@ The foundational themes and game design principles that define everything in Thr
 
 ---
 
-## The World
+## The World of Threadbare
 
 ### Regions
 - [[The Forgotten Forests]] - Dark woodland regions on the fringes of Void influence.
@@ -33,6 +33,10 @@ The foundational themes and game design principles that define everything in Thr
 - [[The Eternal Loom]] - Where the Elders are confined, tending to the last books of Threadbare.
 - [[The Lost Library]] - Repository of ancient knowledge and stories.
 
+---
+
+##Denizens of Threadbare
+
 ### Characters
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
 - [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
@@ -42,7 +46,7 @@ The foundational themes and game design principles that define everything in Thr
 
 ### Creatures
 - [[Wish Wisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
-- [[Hushrooms]] - Sentient funghi that warn the StoryWeaver of danger nearby.
+- [[Hushrooms]] - Sentient fungi that warn the StoryWeaver of danger nearby.
 - [[Memory Moths]] - Tiny flying creatures with pages for wings, carrying the missing parts of unfinished stories to StoryWeavers.
 
 ### Enemies
