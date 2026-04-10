@@ -48,9 +48,9 @@ Spirit is community, connection, and care. The Void is not just the absence of m
 
 ---
 
-## How the Pillars Work Together
+## How the Three Sacred Threads Work Together
 
-The three pillars are not separate — they are intertwined, like threads in a weave:
+The Three Sacred Threads are not separate — they are intertwined, like threads in a weave:
 
 - **Memory without Imagination** is nostalgia without creation — looking backwards without building forwards.
 - **Imagination without Memory** is creativity without roots — building without knowing what has been lost.
@@ -60,13 +60,13 @@ The Void is the absence of all three. The StoryWeaver's mission is to restore al
 
 ---
 
-## The Pillars and the Learning Programme
+## Real world reflections
 
-The Core Pillars are also the educational philosophy of the Threadbare learning programme:
+The Three Core Threads reflect values shared across cultures all over the world.
 
-| Pillar | In the game | In the learning experience |
+| Pillar | Threadbare | The Real World |
 |---|---|---|
-| **Memory** | Recovering lost stories | Learning about culture, history, and knowledge |
+| **Memory** | The discovery and recovery of unique, [perhaps even lost stories | Learning about culture, history, and knowledge |
 | **Imagination** | Creating StoryQuests | Developing creative and technical skills |
 | **Spirit** | Building community | Collaboration, contribution, and shared ownership |
 
