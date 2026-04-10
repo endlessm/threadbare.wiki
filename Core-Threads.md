@@ -28,7 +28,8 @@ The world of Threadbare is literally forgetting itself. The Elders preserve the 
 **In gameplay:** 
 Collecting threads, recovering lost stories, and completing quests are all acts of remembering. Each StoryQuest is itself an act of memory — a learner's story woven into the fabric of the world.
 
-**For contributors:** New content should feel like a recovery or celebration of something worth remembering — a culture, a tradition, a character, a piece of knowledge.
+**For contributors:** 
+New content should feel like a recovery or celebration of something worth remembering — a culture, a tradition, a character, a piece of knowledge.
 
 ---
 
