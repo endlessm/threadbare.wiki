@@ -12,10 +12,17 @@ They are the north star for all contributors. When you're not sure whether somet
 *"What is forgotten is lost forever...unless someone remembers."
 *- Ulbus the Unburdened, The Meadows of Memory's End*
 
-Memory is the thread that holds the world together. The Void advances by erasing memory: names fade, stories vanish, histories are forgotten. Cultures collapse not with a bang but with a slow, creeping amnesia.
+Memory is not nostalgia. It is infrastructure. Before writing, before cities, before agriculture, there was memory. It is the oldest and most essential technology humanity has ever possessed.
 
-**In the narrative:** The world of Threadbare is unraveling because its stories have been lost. The Elders preserve the last books. The Memory Moths carry fragments of unfinished stories. The StoryWeaver's role is to recover and re-weave what has been forgotten.
+Memory is how we survive
 
+Which plants hurt and which kill. Where the river floods in spring. How to read the sky before a storm. For most of human history this knowledge was never written, it was lived...in story, in song, in ritual, in the careful words of elders to children. Memory is the original survival technology, and the most irreplaceable.
+
+Memory is how we know who we are
+
+Identity — personal and collective — is a story we tell about continuity. I am the same person who was hurt before, so I know to be careful. We are the people who survived the long winter, so we know we can endure. Without memory, there is no self. Without shared memory, there is no community. Collective amnesia is not just sad — it is destabilising at the most fundamental level. Communities that lose their stories lose their coherence. They become a collection of individuals with no common ground.
+
+**In the narrative:** The world of Threadbare is literally forgetting itself. The Elders preserve the last books while Memory Moths carry fragments of unfinished stories across the landscape, hoping to find someone to piece them together. The StoryWeaver's role is to recover and re-weave what has been lost before it vanishes entirely.
 **In gameplay:** Collecting threads, recovering lost stories, and completing quests are all acts of remembering. Each StoryQuest is itself an act of memory — a learner's story woven into the fabric of the world.
 
 **For contributors:** New content should feel like a recovery or celebration of something worth remembering — a culture, a tradition, a character, a piece of knowledge.
