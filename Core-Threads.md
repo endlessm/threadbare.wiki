@@ -10,7 +10,7 @@ They are the north star for all contributors. When you're not sure whether somet
 
 ### 🧠 Memory
 *"What is forgotten is lost forever...unless someone remembers."
-*- Ulbus the Unburdened, The Meadows of Memory's End*
+- Ulbus the Unburdened, The Meadows of Memory's End*
 
 Memory is not nostalgia. It is infrastructure. Before writing, before cities, before agriculture, there was memory. It is the oldest and most essential technology humanity has ever possessed.
 
