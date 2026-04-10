@@ -9,7 +9,7 @@ They are the north star for all contributors. When you're not sure whether somet
 ## The Three Core Threads
 
 ### 🧠 Memory
-*"What is forgotten is lost forever — unless someone remembers."
+*"What is forgotten is lost forever...unless someone remembers."
 *- Ulbus the Unburdened, The Meadows of Memory's End*
 
 Memory is the thread that holds the world together. The Void advances by erasing memory: names fade, stories vanish, histories are forgotten. Cultures collapse not with a bang but with a slow, creeping amnesia.
