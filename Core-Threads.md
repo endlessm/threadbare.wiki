@@ -14,21 +14,27 @@ They are the north star for all contributors. When you're not sure whether somet
 Memory is not nostalgia. It is infrastructure. Before writing, before cities, before agriculture, there was memory. It is the oldest and most essential technology humanity has ever possessed.
 
 **Memory is Survival**
+
 Which plants hurt and which kill. Where the river floods in spring. How to read the sky before a storm. For most of human history this knowledge was never written, it was lived...in story, in song, in ritual, in the careful words of elders to children. Memory is the original survival technology, and the most irreplaceable.
 
 **Memory is Identity**
+
 Identity, personal and collective, is a story we tell about our identity, and generational continuity. Without memory, there is no self. Without shared memory, there is no community. Collective amnesia is destabilising and devastating to any society. Communities that lose their stories lose their coherence, their culture.
 
 **Memory is Education**
+
 Every hard lesson in human history - every famine, every plague, every war survived - produces knowledge. Collective wisdom. Without it, each generation pays the same price for the same lessons, and calls it new. The passing of this knowledge to each new generation, through stories, is the oldest form of education.
 
 **In the narrative:** 
+
 The world of Threadbare is literally forgetting itself. The Elders preserve the last books while Memory Moths carry fragments of unfinished stories across the landscape, hoping to find someone to piece them together. The StoryWeaver's role is to recover and re-weave what has been lost before it vanishes entirely.
 
 **In gameplay:** 
+
 Collecting threads, recovering lost stories, and completing quests are all acts of remembering. Each StoryQuest is itself an act of memory — a learner's story woven into the fabric of the world.
 
 **For contributors:** 
+
 New content should feel like a recovery or celebration of something worth remembering — a culture, a tradition, a character, a piece of knowledge.
 
 ---
