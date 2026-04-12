@@ -17,7 +17,8 @@ Which plants hurt and which heal. Where a river floods in spring. How to read th
 
 **Memory is Identity**
 
-Identity, personal and collective, is our story. One of our own journey through the world, and in our generational continuity. Without memory, we have no sense of self. Without shared memory, we have no anchor to community. Amnesia is devastating to the individual. Collective amnesia is destabilising and devastating to any society. Communities that lose their stories lose their coherence, their culture.
+Identity, personal and collective, is the story of our journey through the world, each individual a chapter in our generational continuity. Without memory, we have no sense of self. Without shared memory, we have no anchor to community. Collective amnesia is destabilising and devastating to any society. Communities that lose their stories lose their coherence, their collectiveness, and their culture. 
+The world of Threadbare lies in the shadow of this very threat. 
 
 **Memory is Education**
 
