@@ -22,7 +22,7 @@ The world of Threadbare lies in the shadow of this very threat.
 
 **Memory is Education**
 
-Every hard lesson in human history - every famine, every plague, every war survived - produces knowledge. Collective wisdom. Without it, each generation pays the same price for the same lessons, and calls it new. The passing of this knowledge to each new generation, through stories, is the oldest form of education.
+Every famine, every plague, every war produces knowledge. Collective wisdom. Without it, each generation pays the same price for the same lessons, and calls it new. The passing of this knowledge to each new generation, through stories, is the oldest form of education.
 
 **In the narrative:** 
 
