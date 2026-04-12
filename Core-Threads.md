@@ -1,8 +1,8 @@
 # Core Threads
 
-Core Pillars are the foundational aspects of Threadbare, sitting at the intersection of its narrative themes and game mechanics. Every element of the game — every character, enemy, mechanic, quest, and piece of lore — should connect to one or more of these pillars.
+There are three core threads - Memory, Imagination, and Spirit. These threads form the foundational aspects of Threadbare, sitting at the intersection of its narrative themes and game mechanics. Every element of the game - every character, enemy, mechanic, quest, and piece of lore - should connect to one or more of these threads.
 
-They are the north star for all contributors. When you're not sure whether something belongs in Threadbare, ask: *does this connect to a Core Pillar?*
+Consider them the north star for all contributors. When you're not sure whether something belongs in Threadbare, ask: *does this connect to any of the Three Core Threads?*
 
 ---
 
