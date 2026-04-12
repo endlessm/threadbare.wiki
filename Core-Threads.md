@@ -2,8 +2,6 @@
 
 There are three core threads - Memory, Imagination, and Spirit. These threads form the foundational aspects of Threadbare, sitting at the intersection of its narrative themes and game mechanics. Every element of the game - every character, enemy, mechanic, quest, and piece of lore - should connect to one or more of these threads.
 
-Consider them the north star for all contributors. When you're not sure whether something belongs in Threadbare, ask: *does this connect to any of the Three Core Threads?*
-
 ---
 
 ## The Three Core Threads
@@ -11,7 +9,7 @@ Consider them the north star for all contributors. When you're not sure whether 
 ### 🧠 Memory
 *"What is forgotten is lost forever...unless someone remembers." - Ulbus the Unburdened, The Meadows of Memory's End*
 
-Memory is not nostalgia. It is infrastructure. Before writing, before cities, before agriculture, there was memory. It is the oldest and most essential technology humanity has ever possessed.
+Memory is not nostalgia. It is infrastructure, upon a map. Before cities, before roads, before agriculture, and before even writing, there was memory. It is the oldest and most essential technology we has ever possessed.
 
 **Memory is Survival**
 
