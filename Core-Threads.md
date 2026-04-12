@@ -9,15 +9,15 @@ There are three core threads - Memory, Imagination, and Spirit. These threads fo
 ### 🧠 Memory
 *"What is forgotten is lost forever...unless someone remembers." - Ulbus the Unburdened, The Meadows of Memory's End*
 
-Memory is not nostalgia. It is infrastructure, upon a map. Before cities, before roads, before agriculture, and before even writing, there was memory. It is the oldest and most essential technology we has ever possessed.
+Memory is not nostalgia. It is infrastructure, built upon an ageless map. Before cities, before roads, before agriculture, and before even writing, there was memory. It is the oldest and most essential technology we has ever possessed.
 
 **Memory is Survival**
 
-Which plants hurt and which kill. Where the river floods in spring. How to read the sky before a storm. For most of human history this knowledge was never written, it was lived...in story, in song, in ritual, in the careful words of elders to children. Memory is the original survival technology, and the most irreplaceable.
+Which plants hurt and which heal. Where a river floods in spring. How to read the sky before a storm. For most of our history this knowledge was never written, it was lived, remembered, and passed on. In story, song, and ritual, and in the careful words of elders to children. Memory is the original survival technology, and the most irreplaceable.
 
 **Memory is Identity**
 
-Identity, personal and collective, is a story we tell about our identity, and generational continuity. Without memory, there is no self. Without shared memory, there is no community. Collective amnesia is destabilising and devastating to any society. Communities that lose their stories lose their coherence, their culture.
+Identity, personal and collective, is our story. One of our own journey through the world, and in our generational continuity. Without memory, we have no sense of self. Without shared memory, we have no anchor to community. Amnesia is devastating to the individual. Collective amnesia is destabilising and devastating to any society. Communities that lose their stories lose their coherence, their culture.
 
 **Memory is Education**
 
