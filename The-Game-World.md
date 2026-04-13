@@ -70,7 +70,7 @@ These in-world documents illuminate the nature of The Void through the eyes of T
 
 | Document | Type | Author (in-world) | Theme |
 |---|---|---|---|
-| [[Frith Fraywalker's Letter]] | Personal letter | Frith Fraywalker, Elder of the Eternal Loom | The Void as absence of community and care |
+| [[Frith Fraywalker’s Letter]] | Personal letter | Frith Fraywalker, Elder of the Eternal Loom | The Void as absence of community and care |
 | [[The Legacy of Bobbin Blench]] | Historical account | Noria NeedleNest, High KnitWitch | The slow decay of culture and memory |
 | [[Observing the Unseen]] | Scientific observations | Professor Alfeus Allpatch | The physical mechanics of Void propagation |
 | [[When Fabric Fades]] | Medical report | Dr. Lint Reweaver | The effects of Void contact on people |
