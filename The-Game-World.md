@@ -5,7 +5,7 @@
 
 Threadbare is set in a world unravelling at the seams. A creeping, invisible force known as [[The Void]] - born of forgetting, indifference, and the slow collapse of culture and community - is draining the fabric of reality itself. Memory fades. Stories vanish. People are unmade.
 
-The StoryWeaver - that's you - must journey through this fraying world, recovering lost knowledge, weaving new stories, and rebuilding what has been lost. The weapons of this world are not swords and shields, but **Memory, Imagination, and Spirit**.
+The StoryWeaver - that's you - must journey through this fraying world, recovering lost knowledge, weaving new stories, and rebuilding what has been lost. The weapons of this world are not swords and shields, but **Memory, Imagination,** and **Spirit**.
 
 ---
 
