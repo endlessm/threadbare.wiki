@@ -66,7 +66,7 @@ These primary sources provide different perspectives on The Void — personal, h
 
 | Document | Narrator | Perspective |
 |---|---|---|
-| [[Frith Fraywalker's Letter]] | Frith Fraywalker, Elder | Personal, first-hand account from inside The Void |
+| [[Frith Fraywalker’s Letter]] | Frith Fraywalker, Elder | Personal, first-hand account from inside The Void |
 | [[The Legacy of Bobbin Blench]] | Noria NeedleNest, High KnitWitch | Historical: how neglect invited The Void to Loomlit |
 | [[Observing the Unseen]] | Prof. Alfeus Allpatch | Scientific: the mechanics of Void propagation |
 | [[When Fabric Fades]] | Dr. Lint Reweaver | Medical: effects of Void contact on individuals |
