@@ -8,7 +8,7 @@ There are three core threads - Memory, Imagination, and Spirit. These threads fo
 
 ### 🧠 Memory
 > *"What is forgotten is lost forever...unless someone remembers."*
-> - Ulbus the Unburdened, The Meadows of Memory's End
+> — Ulbus the Unburdened, The Meadows of Memory's End
 
 Memory is not nostalgia. It is infrastructure, built upon an ageless map. Before cities, before roads, before agriculture, and before even writing, there was memory. It is the oldest and most essential technology we has ever possessed.
 
