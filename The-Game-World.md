@@ -19,6 +19,8 @@ The foundational themes and game design principles that define everything in Thr
 
 ## The World of Threadbare
 
+
+
 ### Regions
 - [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the void creeps across the landscape this is all that remains. The fabric and fibres of the world drifting into the nothing. The home of creatures that feed on the Void 
 - [[The Ink Well]] - A damp, dark region of Threadbare. At the centre of this glistening, oily swampland is the Ink Well, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
@@ -29,8 +31,7 @@ The foundational themes and game design principles that define everything in Thr
 - [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now largely consumed by The Void.
 - [[The Remnant Realms]] A land of crumbling citadels, lost empires, and relics buried in dust. Ancient roads still lead through ruins, where odd remnants of old stories are scattered. Some say these are the stories that were never finished.
 - [[The Allegory Abyss]] A deep gouge in the landscape, filled with poetry and prose. Once home of the great Bards of Threadbare, this land is said to be riddled now with Word Eaters and Dream Hunters.
-- [[The Memoir Meadows]] A vast landscape of rolling hills and verdant valleys dotted with huge standing stones. Each stone bears fragments of a life story - personal histories and biographical tales. 
-Watched over by Memory Moths.
+- [[The Memoir Meadows]] A vast landscape of rolling hills and verdant valleys dotted with huge standing stones. Each stone bears fragments of a life story - personal histories and biographical tales. Watched over by Memory Moths, floating on wings made of books, on winds of whispering voices.
 
 ### Towns and Cities
 - [[Fray's End]] - The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
