@@ -20,9 +20,11 @@ The foundational themes and game design principles that define everything in Thr
 ## The World of Threadbare
 
 ### Regions
+- [[The Ink Well]] - 
+- [[The Song Sanctuaries]] - Beautiful and fertile land where almost everything communicates in song. Plants, animals, and of course, people. Their earliest tribal stories told through rhyme and lyric. 
+- [[The Imagined Isles]] - Remote island beyond the Fraying, where they say you can will to life anything you can imagine. 
 - [[The Forgotten Forests]] - Dark woodland regions on the fringes of Void influence.
-- [[Parable Pass]] - A crossing point referenced in accounts of Void events.
-- [[The Song Sanctuaries]] - Places of music, story, and cultural memory — now under threat.
+- [[The Parable Pass]] - A crossing point referenced in accounts of Void events.
 - [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now largely consumed by The Void.
 
 ### Towns and Cities
