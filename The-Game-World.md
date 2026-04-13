@@ -1,4 +1,4 @@
-# 🧵 Core Fabric One — The World of Threadbare
+# 🧵 Core Fabric One - The World of Threadbare
 
 > *"To care, to connect, to create - these are the tenets of rebellion."*
 > — Frith Fraywalker, Elder of the Eternal Loom
