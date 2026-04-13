@@ -9,7 +9,7 @@ The StoryWeaver - that's you - must journey through this fraying world, recoveri
 
 ---
 
-## The Three Core Threads of Threadbare
+## The Core Threads of Threadbare
 
 The foundational themes and game design principles that define everything in Threadbare.
 
