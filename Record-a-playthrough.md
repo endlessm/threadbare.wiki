@@ -35,3 +35,9 @@ For attaching the video in websites like GitHub, it is better to convert the vid
 ```
 ffmpeg -i recording.ogv recording.webm
 ```
+
+Or depending on your hardware, there may be better arguments for the command above, like:
+
+```
+ffmpeg -vaapi_device /dev/dri/renderD128 -i recording.ogv -vf 'format=nv12,hwupload' -c:v av1_vaapi -rc_mode VBR -b:v 3M -an recording.webm
+```
