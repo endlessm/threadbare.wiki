@@ -45,6 +45,9 @@ Key conventions used in the Threadbare project (full details in [[Contributing]]
 - **Use Unique Names** to reference nodes in scripts (e.g. `%HitBox`)
 - **Scene file + `components/` subfolder structure** — keep the `.tscn` file alone in its folder with all related scripts in a `components/` subfolder
 
+### Input Considerations
+Consider the [[Input Handling]] when developing a mechanic, or even when designing a level. For instance, all aiming should be possible at 45 degrees to work with keyboard-only input, so the targets should be placed accordingly. When playtesting, the player should be able to complete a level using keyboard input only.
+
 ---
 
 ## Level Design Reference
