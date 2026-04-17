@@ -43,7 +43,6 @@ Before contributing, read these essential documents:
 ### Godot Conventions
 Key conventions used in the Threadbare project (full details in [[Contributing]]):
 - **Use Unique Names** to reference nodes in scripts (e.g. `%HitBox`)
-- **Connect signals through the editor interface**, not in scripts
 - **Scene file + `components/` subfolder structure** — keep the `.tscn` file alone in its folder with all related scripts in a `components/` subfolder
 
 ---
