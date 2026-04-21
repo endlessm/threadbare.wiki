@@ -4,7 +4,7 @@ Audio files are by far the largest files in Threadbare: you can only compress au
 
 ### Sound effects
 
-Sound effects should be submitted in WAV format. WAV is an uncompressed lossless audio format, but Godot compresses the files during export.
+Sound effects should be submitted in WAV format. WAV is an uncompressed lossless audio format, but Godot compresses the files during export. 16-bit samples at 44 kHz is plenty.
 
 Each sound effect should be short - typically 1—2 seconds at most.
 
