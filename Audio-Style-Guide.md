@@ -12,4 +12,4 @@ Each sound effect should be short - typically 1—2 seconds at most.
 
 ### Music
 
-Please use Ogg Vorbis if available, or MP3 otherwise. The bitrate should average roughly 128kbps – in Ogg Vorbis, this corresponds to quality level 4.
+Please use Ogg Vorbis if available, or MP3 otherwise. The bitrate should average roughly 128kbps – in Ogg Vorbis, this corresponds to quality level 3 or 4.
