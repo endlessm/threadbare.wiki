@@ -12,6 +12,7 @@ The StoryWeaver - that's you - must journey through this fraying world, recoveri
 ## The Core Threads of Threadbare
 
 The foundational threads that hold the world of Threadbare together - Memory, Imagination, and Spirit.
+These Core Threads are what all stories are made of. Both LoreQuests and StoryQuests consist of all of the  
 
 ➡️ [[Core Threads | Core-Threads]]
 
