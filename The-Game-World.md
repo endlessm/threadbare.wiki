@@ -63,7 +63,7 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
 - [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
 - [[KnitWitches]] - Magical allies that can knit your progress into time and space, allowing the StoryWeaver to continue when unwoven.
-- [[Inkkeepers]] - Purveyors of fine inks, dyes, and the odd trinket.
+- [[InkKeepers]] - Purveyors of fine inks, dyes, and the odd trinket.
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries. 
 
 ### Creatures
