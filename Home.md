@@ -19,7 +19,7 @@ The Handbook is organised into the Five Fabrics that bind this project together.
 Discover the world of Threadbare: its history, its landscape, its people, and the creeping threat of The Void that is tearing it apart. 
 Start here if you want to understand what Threadbare *is* before you dive in.
 
-➡️ [[The Game World]]
+➡️ [[The World of Threadbare]]
 
 ---
 
