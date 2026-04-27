@@ -1,4 +1,4 @@
-# 🎮 Core Thread 2 — Playing the Game
+# 🎮 Core Thread 2 - Playing the Game
 
 Threadbare is currently in **pre-alpha**. New releases are published every 3–4 weeks. 
 This section covers everything you need to know to play and navigate the game.
