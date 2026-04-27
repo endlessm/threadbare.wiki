@@ -11,7 +11,7 @@ The StoryWeaver - that's you - must journey through this fraying world, recoveri
 
 ## The Core Threads of Threadbare
 
-The foundational themes and game design principles that define everything in Threadbare.
+The foundational threads that hold the world of Threadbare together - Memory, Imagination, and Spirit.
 
 ➡️ [[Core Threads | Core-Threads]]
 
