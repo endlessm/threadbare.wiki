@@ -37,7 +37,7 @@ Everything a player needs to know about how the game works, how to move through 
 
 A guided journey for learners, educators, and mentors through the process of designing, building, and submitting a StoryQuest, from first ideas to merged pull request.
 
-➡️ [[Making a StoryQuest]]
+➡️ [[Creating a StoryQuest]]
 
 ---
 
