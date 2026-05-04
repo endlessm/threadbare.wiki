@@ -46,7 +46,7 @@ Before building, explore the world. The lore exemplars are a great starting poin
 - [[Observing the Unseen]] — A scientific study of how The Void spreads
 - [[When Fabric Fades]] — A medical report on Void contact
 
-Also see: [[The World]] for characters, locations, and the broader universe.
+Also see: [[The World of Threadbare]] for characters, locations, and the broader universe.
 
 ---
 
