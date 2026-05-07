@@ -49,6 +49,7 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 
 ### Towns and Cities
 - [[Fray's End]] - The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
+- [[Loomlit]] - A small settlement in the Lucent Lakes region of Threadbare and the origin of the Void itself.
 - [[Linenville]] - TBC
 
 ### Key Locations
