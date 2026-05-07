@@ -7,9 +7,9 @@ This wiki is the definitive guide to everything Threadbare: the game world, how 
 
 ---
 
-## The Five Fabrics
+## The Five Founding Fabrics
 
-The Handbook is organised into the Five Fabrics that bind this project together. Find the fabric that's right for you:
+The Handbook is organised into the Five Founding Fabrics that bind this project together. Find the fabric that's right for you:
 
 ---
 
