@@ -64,8 +64,8 @@ Licensing, our code of conduct, the review process, and guidance for maintainers
 | I am... | Start here |
 |---|---|
 | A new player | [[Playing the Game]] |
-| A learner or student | [[Making a StoryQuest]] |
-| A mentor or educator | [[Making a StoryQuest]] → [[Community and Governance]] |
+| A learner or student | [[Creating a StoryQuest]] |
+| A mentor or educator | [[Creating a StoryQuest]] → [[Community and Governance]] |
 | A developer or contributor | [[Building the Game]] → [[Community and Governance]] |
 | A lore enthusiast | [[The Game World]] |
 | A maintainer | [[Community and Governance]] |
