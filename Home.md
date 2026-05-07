@@ -67,7 +67,7 @@ Licensing, our code of conduct, the review process, and guidance for maintainers
 | A learner or student | [[Creating a StoryQuest]] |
 | A mentor or educator | [[Creating a StoryQuest]] → [[Community and Governance]] |
 | A developer or contributor | [[Building the Game]] → [[Community and Governance]] |
-| A lore enthusiast | [[The Game World]] |
+| A lore enthusiast | [[The World of Threadbare]] |
 | A maintainer | [[Community and Governance]] |
 
 ---
