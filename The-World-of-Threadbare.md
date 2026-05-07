@@ -1,4 +1,4 @@
-# 🧵 Core Fabric One - The World of Threadbare
+# 🧵 Founding Fabric One - The World of Threadbare
 
 > *"To care, to connect, to create - these are the tenets of rebellion."*
 > — Frith Fraywalker, Elder of the Eternal Loom
@@ -11,7 +11,7 @@ The StoryWeaver - that's you - must journey through this fraying world, recoveri
 
 ## The Core Threads of Threadbare
 
-The foundational threads that hold the world of Threadbare together - [[Memory|Core-Threads#-memory]], [[Imagination|Core-Threads#-imagination]], and [[Spirit|Core-Threads#%EF%B8%8F-spirit]].
+The core threads that hold the world of Threadbare together - [[Memory|Core-Threads#-memory]], [[Imagination|Core-Threads#-imagination]], and [[Spirit|Core-Threads#%EF%B8%8F-spirit]].
 These Core Threads are what all stories are made of. Both [[LoreQuests]] and [[StoryQuests]] consist of any one, two, or three of the Core Threads. Rediscovering these stories allow the threads to reweave the world of Threadbare. 
 
 ➡️ [[Core Threads | Core-Threads]]
