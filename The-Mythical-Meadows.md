@@ -1,8 +1,6 @@
 # The Mythical Meadows
 
-A region of Threadbare, beyond the shores of Fray's End, where the known world fades.
-
-"Some say the Meadows are not a place you travel to. Some say they are a place that travels to you - that it arrives when you are ready, or when you are not, and the difference matters less than you might hope."
+A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Fray's End. Some say this land itself is a myth, while others say they've seen it, bathed in its glory, or barely survived, depending on the tale. Stories abound of creatures even the KnitWitches could not conjure.
 
 # The Edge of Everywhere
 
