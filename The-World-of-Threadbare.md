@@ -36,16 +36,17 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 But the Loom still turns. And somewhere in the unravelling, threads remain — Memory, Imagination, and Spirit — waiting to be gathered, carried back, and woven into something that can hold.
 
 ### Regions
-- [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the void creeps across the landscape this is all that remains. The fabric and fibres of the world drifting into the nothing. The home of creatures that feed on the Void 
+- [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the void creeps across the landscape this is all that remains. The frayed fabric and fibres of the world drifting into the nothing. The home of creatures that feed on the Void 
 - [[The Ink Well]] - A damp, dark region of Threadbare. At the centre of this glistening, oily swampland is the Ink Well, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
-- [[The Song Sanctuaries]] - Beautiful and fertile land where almost everything communicates in song. Plants, animals, and of course, people. Their earliest tribal stories told through rhyme and lyric. 
+- [[The Song Sanctuaries]] - Beautiful and fertile land where almost everything communicates in song. Plants, animals, and of course, people. Their earliest tribal stories told through rhyme and lyric.
+- [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Fray's End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.  
 - [[The Imagined Isles]] - A remote archipelago beyond the Fraying, where they say you can will to life anything you can imagine. Mysterious islands floating deep in the void.   
 - [[The Forgotten Forests]] - Dark woodland regions on the fringes of Void influence.
 - [[The Parable Pass]] - A crossing point referenced in accounts of Void events.
 - [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now largely consumed by The Void.
 - [[The Remnant Realms]] A land of crumbling citadels, lost empires, and relics buried in dust. Ancient roads still lead through ruins, where odd remnants of old stories are scattered. Some say these are the stories that were never finished.
 - [[The Allegory Abyss]] A deep gouge in the landscape, filled with poetry and prose. Once home of the great Bards of Threadbare, this land is said to be riddled now with Word Eaters and Dream Hunters.
-- [[The Memoir Meadows]] A vast landscape of rolling hills and verdant valleys dotted with huge standing stones. Each stone bears fragments of a life story - personal histories and biographical tales. Watched over by Memory Moths, floating on wings made of books, on winds of whispering voices.
+- [[The Memoir Mines]] A vast system of forgotten tunnels, each the result of memory mining. Each tunnel now echoes with the lost fragments of a life story - personal histories and biographical tales. Watched over by Memory Moths, floating on wings made of books, on drafts of whispering voices.
 
 ### Towns and Cities
 - [[Fray's End]] - The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
