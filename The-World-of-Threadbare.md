@@ -66,7 +66,10 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 - [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
 - [[KnitWitches]] - Magical allies that can knit your progress into time and space, allowing the StoryWeaver to continue when unwoven.
 - [[InkKeepers]] - Purveyors of fine inks, dyes, and the odd trinket.
-- [[The Musician]] - A mysterious musician wandering the Song Sanctuaries. 
+- [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
+- [[The Musician]] - 
+- [[The Musician]] - 
+- [[The Musician]] - 
 
 ### Creatures
 - [[Wish Wisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
