@@ -70,7 +70,7 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 - [[Frith FrayWalker]] - 
 - [[Bobbin Blench]] - 
 - [[Alfeus Allpatch]] -
-- [[Noria NeedleNest]] - High K 
+- [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
 - [[Lint Reweaver]] -  
 - [[Willomena Wanderweave]] - Chief Cartographer at the Observatory of the Obscure
 - [[Pippa Patchwork]] - Architect, Fray's End
