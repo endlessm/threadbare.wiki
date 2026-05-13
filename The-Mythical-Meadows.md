@@ -1,6 +1,6 @@
 # The Mythical Meadows
 
-A Region of Threadbare, beyond the shores of Fray's End, where the known world runs out of names
+A region of Threadbare, beyond the shores of Fray's End, where the known world fades.
 
 "Some say the Meadows are not a place you travel to. Some say they are a place that travels to you - that it arrives when you are ready, or when you are not, and the difference matters less than you might hope."
 
