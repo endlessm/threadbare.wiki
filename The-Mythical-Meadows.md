@@ -22,7 +22,7 @@ There are hills that are hollow and are said to be filled with all manner of mag
 
 There is a theory that every folktale ever told, from every culture and every corner of every world, becomes real in the Mythical Meadows.
 Not retold. Not remembered. Real.
-The trickster spider who owns all the world's stories is there, and his web is larger than a cathedral, and some of the threads are still being spun. The moon rabbit who pounds medicine in a jade mortar, she's there too, and she is very busy, and she will ask for your help if you linger long enough. Wander long enough and you’ll find the three old women arguing over the thread of a life, or the salmon of knowledge in his river, or the fabled minotaur wandering his prison maze. They say there’s even a city of gold and a fountain of youth, a room filled with soldiers turned to stone, a monkey king…and a big bad wolf too.
+The trickster spider who owns all the world's stories is there, and his web is larger than a cathedral, and some of the threads are still being spun. The moon rabbit who pounds medicine in a jade mortar, she's there too, and she is very busy, and she will ask for your help if you linger. Wander long enough and you’ll find the three old women arguing over the thread of a life, or the salmon of knowledge in his river, or the fabled minotaur wandering his prison maze. They say there’s even a city of gold and a fountain of youth, a room filled with soldiers turned to stone, a monkey king…and a big bad wolf too.
 
 All there. All real. All waiting.
 
