@@ -67,10 +67,12 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 - [[KnitWitches]] - Magical allies that can knit your progress into time and space, allowing the StoryWeaver to continue when unwoven.
 - [[InkKeepers]] - Purveyors of fine inks, dyes, and the odd trinket.
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
-- [[The Musician]] - 
-- [[The Musician]] - 
-- [[The Musician]] - 
-
+- [[Frith FrayWalker]] - 
+- [[Bobbin Blench]] - 
+- [[Alfeus Allpatch]] - 
+- [[Lint Reweaver]] -  
+- [[Willomena Wanderweave]] - Chief Cartographer at the Observatory of the Obscure
+- [[Pippa Patchwork]] - Architect, Fray's End
 ### Creatures
 - [[Wish Wisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
 - [[Hushrooms]] - Sentient fungi that warn the StoryWeaver of danger nearby.
