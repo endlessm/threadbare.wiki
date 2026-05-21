@@ -56,6 +56,7 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 ### Key Locations
 - [[The Eternal Loom]] - Where the Elders are confined, tending to the last books of Threadbare.
 - [[The Lost Library]] - Repository of ancient knowledge and stories.
+- [[The Observatory of the Unseen]] - The scientific heart of Threadbare. Home of the revered Threadbare Theorists. 
 
 ---
 
