@@ -1,4 +1,4 @@
-Name: Frith FrayWalker
+**Name:** Frith FrayWalker <br> 
 Title / role: Elder of the Eternal Loom, Walker of the Fraying
 Faction: The Elders of Threadbare; based at the Eternal Loom
 Home: Frays End
