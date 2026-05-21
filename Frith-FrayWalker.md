@@ -1,5 +1,5 @@
 **Name:** Frith FrayWalker <br> 
-**Title / role:** Elder of the Eternal Loom, Walker of the Fraying <br>
+**Title / Role:** Elder of the Eternal Loom, Walker of the Fraying <br>
 **Faction:** The Eternal Elders of Threadbare <br>
 **Home:** Frays End - The Observatory of the Unseen <br>
 **Status:** Missing - Lost to The Void. Her final letter is all that remains <br>
