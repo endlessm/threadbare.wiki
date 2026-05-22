@@ -8,9 +8,10 @@
 ---
 
 ## Identity
-Of all the Elders, Frith FrayWalker was never sent to stay. While her order tended the Eternal Loom at Frays End, wrinkled hands deep in the weave, Frith took immediately to the borderlands - The Fraying. Carrying only a small, well-worn satchel containing an ancient leather-bound journal, each page within reserved for an entry from a strange land. She walked the edges of The Fraying with only a Wisp companion older than most villages, dimmed with time yet ever loyal, and a staff of crooked Care Wood that had been gifted to her by the first queen of the Forgotten Forests.
-She was stoop-shouldered like all Elders, her back curved by the weight of books she carried. Where the others wore the deep purples and golds of the Loom, Frith wore the ash-grey wool of the road. She spoke rarely, listened first, and when she did speak it was to ask a single question that left the asked thinking for days.
-Sample line, recalled by a villager at Parable Pass: "There is a story unraveling at the edge of the Pass. I have been asked to read it before it ends. Don't wait for me."
+Of all the Elders who came to serve the Eternal Loom, Frith FrayWalker was never sent to stay. While her order tended the beating heart of the loom at Frays End, wrinkled hands deep in the weave, Frith left almost immediately for the wild places of this stitched and woven world. Wandering the land between the known and the unknown and eventually, as The Void began to spread, along the borderlands now called The Fray. Carrying a crude crate, strapped to her back, containing her growing collection of ancient patchwork journals, the pages within filled with scribbled text and illustrations that detailed the many wonders of this strange land. She walked the edges of The Fraying with only a Wisp companion - dimmed with time yet ever loyal - and a staff of crooked Care Wood that had been gifted to her by the first queen of the Forgotten Forests.
+Her back was arched low, like all Elders, bowed by the weight of the journals she carried. Where her peers wore the deep reds and purples of the order, Frith wore the ash-grey colours of the well-walked road. She spoke rarely, choosing to listen first, though some say she knew the tongues of all creatures, and when she did speak she could converse with the land, plants, trees, creatures, and people of Threadbare.
+
+"The rocks of your own castle walls have told me you are afraid of the dark, and beg, weeping for the sun to rise each night." - Frith FrayWalker to the King of the Oddlings before the battle of  
 
 ---
 
@@ -31,7 +32,7 @@ She may surface elsewhere as a felt absence: a page from her satchel found in a 
 
 ## Connections
 The Eternal Elders - Frith's order <br>
-The Last Library, Frays End -- where her transcribed work is held <br>
+The Last Library, Frays End - where her transcribed work is held <br>
 The Tangled Temple - An ancient temple found deep in the Ink Well
 The Ink Well - The region of Threadbare where Frith's final letter was found <br>
 Last of Nine (Last for short) - Frith's loyal Wisp, lost in The Void with her <br>
