@@ -7,6 +7,55 @@
 
 ---
 
+## Identity
+
+Bobbin Blench is, in the chronicles of Threadbare, a particular kind of figure: not a villain, not a tyrant, not a destroyer, but a young man who would rather have been fishing. He is described in Noria NeedleNest's account as soft-handed, easily distracted, fond of the sound of his own gossip. He carried a fishing rod the way his ancestors had carried the ceremonial threads of the LoomLight, which is to say constantly, but for entirely different reasons.
+He had no real sense of, nor care for, time. He slept late. He missed meetups. He dodged good and honest work. Behind him trailed a string of broken appointments, missed deliveries, and disappointment that became, in Loomlit, a kind of weather.
+His preferred uniform was a wool fishing jerkin with one cuff frayed from where he gripped it while casting, and a hat he had not chosen so much as accepted. He smelled, faintly and permanently, of Patchscale Perch and Thread Crumbs bakery -- buttonberry pie crumbs in his pockets, fish scale glitter on his sleeves.
+He was not unkind. He was not cruel. He was simply, persistently, somewhere else.
+
+---
+
+## Story
+
+The Blench line is one of the oldest in Loomlit, and for generations it was a name that meant holding the light steady.
+His great-great-grandmother, Benevola Blench, single-handedly held off the Wisp Traders at Clothwall in a defense still sung about in the song stones of the Sanctuaries -- a hero revered by villagers and Wisp alike. His great-grandfather held the record, still unbeaten, for most lanterns stitched in a single night. His mother was a songstress of both lyrical and melodic prowess who maintained the ancient tradition of the Song Circles, and who some say channeled the very first Siren -- Searise SeamWhisper -- in the high notes of her closing songs each year.
+For centuries, the Blench family had been charged with the leadership and operational oversight of the LoomLight Festival, the most time-honoured event in all of Threadbare. They were not merely organisers. They were keepers of a tradition of light and laughter and love.
+Bobbin was none of these things.
+When his ageing parents prepared to pass the responsibility on to him, the official Hand Binding ceremony was arranged. The ancient luminous string -- bound and rewound across generations of Blench hands -- was to be unbound from his parents' hands and rewound on his own. Bobbin did not show. He was found several hours later asleep on the lakeside, a fishing pole resting between his toes. Jostled awake by his frustrated parents, he fumbled and bumbled his way up the bank, hurried through the motions of the ceremony, and mumbled something about "the size of those Patchscale Perch." The ceremonial knot was barely tied before he tore it off and stuffed it into his fishing sack.
+That string was the beginning.
+As the LoomLight Festival approached, Bobbin -- now its sole overseer -- dropped many a ball of it. Meetings were missed. Key decisions were never made. The great LightLoom was not maintained. Lanternlace, Starweave, and Shimmerstitch petals were not harvested. Food was not ordered. Merchants were not invited. Songs were not commissioned. Even the Wisps were not consulted, which is the line in Noria's account that historians return to most often.
+On the night of the festival, Bobbin was not on Loomlit at all. He had taken a boat to a small neighbouring island with bait and his rod. He had never cared for the noise and the lights, and considered his work to be done.
+It was on that small island, watching the dimmer festival from across the water, that he hooked a single stitch from the bleak depths of Lake Lucid. It pulled. It parted. He did not notice.
+What he had done -- and more accurately, what he had failed to do -- did not destroy Loomlit that night. The Festival came and went. Lanterns floated. Wisps still danced, fewer than before. The villagers shook their heads at Bobbin and hoped next year would be better. He brushed off their concerns as an overreaction.
+The same thing happened the following year. And the year after. And the year after that.
+Bobbin's particular gift was that his carelessness was contagious. Within a decade, his neighbours had begun to sweep their stairs less often. Within two, the Song Circles had been reduced to one, held at the back of the island due to "noise complaints." Within three, the storytelling campfires were banned entirely for "health and safety." Within four, the festival was ticketed. Signs began to appear on the island: Private Property -- Keep Out. No Access. No Ball Games. No Sparklers. No Children. No Wisps.
+And in the bleak deep of Lake Lucid, the split he had pulled open all those years ago grew, and crept, and bloomed.
+Bobbin's own fate is not recorded. Noria NeedleNest's account ends with the island in darkness, the lake gone black, the earth turned to ash, the air turned to poison. Whether Bobbin was unmade by the Void he invited, whether he fished a quiet pier through the ending of his own world, whether he stepped onto a boat one last time and was simply forgotten -- the records do not say.
+What is recorded is that the Festival was never held again.
+Narrative function
+Bobbin is not encountered. He is learned about. He is the first name a player meets when they begin to understand what the Void actually is -- the proof, written in chronicle, that the threat to Threadbare is not a beast or a tyrant but the slow accumulation of not bothering. He is the worked example beneath Frith Fraywalker's thesis.
+He is also, deliberately, sympathetic. Noria NeedleNest's account is not cruel to him. He is lazy, selfish, neglectful, yes -- but he is also clearly a young man who never wanted the role he inherited, whose family weight he could not carry, who would have been happier as a fisherman in a village that did not need him to be anything else. The tragedy of Bobbin Blench is that Threadbare needed him to be more than he was, and he did not rise.
+In the wider world, his name has become a word. To do a Bobbin is to leave something undone that mattered. To Blench a thing is to let it fade through inattention. Some villages still tell their children the story to teach them the cost of carelessness; others have forgotten the story, which is, in its own way, the point.
+
+## Connections
+
+Loomlit, Lake Lucid, Lucent Lakes -- his home; the village his neglect undid
+The LoomLight Festival -- the tradition he failed to keep
+The Hand Binding ceremony -- the ritual he botched; the string he discarded
+Thread Crumbs bakery -- his daily haunt; source of thimbletarts and buttonberry pie
+Patchscale Perch -- the fish he preferred to his duty
+Benevola Blench -- his great-great-grandmother; defender of Clothwall against the Wisp Traders
+Searise SeamWhisper -- the first Siren; said to have spoken through Bobbin's mother
+Noria NeedleNest, High KnitWitch of the Clothborne Coven -- his chronicler; without her account, his name might already be lost
+The Wisps of the Lucent Lakes -- the companions he failed to consult; among the first to leave
+The Void -- the consequence
+
+
+## Companion artifact
+
+For Bobbin, the canonical companion artifact is already in the world: The Legacy of Bobbin Blench -- the Historical Record by Noria NeedleNest, held in the archives of the Last Library at Frays End. No additional artifact is needed unless you want one. If you ever wanted a second, the natural form would be a personal artifact -- a fishing journal, a half-written apology, a discarded ceremonial knot still found in a riverbed -- something that lets a player encounter Bobbin in his own voice, however quiet that voice would be.
+Say the word and I'll draft one.
 ## The Legacy of Bobbing Blench
 
 It all began with a Festival of Light. Oh, the irony.
