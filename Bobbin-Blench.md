@@ -2,7 +2,7 @@
 **Title / Role**: Overseer of the LoomLight Festival; Fisherman by inclination <br>
 **Faction**: The Blench family - line of LoomLight Festival Organisers <br>
 **Home**: Loomlit - Lake Lucid, Lucent Lakes <br>
-**Status**: Bobbin's fate after the unmaking of Loomlit is unknown; he is remembered only through the accounts of Noria NeedleNest's '[[The Legacy of Bobbin Blench]] <br>
+**Status**: Bobbin's fate after the unmaking of Loomlit is unknown; he is remembered only through the accounts of Noria NeedleNest's '[The Legacy of Bobbin Blench](https://github.com/endlessm/threadbare/wiki/The-Legacy-of-Bobbin-Blench) <br>
 **Themes**: Memory, Witness, Sacrifice, Research, Resistance <br>
 
 ---
