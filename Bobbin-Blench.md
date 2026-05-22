@@ -1,6 +1,6 @@
 ---
 
-##The Legacy of Bobbing Blench
+## The Legacy of Bobbing Blench
 
 It all began with a Festival of Light. Oh, the irony.
 
