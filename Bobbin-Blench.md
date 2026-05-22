@@ -54,9 +54,7 @@ The Void -- the consequence
 
 ## Companion artifact
 
-For Bobbin, the canonical companion artifact is already in the world: The Legacy of Bobbin Blench -- the Historical Record by Noria NeedleNest, held in the archives of the Last Library at Frays End. No additional artifact is needed unless you want one. If you ever wanted a second, the natural form would be a personal artifact -- a fishing journal, a half-written apology, a discarded ceremonial knot still found in a riverbed -- something that lets a player encounter Bobbin in his own voice, however quiet that voice would be.
-Say the word and I'll draft one.
-## The Legacy of Bobbing Blench
+### The Legacy of Bobbin Blench
 
 It all began with a Festival of Light. Oh, the irony.
 
