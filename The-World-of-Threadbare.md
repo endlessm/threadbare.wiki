@@ -58,6 +58,10 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 - [[The Lost Library]] - Repository of ancient knowledge and stories.
 - [[The Observatory of the Unseen]] - The scientific heart of Threadbare. Home of the revered Threadbare Theorists. 
 
+### Key Groups
+- [[The Fray]] - The collective name for the creatures born from the Fraying. Denizens of the Void. 
+- [[Clothborn Coven]] - The ancient house of the High KnitWitches. Led by seven high KnitWitches 
+- [[The Observatory of the Unseen]] - The scientific heart of Threadbare. Home of the revered Threadbare Theorists. 
 ---
 
 ## Denizens of Threadbare
@@ -68,7 +72,7 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 - [[KnitWitches]] - Magical allies that can knit your progress into time and space, allowing the StoryWeaver to continue when unwoven.
 - [[InkKeepers]] - Purveyors of fine inks, dyes, and the odd trinket.
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
-- [[Frith FrayWalker]] - 
+- [[Frith FrayWalker]] - Ancient Elder - Guardian of the Eternal Loom. Lost to the Void. 
 - [[Bobbin Blench]] - 
 - [[Alfeus Allpatch]] -
 - [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
