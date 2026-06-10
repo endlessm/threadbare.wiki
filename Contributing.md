@@ -158,6 +158,11 @@ good commit message:
   by Joel Chippindale
 - [Git (and how we Commit)](https://groengaard.dev/blog/git-and-how-we-commit)
   Christian Grøngaard
+- [Scoped  Commits](https://scopedcommits.com/) by Sumner Evans / Nevarro LLC
+
+### No “Conventional Commits” prefix
+
+Some projects, following the [Conventional Commits specification](https://www.conventionalcommits.org/), like to add a prefix such as `fix:`, `feat:`, `chore:`, etc. to commit messages. Threadbare does not use this convention.
 
 ### Multiple authors
 
