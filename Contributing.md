@@ -81,9 +81,9 @@ Now, coding style checks will be enforced when you run `git commit`.
 
 ### Use Unique Names to reference nodes in scripts
 
-We prefer to reference nodes in scripts by their [Unique Name](https://docs.godotengine.org/en/latest/tutorials/scripting/scene_unique_nodes.html#scene-unique-nodes). In the Scene tree dock, right-click on the node and select **Access as Unique Name** in the context menu. Suppose we have a node named "HitBox" of type Area2D. With unique name, dragging and dropping the node from the Scene tree to the Script will paste `%HitBox`, and doing drag & drop while the `Ctrl` key is pressed will paste the line:
+We prefer to reference nodes in scripts by their [Unique Name](https://docs.godotengine.org/en/latest/tutorials/scripting/scene_unique_nodes.html#scene-unique-nodes). In the Scene tree dock, right-click on the node and select **Access as Unique Name** in the context menu. Suppose we have a node named "HitBox" of type Area2D. With unique name, dragging and dropping the node from the Scene tree to the Script will paste `%HitBox`, and doing drag & drop while the <kbd>Ctrl</kbd> key is pressed will paste the line:
 
-```
+```gdscript
 @onready var hit_box: Area2D = %HitBox
 ```
 
