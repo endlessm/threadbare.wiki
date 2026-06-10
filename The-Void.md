@@ -19,7 +19,7 @@ The Void is the consequence of collective neglect. It grows wherever culture is 
 - A psychocultural consequence of artistic decline and spiritual neglect
 - The absence of Memory, Imagination, and Spirit made physical
 
-See the [[Founding Fabrics]] for the game's thematic framework.
+See the [[Five Founding Fabrics]] for the game's thematic framework.
 
 ---
 
