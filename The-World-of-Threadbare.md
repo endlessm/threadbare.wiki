@@ -66,11 +66,16 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 
 ## Denizens of Threadbare
 
-### Characters
-- [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
+### Species
+
+
+### Factions and Houses
 - [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
 - [[KnitWitches]] - Keepers of the continuity of Threadbare. Ancient practitioners of Magic, including Mend Magic, Purl Power, WeftWards, and Seam Sight - a discipline devoted to binding moments, memories, and living things into the fabric of the world so that they cannot be forgotten.
-- [[InkKeepers]] - Purveyors of fine inks, dyes, and the odd trinket.
+- [[InkKeepers]] - The merchants, miners, and hosts of Threadbare. Ancient custodians of the world's ink supply, and the quiet, indispensable backbone of its creative culture.
+
+### Characters
+- [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
 - [[Frith FrayWalker]] - Ancient Elder - Guardian of the Eternal Loom. Lost to the Void. 
 - [[Bobbin Blench]] - 
