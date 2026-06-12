@@ -55,12 +55,12 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 
 ### Key Locations
 - [[The Eternal Loom]] - Where the Elders are confined, tending to the last books of Threadbare.
-- [[The Lost Library]] - Repository of ancient knowledge and stories.
+- [[The Everlasting Library]] - Eternal repository of ancient knowledge and stories from all times and places.
 - [[The Observatory of the Unseen]] - The scientific heart of Threadbare. Home of the revered Threadbare Theorists. 
 
 ### Key Groups
-- [[The Fray]] - The collective name for the creatures born from the Fraying. Denizens of the Void. 
-- [[Clothborn Coven]] - The ancient house of the High KnitWitches. Led by seven high KnitWitches 
+- [[The Fray]] - The collective name for the creatures born from The Fraying. Enemies of the StoryWeaver. Mischievous denizens of the Void. 
+- [[Clothborn Coven]] - The ancient and magical house of the High KnitWitches. Sanctuary of all manner of magical creatures. Led by the High KnitWitch  
 - [[The Observatory of the Unseen]] - The scientific heart of Threadbare. Home of the revered Threadbare Theorists. 
 ---
 
@@ -69,7 +69,7 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 ### Characters
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
 - [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
-- [[KnitWitches]] - Magical allies that can knit your progress into time and space, allowing the StoryWeaver to continue when unwoven.
+- [[KnitWitches]] - Keepers of the continuity of Threadbare. Ancient practitioners of Magic, including Mend Magic, Purl Power, WeftWards, and Seam Sight - a discipline devoted to binding moments, memories, and living things into the fabric of the world so that they cannot be forgotten.
 - [[InkKeepers]] - Purveyors of fine inks, dyes, and the odd trinket.
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
 - [[Frith FrayWalker]] - Ancient Elder - Guardian of the Eternal Loom. Lost to the Void. 
