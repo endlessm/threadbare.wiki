@@ -54,14 +54,10 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 - [[Linenville]] - TBC
 
 ### Key Locations
-- [[The Eternal Loom]] - Where the Elders are confined, tending to the last books of Threadbare.
+- [[The Eternal Loom]] - The Eternal Loom is the beating heart of Threadbare. Considered it's greatest structure and most ancient institution. The living mechanism through which the world's stories are woven into reality itself. It is at once a building, a philosophy, and a force. To stand inside it is to stand inside the world's will to continue existing. Charge of the Elders. 
 - [[The Everlasting Library]] - Eternal repository of ancient knowledge and stories from all times and places.
-- [[The Observatory of the Unseen]] - The scientific heart of Threadbare. Home of the revered Threadbare Theorists. 
+- [[The Observatory of the Unseen]] - The philosophical and scientific heart of Threadbare. Home of the revered Elders, and the Secret Society of Threadbare Thinkers and Theorists. 
 
-### Key Groups
-- [[The Fray]] - The collective name for the creatures born from The Fraying. Enemies of the StoryWeaver. Mischievous denizens of the Void. 
-- [[Clothborn Coven]] - The ancient and magical house of the High KnitWitches. Sanctuary of all manner of magical creatures. Led by the High KnitWitch  
-- [[The Observatory of the Unseen]] - The scientific heart of Threadbare. Home of the revered Threadbare Theorists. 
 ---
 
 ## Denizens of Threadbare
@@ -71,7 +67,9 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
+- [[The Fray]] - The collective name for the creatures born from The Fraying. Enemies of the StoryWeaver. Mischievous denizens of the Void. 
 - [[KnitWitches]] - Keepers of the continuity of Threadbare. Ancient practitioners of Magic, including Mend Magic, Purl Power, WeftWards, and Seam Sight - a discipline devoted to binding moments, memories, and living things into the fabric of the world so that they cannot be forgotten.
+- [[Clothborn Coven]] - The ancient and magical house of the High KnitWitches. Sanctuary of all manner of magical creatures. Led by the High KnitWitch Noria NeedleNest.  
 - [[InkKeepers]] - The merchants, miners, and hosts of Threadbare. Ancient custodians of the world's ink supply, and the quiet, indispensable backbone of its creative culture.
 
 ### Characters
@@ -79,10 +77,10 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
 - [[Frith FrayWalker]] - Ancient Elder - Guardian of the Eternal Loom. Lost to the Void. 
 - [[Bobbin Blench]] - 
-- [[Alfeus Allpatch]] -
+- [[Alfeus Allpatch]] - 
 - [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
-- [[Lint Reweaver]] -  
-- [[Willomena Wanderweave]] - Chief Cartographer at the Observatory of the Obscure
+- [[Lint Reweaver]] - 
+- [[Willomena Wanderweave]] - Elder and Chief Cartographer at the Observatory of the Obscure
 - [[Pippa Patchwork]] - Architect, Fray's End
 
 ### Creatures
