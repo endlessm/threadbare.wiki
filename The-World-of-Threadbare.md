@@ -29,7 +29,7 @@ What remains is the world of Threadbare.
 
 A worn and tattered world of scattered settlements and frayed ruins, the last remnant of the once-glorious Weave. Its landscape is divided into regions, each shaped by the elemental fabric of its nature — some woven from dense, ancient fibres that hold memory like stone holds heat; others gossamer-thin, near-translucent places where imagination bleeds through the world like light through silk; still others rough and raw, bound together by sheer stubborn spirit. These regions do not end cleanly. Their borders shift and blend like the edges of old cloth — worn, overlapping, impossible to pin down. No map has ever fully captured them. No map ever will.
 
-At the centre of what remains stands Fray's End: the last city, the last vigil, the last hope. Here, the Elders keep watch over the Eternal Loom — the ancient mechanism at the heart of all creation, still turning, still capable of reweaving what has been lost. But the Elders grow few. The Loom requires more than hands. It requires stories. And stories require Storyweavers.
+At the centre of what remains stands Fray's End: the last city, the last vigil, the last hope. Here, the Elders keep watch over the Eternal Loom — the ancient mechanism at the heart of all creation, still turning, still capable of reweaving what has been lost. But the Elders grow few. The Loom requires more than hands. It requires stories. And stories require StoryWeavers.
 
 The Void does not rest. In the outer regions, whole settlements have gone quiet without warning — not destroyed, not abandoned, simply unremembered, as though they never existed at all. The frayed ruins that dot the landscape are its monuments: the hollow settings of great stories that no one can now recall, standing like empty frames where paintings once hung.
 No one remembers how the world came to be called Threadbare. That story, too, is gone.
@@ -50,20 +50,23 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 
 ### Towns and Cities
 - [[Fray's End]] - The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
-- [[Loomlit]] - A small settlement in the Lucent Lakes region of Threadbare and the origin of the Void itself.
-- [[Linenville]] - TBC
+- [[LoomLit]] - A small settlement in the Lucent Lakes region of Threadbare and the origin of the Void itself.
+- [[LinenVille]] - TBC
 
 ### Key Locations
 - [[The Eternal Loom]] - The Eternal Loom is the beating heart of Threadbare. Considered it's greatest structure and most ancient institution. The living mechanism through which the world's stories are woven into reality itself. It is at once a building, a philosophy, and a force. To stand inside it is to stand inside the world's will to continue existing. Charge of the Elders. 
 - [[The Everlasting Library]] - Eternal repository of ancient knowledge and stories from all times and places.
 - [[The Observatory of the Unseen]] - The philosophical and scientific heart of Threadbare. Home of the revered Elders, and the Secret Society of Threadbare Thinkers and Theorists. 
 
+### Key Events
+- [[The LoomLit Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
+
 ---
 
 ## Denizens of Threadbare
 
 ### Species
-
+- [[Threadlings]] - The citizens most populace citizens
 
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
@@ -76,17 +79,19 @@ But the Loom still turns. And somewhere in the unravelling, threads remain — M
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
 - [[Frith FrayWalker]] - Ancient Elder - Guardian of the Eternal Loom. Lost to the Void. 
-- [[Bobbin Blench]] - 
-- [[Alfeus Allpatch]] - 
-- [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
+- [[Bobbin Blench]] - Citizen of LoomLit. Overseer of the LoomLight Festival. Credited with the downfall of the festival...and the world. Also known as Wisp Bane.  
+- [[Alfeus Allpatch]] -  
+- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven. Grand Matriarch of Mend Magic. Historian 
 - [[Lint Reweaver]] - 
 - [[Willomena Wanderweave]] - Elder and Chief Cartographer at the Observatory of the Obscure
 - [[Pippa Patchwork]] - Architect, Fray's End
+- [[Perrin PageSpun]] - 
 
 ### Creatures
 - [[Wish Wisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
 - [[Hushrooms]] - Sentient fungi that warn the StoryWeaver of danger nearby.
 - [[Memory Moths]] - Tiny flying creatures with pages for wings, carrying the missing parts of unfinished stories to StoryWeavers.
+- [[Inkling]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
 
 ### Enemies
 - [[InkDrinkers]] - Mosquito-like creatures that swarm from The Void to drain the ink from books, leaving them blank and empty — draining the Spirit of the world.
