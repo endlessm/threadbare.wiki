@@ -110,4 +110,4 @@ If you want to play a development build or record a playthrough for feedback:
 
 ---
 
-*← [[The Game World]] | Next: [[Making a StoryQuest]] →*
+*← [[The World of Threadbare]] | Next: [[Creating a StoryQuest]] →*
