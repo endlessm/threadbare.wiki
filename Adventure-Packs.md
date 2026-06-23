@@ -29,11 +29,13 @@ Release Date - 18th June 2026 - Launched officially at the [Serious Play Confere
 
 The first Adventure Pack and the one that established the template for all that followed. The Void Pack deepened the world's understanding of its central threat, introduced the first major mechanical expansions - the Void Runner and the Grappling Hook - and extended the StoryWeaver's journey into territory that the base game had only gestured toward.
 The Void Pack is where Threadbare first showed what it could become: a world capable of surprising itself, growing in directions that felt both inevitable and unexpected, adding new mechanics not because they were features on a list but because the story demanded them.
+
 → Full details: [The Void Pack](https://github.com/wiki/The-Void-Pack)
 
 **The Library Pack**
 In development
 Details to follow.
+
 → Full details: [The Library Pack](https://github.com/wiki/The-Library-Pack)
 
 ### Adventure Packs and the Community
