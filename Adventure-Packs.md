@@ -6,7 +6,7 @@ See also: <br>
 [StoryQuests](https://github.com/wiki/StoryQuests) <br>
 [Playing the Game](https://github.com/wiki/Playing-the-Game) <br>
 
-...
+---
 
 Adventure Packs are the major content releases that carry Threadbare forward — planned expansions that arrive on a rolling roadmap, each one deepening the world, extending the story, and introducing new mechanics, locations, characters, and lore. They are how Threadbare grows.
 Each Adventure Pack is a self-contained chapter in the larger story of the StoryWeaver's journey — complete enough to be experienced on its own terms, connected enough to enrich everything that came before and everything that will come after. They are not patches or updates in the conventional sense. They are new fabric, woven into the world.
@@ -22,7 +22,7 @@ No two Adventure Packs are identical in scope or structure, but each one typical
 * **New Creatures and Enemies** — additions to the world's ecology, both the allied creatures who accompany and assist the StoryWeaver and the enemies who serve the Void's advance.
 * New Lore Artifacts and Documents  - in-world texts, letters, observations, and accounts that expand the world's history and mythology beyond what the quests themselves can carry.
 
-...
+---
 
 ### The Roadmap
 
@@ -31,7 +31,7 @@ Upcoming Adventure Packs are announced in broad terms before their release. Enou
 
 The current and upcoming Adventure Packs are listed on the [Threadbare Roadmap](https://github.com/endlessm/threadbare).
 
-...
+---
 
 ### Released Adventure Packs
 
@@ -50,7 +50,7 @@ Details to follow.
 
 → Full details: [The Library Pack](https://github.com/wiki/The-Library-Pack)
 
-...
+---
 
 ### Adventure Packs and the Community
 
@@ -58,7 +58,7 @@ Threadbare is an open-source project, and Adventure Packs reflect that. While th
 An Adventure Pack does not close when its core content is released, but moves to community ownership, becoming a new canvas for the StoryQuests, characters, and stories that the community brings to it. The world the development team introduces to the community makes richer with community imput.
 If you are a contributor interested in building toward an upcoming Adventure Pack, the best starting point is the [GitHub Discussions](https://github.com/endlessm/threadbare/discussions) board, where the development team shares what each Pack will need and where community contributions will have the most impact.
 
-...
+---
 
 **Threadbare Canon**
 
@@ -66,7 +66,7 @@ LoreQuests introduced through Adventure Packs are canonical. They form part of t
 While StoryQuests do not 
 StoryQuests set within an Adventure Pack's new content are non-canonical — they exist alongside the main story, enriching the world without binding it. They are no less valued for that. The canonical story is the skeleton. The StoryQuests are the fabric stretched across it, giving it colour and texture and life.
 
-...
+---
 
 **Notes for Contributors**
 
