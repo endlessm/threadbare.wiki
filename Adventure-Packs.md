@@ -22,8 +22,9 @@ No two Adventure Packs are identical in scope or structure, but each one typical
 
 ### The Roadmap
 
-Adventure Packs are planned and released on a rolling roadmap — a living schedule that reflects both the development team's intentions and the ongoing contributions of the Threadbare community. The roadmap is not a fixed contract. It is a weaving in progress: the pattern is set, but the thread is still being worked.
-Upcoming Adventure Packs are announced in broad terms before their release — enough for the community to know what is coming and contribute toward it, without so much detail that the story's surprises are lost. As a Pack moves closer to release, more of its contents become visible.
+Adventure Packs are planned and released on a rolling roadmap - a living schedule that reflects both the development team's intentions and the ongoing contributions of the Threadbare Community. The roadmap is not a fixed contract. It is a weaving in progress: the pattern is set, but the thread is still being worked.
+Upcoming Adventure Packs are announced in broad terms before their release. Enough for the community to know what is coming and contribute toward it, without so much detail that the narrative is spoiled. As an Adventure Pack moves closer to release, more of its contents become visible.
+
 The current and upcoming Adventure Packs are listed on the [Threadbare Roadmap](https://github.com/endlessm/threadbare).
 
 ### Released Adventure Packs
@@ -45,13 +46,14 @@ Details to follow.
 
 ### Adventure Packs and the Community
 
-Threadbare is an open-source project, and Adventure Packs reflect that. While the core narrative content of each Pack — the LoreQuests, the canonical lore, the new locations — is developed by the Endless Access team, Adventure Packs also create space for community contribution: new StoryQuests set in the Pack's new locations, new characters inhabiting its new regions, new artwork and audio building out its aesthetic.
-An Adventure Pack does not close when its core content is released. It opens — becoming a new canvas for the StoryQuests, characters, and stories that the community brings to it. The world the development team introduces, the community makes richer.
+Threadbare is an open-source project, and Adventure Packs reflect that. While the core narrative content of each Pack is delivered as a LoreQuest - the canonical lore, the new locations, creatures and mechanics, etc - is developed by the Endless Access team, Adventure Packs also create space for community contribution - new StoryQuests set in the Pack's new locations, new characters inhabiting the new regions, harnessing the new art and audio assets, building out its aesthetic.
+An Adventure Pack does not close when its core content is released, but moves to community ownership, becoming a new canvas for the StoryQuests, characters, and stories that the community brings to it. The world the development team introduces to the community makes richer with community imput.
 If you are a contributor interested in building toward an upcoming Adventure Pack, the best starting point is the [GitHub Discussions](https://github.com/endlessm/threadbare/discussions) board, where the development team shares what each Pack will need and where community contributions will have the most impact.
 
 **Threadbare Canon**
 
-LoreQuests introduced through Adventure Packs are canonical — they form part of the permanent, official story of Threadbare and should be treated as fixed lore when developing StoryQuests and future contributions.
+LoreQuests introduced through Adventure Packs are canonical. They form part of the permanent, official story of Threadbare and should be treated as fixed lore. Future contributions set within the lore of the world of Threadbare.
+While StoryQuests do not 
 StoryQuests set within an Adventure Pack's new content are non-canonical — they exist alongside the main story, enriching the world without binding it. They are no less valued for that. The canonical story is the skeleton. The StoryQuests are the fabric stretched across it, giving it colour and texture and life.
 
 **Notes for Contributors**
