@@ -1,6 +1,8 @@
 # 🎮 Core Thread 2 - Playing the Game
 
-Threadbare is currently in **pre-alpha**. New content is published in the game almost daily. This content is created and deployed by our team at Endless Access, and contributors all over the world. New Adventure Packs are published every 3-4 months.
+Threadbare is currently in **pre-alpha**. 
+New content is published in the game almost daily - this content is created and deployed by our team at Endless Access, and contributors all over the world. 
+New Adventure Packs are published every 3-4 months.
 This section covers everything you need to know to play and navigate the game.
 
 ▶️ [Play the current pre-alpha release](https://github.com/endlessm/threadbare) | [Play development versions](https://play.threadbare.game/branches/)
@@ -40,7 +42,7 @@ Adventure Packs are major content expansions that introduce new areas, new mecha
 
 **Current packs:**
 - **[[The Void Pack]]** — The first Adventure Pack. Introduces The Void Runner and the Grappling Hook mechanics.
-- **Library Pack** — In development.
+- **[[Library Pack]]** — Currently in development. Introduces the Everlasting Library, building interiors, artifacts, and StoryQuest storage.
 
 ---
 
