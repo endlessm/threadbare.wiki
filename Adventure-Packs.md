@@ -1,7 +1,7 @@
 ## Adventure Packs
 See also: <br>
 [The Void Pack](https://github.com/wiki/The-Void-Pack) <br>
-[The Library Pack](https://github.com/wiki/The-Void-Pack) <br>
+[The Library Pack](https://github.com/wiki/The-Library-Pack) <br>
 [LoreQuests](https://github.com/wiki/LoreQuests) <br>
 [StoryQuests](https://github.com/wiki/StoryQuests) <br>
 [Playing the Game](https://github.com/wiki/Playing-the-Game) <br>
