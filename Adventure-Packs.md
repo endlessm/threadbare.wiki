@@ -44,11 +44,13 @@ Threadbare is an open-source project, and Adventure Packs reflect that. While th
 An Adventure Pack does not close when its core content is released. It opens — becoming a new canvas for the StoryQuests, characters, and stories that the community brings to it. The world the development team introduces, the community makes richer.
 If you are a contributor interested in building toward an upcoming Adventure Pack, the best starting point is the [GitHub Discussions](https://github.com/endlessm/threadbare/discussions) board, where the development team shares what each Pack will need and where community contributions will have the most impact.
 
-A Note on Canon
+**Threadbare Canon**
+
 LoreQuests introduced through Adventure Packs are canonical — they form part of the permanent, official story of Threadbare and should be treated as fixed lore when developing StoryQuests and future contributions.
 StoryQuests set within an Adventure Pack's new content are non-canonical — they exist alongside the main story, enriching the world without binding it. They are no less valued for that. The canonical story is the skeleton. The StoryQuests are the fabric stretched across it, giving it colour and texture and life.
 
-Notes for Contributors
+**Notes for Contributors**
+
 When a new Adventure Pack is announced, a dedicated wiki section will be created for it. Contributors developing StoryQuests set within a Pack's new locations should:
 
 Read the Pack's lore pages thoroughly before beginning
