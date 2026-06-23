@@ -15,19 +15,19 @@ No two Adventure Packs are identical in scope or structure, but each one typical
 * **New Creatures and Enemies** — additions to the world's ecology, both the allied creatures who accompany and assist the StoryWeaver and the enemies who serve the Void's advance.
 * New Lore Artifacts and Documents  - in-world texts, letters, observations, and accounts that expand the world's history and mythology beyond what the quests themselves can carry.
 
-**The Roadmap**
+### The Roadmap
 
 Adventure Packs are planned and released on a rolling roadmap — a living schedule that reflects both the development team's intentions and the ongoing contributions of the Threadbare community. The roadmap is not a fixed contract. It is a weaving in progress: the pattern is set, but the thread is still being worked.
 Upcoming Adventure Packs are announced in broad terms before their release — enough for the community to know what is coming and contribute toward it, without so much detail that the story's surprises are lost. As a Pack moves closer to release, more of its contents become visible.
 The current and upcoming Adventure Packs are listed on the [Threadbare Roadmap](https://github.com/endlessm/threadbare).
 
-**Released Adventure Packs**
+### Released Adventure Packs
 
 **The Void Pack**
 
 Release Date - 18th June 2026 - Launched officially at the [Serious Play Conference](https://seriousplayconf.com/), Mainz, Germany.
 
-The first Adventure Pack and the one that established the template for all that followed. The Void Pack deepened the world's understanding of its central threat, introduced the first major mechanical expansions — the Void Runner and the Grappling Hook — and extended the StoryWeaver's journey into territory that the base game had only gestured toward.
+The first Adventure Pack and the one that established the template for all that followed. The Void Pack deepened the world's understanding of its central threat, introduced the first major mechanical expansions - the Void Runner and the Grappling Hook - and extended the StoryWeaver's journey into territory that the base game had only gestured toward.
 The Void Pack is where Threadbare first showed what it could become: a world capable of surprising itself, growing in directions that felt both inevitable and unexpected, adding new mechanics not because they were features on a list but because the story demanded them.
 → Full details: [The Void Pack](https://github.com/wiki/The-Void-Pack)
 
@@ -36,7 +36,8 @@ In development
 Details to follow.
 → Full details: [The Library Pack](https://github.com/wiki/The-Library-Pack)
 
-Adventure Packs and the Community
+### Adventure Packs and the Community
+
 Threadbare is an open-source project, and Adventure Packs reflect that. While the core narrative content of each Pack — the LoreQuests, the canonical lore, the new locations — is developed by the Endless Access team, Adventure Packs also create space for community contribution: new StoryQuests set in the Pack's new locations, new characters inhabiting its new regions, new artwork and audio building out its aesthetic.
 An Adventure Pack does not close when its core content is released. It opens — becoming a new canvas for the StoryQuests, characters, and stories that the community brings to it. The world the development team introduces, the community makes richer.
 If you are a contributor interested in building toward an upcoming Adventure Pack, the best starting point is the [GitHub Discussions](https://github.com/endlessm/threadbare/discussions) board, where the development team shares what each Pack will need and where community contributions will have the most impact.
