@@ -71,7 +71,7 @@ As you play, you'll travel through a range of locations across Threadbare:
 - **The Song Sanctuaries** — Places of music and story, under threat.
 - **The Lost Library** — Repository of ancient knowledge.
 
-For more about the world's lore and characters, see [[The Game World]].
+For more about the world's lore and characters, see [[The World of Threadbare]].
 
 ---
 
