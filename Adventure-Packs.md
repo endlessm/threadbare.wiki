@@ -7,12 +7,13 @@ Each Adventure Pack is a self-contained chapter in the larger story of the Story
 **What an Adventure Pack Contains**
 
 No two Adventure Packs are identical in scope or structure, but each one typically introduces some combination of the following:
-New LoreQuests — extensions of the main narrative, advancing the StoryWeaver's story and deepening the canonical lore of Threadbare. LoreQuests introduced in an Adventure Pack are permanent additions to the world — once woven in, they stay.
-New Locations — regions, settlements, and key sites to explore, each with their own history, inhabitants, and relationship to the wider world. Adventure Packs have introduced everything from entirely new regions to a single, richly detailed building with stories layered into every room.
-New Characters — NPCs, allies, enemies, and figures whose stories intersect with the StoryWeaver's journey in ways that range from brief and memorable to central and lasting.
-New Mechanics — gameplay systems that change how the world is navigated and experienced. The Void Runner, the Grappling Hook, and other core mechanics of the game did not arrive at launch — they arrived in Adventure Packs, introduced by the demands of new stories that needed new ways to be told.
-New Creatures and Enemies — additions to the world's ecology, both the allied creatures who accompany and assist the StoryWeaver and the enemies who serve the Void's advance.
-New Lore Documents — in-world texts, letters, observations, and accounts that expand the world's history and mythology beyond what the quests themselves can carry.
+
+* New LoreQuests - extensions of the main narrative, advancing the StoryWeaver's story and deepening the canonical lore of Threadbare. LoreQuests introduced in an adventure Pack are permanent additions to the world — once woven in, they stay.
+* New Locations - regions, settlements, and key sites to explore, each with their own history, inhabitants, and relationship to the wider world. Adventure Packs have introduced everything from entirely new regions to a single, richly detailed building with stories layered into every room.
+* New Characters - NPCs, allies, enemies, and figures whose stories intersect with the StoryWeaver's journey in ways that range from brief and memorable to central and lasting.
+* New Mechanics - gameplay systems that change how the world is navigated and experienced. The Void Runner, the Grappling Hook, and other core mechanics of the game did not arrive at launch - they arrived in Adventure Packs, introduced by the demands of new stories that needed new ways to be told.
+* New Creatures and Enemies — additions to the world's ecology, both the allied creatures who accompany and assist the StoryWeaver and the enemies who serve the Void's advance.
+* New Lore Artifacts and Documents - in-world texts, letters, observations, and accounts that expand the world's history and mythology beyond what the quests themselves can carry.
 
 **The Roadmap**
 
