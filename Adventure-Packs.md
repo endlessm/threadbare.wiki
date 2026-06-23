@@ -3,7 +3,8 @@ See also: [The Void Pack](https://github.com/wiki/The-Void-Pack) · [LoreQuests]
 Adventure Packs are the major content releases that carry Threadbare forward — planned expansions that arrive on a rolling roadmap, each one deepening the world, extending the story, and introducing new mechanics, locations, characters, and lore. They are how Threadbare grows.
 Each Adventure Pack is a self-contained chapter in the larger story of the StoryWeaver's journey — complete enough to be experienced on its own terms, connected enough to enrich everything that came before and everything that will come after. They are not patches or updates in the conventional sense. They are new fabric, woven into the world.
 
-What an Adventure Pack Contains
+**What an Adventure Pack Contains**
+
 No two Adventure Packs are identical in scope or structure, but each one typically introduces some combination of the following:
 New LoreQuests — extensions of the main narrative, advancing the StoryWeaver's story and deepening the canonical lore of Threadbare. LoreQuests introduced in an Adventure Pack are permanent additions to the world — once woven in, they stay.
 New Locations — regions, settlements, and key sites to explore, each with their own history, inhabitants, and relationship to the wider world. Adventure Packs have introduced everything from entirely new regions to a single, richly detailed building with stories layered into every room.
