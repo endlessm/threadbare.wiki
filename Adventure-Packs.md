@@ -8,12 +8,12 @@ Each Adventure Pack is a self-contained chapter in the larger story of the Story
 
 No two Adventure Packs are identical in scope or structure, but each one typically introduces some combination of the following:
 
-* New LoreQuests - extensions of the main narrative, advancing the StoryWeaver's story and deepening the canonical lore of Threadbare. LoreQuests introduced in an adventure Pack are permanent additions to the world — once woven in, they stay.
-* New Locations - regions, settlements, and key sites to explore, each with their own history, inhabitants, and relationship to the wider world. Adventure Packs have introduced everything from entirely new regions to a single, richly detailed building with stories layered into every room.
-* New Characters - NPCs, allies, enemies, and figures whose stories intersect with the StoryWeaver's journey in ways that range from brief and memorable to central and lasting.
-* New Mechanics - gameplay systems that change how the world is navigated and experienced. The Void Runner, the Grappling Hook, and other core mechanics of the game did not arrive at launch - they arrived in Adventure Packs, introduced by the demands of new stories that needed new ways to be told.
-* New Creatures and Enemies — additions to the world's ecology, both the allied creatures who accompany and assist the StoryWeaver and the enemies who serve the Void's advance.
-* New Lore Artifacts and Documents - in-world texts, letters, observations, and accounts that expand the world's history and mythology beyond what the quests themselves can carry.
+* **New Lore and LoreQuests** - extensions of the main narrative, advancing the StoryWeaver's story and deepening the canonical lore of Threadbare. LoreQuests introduced in an adventure Pack are permanent additions to the world — once woven in, they stay.
+* **New Locations** - regions, settlements, and key sites to explore, each with their own history, inhabitants, and relationship to the wider world. Adventure Packs have introduced everything from entirely new regions to a single, richly detailed building with stories layered into every room.
+* **New Characters** - NPCs, allies, enemies, and figures whose stories intersect with the StoryWeaver's journey in ways that range from brief and memorable to central and lasting.
+* **New Mechanics** - gameplay systems that change how the world is navigated and experienced. The Void Runner, the Grappling Hook, and other core mechanics of the game did not arrive at launch - they arrived in Adventure Packs, introduced by the demands of new stories that needed new ways to be told.
+* **New Creatures and Enemies** — additions to the world's ecology, both the allied creatures who accompany and assist the StoryWeaver and the enemies who serve the Void's advance.
+* New Lore Artifacts and Documents  - in-world texts, letters, observations, and accounts that expand the world's history and mythology beyond what the quests themselves can carry.
 
 **The Roadmap**
 
@@ -24,11 +24,14 @@ The current and upcoming Adventure Packs are listed on the [Threadbare Roadmap](
 **Released Adventure Packs**
 
 **The Void Pack**
+
 Release Date - 18th June 2026 - Launched officially at the [Serious Play Conference](https://seriousplayconf.com/), Mainz, Germany.
+
 The first Adventure Pack and the one that established the template for all that followed. The Void Pack deepened the world's understanding of its central threat, introduced the first major mechanical expansions — the Void Runner and the Grappling Hook — and extended the StoryWeaver's journey into territory that the base game had only gestured toward.
 The Void Pack is where Threadbare first showed what it could become: a world capable of surprising itself, growing in directions that felt both inevitable and unexpected, adding new mechanics not because they were features on a list but because the story demanded them.
 → Full details: [The Void Pack](https://github.com/wiki/The-Void-Pack)
-The Library Pack
+
+**The Library Pack**
 In development
 Details to follow.
 → Full details: [The Library Pack](https://github.com/wiki/The-Library-Pack)
