@@ -13,7 +13,7 @@ Threadlings are the people of Threadbare - the dominant species of the world, an
 
 ---
 
-##Threadlings as a Name
+## Threadlings as a Name
 
 To call someone a Threadling is to make a specific claim about their nature: that they are, at the most fundamental level, a thread in the Great Weave — not a person who lives within the fabric of the world, but a person who is part of it. Irreplaceable. Load-bearing. Missed, structurally, when gone.
 The name predates written record. The oldest surviving accounts — fragments recovered from the Memoir Mines — use it without explanation, as though it required none. It was simply what people were called, in the way that people in other worlds might be called human or mortal. In Threadbare, you are a Threadling: a single thread in a pattern so vast no one can see its full design.
