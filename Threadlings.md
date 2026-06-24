@@ -7,7 +7,7 @@ See also: [The Great Weave](https://github.com/wiki/The-Great-Weave) <br>
 [Fray's End](https://github.com/wiki/Frays-End) <br>
 
 _"We are not born into the world. We are woven into it. There is a difference, and it matters."_ <br >
-Mitten MythMender - Elder of the Eternal Loom, Timekeeper of the Observatory of the Unseen - The Book of Ages, Volume Yesterday
+Mitten MythMender - Elder and Timekeeper of the Observatory of the Unseen - The Book of Ages, Volume Yesterday
 
 Threadlings are the people of Threadbare — the dominant, human-like species of the world, and the heart of everything the game is about. They are the storytellers, the builders, the wanderers and keepers and dreamers whose lives make up the fabric of the Great Weave. They are, in the most literal sense the world knows, what the world is made of.
 To call someone a Threadling is to make a specific claim about their nature: that they are, at the most fundamental level, a thread in the Great Weave. Not a person who lives within the fabric of the world, but a person who is part of it. Irreplaceable. Load-bearing. Missed, structurally, when gone.
