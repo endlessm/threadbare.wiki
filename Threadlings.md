@@ -32,17 +32,16 @@ Threadlings are distinguished from the world's other creatures not by physical s
 
 ---
 
-## Threadlings and the Void
-
-
-The Void does not hate Threadlings. It does not target them with malice or hunt them with intention. It simply erases them — quietly, incrementally, without drama — because what it feeds on is precisely what Threadlings produce: story, memory, cultural continuity, the living sense that the past was real and the future is worth building.
-A Threadling touched by the Void does not immediately cease to exist. They begin, instead, to thin — their memories becoming less certain, their stories harder to recall, their sense of connection to the people and places around them growing distant and frayed. Left untreated, the thinning deepens until the Threadling can no longer hold their own story together. They do not die in any conventional sense. They simply become impossible to remember — by others, and eventually by themselves.
-This is why the work of KnitWitches, InkKeepers, and StoryWeavers is not merely cultural or sentimental. It is medical. It is structural. Every story preserved is a Threadling held more firmly in the world. Every story recovered is a Threadling — or the memory of one — pulled back from the edge of permanent erasure.
-
 ## Threadlings Across the Regions
 
 Threadlings are found in every region of Threadbare, adapted in culture, custom, and tradition to the particular fabric of the world they inhabit. The Threadlings of the Song Sanctuaries communicate as much through music as through speech — their stories take melodic form, their histories are sung rather than written, their relationship to the Great Weave is expressed in harmony and rhythm. The Threadlings of the Ink Well region have built their entire culture around written language — they are the world's most prolific writers, scribes, and record-keepers, and regard the act of writing as sacred. The Threadlings of the Remnant Realms live among the ruins of stories that were never finished, and have developed a culture of archaeological reconstruction — piecing together the histories of civilisations the Void has tried to erase.
 What unites them, across all this variation, is the same fundamental nature: they are story-making creatures in a world where story is the substance of reality. The form their stories take differs. The necessity of telling them does not.
+
+## Threadlings and the Void
+
+The Void does not hate Threadlings. It does not target them with malice or hunt them with intention. It simply erases them — quietly, incrementally, without drama — because what it feeds on is precisely what Threadlings produce: story, memory, cultural continuity, the living sense that the past was real and the future is worth building.
+A Threadling touched by the Void does not immediately cease to exist. They begin, instead, to thin — their memories becoming less certain, their stories harder to recall, their sense of connection to the people and places around them growing distant and frayed. Left untreated, the thinning deepens until the Threadling can no longer hold their own story together. They do not die in any conventional sense. They simply become impossible to remember — by others, and eventually by themselves.
+This is why the work of KnitWitches, InkKeepers, and StoryWeavers is not merely cultural or sentimental. It is medical. It is structural. Every story preserved is a Threadling held more firmly in the world. Every story recovered is a Threadling — or the memory of one — pulled back from the edge of permanent erasure.
 
 ## The Generational Names
 
