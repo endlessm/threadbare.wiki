@@ -20,20 +20,22 @@ These Core Threads are what all stories are made of. Both [[LoreQuests]] and [[S
 
 ## The World of Threadbare
 
-In the beginning, there was the Great Weave. A vast and luminous tapestry of life, story, and meaning, woven together across long-forgotten ages by those who remembered, those who imagined, and those who believed. Every landscape, every creature, every culture, every language had its thread in the great fabric. Every story told added to its richness. Every voice that sang into the world made it more real.
+In the beginning, there was the Great Weave. A vast and luminous tapestry of life, story, and meaning, woven together across long-forgotten ages by those who remembered, those who imagined, and those who believed. Every landscape, every creature, every culture, every language had its own thread in the great fabric. Every story told added to its richness. Every voice that sang into the world made it more real.
 Then came the forgetting.
 
-No one can say when it started. No scripture records the first frayed edge, no Elder recalls the first thread that simply... ceased. What is known is this: when stories are no longer told, they do not merely fade. They are consumed. The Void — that vast, hungry silence born of collective amnesia — began its work quietly, in the margins of the world, in the oldest stories and the most forgotten places. And it has not stopped.
+No one can say when it started for them. While scripture records the first frayed edge, no Elder recalls the first thread that simply... ceased to exist. What is known is this: when stories are no longer told, they fade away, and what remains is The Void - that vast, hungry silence of collective amnesia, working its way quietly across the Weave. Since the first unpicked stitch in the Lucent Lakes, it has not stopped.
 
 What remains is the world of Threadbare.
 
-A worn and tattered world of scattered settlements and frayed ruins, the last remnant of the once-glorious Weave. Its landscape is divided into regions, each shaped by the elemental fabric of its nature — some woven from dense, ancient fibres that hold memory like stone holds heat; others gossamer-thin, near-translucent places where imagination bleeds through the world like light through silk; still others rough and raw, bound together by sheer stubborn spirit. These regions do not end cleanly. Their borders shift and blend like the edges of old cloth — worn, overlapping, impossible to pin down. No map has ever fully captured them. No map ever will.
+A worn and tattered world of scattered settlements and frayed ruins, the last remnant of the once-glorious Weave. Its landscape is divided into regions, each shaped by the elemental fabric of its nature - some woven from dense, ancient fibres that hold memory like stone holds heat; others gossamer-thin, near-translucent places where imagination bleeds through the world like light through silk; still others rough and raw, bound together by sheer stubborn spirit. These regions do not end cleanly, neatly sewn to the next, and the next again. Their borders are frayed. Torn, shredded, shifting and drifting. No map has ever fully captured them. No cartographer ever will.
 
-At the centre of what remains stands Fray's End: the last city, the last vigil, the last hope. Here, the Elders keep watch over the Eternal Loom — the ancient mechanism at the heart of all creation, still turning, still capable of reweaving what has been lost. But the Elders grow few. The Loom requires more than hands. It requires stories. And stories require StoryWeavers.
+At the centre of what remains stands Fray's End: the last city, the vigil in the void, hope. Here, the Elders, ancient keepers of the worlds history and knowledge, keep watch over the Eternal Loom - the eternal engine at the heart of all creation, still turning, reweaving what has been lost. But the Elders grow few as the Void consumes ever more land. The Loom requires more than hands. It requires stories. And stories require StoryWeavers.
 
-The Void does not rest. In the outer regions, whole settlements have gone quiet without warning — not destroyed, not abandoned, simply unremembered, as though they never existed at all. The frayed ruins that dot the landscape are its monuments: the hollow settings of great stories that no one can now recall, standing like empty frames where paintings once hung.
-No one remembers how the world came to be called Threadbare. That story, too, is gone.
-But the Loom still turns. And somewhere in the unravelling, threads remain — Memory, Imagination, and Spirit — waiting to be gathered, carried back, and woven into something that can hold.
+The Void does not rest. In the outer regions, whole settlements have gone quiet without warning - not destroyed, not abandoned, simply unremembered and disappeared, as though they never existed at all. The frayed ruins that dot the landscape are its monuments: the hollow settings of great stories that no one can now recall, standing like empty frames where paintings once hung.
+
+No one remembers how the world came to be called Threadbare. That story, too, is gone. But the Loom still turns, and somewhere in the unravelling, powerful threads remain - Memory, Imagination, and Spirit - waiting to be gathered and woven into something that can restore the Weave.
+
+---
 
 ### Regions
 - [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the void creeps across the landscape this is all that remains. The frayed fabric and fibres of the world drifting into the nothing. The home of creatures that feed on the Void 
