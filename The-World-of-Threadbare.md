@@ -37,6 +37,8 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 
 ---
 
+## Geography of Threadbare
+
 ### Regions
 - [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the void creeps across the landscape this is all that remains. The frayed fabric and fibres of the world drifting into the nothing. The home of creatures that feed on the Void 
 - [[The Ink Well]] - A damp, dark region of Threadbare. At the centre of this glistening, oily swampland is the Ink Well, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
