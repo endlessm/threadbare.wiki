@@ -89,15 +89,6 @@ We prefer to reference nodes in scripts by their [Unique Name](https://docs.godo
 
 Which is very useful.
 
-### Connect signals to callbacks through the editor interface
-
-We prefer to use the Signals tab next to the Inspector tab for connecting to signals. Thus, avoid connecting through the script like: (bad example follows) `hit_box.body_entered.connect(_on_body_entered)`. When connecting through the editor interface you can select the node who's script the callback will be added. Plus there are a number of tricks:
-- Add extra call arguments. For example, the same `_on_button_pressed()` callback can be used by multiple buttons, each passing a different value to an extra argument.
-- Unbind (drop) signal arguments if you don't need them.
-- Tick options like Deferred, One Shot.
-
-See the [Godot Documentation](https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html#connecting-a-signal-in-the-editor) for a step-by-step tutorial.
-
 ### Use scene file + components/ subfolder structure
 
 To make it easy to find the the `.tscn` file, leave it as the only file in the folder and move all related scripts or resources to a `components/` subfolder. Example:
