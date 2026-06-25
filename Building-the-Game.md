@@ -102,6 +102,7 @@ Quick reference guides for working with Threadbare in the Godot editor:
 - [[Disable 3D in the editor]] — Performance tip for working in the 2D Godot editor
 - [[Change game speed in the editor]] — Speed up/slow down game time for testing
 - [[How to make a StoryQuest where you only collect 1 or 2 threads]] — Focused guide for simpler quest structures
+- [[Connect signals to callbacks through the editor interface]]
 
 ---
 
