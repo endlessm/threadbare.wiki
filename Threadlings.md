@@ -9,7 +9,7 @@ See also: <br>
 _"We are not born into the world. We are woven into it. There is a difference, and it matters."_ <br>
 Mitten MythMender - Elder and Timekeeper of the Observatory of the Unseen - The Book of Ages, Volume Yesterday
 
-Threadlings are the people of Threadbare - the dominant species of the world, and the heart of everything the game is about. They are the storytellers, the builders, the wanderers and keepers and dreamers whose lives make up the fabric of the Great Weave. They are, in the most literal sense the world knows, what the world is made of.
+Threadlings are the people of Threadbare. They are the dominant species of the world, and the heart of everything the game is about. They are the storytellers, the builders, the wanderers, and keepers, and dreamers and more, whose lives make up the fabric of the Great Weave. They are, in the most literal sense, what the world is made of.
 
 ---
 
