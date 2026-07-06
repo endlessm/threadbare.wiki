@@ -1,0 +1,1 @@
+The collective name for the creatures born from The Fraying. Enemies of the StoryWeaver. Mischievous denizens of the Void.
