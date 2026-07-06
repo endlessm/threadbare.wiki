@@ -2,7 +2,7 @@
 
 This guide covers the narrative and dialogue conventions for Threadbare. It applies to the main game narrative (LoreQuests) and serves as a reference for StoryQuest contributors — though StoryQuests may choose their own voice and style.
 
-For content rules (what themes and language are permitted), see [[Content Guidelines]]. For the game's thematic foundations, see [[Core Pillars]].
+For content rules (what themes and language are permitted), see [[Content Guidelines]]. For the game's thematic foundations, see [[Core Threads]].
 
 ---
 
