@@ -1,0 +1,1 @@
+Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.
