@@ -101,6 +101,13 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[InkDrinkers]] - Mosquito-like creatures that swarm from The Void to drain the ink from books, leaving them blank and empty — draining the Spirit of the world.
 - [[Storyvores]] - Savage, goblin-like creatures made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories in any form.
 
+---
+
+## Time and Continuity
+
+### Time
+- [[Measurment]] - Lipsum Orum
+
 
 ➡️ [[World]]
 
