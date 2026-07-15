@@ -106,8 +106,7 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 ## Time and Continuity
 
 ### Time
-- [[Measurment]] - Lipsum Orum
-
+- [[Time in Threadbare]] - The theory and reality of time across Threadbare
 
 ➡️ [[World]]
 
