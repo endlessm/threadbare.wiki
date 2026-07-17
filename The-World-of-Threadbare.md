@@ -90,6 +90,7 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[Willomena Wanderweave]] - Elder and Chief Cartographer at the Observatory of the Obscure
 - [[Pippa Patchwork]] - Architect, Fray's End
 - [[Perrin PageSpun]] - 
+- [[Maud MendWell]] - 
 
 ### Creatures
 - [[Wish Wisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
