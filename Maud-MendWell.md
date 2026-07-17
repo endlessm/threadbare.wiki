@@ -1,0 +1,10 @@
+The Threadlings of Frays End will tell you that you don't visit Maud MendWell's cottage...it visits you, usually on the coldest evening of the year, when the wind gets into your seams and you need the mending most. A corner you've taken a thousand times before, a cottage that was never there before. A farm lane that ends with a field...just not this evening.
+
+Where Maud herself came from, nobody can say. That's the way with KnitWitches - they arrive already wrinkled, wise, and knitting, as though they were spun into the world mid-stitch.
+Ask her and she'll only smile and count her rows.
+
+On the outside, her seemingly unkempt yard is filled with boxes of fabric, fizzing with the mend magic. Flower boxes and hanging ivy adorn her walls and garden. A washing line runs from the corner of the house to a little birdhouse on a crooked pole - home to a wren named Weft who considers herself the keeper of the line. She calls the wind, chases off the RagPies who covet a bright thread for their nests, and acts as Maud's doorbell, greeting every visitor with a burst of song far too large for so small a bird.
+
+Inside, Maud works by the glow of lantern-light, needles clicking a rhythm older than even the Elders can recall. She knits Memory into mittens so children never forget the way home, purls Spirit into socks so fisherman stay warm and dry, even if they fall in to dark waters, and interweaves Imagination into everything in between.
+
+Knock twice on the door and leave a single, shiny button of indigo or azure. By morning something soft will be folded on your step. Something you didn't even realise you needed...but Maud did - a scarf, a cap, a cloak - smelling of wind and wonder.
