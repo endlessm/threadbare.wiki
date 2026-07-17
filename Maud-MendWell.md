@@ -10,4 +10,3 @@ Inside, Maud works by the glow of lantern-light, needles clicking a rhythm older
 Knock twice on the door and leave a single, shiny button of indigo or azure. By morning something soft will be folded on your step. Something you didn't even realise you needed...but Maud did - a scarf, a cap, a cloak - smelling of wind and wonder.
 
 
-<img width="2048" height="2048" alt="pixel-art-8x-1784286419227" src="https://github.com/user-attachments/assets/a3e1ff1f-f0b4-4508-b043-22869962b7ef" />
