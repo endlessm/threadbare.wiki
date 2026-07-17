@@ -3,7 +3,7 @@ The Threadlings of Frays End will tell you that you don't visit Maud MendWell's 
 Where Maud herself came from, nobody can say. That's the way with KnitWitches - they arrive already wrinkled, wise, and knitting, as though they were spun into the world mid-stitch.
 Ask her and she'll only smile and count her rows.
 
-On the outside, her seemingly unkempt yard is filled with boxes of fabric, fizzing with MendMagic. Flower boxes and hanging ivy adorn her walls and garden. A washing line runs from the corner of the house to a little birdhouse on a crooked pole - home to a wren named Weft who considers herself the keeper of the line. She calls the wind, chases off the RagPies who covet a bright thread for their nests, and acts as Maud's doorbell, greeting every visitor with a burst of song far too large for so small a bird.
+On the outside, her unkempt yard is filled with boxes of fabric, fizzing with MendMagic. Maud will tell you it’s all ‘messessary’. Flower boxes and hanging ivy adorn her walls and garden. A washing line runs from the corner of the house to a little birdhouse on a crooked pole - home to a wren named Weft who considers herself the keeper of the line. She calls the wind, chases off the RagPies who covet a bright thread for their nests, and acts as Maud's doorbell, greeting every visitor with a burst of song far too large for so small a bird.
 
 Inside, Maud works by the glow of lantern-light, needles clicking a rhythm older than even the Elders can recall. She knits Memory into mittens so children never forget the way home, purls Spirit into socks so fisherman stay warm and dry, even if they fall in to dark waters, and interweaves Imagination into everything in between.
 
