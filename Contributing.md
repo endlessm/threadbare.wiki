@@ -102,6 +102,10 @@ Exceptions:
 - For reusable assets, use the `assets/first_party/` or `assets/third_party/` folders instead.
 - For reusable scripts, use the `scenes/game_logic/` folder instead.
 
+### Avoid using non-English characters.
+
+Godot supports UTF-8 characters in filenames, in node names, and even in code (in names of classes, functions, variables, properties). However, the filters in the Filesystem dock, Scene Tree dock, and others do not support fuzzy matching. This means that an asset named "Muñeco_de_paja.png" or a scene file named "el_umbral_del_sueño.tscn" won't be easy to handle by other developers. So please avoid characters that won't be available in all keyboards.
+
 ## Pull request descriptions
 
 Pull requests should have:
