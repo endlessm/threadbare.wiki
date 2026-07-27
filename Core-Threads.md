@@ -89,3 +89,32 @@ The Three Core Threads reflect values shared across cultures all over the world.
 ---
 
 *Part of [[The Game World]] | See also: [[Threadbare Lore]], [[The Void]], [[StoryQuests]]*
+
+
+🎨 Imagination
+"A wall is only a wall until someone asks what's on the other side." - Fennick Grey, The Unwalled City
+
+Imagination is not fantasy. It is architecture, drafted before there is ground to build on. Before tools, before craft, before even memory could be put to use, someone had to picture a thing that didn't yet exist. It is the oldest and most dangerous technology we have ever possessed.
+
+Imagination is Invention
+The first spear was a stick until someone saw a spear in it. The first shelter was a cave until someone saw a home in it. Every tool, every cure, every road began as a picture in someone's mind of a world slightly different from the one in front of them. Imagination is the original engineering, and the only one that requires nothing but a mind willing to wander.
+
+Imagination is Refuge
+When the world is unbearable, imagination is where people go to survive it. A story to escape into. A future to hope for. A memory reshaped into something softer than it was. Without imagination, the present is inescapable, and an inescapable present is a cage. Communities that lose the capacity to imagine otherwise lose the ability to endure what is, let alone change it.
+
+Imagination is Rebellion
+Every tyranny depends on people believing that things cannot be otherwise. To imagine a different world is the first act of defiance against the one that exists. It is how the powerless out-think the powerful, how the trapped find the door nobody else could see. The world of Threadbare lies in the shadow of this very threat: a world where imagining otherwise has become an act of quiet treason.
+
+✨ Spirit
+"They took the map, the memory, and the wanting-to-imagine. What they could not take was the wanting to keep going." - Sera Vahn, Ashes That Would Not Sit Still
+
+Spirit is not mood. It is combustion, the fire that keeps a person or a people moving when every rational account says to stop. Before strategy, before knowledge, before even hope had a shape, there was the will to endure one more day. It is the oldest and most stubborn force we have ever carried.
+
+Spirit is Endurance
+Hunger, loss, defeat, exile - spirit is what survives all of it when nothing else does. It asks no permission from circumstance. It is not optimism, which needs a reason; spirit needs none. It is the difference between a people who are beaten and a people who are merely knocked down.
+
+Spirit is Communion
+Spirit rarely survives alone. It passes between people like a flame passed hand to hand: a song sung together, a hand on a shoulder, a crowd that will not disperse. Collective spirit is stronger than any one person's will, and it is why the broken so often gather rather than scatter. A community that loses its shared spirit loses the thing that makes it a community at all, not just a population.
+
+Spirit is Defiance
+To keep standing when standing serves no purpose but its own is the purest form of resistance there is. Spirit needs no plan, no memory of what was, no imagined picture of what could be - it only needs to refuse. The world of Threadbare lies in the shadow of this very threat: an order that can strip a people of their maps, their memories, and their dreams, but has never yet found a way to strip them of the will to keep going.
