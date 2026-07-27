@@ -41,36 +41,36 @@ New content should feel like a recovery or celebration of something worth rememb
 ### 💡 Imagination
 *"The very act of creating is an act of defiance."*
 
-Imagination is the spark that resists The Void. Where The Void is absence and emptiness, Imagination is presence and possibility. Stories, art, music, humour, invention — these are the tools of rebellion.
+Imagination is the spark that resists The Void. Where The Void is absence and emptiness, Imagination is presence and possibility. Stories, art, music, humour, invention - these are the tools of rebellion.
 
-**In the narrative:** The StoryWeaver doesn't fight The Void with weapons — they fight it by weaving new stories. StoryQuests are proof that Imagination can push back the darkness. Wish Wisps are born of Hope and Possibility.
+**In the narrative:** The StoryWeaver doesn't fight The Void with weapons, but by weaving new stories. StoryQuests are proof that Imagination can push back the darkness.
 
-**In gameplay:** Players don't just play a world — they co-create it. The StoryQuest system is a direct expression of this pillar: learners bring their own cultures, ideas, and stories into the game.
+**In gameplay:** Players don't just play a world - they co-create it. The StoryQuest system is a direct expression of this pillar: learners bring their own cultures, ideas, and stories into the game.
 
-**For contributors:** New content should feel creative, playful, and original. It should bring something new into the world — not just replicate what exists.
+**For contributors:** New content should feel creative, playful, and original. It should bring something new into the world - not just replicate what exists.
 
 ---
 
 ### ❤️ Spirit
 *"To connect, to care, to create — these are the tenets of rebellion."*
 
-Spirit is community, connection, and care. The Void is not just the absence of memory or imagination — it is the absence of Spirit: the slow erosion of community, the retreat into indifference, the replacement of care with convenience.
+Spirit is community, connection, and care. The Void is not just the absence of memory or imagination - it is the absence of Spirit: the slow erosion of community, the retreat into indifference, the replacement of care with convenience.
 
-**In the narrative:** The Legacy of Bobbin Blench shows how The Void spreads through neglect and disconnection. The Festival of Light in Loomlit thrived because of communal care — and fell because one person stopped caring. The Frith Fraywalker's Letter closes with the defiant act of writing itself — connection across the darkness.
+**In the narrative:** The Legacy of Bobbin Blench shows how The Void spreads through neglect and disconnection. The Festival of Light in Loomlight thrived because of communal care - and fell because one person stopped caring. Frith Fraywalker's Letter closes with the defiant act of writing itself - connection across the darkness.
 
 **In gameplay:** Threadbare is built collaboratively by a global community. Every StoryQuest contributor adds their Spirit to the world. The open-source nature of the project is itself an expression of this pillar.
 
-**For contributors:** New content should foster connection — between characters, between players, between the game world and the real world. It should feel like it was made with care.
+**For contributors:** New content should foster connection - between characters, between players, between the game world and the real world. It should feel like it was made with care.
 
 ---
 
 ## How the Three Sacred Threads Work Together
 
-The Three Sacred Threads are not separate — they are intertwined, like threads in a weave:
+The Three Sacred Threads are not separate - they are intertwined, like threads in a weave:
 
-- **Memory without Imagination** is nostalgia without creation — looking backwards without building forwards.
-- **Imagination without Memory** is creativity without roots — building without knowing what has been lost.
-- **Spirit without Memory or Imagination** is warmth without substance — community that forgets what it stands for.
+- **Memory without Imagination** is nostalgia without creation - looking backwards without building forwards.
+- **Imagination without Memory** is creativity without roots - building without knowing what has been lost.
+- **Spirit without Memory or Imagination** is warmth without substance - community that forgets what it stands for.
 
 The Void is the absence of all three. The StoryWeaver's mission is to restore all three.
 
