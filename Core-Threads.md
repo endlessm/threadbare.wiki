@@ -88,7 +88,7 @@ The Three Core Threads reflect values shared across cultures all over the world.
 
 ---
 
-*Part of [[The Game World]] | See also: [[Threadbare Lore]], [[The Void]], [[StoryQuests]]*
+*Part of [[The World of Threadbare]] | See also: [[Threadbare Lore]], [[The Void]], [[StoryQuests]]*
 
 
 🎨 Imagination
