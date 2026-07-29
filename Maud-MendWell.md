@@ -9,6 +9,6 @@ Inside, Maud works by the glow of lantern-light, needles clicking a rhythm older
 
 Knock twice on the door and leave a single, shiny button of indigo or azure. By morning something soft will be folded on your step. Something you didn't even realise you needed...but Maud did - a scarf, a cap, a cloak - smelling of wind and wonder.
 
-Maud is counted among the solitary KnitWitches - those bound to no circle. The Clothborn Coven neither claims nor disowns its wanderers; the High KnitWitch, Noria NeedleNest, is said only to have remarked that "some threads are meant to run loose."
+Maud is counted among the solitary KnitWitches - those bound to no circle. The Clothborn Coven neither claims nor disowns its wanderers; the High KnitWitch, Noria NeedleNest, is said only to believe that "_some threads are meant to run loose_."
 
 <img width="512" height="512" alt="pixel-art-2x-1784291082938" src="https://github.com/user-attachments/assets/52978430-81a2-43cb-b1b4-d2c8b67e1f38" />
