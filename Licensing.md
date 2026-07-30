@@ -121,7 +121,9 @@ licensed under [CC-BY-SA-4.0][] or another suitable license is allowed by that
 license and so is acceptable, provided the copyright owner of the original work
 is also cited as a joint owner of the fan art.
 
-## AI-generated assets and code
+## AI
+
+### AI-generated assets
 
 **We strongly prefer that assets in Threadbare are created by hand, without
 using generative AI.**
@@ -177,3 +179,54 @@ a significant degree of human creativity should be placed under
 
 [midjourney-tos]: https://docs.midjourney.com/hc/en-us/articles/32083055291277-Terms-of-Service
 [cc-ai]: https://creativecommons.org/2023/08/18/understanding-cc-licenses-and-generative-ai/
+
+### AI-generated code
+
+Similarly to art assets: **we prefer that code in Threadbare is written by hand,
+not by AI**.
+
+This is particularly important for [issues tagged with **good first
+issue**](https://github.com/endlessm/threadbare/contribute). We deliberately
+maintain a backlog of clearly-scoped tasks that are approachable for first-time
+contributors, so that new contributors can gain familiarity with how to
+contribute to an open-source project for the first time. Maintaining this
+backlog often takes the maintainers longer than it would to implement the
+changes ourselves, but we choose to do this so that Threadbare is a good space
+to learn game development. **Please do not use AI tools for these issues.**
+
+Code contributions that are, or appear to be, entirely AI-authored will not be
+accepted. If you use AI when creating a code change, you must disclose it in the
+PR description. 
+
+Code completion and edit prediction that generates individual lines of code or
+small groups of similar changes (e.g. renaming a group of similarly-named
+variables across a source file) is fine and does not need to be disclosed.
+
+Please review [Godot's own policy on AI-assisted code
+changes](https://contributing.godotengine.org/en/latest/pull_requests/pull_request_guidelines.html#ai-assisted-contributions).
+
+### AI-generated comments on issues and pull requests
+
+Pull request descriptions, issues, and comments on pull requests and issues
+should all be written by humans. Our maintainers are happy to spend our time
+discussing the best approach to solve a bug, giving feedback on concept art, or
+reviewing a change, because receiving feedback is an important part of
+developing skills. However if we are just talking to a computer, no human skills
+are being developed, and it is a poor use of our time.
+
+If you do not speak English, and you need to use machine translation to
+translate our comments to your language and your comments back to English, that
+is absolutely fine. The important thing is that there must be a human on both
+sides of the conversation.
+
+This policy mirrors [a similar policy for Godot
+itself](https://godotengine.org/article/contribution-policy-2026/):
+
+> **No AI-generated text in human-to-human communication**
+>
+> When our maintainers volunteer their time to review your issue, PR, or
+> proposal, they do not want to talk to a machine. This is a basic principle of
+> respect.
+>
+> Machine translations are still acceptable as long as the original content was
+> written by a human.
