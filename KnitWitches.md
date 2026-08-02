@@ -1,1 +1,43 @@
-The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare — a coven of needle-and-purl practitioners who can knit a moment back into being, stitch a wound shut with a stanza, and cast on a future where there was none. Where the Loom weaves the world's broad fabric, the KnitWitches mend its small everyday tears: a memory dropped, a heart frayed, a StoryWeaver come unwoven. They keep tea on the boil and counsel close to the chest, and they tend their craft in close-knit circles led by figures such as the High KnitWitch, Noria NeedleNest. To meet a KnitWitch is to leave with both a warning and a wool-warm scarf.
+Overview
+
+The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare — a coven of needle-and-purl practitioners who can knit a moment back into being, stitch a wound shut with a stanza, and cast on a future where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches mend its small everyday tears: a memory dropped, a heart frayed, a StoryWeaver come unwoven.
+
+They are among the most ancient practitioners of magic in Threadbare, keeping their craft since not long after the First StoryWeaver drew the first thread through the Weave. Their gift is patience made into power. The Loom works in leagues of cloth; a KnitWitch works stitch by stitch — and swears the difference is the whole point. The world, they say, is not saved in one grand bolt of weaving but held together in a thousand small mendings, each done well, done by hand, and done in time.
+
+To meet a KnitWitch is to leave with both a warning and a wool-warm scarf.
+
+The Craft
+
+Every KnitWitchery draws on the three Sacred Elements — Memory, Imagination, and Spirit — drawn up through the needles like a working yarn and tensioned into shape. A witch who pulls too hard on Memory makes a thing that cannot change; too much Imagination and it will not hold; too much Spirit and it takes on a will of its own. Mastery is not strength but even tension. From these three threads the coven has shaped four disciplines.
+
+Mend Magic
+
+The first and gentlest of the arts, and the one every apprentice learns before any other. Mend Magic coaxes a broken thing to remember its own wholeness — darning a frayed heart, easing a snapped promise back into true, stitching a wound shut with the right stanza said in the right measure. A Mender does not force a repair; she asks the tear what it wants to be, and works with the grain of it. The saying in the circles is "a mend well made is stronger than the whole," and it is generally meant as comfort, though the eldest Menders will tell you it is also simply true. Marl Mendmarrow is counted the finest living Mender, known for repairs so quiet the mended never notice they were unwoven at all.
+
+Purl Power
+
+The strength of the reverse side. Where the knit stitch faces the world, the purl works behind it, unseen — and the KnitWitches hold that everything visible is held up by something turned the other way. Purl Power is the discipline of tension and reversal: untying knots that will not come loose, turning misfortune's face, drawing quiet structural strength from the underside of a situation where none seemed to be. It is slow, unshowy magic, and its practitioners tend to be the same. Elda Everpurl, eldest of the coven, is its keeper; she is fond of saying that anyone can pull a thread, but it takes a lifetime to learn which way to pull.
+
+WeftWards
+
+The protective art — weft crossing warp, binding across the grain to make a thing hold fast. A WeftWarden lays wards over hearth, threshold, and heart: boundaries that keep the cold and the unravelling out, and keep what matters woven in. These are the KnitWitches you call when something is coming apart faster than it can be mended, or when a place needs to be made safe enough for the mending to happen at all. Bram Backstitch wardens the coven's own circles, doubling every line so that if one ward fails, the stitch behind it takes the strain.
+
+Seam Sight
+
+The seer's discipline, and the deepest. A seam is where two pieces are joined, and a Seam-seer learns to read those joins across the whole world — where past meets present, where one life is stitched to another, where a story is holding and where it is about to give. From this sight comes the coven's oldest charge: to bind moments, memories, and living things into the fabric of the world so that they cannot be forgotten. Of the four disciplines, Seam Sight sits closest to the Sacred Element of Memory, and it is the most dangerous to practise, for a seer who looks too long at every seam at once may forget which one is her own. Wick Woolgather is the coven's foremost seer, and is only ever half in the present when she speaks.
+
+Circles and the High KnitWitch
+
+The KnitWitches gather in close-knit circles — small, tight-bound groups of a handful of witches who work, teach, and keep counsel together. A circle is at once a workshop, a family, and a ward: what is spoken inside it stays inside it. Apprentices are said to be cast on to a circle and, when their craft is judged sound, bound off as full witches free to start circles of their own.
+
+Above the circles stands the High KnitWitch, who holds the coven's continuity in trust and settles the questions no single circle can. The office is currently held by Noria NeedleNest — spare of word, long of memory, and reputed to have a mend for very nearly anything, provided you are willing to sit with her long enough to hear the warning that comes with it.
+
+Customs and Character
+
+KnitWitches keep tea on the boil and their counsel close to the chest. They speak in the grammar of the craft — dropping a stitch, casting on, coming unwoven — until outsiders can no longer tell the metaphor from the magic, which is rather the point. No KnitWitch will knit the same thing twice; every piece that leaves their hands is one of a kind, and every piece carries at least one small ward worked invisibly into the making.
+
+Hence the parting gift. A visitor who brings a KnitWitch a true problem rarely leaves without two things: a plain-spoken warning about the trouble they have walked into, and a wool-warm scarf, gloves, or shawl pressed into their hands on the way out the door. The garment is never only a garment. It is the warning, made wearable — a mending you can carry, so that whatever is coming, you will not face the cold of it unwoven.
+
+Relationship to the Loom
+
+The KnitWitches and the Eternal Loom are often spoken of as rivals, and they are not. The Loom weaves; the KnitWitches mend. The Loom cannot stop to fix a single dropped stitch in a bolt of cloth leagues wide — and so the coven walks behind it, needles out, catching what the great weaving lets fall. Threadbare endures because both are true at once: the world is woven whole, and the world is held together by hand.
