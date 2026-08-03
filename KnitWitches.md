@@ -2,19 +2,24 @@
 
 The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven of needle-and-purl practitioners who can knit a moment back into being, restitch an entire timeline, and cast on an entire future event where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches mend its small everyday tears: mend a memory, sooth a spirit, heal a heart.
 
-They are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. Their greatest gift is patience made power. The Loom works in leagues of cloth; a KnitWitch works stitch by stitch, and the ClothBorn Coven will tell you that difference is the whole point - "_The world is not saved by the one great stitch. It is saved by the willingness to keep stitching._" - Noria NeedleNest - High KnitWitch of the Clothborn Coven
+They are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. Their greatest gift is patience made power. The Loom works in leagues of cloth; a KnitWitch works stitch by stitch, and the ClothBorn Coven will tell you that difference is the whole point - "_The world is not saved by the one great stitch. It is saved by the willingness to keep stitching._" - Pandora PinCushion - KnitWitch of the Clothborn Coven
 
-To meet a KnitWitch is to leave with both a warning and a wool-warm scarf.
+There are many a saying about what it means to meet a KnitWitch, passed down through the generations of Threadlings - 
+"_To know a KnitWitch is to be mended in ways you did not know you were torn._"
+"_To know a KnitWitch is to leave uncertain whether you arrived before or after you intended._"
+"_To know a KnitWitch is to leave with more time than you arrived with._"
+"_To know a KnitWitch is to be reminded that you are worth mending._"
+"_To know a KnitWitch is to feel time fold, gently, like linen._"
 
-The Craft
+## The Craft
 
 Every KnitWitchery draws on the three Sacred Elements — Memory, Imagination, and Spirit — drawn up through the needles like a working yarn and tensioned into shape. A witch who pulls too hard on Memory makes a thing that cannot change; too much Imagination and it will not hold; too much Spirit and it takes on a will of its own. Mastery is not strength but even tension. From these three threads the coven has shaped four disciplines.
 
-Mend Magic
+## Mend Magic
 
 The first and gentlest of the arts, and the one every apprentice learns before any other. Mend Magic coaxes a broken thing to remember its own wholeness — darning a frayed heart, easing a snapped promise back into true, stitching a wound shut with the right stanza said in the right measure. A Mender does not force a repair; she asks the tear what it wants to be, and works with the grain of it. The saying in the circles is "a mend well made is stronger than the whole," and it is generally meant as comfort, though the eldest Menders will tell you it is also simply true. Marl Mendmarrow is counted the finest living Mender, known for repairs so quiet the mended never notice they were unwoven at all.
 
-Purl Power
+## Purl Power
 
 The strength of the reverse side. Where the knit stitch faces the world, the purl works behind it, unseen — and the KnitWitches hold that everything visible is held up by something turned the other way. Purl Power is the discipline of tension and reversal: untying knots that will not come loose, turning misfortune's face, drawing quiet structural strength from the underside of a situation where none seemed to be. It is slow, unshowy magic, and its practitioners tend to be the same. Elda Everpurl, eldest of the coven, is its keeper; she is fond of saying that anyone can pull a thread, but it takes a lifetime to learn which way to pull.
 
