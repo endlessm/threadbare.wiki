@@ -4,12 +4,12 @@ The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven 
 
 They are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. Their greatest gift is patience made power. The Loom works in leagues of cloth; a KnitWitch works stitch by stitch, and the ClothBorn Coven will tell you that difference is the whole point - "_The world is not saved by the one great stitch. It is saved by the willingness to keep stitching._" - Pandora PinCushion - KnitWitch of the Clothborn Coven
 
-There are many a saying about what it means to meet a KnitWitch, passed down through the generations of Threadlings - 
-"_To know a KnitWitch is to be mended in ways you did not know you were torn._"
-"_To know a KnitWitch is to leave uncertain whether you arrived before or after you intended._"
-"_To know a KnitWitch is to leave with more time than you arrived with._"
-"_To know a KnitWitch is to be reminded that you are worth mending._"
-"_To know a KnitWitch is to feel time fold, gently, like linen._"
+There are many a saying about what it means to meet a KnitWitch, passed down through the generations of Threadlings - <br >
+"_To know a KnitWitch is to be mended in ways you did not know you were torn._" <br >
+"_To know a KnitWitch is to leave uncertain whether you arrived before or after you intended._" <br >
+"_To know a KnitWitch is to leave with more time than you arrived with._" <br >
+"_To know a KnitWitch is to be reminded that you are worth mending._" <br >
+"_To know a KnitWitch is to feel time fold, gently, like linen._" <br >
 
 ## The Craft
 
