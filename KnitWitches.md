@@ -1,8 +1,8 @@
-Origins
+"_To believe in the grand weaving is to misunderstand the loom. The world does not hold together because something magnificent was done once, at the beginning. It holds together because something careful is done constantly, by everyone, in the small hours before the fraying reaches the heart of things._" - Noria NeedleNest - High KnitWitch of the Clothborn Coven
 
-The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare — a coven of needle-and-purl practitioners who can knit a moment back into being, stitch a wound shut with a stanza, and cast on a future where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches mend its small everyday tears: a memory dropped, a heart frayed, a StoryWeaver come unwoven.
+The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven of needle-and-purl practitioners who can knit a moment back into being, restitch an entire timeline, and cast on an entire future event where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches mend its small everyday tears: mend a memory, sooth a spirit, heal a heart.
 
-They are among the most ancient practitioners of magic in Threadbare, keeping their craft since not long after the First StoryWeaver drew the first thread through the Weave. Their gift is patience made into power. The Loom works in leagues of cloth; a KnitWitch works stitch by stitch — and swears the difference is the whole point. The world, they say, is not saved in one grand bolt of weaving but held together in a thousand small mendings, each done well, done by hand, and done in time.
+They are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. Their greatest gift is patience made power. The Loom works in leagues of cloth; a KnitWitch works stitch by stitch, and the ClothBorn Coven will tell you that difference is the whole point - "_The world is not saved by the one great stitch. It is saved by the willingness to keep stitching._" - Noria NeedleNest - High KnitWitch of the Clothborn Coven
 
 To meet a KnitWitch is to leave with both a warning and a wool-warm scarf.
 
