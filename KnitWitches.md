@@ -1,6 +1,6 @@
 Overview
 
-The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare — a coven of needle-and-purl practitioners who can knit a moment back into being, stitch a wound shut with a stanza, and cast on a future where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches mend its small everyday tears: a memory dropped, a heart frayed, a StoryWeaver come unwoven.
+The KnitWitches are the steady, sharp-needled magic-workers of Threadbare — a coven of knit-and-purl practitioners who can cast a moment back into being, stitch a wound shut with a stanza, and cast on a future where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches mend its small everyday tears: a memory dropped, a heart frayed, a StoryWeaver come unwoven.
 
 They are among the most ancient practitioners of magic in Threadbare, keeping their craft since not long after the First StoryWeaver drew the first thread through the Weave. Their gift is patience made into power. The Loom works in leagues of cloth; a KnitWitch works stitch by stitch — and swears the difference is the whole point. The world, they say, is not saved in one grand bolt of weaving but held together in a thousand small mendings, each done well, done by hand, and done in time.
 
