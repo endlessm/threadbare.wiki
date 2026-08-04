@@ -18,9 +18,9 @@ There is many a saying about what it means to meet a KnitWitch, passed down thro
 
 KnitWitches craft magic from the three Sacred Threads - Memory, Imagination, and Spirit - drawn up through the needles like a working yarn and crafted into shape. A witch who pulls too hard on Memory makes a thing that cannot change; too much Imagination and it will not hold; too much Spirit and it takes on a will of its own. Mastery is not strength but even tension. 
 
-**Memory**
+**Memory** <br >
 "_A memory wants knitting just so, love! Too tight and it stops being the day you had and starts being the day you wish you'd had. That's how truth turns into a tale, and a tale into a lie you've grown fond of. But knit it too loose and it sags - drops a name here, a face there, till you go looking for the detail in the day and find you recall only the weather, and usually rain at that. No...a good memory holds its shape and still has give. Snug enough to keep the warmth of it, slack enough that you can turn it over of an evening and find some small thing in it you hadn't noticed before. A good memory, girl, is a memory still growing - one you can climb back into and find it has grown to fit you._"
-- Rosa RememberRight - KnitWitch of the Clothborn Coven. Rare interview found in Ella InkleWell's column of 'The Common Thread' newspaper.
+> Rosa RememberRight - KnitWitch of the Clothborn Coven. Rare interview found in Ella InkleWell's column of 'The Common Thread' newspaper.
 
 **Imagination**
 
