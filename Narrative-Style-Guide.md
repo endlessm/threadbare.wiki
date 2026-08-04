@@ -116,4 +116,4 @@ Prefer **US English spellings** for in-game text, dialogue, and source code:
 
 ---
 
-*Part of [[Building the Game]] and [[Making a StoryQuest]] | See also: [[Visual Style Guide]], [[Audio Style Guide]], [[Content Guidelines]]*
+*Part of [[Building the Game]] and [[Creating a StoryQuest]] | See also: [[Visual Style Guide]], [[Audio Style Guide]], [[Content Guidelines]]*
