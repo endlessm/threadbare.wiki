@@ -1,6 +1,8 @@
 Overview
 
-The KnitWitches are the steady, sharp-needled magic-workers of Threadbare - a coven of knit-and-purl practitioners who can cast a moment back into being, mend a , and cast on a future where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches mend its small everyday tears: a memory dropped, a heart frayed, a StoryWeaver come unwoven.
+The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven of needle-and-purl practitioners who can knit a moment back into being, restitch an entire timeline, and cast on an entire future event where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches mend its small everyday tears: mend a memory, sooth a spirit, heal a heart.
+
+They are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. Their greatest gift is patience made power. The Loom works in leagues of cloth; a KnitWitch works stitch by stitch, and the ClothBorn Coven will tell you that difference is the whole point - "_The world is not saved by the one great stitch. It is saved by the willingness to keep stitching._" - Pandora PinCushion - KnitWitch of the Clothborn Coven
 
 They are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. Their greatest gift is patience made power. The Loom works in leagues of cloth; a KnitWitch works stitch by stitch, and the ClothBorn Coven will tell you that difference is the whole point - "_The world is not saved by the one great stitch. It is saved by the willingness to keep stitching._" - Pandora PinCushion - KnitWitch of the Clothborn Coven
 
