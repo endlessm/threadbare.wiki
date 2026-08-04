@@ -4,20 +4,23 @@ The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven 
 
 They are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. Their greatest gift is patience made power. The Loom works in leagues of cloth; a KnitWitch works stitch by stitch, and the ClothBorn Coven will tell you that difference is the whole point - "_The world is not saved with one great stitch, but by the willingness to keep stitching._" - Pandora PinCushion - KnitWitch of the Clothborn Coven
 
-They are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. Their greatest gift is patience made power. The Loom works in leagues of cloth; a KnitWitch works stitch by stitch, and the ClothBorn Coven will tell you that difference is the whole point - "_The world is not saved by the one great stitch. It is saved by the willingness to keep stitching._" - Pandora PinCushion - KnitWitch of the Clothborn Coven
+Origins only guessed at, they are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. It is told that of all their magic, patience is the greatest of them all. While the Loom works in leagues of cloth, a KnitWitch works stitch by stitch, and the ClothBorn Coven will tell you that difference is the whole point - "_The world is not saved by the one great stitch. It is saved by the willingness to keep stitching._" - Pandora PinCushion - KnitWitch of the Clothborn Coven
 
-There are many a saying about what it means to meet a KnitWitch, passed down through the generations of Threadlings - <br >
+There is many a saying about what it means to meet a KnitWitch, passed down through the generations of Threadlings - <br >
 "_To know a KnitWitch is to be mended in ways you did not know you were torn._" <br >
 "_To know a KnitWitch is to leave uncertain whether you arrived before or after you intended._" <br >
 "_To know a KnitWitch is to leave with more time than you arrived with._" <br >
 "_To know a KnitWitch is to be reminded that you are worth mending._" <br >
 "_To know a KnitWitch is to feel time fold, gently, like linen._" <br >
+"_A KnitWitch knits a life worth knitting._" <br >
 
-The Craft
+## The Craft
 
-Every KnitWitchery draws on the three Sacred Elements — Memory, Imagination, and Spirit — drawn up through the needles like a working yarn and tensioned into shape. A witch who pulls too hard on Memory makes a thing that cannot change; too much Imagination and it will not hold; too much Spirit and it takes on a will of its own. Mastery is not strength but even tension. From these three threads the coven has shaped four disciplines.
+KnitWitches craft magic from the three Sacred Threads - Memory, Imagination, and Spirit - drawn up through the needles like a working yarn and crafted into shape. A witch who pulls too hard on Memory makes a thing that cannot change; too much Imagination and it will not hold; too much Spirit and it takes on a will of its own. Mastery is not strength but even tension. From these three threads the coven has shaped four disciplines.
 
-Mend Magic
+"_A memory wants knitting just so! Too tight and it stops being the day you had and starts being the day you wish you'd had. That's how truth turns into a tale, and a tale into a lie you've grown fond of. But knit it too loose and it sags - drops a name here, a face there, till you go looking for the detail in the day and find you've kept only the weather. No...a good memory holds its shape and still has give. Snug enough to keep the warmth of it, slack enough that you can turn it over of an evening and find some small thing in it you'd not noticed before. That's not a memory gone wrong, girl. That's a memory still growing - one you can climb back into and find it has grown to fit you._" - 
+- 
+## Mend Magic
 
 The first and gentlest of the arts, and the one every apprentice learns before any other. Mend Magic coaxes a broken thing to remember its own wholeness — darning a frayed heart, easing a snapped promise back into true, stitching a wound shut with the right stanza said in the right measure. A Mender does not force a repair; she asks the tear what it wants to be, and works with the grain of it. The saying in the circles is "a mend well made is stronger than the whole," and it is generally meant as comfort, though the eldest Menders will tell you it is also simply true. Marl Mendmarrow is counted the finest living Mender, known for repairs so quiet the mended never notice they were unwoven at all.
 
