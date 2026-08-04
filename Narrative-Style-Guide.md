@@ -91,7 +91,7 @@ The lore exemplars demonstrate several effective narrative forms for in-world do
 
 ### What Good Lore Does
 Good Threadbare lore:
-- Connects to one or more [[Core Pillars]] (Memory, Imagination, Spirit)
+- Connects to one or more [[Core Threads]] (Memory, Imagination, Spirit)
 - Expands the world without contradicting established canon
 - Has an in-world author, date, and location
 - Uses the fabric/weaving metaphor naturally
