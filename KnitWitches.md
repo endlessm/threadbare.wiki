@@ -1,17 +1,17 @@
 Overview
 
-The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven of needle-and-purl practitioners who can knit a moment back into being, restitch an entire timeline, and cast on an entire future event where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches mend its small everyday tears: mend a memory, sooth a spirit, heal a heart.
+The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven of needle-and-purl practitioners who can knit a moment back into being, restitch an entire timeline, and cast on a future event where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches fix  its small everyday tears: mend a memory, sooth a spirit, heal a heart.
 
-Origins only guessed at, they are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. It is told that of all their magic, patience is the greatest of them all. While the Loom works in leagues of cloth, a KnitWitch works stitch by stitch, and the ClothBorn Coven will tell you that difference is the whole point.
+Origins only guessed at, they are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. It is told that of all their magic, patience is the greatest of them.
 > "_The world is not saved with one great stitch, but by the willingness to keep stitching._" <br >
 — Pandora PinCushion - KnitWitch of the Clothborn Coven
 
 There is many a saying about what it means to meet a KnitWitch, passed down through the generations of Threadlings - <br >
-"_To know a KnitWitch is to be mended in ways you did not know you were torn._" <br >
-"_To know a KnitWitch is to leave uncertain whether you arrived before or after you intended._" <br >
-"_To know a KnitWitch is to leave with more time than you arrived with._" <br >
+"_To see a KnitWitch is to be mended in ways you did not know you were torn._" <br >
+"_To visit a KnitWitch is to leave uncertain whether you arrived before or after you intended._" <br >
+"_A KnitWitch will leave you with more time than you arrived with._" <br >
 "_To know a KnitWitch is to be reminded that you are worth mending._" <br >
-"_To know a KnitWitch is to feel time fold, gently, like linen._" <br >
+"_To spend time among the KnitWitches is to feel time fold, gently, like linen._" <br >
 "_A KnitWitch knits a night worth knitting._" <br >
 
 ## The Craft
