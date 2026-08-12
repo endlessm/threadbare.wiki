@@ -1,17 +1,17 @@
 **Contributor:** Stephen Reid, Creative Director of Threadbare
 
 **Summary:**
-This Threadbare Narrative Exemplar is designed to provide support for narrative creation through the medium of scientific observations. The narrative example depicts the impact of The Void on the landscape of Threadbare, through the lens of Threadbare character - Professor Alfeus Allpatch of the Observatory of the Obscure. Contributors can use this form of narrative delivery as a source of lore creation and story setting when creating game assets and making additional narrative contributions. 
+This Threadbare Narrative Exemplar is designed to provide support for narrative creation through the medium of scientific observations. The narrative example depicts the impact of The Void on the landscape of Threadbare, through the lens of Threadbare character - Professor Alfeus AllPatch of the Observatory of the Unseen. Contributors can use this form of narrative delivery as a source of lore creation and story setting when creating game assets and making additional narrative contributions. 
 
 **Theme(s):** Memory, decay, community collapse, unseen threats
 
 ----
 
-## Observing the Unseen - The Scientific Observations of Professor Alfeus Allpatch
+## Observing the Unseen - The Scientific Observations of Professor Alfeus AllPatch
 
 - **Type:** Scientific Observations
 - **Date/Location:** Threadbare
-- **Source:** ‘Observing the Unseen’ by Professor Alfeus Allpatch of the Observatory of the Obscure, Fray’s End
+- **Source:** ‘Observing the Unseen’ by Professor Alfeus AllPatch of the Observatory of the Unseen, Frays End
 
 ### Abstract:
 Recent field studies and eyewitness accounts suggest that the Void exhibits at least three primary modalities of movement and propagation. These forms, hereafter referred to as Void Creep, Void Blister, and Void Bloom, represent distinct yet interrelated stages in the progression of entropic incursion through the world-fabric. Observations indicate that while each modality manifests with unique morphology and behaviour, they are unified by a shared capacity to erode Memory, Imagination, and Spirit within affected regions.
