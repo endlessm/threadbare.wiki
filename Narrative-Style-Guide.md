@@ -57,8 +57,8 @@ Ancient, dignified, and deeply sad — the weight of all they have seen and lost
 ### Inkkeepers
 More informal and commercial than the Elders — they are traders and purveyors. Friendly, slightly eccentric, with a merchant's patter. They can be amusing without being clowns.
 
-### Frith Fraywalker
-As seen in [[Frith Fraywalker's Letter]] — poetic, urgent, and defiant even in extremis. A voice that finds beauty in resistance. Uses the first person with intimacy and directness.
+### Frith FrayWalker
+As seen in [[Frith FrayWalker's Letter]] — poetic, urgent, and defiant even in extremis. A voice that finds beauty in resistance. Uses the first person with intimacy and directness.
 
 ### The Voice of Academic/Scientific Documents
 As seen in [[Observing the Unseen]] and [[When Fabric Fades]] — dry, precise, and increasingly unreliable as the Void consumes the authors themselves. The horror is in the gaps.
@@ -67,7 +67,7 @@ As seen in [[Observing the Unseen]] and [[When Fabric Fades]] — dry, precise, 
 
 ## Location and Character Naming
 
-Threadbare names lean into the fabric and craft metaphor: Fray's End, the Eternal Loom, Frith Fraywalker, Bobbin Blench, Noria NeedleNest, Dr. Lint Reweaver, the Clothborne Coven.
+Threadbare names lean into the fabric and craft metaphor: Frays End, the Eternal Loom, Frith FrayWalker, Bobbin Blench, Noria NeedleNest, Dr. Lint ReWeaver, the Clothborn Coven.
 
 When creating new names:
 - Use craft, textile, or sewing vocabulary as a source (warp, weft, bobbin, needle, loom, thread, stitch, fray, seam, hem...)
@@ -84,7 +84,7 @@ The lore exemplars demonstrate several effective narrative forms for in-world do
 
 | Form | Example | Best for |
 |---|---|---|
-| Personal letter | [[Frith Fraywalker's Letter]] | Intimate, emotional accounts; first-person perspective |
+| Personal letter | [[Frith FrayWalker's Letter]] | Intimate, emotional accounts; first-person perspective |
 | Historical account | [[The Legacy of Bobbin Blench]] | Long-form storytelling; the slow decay of culture |
 | Scientific observations | [[Observing the Unseen]] | Technical/analytical voices; systemic effects |
 | Medical report | [[When Fabric Fades]] | Clinical language used to describe the uncanny |
