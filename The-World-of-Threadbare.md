@@ -1,7 +1,7 @@
 # 🧵 Founding Fabric One - The World of Threadbare
 
 > *"To care, to connect, to create - these are the tenets of rebellion."*
-> — Frith Fraywalker, Elder of the Eternal Loom
+> — Frith FrayWalker, Elder of the Eternal Loom
 
 Threadbare is set in a world unravelling at the seams. A creeping, invisible force known as [[The Void]] - born of forgetting, indifference, and the slow collapse of culture and community - is draining the fabric of reality itself. Memory fades. Stories vanish. People are unmade.
 
@@ -29,7 +29,7 @@ What remains is the world of Threadbare.
 
 A worn and tattered world of scattered settlements and frayed ruins, the last remnant of the once-glorious Weave. Its landscape is divided into regions, each shaped by the elemental fabric of its nature - some woven from dense, ancient fibres that hold memory like stone holds heat; others gossamer-thin, near-translucent places where imagination bleeds through the world like light through silk; still others rough and raw, bound together by sheer stubborn spirit. These regions do not end cleanly, neatly sewn to the next, and the next again. Their borders are frayed. Torn, shredded, shifting and drifting. No map has ever fully captured them. No cartographer ever will.
 
-At the centre of what remains stands Fray's End: the last city, the vigil in the void, hope. Here, the Elders, ancient keepers of the worlds history and knowledge, keep watch over the Eternal Loom - the eternal engine at the heart of all creation, still turning, reweaving what has been lost. But the Elders grow few as the Void consumes ever more land. The Loom requires more than hands. It requires stories. And stories require StoryWeavers.
+At the centre of what remains stands Frays End: the last city, the vigil in the void, hope. Here, the Elders, ancient keepers of the worlds history and knowledge, keep watch over the Eternal Loom - the eternal engine at the heart of all creation, still turning, reweaving what has been lost. But the Elders grow few as the Void consumes ever more land. The Loom requires more than hands. It requires stories. And stories require StoryWeavers.
 
 The Void does not rest. In the outer regions, whole settlements have gone quiet without warning - not destroyed, not abandoned, simply unremembered and disappeared, as though they never existed at all. The frayed ruins that dot the landscape are its monuments: the hollow settings of great stories that no one can now recall, standing like empty frames where paintings once hung.
 
@@ -43,7 +43,7 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the void creeps across the landscape this is all that remains. The frayed fabric and fibres of the world drifting into the nothing. The home of creatures that feed on the Void 
 - [[The Ink Well]] - A damp, dark region of Threadbare. At the centre of this glistening, oily swampland is the Ink Well, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
 - [[The Song Sanctuaries]] - Beautiful and fertile land where almost everything communicates in song. Plants, animals, and of course, people. Their earliest tribal stories told through rhyme and lyric.
-- [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Fray's End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.  
+- [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Frays End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.  
 - [[The Imagined Isles]] - A remote archipelago beyond the Fraying, where they say you can will to life anything you can imagine. Mysterious islands floating deep in the void.   
 - [[The Forgotten Forests]] - Dark woodland regions on the fringes of Void influence.
 - [[The Parable Pass]] - A crossing point referenced in accounts of Void events.
@@ -53,7 +53,7 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[The Memoir Mines]] A vast system of forgotten tunnels, each the result of memory mining. Each tunnel now echoes with the lost fragments of a life story - personal histories and biographical tales. Watched over by Memory Moths, floating on wings made of books, on drafts of whispering voices.
 
 ### Towns and Cities
-- [[Fray's End]] - The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
+- [[Frays End]] - The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
 - [[LoomLit]] - A small settlement in the Lucent Lakes region of Threadbare and the origin of the Void itself.
 - [[LinenVille]] - TBC
 
@@ -84,11 +84,11 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
 - [[Frith FrayWalker]] - Ancient Elder - Guardian of the Eternal Loom. Lost to the Void. 
 - [[Bobbin Blench]] - Citizen of LoomLit. Overseer of the LoomLight Festival. Credited with the downfall of the festival...and the world. Also known as Wisp Bane.  
-- [[Alfeus Allpatch]] -  
-- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven. Grand Matriarch of Mend Magic. Historian 
-- [[Lint Reweaver]] - 
-- [[Willomena Wanderweave]] - Elder and Chief Cartographer at the Observatory of the Obscure
-- [[Pippa Patchwork]] - Architect, Fray's End
+- [[Alfeus AllPatch]] -  
+- [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven. Grand Matriarch of Mend Magic. Historian 
+- [[Lint ReWeaver]] - 
+- [[Willomena WanderWeave]] - Elder and Chief Cartographer at the Observatory of the Unseen
+- [[Pippa PatchWork]] - Architect, Frays End
 - [[Perrin PageSpun]] - 
 - [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.  
 
@@ -125,10 +125,10 @@ These in-world documents illuminate the nature of The Void through the eyes of T
 
 | Document | Type | Author (in-world) | Theme |
 |---|---|---|---|
-| [[Frith Fraywalker’s Letter]] | Personal letter | Frith Fraywalker, Elder of the Eternal Loom | The Void as absence of community and care |
+| [[Frith FrayWalker's Letter]] | Personal letter | Frith FrayWalker, Elder of the Eternal Loom | The Void as absence of community and care |
 | [[The Legacy of Bobbin Blench]] | Historical account | Noria NeedleNest, High KnitWitch | The slow decay of culture and memory |
-| [[Observing the Unseen]] | Scientific observations | Professor Alfeus Allpatch | The physical mechanics of Void propagation |
-| [[When Fabric Fades]] | Medical report | Dr. Lint Reweaver | The effects of Void contact on people |
+| [[Observing the Unseen]] | Scientific observations | Professor Alfeus AllPatch | The physical mechanics of Void propagation |
+| [[When Fabric Fades]] | Medical report | Dr. Lint ReWeaver | The effects of Void contact on people |
 
 ---
 
