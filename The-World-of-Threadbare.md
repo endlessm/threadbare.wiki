@@ -149,10 +149,11 @@ Adventure Packs are the major content expansions for Threadbare, each introducin
 
 If you are creating new lore, characters, or narrative content for Threadbare, these guides will help you match the world's voice and aesthetic.
 
-- [[Narrative Style Guide]] — How characters in Threadbare speak and write
-- [[Visual Style Guide]] — The art direction, pixel style, and visual conventions
-- [[Audio Style Guide]] — Sound effect and music formats and conventions
-- [[Content Guidelines]] — What themes and content are appropriate for Threadbare
+- [[Narrative Style Guide]] - How characters in Threadbare speak and write
+- [[Visual Style Guide]] - The art direction, pixel style, and visual conventions
+- [[Audio Style Guide]] - Sound effect and music formats and conventions
+- [[Content Guidelines]] - What themes and content are appropriate for Threadbare
+- [[Naming Conventions]] - How to name places, key locations, characters, creatures, objects and artifacts, and more
 
 ---
 
