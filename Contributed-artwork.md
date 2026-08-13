@@ -88,7 +88,7 @@ https://github.com/endlessm/threadbare/issues/1052#issuecomment-3587492978
 
 [GDD - FISHING MINIGAME.pdf](https://github.com/user-attachments/files/23811785/GDD.-.FISHING.MINIGAME.pdf)
 
-## Draw concept art for Fray's End farmer
+## Draw concept art for Frays End farmer
 
 By [JMNK19](https://github.com/JMNK19)
 
