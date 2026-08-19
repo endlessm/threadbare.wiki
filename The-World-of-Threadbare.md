@@ -43,8 +43,11 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the void creeps across the landscape this is all that remains. The frayed fabric and fibres of the world drifting into the nothing. The home of creatures that feed on the Void 
 - [[The Ink Well]] - A damp, dark region of Threadbare. At the centre of this glistening, oily swampland is the Ink Well, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
 - [[The Song Sanctuaries]] - Beautiful and fertile land where almost everything communicates in song. Plants, animals, and of course, people. Their earliest tribal stories told through rhyme and lyric.
-- [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Frays End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.  
-- [[The Imagined Isles]] - A remote archipelago beyond the Fraying, where they say you can will to life anything you can imagine. Mysterious islands floating deep in the void.   
+- [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Frays End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.
+- [[The Isles of Imagination]] - A remote and mysterious archipelago far off the Western coast, where they say you can will to life anything you can imagine.
+- [[The WeaveWatch Wale]] - A vast mountain range crowning the top of the Great Weave. Home to the Absurdity Abyss and the Observatory of the Obscure, home to Null.
+- [[The Absurdity Abyss]] - An all consuming Void pit in the WeaveWatch Wale. Where the ruined Observatory of the Obscure perches - lair of Null and the Obscurists.
+- [[The SunSpun Sands]] - A seemingly endless desert region of Threadbare, cast in eternal sunshine, within which can be found the fabled Performance Playa, the Diwan Dunes, the SunBleached Bookshop, and the Ballad Barrens.  
 - [[The Forgotten Forests]] - Dark woodland regions on the fringes of Void influence.
 - [[The Parable Pass]] - A crossing point referenced in accounts of Void events.
 - [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now largely consumed by The Void.
@@ -60,10 +63,18 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 ### Key Locations
 - [[The Eternal Loom]] - The Eternal Loom is the beating heart of Threadbare. Considered it's greatest structure and most ancient institution. The living mechanism through which the world's stories are woven into reality itself. It is at once a building, a philosophy, and a force. To stand inside it is to stand inside the world's will to continue existing. Charge of the Elders. 
 - [[The Everlasting Library]] - Eternal repository of ancient knowledge and stories from all times and places.
-- [[The Observatory of the Unseen]] - The philosophical and scientific heart of Threadbare. Home of the revered Elders, and the Secret Society of Threadbare Thinkers and Theorists. 
+- [[The University of the Unseen]] - The scientific and academic heart of Threadbare. Home of theorists, explorers, researchers, and philosophers. 
+- [[The Observatory of the Obscure]] - The dark heart of Threadbare. Set upon the floating peak of the highest of the WeaveWatch mountain range with a view of all of Threadbare. Once the primary campus of the University of the Unseen, now the ruined lair of Null and the Obscurists.
+- [[Performance Playa]] - The circus of all worlds. The gathering of theatrical troupes, circus acts, and storytellers from across time and space.  
+- [[The Diwan Dunes]] - A StoryQuest region dedicated to the cultural stories of Arabic culture from Earth.
 
 ### Key Events
 - [[The LoomLit Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
+- [[The Great Weaving]] - 
+- [[Void Birth]] - 
+- [[The Fraying]] - 
+- [[The Unweaving]] - 
+- [[The Fall of the the Unseen]] - 
 
 ---
 
@@ -76,21 +87,24 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
 - [[The Fray]] - The collective name for the creatures born from The Fraying. Enemies of the StoryWeaver. Mischievous denizens of the Void. 
-- [[Clothborn Coven]] - The ancient and magical house of the High KnitWitches. Sanctuary of all manner of magical creatures. Led by the High KnitWitch Noria NeedleNest.  
+- [[ClothBorn Coven]] - The ancient and magical house of the High KnitWitches. Sanctuary of all manner of magical creatures. Led by the High KnitWitch Noria NeedleNest.  
 - [[InkKeepers]] - The merchants, miners, and hosts of Threadbare. Ancient custodians of the world's ink supply, and the quiet, indispensable backbone of its creative culture.
+- [[The Observists]] - Threadbare's scientific community. Theorists and thinkers. Researchers and academics. Housed at The University of the Unseen. 
+- [[The Obscurists]] - The dark cult of Null. Dedicated to The Unweaving
 
 ### Characters
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
 - [[Frith FrayWalker]] - Ancient Elder - Guardian of the Eternal Loom. Lost to the Void. 
 - [[Bobbin Blench]] - Citizen of LoomLit. Overseer of the LoomLight Festival. Credited with the downfall of the festival...and the world. Also known as Wisp Bane.  
-- [[Alfeus AllPatch]] -  
-- [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven. Grand Matriarch of Mend Magic. Historian 
+- [[Alfeus AllPatch]] - High Rector of the University of the Unseen. Grand philosopher. Professor of KnitWitch Studies.
+- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven. Grand Matriarch of Mend Magic. Revered Threadbare historian. 
 - [[Lint ReWeaver]] - 
 - [[Willomena WanderWeave]] - Elder and Chief Cartographer at the Observatory of the Unseen
-- [[Pippa PatchWork]] - Architect, Frays End
+- [[Pippa PatchWork]] - Architect, Frays End.
 - [[Perrin PageSpun]] - 
 - [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.  
+- [[Null]] - Dark Elder and follower of The Void. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale.
 
 ### Creatures
 - [[Wish Wisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
@@ -100,7 +114,7 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 
 ### Enemies
 - [[InkDrinkers]] - Mosquito-like creatures that swarm from The Void to drain the ink from books, leaving them blank and empty — draining the Spirit of the world.
-- [[Storyvores]] - Savage, goblin-like creatures made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories in any form.
+- [[Storyvores]] - Savage, goblin-like creatures made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
 
 ---
 
