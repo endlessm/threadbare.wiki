@@ -74,7 +74,7 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[Void Birth]] - 
 - [[The Fraying]] - 
 - [[The Unweaving]] - 
-- [[The Fall of the the Unseen]] - 
+- [[The Fall of the Observatory of the Unseen]] -  
 
 ---
 
@@ -91,8 +91,8 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[InkKeepers]] - The merchants, miners, and hosts of Threadbare. Ancient custodians of the world's ink supply, and the quiet, indispensable backbone of its creative culture.
 - [[The Observists]] - Threadbare's scientific community. Theorists and thinkers. Researchers and academics. Housed at The University of the Unseen. 
 - [[The Obscurists]] - The dark cult of Null. Dedicated to The Unweaving
-- [[The Attuned]] - Threadlings of the Song Sanctuaries are referred to as The Attuned. 
-- [[The Order of the Humming Hem]]
+- [[The Attuned]] - The term used for Threadlings of the Song Sanctuaries. Born into a world of sound and song as natural to them as the air they breathe.
+- [[The Order of the Humming Hem]] - An ancient and hallowed order of the Attuned, in the Song Sanctuaries. Keepers of sound, music, and song as the pillars of storytelling, and wardens of the Weave's fraying edges as it threatens the very existence of the Song Sanctuaries.
 
 ### WeftBorn - _Threadlings born to a calling - an innate gift, in service of the Great Weave in all its complex, subtly balanced functions._
 - [[SongSmiths]] - Weftborn architects of music, who bind Spirit into lasting Song.
