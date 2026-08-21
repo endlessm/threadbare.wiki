@@ -66,7 +66,7 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[The University of the Unseen]] - The scientific and academic heart of Threadbare. Home of theorists, explorers, researchers, and philosophers. 
 - [[The Observatory of the Obscure]] - The dark heart of Threadbare. Set upon the floating peak of the highest of the WeaveWatch mountain range with a view of all of Threadbare. Once the primary campus of the University of the Unseen, now the ruined lair of Null and the Obscurists.
 - [[Performance Playa]] - The circus of all worlds. The gathering of theatrical troupes, circus acts, and storytellers from across time and space.  
-- [[The Diwan Dunes]] - A StoryQuest region dedicated to the cultural stories of Arabic culture from Earth.
+- [[The Diwan Dunes]] - A StoryQuest region dedicated to stories of Arabic culture from the world of Earth.
 
 ### Key Events
 - [[The LoomLit Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
