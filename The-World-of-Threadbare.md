@@ -91,6 +91,12 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[InkKeepers]] - The merchants, miners, and hosts of Threadbare. Ancient custodians of the world's ink supply, and the quiet, indispensable backbone of its creative culture.
 - [[The Observists]] - Threadbare's scientific community. Theorists and thinkers. Researchers and academics. Housed at The University of the Unseen. 
 - [[The Obscurists]] - The dark cult of Null. Dedicated to The Unweaving
+- [[The Attuned]] - Threadlings of the Song Sanctuaries are referred to as The Attuned. 
+- [[The Order of the Humming Hem]]
+
+### WeftBorn - _Threadlings born to a calling - an innate gift, in service of the Great Weave in all its complex, subtly balanced functions._
+- [[SongSmiths]] - Weftborn architects of music, who bind Spirit into lasting Song.
+- [[SeedSingers] - Weftborn cultivators who sing the living world into being, shaping each SongSeed with the Spirit sung into it. Producing food, medicine, textiles, dyes, and more.  
 
 ### Characters
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
