@@ -96,7 +96,7 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 
 ### WeftBorn - _Threadlings born to a calling - an innate gift, in service of the Great Weave in all its complex, subtly balanced functions._
 - [[SongSmiths]] - Weftborn architects of music, who bind Spirit into lasting Song.
-- [[SeedSingers] - Weftborn cultivators who sing the living world into being, shaping each SongSeed with the Spirit sung into it. Producing food, medicine, textiles, dyes, and more.  
+- [[SeedSingers]] - Weftborn cultivators who sing the living world into being, shaping each SongSeed with the Spirit sung into it. Producing food, medicine, textiles, dyes, and more.  
 
 ### Characters
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
