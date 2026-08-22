@@ -83,6 +83,13 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 ### Species
 - [[Threadlings]] - The most populace species in the world of Threadbare. Citizens of the worlds major towns and cities. Storytellers. The StoryWeaver is a Threadling.
 - [[KnitWitches]] - Keepers of the continuity of Threadbare. Ancient practitioners of Magic, including Mend Magic, Purl Power, WeftWards, and Seam Sight - a discipline devoted to binding moments, memories, and living things into the fabric of the world so that they cannot be forgotten.
+- [[Wish Wisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
+- [[Hushrooms]] - Sentient fungi that warn the StoryWeaver of danger nearby.
+- [[InkDrinkers]] - Mosquito-like creatures that swarm from The Void to drain the ink from books, leaving them blank and empty — draining the Spirit of the world.
+- [[Storyvores]] - Savage, goblin-like creatures made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
+- [[Memory Moths]] - Tiny flying creatures with pages for wings, carrying the missing parts of unfinished stories to StoryWeavers.
+- [[Inkling]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
+
 
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
