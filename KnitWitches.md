@@ -25,8 +25,11 @@ From a rare interview found in Ella InkleWell's column of 'The Common Thread' ne
 
 **Imagination**
 
+TBC
 
 **Spirit**
+
+TBC
 
 From these three threads the coven has shaped four disciplines:
 
