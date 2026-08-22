@@ -1,0 +1,1 @@
+The term used for Threadlings of the Song Sanctuaries. Born into a world of sound and song as natural to them as the air they breathe.
