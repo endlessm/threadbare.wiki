@@ -119,16 +119,6 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.  
 - [[Null]] - Dark Elder and follower of The Void. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale.
 
-### Creatures
-- [[Wish Wisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
-- [[Hushrooms]] - Sentient fungi that warn the StoryWeaver of danger nearby.
-- [[Memory Moths]] - Tiny flying creatures with pages for wings, carrying the missing parts of unfinished stories to StoryWeavers.
-- [[Inkling]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
-
-### Enemies
-- [[InkDrinkers]] - Mosquito-like creatures that swarm from The Void to drain the ink from books, leaving them blank and empty — draining the Spirit of the world.
-- [[Storyvores]] - Savage, goblin-like creatures made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
-
 ---
 
 ## Time and Continuity
