@@ -7,12 +7,12 @@ Origins only guessed at, they are counted among the most ancient beings in Threa
 — Pandora PinCushion - KnitWitch of the Clothborn Coven
 
 There is many a saying about what it means to meet a KnitWitch, passed down through the generations of Threadlings - <br >
-"_To see a KnitWitch is to be mended in ways you did not know you were torn._" <br >
-"_To visit a KnitWitch is to leave uncertain whether you arrived before or after you intended._" <br >
-"_A KnitWitch will leave you with more time than you arrived with._" <br >
-"_To know a KnitWitch is to be reminded that you are worth mending._" <br >
-"_To spend time among the KnitWitches is to feel time fold, gently, like linen._" <br >
-"_A KnitWitch knits a night worth knitting._" <br >
+> "_To see a KnitWitch is to be mended in ways you did not know you were torn._" <br >
+>"_To visit a KnitWitch is to leave uncertain whether you arrived before or after you intended._" <br >
+>"_A KnitWitch will leave you with more time than you arrived with._" <br >
+>"_To know a KnitWitch is to be reminded that you are worth mending._" <br >
+>"_To spend time among the KnitWitches is to feel time fold, gently, like linen._" <br >
+>"_A KnitWitch knits a night worth knitting._" <br >
 
 ## The Craft
 
