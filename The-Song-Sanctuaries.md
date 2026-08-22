@@ -7,11 +7,11 @@ See also: [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned)
 
 ## A Land of Spirit
 
-The Song Sanctuaries are a lush, harmonising land where every leaf, beast, and breath of wind hums with melody. Here the rivers carry choruses downstream, the grasses trill at the touch of a footstep, and the old tribes still sing their histories into the soil so that the earth itself might remember. It is said that no tale was ever written down in the Sanctuaries - only sung, passed mouth to mouth like a candle from hand to hand. When the Void draws near, the songs falter into hush, the wind barely dares to whisper, and entire forests go silent forever. The StoryWeaver who walks these lands must listen carefully: every fading note is a story slipping away.
+The Song Sanctuaries are a lush, harmonising land found on the North Eastern borderlands of Threadbare. A land where every leaf, beast, and breath of wind hums with melody. Here the rivers carry choruses downstream, the grasses trill at the touch of a footstep, and the old tribes still sing their histories into the soil so that the earth itself might remember. It is said that no tale was ever written down in the Sanctuaries, only sung, passed mouth to mouth like a candle from hand to hand. When the Void began to creep through this land, songs faltered into hush, the wind barely dared to whisper, and entire forests went silent forever. The StoryWeaver who walks these lands must listen carefully: every fading note is a story slipping away.
 
 Of the three Sacred Elements, it is Spirit that runs richest through the Sanctuaries. Not to the exclusion of Memory or Imagination, which thread every region of the world, but in an abundance found nowhere else. Spirit here is the resonance in a held note, the relationship between a SeedSinger and a seed, the reason a crop will grow most abundant near voices it loves. The people of this land are born to feel the Spirit in the Weave, and they spend their lives learning to shape it into sound.
 
-This is why the Sanctuaries are vibrant and more alive than the often tired fabric of the world around them. Music is more than decoration laid over the landscape, it is what holds the landscape together.
+This is why the Sanctuaries are vibrant and more alive than the often tired fabric of the world around them. Music is more than simply a decoration laid over the landscape, it is what holds the landscape together.
 
 ---
 
