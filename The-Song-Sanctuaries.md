@@ -3,7 +3,9 @@ See also: [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned)
 > "We do not sing because the world is beautiful. The world is beautiful because we sing."  <br >
 — Melody MadeWell - Sister of the Humming Hem
 
-**A Land Woven from Spirit**
+---
+
+## A Land of Spirit
 
 The Song Sanctuaries are a lush, harmonising land where every leaf, beast, and breath of wind hums with melody. Here the rivers carry choruses downstream, the grasses trill at the touch of a footstep, and the old tribes still sing their histories into the soil so that the earth itself might remember. It is said that no tale was ever written down in the Sanctuaries - only sung, passed mouth to mouth like a candle from hand to hand. When the Void draws near, the songs falter into hush, the wind barely dares to whisper, and entire forests go silent forever. The StoryWeaver who walks these lands must listen carefully: every fading note is a story slipping away.
 
@@ -11,24 +13,20 @@ Of the three Sacred Elements, it is Spirit that runs richest through the Sanctua
 
 This is why the Sanctuaries are vibrant and more alive than the often tired fabric of the world around them. Music is more than decoration laid over the landscape, it is what holds the landscape together.
 
-**The People of the Sanctuaries**
+---
+
+## The People of the Sanctuaries
 
 The Threadlings of the Song Sanctuaries are known collectively as [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned). Born singing, in tune with the rhythms of the world. Among them are the [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths), architects of music who bind Spirit into Song; the [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers), who coax the living world into being with nothing but sound; and the hallowed [Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem), whose temples rise on the region's quiet verges and whose monks travel far beyond it, humming at the edges of the Weave.
 
 Other things live here too. [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms) open only to music. [Wisps](https://github.com/endlessm/threadbare/wiki/Wish-Wisps) drift between the terraced song-gardens. And somewhere in the deep groves, when the light is failing and a melody goes unfinished, a traveller might catch a few bars played by [the Musician](https://github.com/endlessm/threadbare/wiki/The-Musician) — though no two accounts of that meeting have ever quite agreed.
-
-**When the Void Draws Near**
-
-The Void does not hunt the Sanctuaries. It has no ear to offend and no malice to spend. It simply spreads, the way forgetting spreads — and where it reaches, the songs falter into hush, and entire groves go silent forever. A silenced grove does not wither dramatically. It merely stops. The rivers run without their choruses. The grasses no longer answer a footstep. And in time, no one can quite recall the tune the place once held, which is the same as the place never having been.
-
-This is the particular grief of the Sanctuaries, and their particular defiance. The StoryWeaver who walks these lands must listen carefully: every fading note is a story slipping away, and every note held is a story kept a little longer in the world.
 
 **The Attuned**
 
 > "Two voices that disagree still make a harmony." <br >
 -- Old saying among the Attuned
 
-The Attuned are the Threadlings of the Song Sanctuaries: born singing, in tune with the rhythms of the world. The name is not an occupation or an order — it is an identity, the thing an Attuned is before they are anything else. A SongSmith is Attuned. A SeedSinger is Attuned. A monk of the Humming Hem is Attuned. The word sits above all their callings and beneath all their differences.
+The Attuned are the Threadlings of the Song Sanctuaries: born singing, in tune with the rhythms of the world. The name is a core part of the people identity from the weaving to the unweaving of their lives. A SongSmith is Attuned. A SeedSinger is Attuned. The brothers and sisters of the Order of the Humming Hem are Attuned. The word sits above all their callings and regardless of all their differences.
 
 **Born Singing**
 
@@ -58,13 +56,13 @@ See also: [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned)
 
 The SongSmiths are the architects of music among the Attuned: makers who bind Spirit into Song. Where a lesser talent might simply sing what they feel, a SongSmith constructs — shaping raw Spirit into melody with the deliberate craft of a builder raising a hall, so that the finished Song will stand, and hold, and outlast the moment of its making.
 
-Binding Spirit into Song
+**Binding Spirit into Song**
 
 Spirit runs abundant through the Sanctuaries, but abundance is not the same as form. Loose Spirit is a warmth without a shape — felt, but fleeting, gone the moment attention wanders. The SongSmith's calling is to give it structure: to take that shapeless resonance and bind it into a Song with a beginning, a return, and a spine strong enough to carry meaning through time.
 
 A bound Song is more than pleasant. It is load-bearing, in the truest Threadbare sense. A SongSmith's work can hold a memory intact for generations, steady a frightened crowd, or lend a melody enough backbone that a SeedSinger can plant it or a monk of the Humming Hem can carry it, unbroken, to the very edge of the Weave. The smiths are, in this way, the source-craft of the region — the ones who forge the songs that everyone else puts to use.
 
-The Work and the Makers
+**The Work and the Makers**
 
 SongSmiths keep workshops the way other trades keep forges: places of patient, repetitive, exacting labour, loud with fragments of half-finished melody. A single Song may take a Yarnling smith years to bind properly, tested and unpicked and rebuilt until it rings true from every angle. The great smiths are revered less as performers than as engineers of feeling, and their names are attached to their Songs the way a builder's is to a bridge.
 
@@ -74,13 +72,14 @@ The bond between SongSmiths and [SeedSingers](https://github.com/endlessm/thread
 
 See also: [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned) · [The Song Sanctuaries](https://github.com/endlessm/threadbare/wiki/The-Song-Sanctuaries) · [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths) · [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms) · [The Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem)
 
-"Anyone can bury a seed. We ask it, instead, what it would like to become — and then we sing it there." — a SeedSinger, to a visiting Yarnling
+> "Anyone can bury a seed. SeedSingers sing seeds gently into the soil and ask them what they would like to become." <br >
+—  Gaius GreenGrove - SeedSinger - To a visiting group of Frays End Yarnlings on a school trip
 
-The SeedSingers are the agriculturalists of the Attuned: growers who raise plants, trees, foods, and medicines from the earth using nothing but sound, music, and voice. In their terraced song-gardens, nothing is dug, forced, or fertilised in the ordinary way. It is sung — coaxed upward, note by note, until the living thing answers the calling and grows.
+The SeedSingers are the agriculturalists of the Attuned: growers who raise plants, trees, foods, and medicines from the earth using nothing but sound, music, and voice. In their famed terraced song-gardens, nothing is dug, forced, or fertilised in the ordinary way. It is sung into being, coaxed upward, note by note, until the living thing answers the chorus and grows.
 
 **SongSeeds**
 
-The heart of the craft is the SongSeed: an ordinary seed into which a SeedSinger has sung a measure of their own Spirit, shaping in advance what the seed will become. To make a SongSeed is an act of intention as much as skill. The singer holds in mind — and in melody — the exact form they hope to grow: the sweetness of a particular fruit, the reach of a particular branch, the precise property of a medicine meant to mend a particular wound. That intention passes, on the breath, into the seed. What is planted is not merely a seed but a promise, tuned toward an outcome.
+The heart of the craft is the SongSeed: an ordinary seed into which a SeedSinger has sung a measure of their own Spirit, shaping in advance what the seed will become. To make a SongSeed is an act of intention as much as skill. The singer holds in mind, and in melody, the exact form they hope to grow: the sweetness of a particular fruit, the reach of a particular branch, the precise property of a medicine meant to mend a particular wound. That intention passes, on the breath, into the seed. What is planted is not merely a seed but a promise, tuned toward an outcome.
 
 Because the outcome lives in the Spirit sung into it, no two SeedSingers grow quite the same garden. A melody sung in grief yields differently from the same melody sung in hope. The best SeedSingers are prized not for the volume of their harvest but for the precision of their tuning — for growing exactly the food that will nourish, or exactly the remedy that will heal.
 
@@ -89,6 +88,14 @@ Because the outcome lives in the Spirit sung into it, no two SeedSingers grow qu
 Much of what makes the Song Sanctuaries so improbably alive is SeedSinger work: the trilling grasses, the orchard-choruses, the medicine-groves whose blossoms are said to hum as they open. Where the wild [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms) bloom only in answer to music they happen to hear, a SeedSinger's crops are sung deliberately into being from the first — cultivated resonance rather than chance.
 
 A SeedSinger depends on the [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths) for the strength of the melodies they carry, and their harvest falters first and worst when the Void draws near: a grove sung full of life is, after all, a grove with everything to lose to the silence. To watch a SeedSinger stand in a garden that has stopped answering their voice is to understand, in a single image, what the Sanctuaries stand to lose.
+
+## Voices in the Void
+
+The Void does not hunt the Sanctuaries. It has no ear to offend and no malice to spend. It simply spreads, the way forgetting spreads — and where it reaches, the songs falter into hush, and entire groves go silent forever. A silenced grove does not wither dramatically. It merely stops. The rivers run without their choruses. The grasses no longer answer a footstep. And in time, no one can quite recall the tune the place once held, which is the same as the place never having been.
+
+This is the particular grief of the Sanctuaries, and their particular defiance. The StoryWeaver who walks these lands must listen carefully: every fading note is a story slipping away, and every note held is a story kept a little longer in the world.
+
+---
 
 ## The Order of the Humming Hem
 
