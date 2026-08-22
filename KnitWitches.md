@@ -23,6 +23,8 @@ KnitWitches craft magic from the three Sacred Threads - Memory, Imagination, and
 — Rosa RememberRight - KnitWitch of the Clothborn Coven. <br >
 From a rare interview found in Ella InkleWell's column of 'The Common Thread' newspaper.
 
+TBC
+
 **Imagination**
 
 TBC
