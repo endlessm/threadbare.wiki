@@ -3,8 +3,6 @@ See also: [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned)
 > "We do not sing because the world is beautiful. The world is beautiful because we sing."  <br >
 — Melody MadeWell - Sister of the Humming Hem
 
-
-
 The Song Sanctuaries are a verdant, harmonising land where every leaf, beast, and breath of wind hums with melody. Here the rivers carry choruses downstream, the grasses trill at the touch of a footstep, and the old tribes still sing their histories into the soil so that the earth itself might remember. It is said that no tale was ever written down in the Sanctuaries - only sung, passed mouth to mouth like a candle from hand to hand. When the Void draws near, the songs falter into hush, the wind barely dares to whisper, and entire forests go silent forever. The StoryWeaver who walks these lands must listen carefully: every fading note is a story slipping away.
 
 
@@ -33,9 +31,8 @@ This is the particular grief of the Sanctuaries, and their particular defiance. 
 
 The Attuned
 
-See also: [The Song Sanctuaries](https://github.com/endlessm/threadbare/wiki/The-Song-Sanctuaries) · [Threadlings](https://github.com/endlessm/threadbare/wiki/Threadlings) · [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths) · [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers) · [The Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem) · [Core Threads](https://github.com/endlessm/threadbare/wiki/Core-Threads)
-
-"You did not learn to sing. You learned to speak. The singing was already there." — what mothers of the Sanctuaries tell their Stitchlings
+> "Two voices that disagree still make a harmony." <br >
+-- Old saying among the Attuned
 
 The Attuned are the Threadlings of the Song Sanctuaries: born singing, in tune with the rhythms of the world. The name is not an occupation or an order — it is an identity, the thing an Attuned is before they are anything else. A SongSmith is Attuned. A SeedSinger is Attuned. A monk of the Humming Hem is Attuned. The word sits above all their callings and beneath all their differences.
 
