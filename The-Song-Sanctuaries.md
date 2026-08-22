@@ -3,23 +3,17 @@ See also: [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned)
 > "We do not sing because the world is beautiful. The world is beautiful because we sing."  <br >
 — Melody MadeWell - Sister of the Humming Hem
 
-The Song Sanctuaries are a verdant, harmonising land where every leaf, beast, and breath of wind hums with melody. Here the rivers carry choruses downstream, the grasses trill at the touch of a footstep, and the old tribes still sing their histories into the soil so that the earth itself might remember. It is said that no tale was ever written down in the Sanctuaries - only sung, passed mouth to mouth like a candle from hand to hand. When the Void draws near, the songs falter into hush, the wind barely dares to whisper, and entire forests go silent forever. The StoryWeaver who walks these lands must listen carefully: every fading note is a story slipping away.
+**A Land Woven from Spirit**
 
+The Song Sanctuaries are a lush, harmonising land where every leaf, beast, and breath of wind hums with melody. Here the rivers carry choruses downstream, the grasses trill at the touch of a footstep, and the old tribes still sing their histories into the soil so that the earth itself might remember. It is said that no tale was ever written down in the Sanctuaries - only sung, passed mouth to mouth like a candle from hand to hand. When the Void draws near, the songs falter into hush, the wind barely dares to whisper, and entire forests go silent forever. The StoryWeaver who walks these lands must listen carefully: every fading note is a story slipping away.
 
+Of the three Sacred Elements, it is Spirit that runs richest through the Sanctuaries. Not to the exclusion of Memory or Imagination, which thread every region of the world, but in an abundance found nowhere else. Spirit here is the resonance in a held note, the relationship between a SeedSinger and a seed, the reason a crop will grow most abundant near voices it loves. The people of this land are born to feel the Spirit in the Weave, and they spend their lives learning to shape it into sound.
 
-"Other lands keep their histories in ink or in stone. We keep ours in the air, and we must keep singing it, or lose it. This is not a burden. This is the whole of the joy." — a saying of The Attuned
+This is why the Sanctuaries are vibrant and more alive than the often tired fabric of the world around them. Music is more than decoration laid over the landscape, it is what holds the landscape together.
 
-The Song Sanctuaries are a verdant, harmonising land where every leaf, beast, and breath of wind hums with melody. Here the rivers carry choruses downstream, the grasses trill at the touch of a footstep, and the old tribes still sing their histories into the soil so that the earth itself might remember. It is said that no tale was ever written down in the Sanctuaries — only sung, passed mouth to mouth like a candle from hand to hand.
+**The People of the Sanctuaries**
 
-A Land Woven from Spirit
-
-Of the three Sacred Elements, it is Spirit that runs richest through the Sanctuaries — not to the exclusion of Memory or Imagination, which thread every region of the world, but in an abundance found nowhere else. Spirit here is not an abstraction. It is the resonance in a held note, the warmth that passes between a singer and a seed, the reason a grove will lean toward a voice it loves. The people of this land are born already able to feel it, and they spend their lives learning to shape it into sound.
-
-This is why the Sanctuaries are greener, stranger, and more alive than the tired fabric of the world around them. The music is not decoration laid over the landscape. The music is what holds the landscape together.
-
-The People of the Sanctuaries
-
-The Threadlings of the Song Sanctuaries are known collectively as [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned) — born singing, in tune with the rhythms of the world. Among them are the [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths), architects of music who bind Spirit into Song; the [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers), who coax the living world into being with nothing but sound; and the hallowed [Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem), whose temples rise on the region's quiet verges and whose monks travel far beyond it, humming at the edges of the Weave.
+The Threadlings of the Song Sanctuaries are known collectively as [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned). Born singing, in tune with the rhythms of the world. Among them are the [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths), architects of music who bind Spirit into Song; the [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers), who coax the living world into being with nothing but sound; and the hallowed [Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem), whose temples rise on the region's quiet verges and whose monks travel far beyond it, humming at the edges of the Weave.
 
 Other things live here too. [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms) open only to music. [Wisps](https://github.com/endlessm/threadbare/wiki/Wish-Wisps) drift between the terraced song-gardens. And somewhere in the deep groves, when the light is failing and a melody goes unfinished, a traveller might catch a few bars played by [the Musician](https://github.com/endlessm/threadbare/wiki/The-Musician) — though no two accounts of that meeting have ever quite agreed.
 
