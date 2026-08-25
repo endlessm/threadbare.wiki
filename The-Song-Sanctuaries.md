@@ -17,65 +17,43 @@ This is why the Sanctuaries are vibrant and more alive than the often tired fabr
 
 ## The People of the Sanctuaries
 
-The Threadlings of the Song Sanctuaries are known collectively as [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned). Born singing, in tune with the rhythms of the world. Among them are the [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths), architects of music who bind Spirit into Song; the [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers), who coax the living world into being with nothing but sound; and the hallowed [Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem), whose temples rise on the region's quiet verges and whose monks travel far beyond it, humming at the edges of the Weave.
+Many Threadlings live in the Song Sanctuaries, alongside the occasional appearance of KnitWitches, plenty of Hushrooms, and more. The people of the Song Sanctuaries are known collectively as [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned). Born singing, in tune with the rhythms of the world. Among them are the [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths), architects of music who bind Spirit into Song; the [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers), who coax the living world into being with nothing but sound; and the hallowed [Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem), whose temples rise on the region's quiet verges and whose monks hum at the edges of the Weave. Those born of the Song Sanctuaries are known collectively as the Attuned. 
 
-Other things live here too. [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms) open only to music. [Wisps](https://github.com/endlessm/threadbare/wiki/Wish-Wisps) drift between the terraced song-gardens. And somewhere in the deep groves, when the light is failing and a melody goes unfinished, a traveller might catch a few bars played by [the Musician](https://github.com/endlessm/threadbare/wiki/The-Musician) — though no two accounts of that meeting have ever quite agreed.
+To be Attuned is to be born already in relationship with sound. Attuned infants hum before they speak; their first cries are said to fall, more often than chance allows, into the key of the room they are born in. Where other Threadlings across the world take experience and shape it into story through speech and memory and the written word, the Attuned do the same work through melody. Their histories are sung rather than written. Their grief is sung. Their arguments, their apologies, their courtships, and their laws all carry a tune, because for the Attuned a thing not sung is a thing not worth communicating at all.
 
-**The Attuned**
+This is the deep expression of Spirit that defines their homeland. The Attuned do not merely Threadlings who make make music, they are people through whom the world's Spirit passes into audible form, and is shaped into life.
 
-> "Two voices that disagree still make a harmony." <br >
--- Old saying among the Attuned
+Like all Threadlings, the Attuned move through the five generational stages — Patchling, Stitchling, Yarnling, Threadling, and Weaveling. "Born singing" is a regional grace laid over that universal pattern, not a replacement for it. An Attuned Patchling is a Patchling still; they simply hum in the cradle. An Attuned Weaveling, whose thread has gone deep into the fabric of the Great Weave, is often the keeper of the oldest songs — melodies so ancient that to lose the singer is to lose the tune entire, and to lose the tune is to lose everything the tune remembered.
 
-The Attuned are the Threadlings of the Song Sanctuaries: born singing, in tune with the rhythms of the world. The name is a core part of the people identity from the weaving to the unweaving of their lives. A SongSmith is Attuned. A SeedSinger is Attuned. The brothers and sisters of the Order of the Humming Hem are Attuned. The word sits above all their callings and regardless of all their differences.
-
-**Born Singing**
-
-To be Attuned is to be born already in relationship with sound. Attuned infants hum before they speak; their first cries are said to fall, more often than chance allows, into the key of the room they are born in. Where other Threadlings across the world take experience and shape it into story through speech and memory and the written word, the Attuned do the same work through melody. Their histories are sung rather than written. Their grief is sung. Their arguments, their courtships, their laws and their apologies — all carry a tune, because for the Attuned a thing not sung is a thing not fully said.
-
-This is the deep expression of Spirit that defines their homeland. The Attuned do not merely make music. They are people through whom the world's Spirit passes into audible form.
+Beyond their homeland, the Attuned are recognised at once: they are the ones who answer a question with a phrase of melody, who will not sign a thing they have not first sung, and who fall quiet - truly, carefully quiet - only when they fear the Void is near enough to hear.
 
 ## The Three Callings
 
 Most Attuned find their life's work in one of three traditions, though the borders between them are soft and many move between:
 
-The [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths) — architects of music, who bind Spirit into Song and give it lasting, structured form.
-The [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers) — agriculturalists of sound, who sing the living world into growth.
-The [Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem) — the hallowed order that carries the Attuned song to the fraying edges of the Weave.
-The Attuned and the Wider World
-
-Like all Threadlings, the Attuned move through the five generational stages — Patchling, Stitchling, Yarnling, Threadling, and Weaveling. "Born singing" is a regional grace laid over that universal pattern, not a replacement for it. An Attuned Patchling is a Patchling still; they simply hum in the cradle. An Attuned Weaveling, whose thread has gone deep into the fabric of the Great Weave, is often the keeper of the oldest songs — melodies so ancient that to lose the singer is to lose the tune entire, and to lose the tune is to lose everything the tune remembered.
-
-Beyond their homeland, the Attuned are recognised at once: they are the ones who answer a question with a phrase of melody, who will not sign a thing they have not first sung, and who fall quiet — truly, carefully quiet — only when they fear the Void is near enough to hear.
+The [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths) - architects of music, who bind Spirit into Song and give it lasting, structured form.
+The [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers) - agriculturalists of sound, who sing the living world into growth.
+The [Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem) - the hallowed order that carries the Attuned song to the fraying edges of the Weave.
 
 **SongSmiths**
 
-See also: [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned) · [The Song Sanctuaries](https://github.com/endlessm/threadbare/wiki/The-Song-Sanctuaries) · [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers) · [The Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem) · [Core Threads](https://github.com/endlessm/threadbare/wiki/Core-Threads)
+> "Give me a single note and I will give you back a cathedral choir. But the note must be true. Everything after is just carpentry." <br >
+-- The Musician - Mysterious SongSmith
 
-> "A song is not sung into being. It is built - beam by beam, beat by beat - and only then set loose to fly." <br >
-— a maxim of the SongSmiths
+The SongSmiths are the true architects of music among the Attuned. They are the makers who bind Spirit into Song. Where a lesser talent might simply compose or sing what they feel, a SongSmith constructs, shaping raw Spirit into melody with the deliberate craft of a builder raising a house, so that the finished song will stand, and hold.
 
-The SongSmiths are the architects of music among the Attuned: makers who bind Spirit into Song. Where a lesser talent might simply sing what they feel, a SongSmith constructs — shaping raw Spirit into melody with the deliberate craft of a builder raising a hall, so that the finished Song will stand, and hold, and outlast the moment of its making.
+Spirit runs abundant through the Sanctuaries, but abundance is not the same as form. Loosely bound Spirit is like the resonance of a struck bell, strong at first, then thinning towards silence. Felt, but fleeting. The SongSmith's calling is to give it structure: to take that resonance and bind it into a Song with an everlasting story - a beginning, a middle, and an end, with a hero, a villain, and a happy ever after.
 
-**Binding Spirit into Song**
+Of course, Spirit, while most abundant, is not the only thread thy work with - a SongSmith's work can hold a memory intact for generations, enthrall a crowd with imagined delights, or lend a frightened Threadling the spirit to push through any darkness. The SongSmiths are among the finest artists in the world of Threadbare. SongSmiths keep workshops the way other trades keep forges - places of patient, repetitive, exacting labour, vibrant with fragments of half-finished melodies and unclaimed chorus'. A single Song may take a SongSmith years to bind properly, tested and unpicked and rebuilt until it rings true to every ear. The great smiths are revered less as performers than as engineers, and their names are attached to their Songs the way a builders is to a bridge.
 
-Spirit runs abundant through the Sanctuaries, but abundance is not the same as form. Loose Spirit is a warmth without a shape — felt, but fleeting, gone the moment attention wanders. The SongSmith's calling is to give it structure: to take that shapeless resonance and bind it into a Song with a beginning, a return, and a spine strong enough to carry meaning through time.
-
-A bound Song is more than pleasant. It is load-bearing, in the truest Threadbare sense. A SongSmith's work can hold a memory intact for generations, steady a frightened crowd, or lend a melody enough backbone that a SeedSinger can plant it or a monk of the Humming Hem can carry it, unbroken, to the very edge of the Weave. The smiths are, in this way, the source-craft of the region — the ones who forge the songs that everyone else puts to use.
-
-**The Work and the Makers**
-
-SongSmiths keep workshops the way other trades keep forges: places of patient, repetitive, exacting labour, loud with fragments of half-finished melody. A single Song may take a Yarnling smith years to bind properly, tested and unpicked and rebuilt until it rings true from every angle. The great smiths are revered less as performers than as engineers of feeling, and their names are attached to their Songs the way a builder's is to a bridge.
-
-The bond between SongSmiths and [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers) is especially close: a SeedSinger's harvest is only ever as strong as the Song they are given to grow it with, and many a smith and singer work as lifelong pairs — one to build the melody, one to plant it.
+The bond between SongSmiths and [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers) is especially close: a SeedSinger's harvest is only ever as strong as the Song they are given to grow it with, and many a smith and singer work as lifelong pairs - one to build the melody, one to sing it into life.
 
 **SeedSingers**
 
-See also: [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned) · [The Song Sanctuaries](https://github.com/endlessm/threadbare/wiki/The-Song-Sanctuaries) · [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths) · [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms) · [The Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem)
-
 > "Anyone can bury a seed. SeedSingers sing seeds gently into the soil and ask them what they would like to become." <br >
-—  Gaius GreenGrove - SeedSinger - To a visiting group of Frays End Yarnlings on a school trip
+—  Fi FurrowVerse - SeedSinger - To a visiting group of Frays End Yarnlings on a school trip
 
-The SeedSingers are the agriculturalists of the Attuned: growers who raise plants, trees, foods, and medicines from the earth using nothing but sound, music, and voice. In their famed terraced song-gardens, nothing is dug, forced, or fertilised in the ordinary way. It is sung into being, coaxed upward, note by note, until the living thing answers the chorus and grows.
+The SeedSingers are the agriculturalists of the Attuned. Growers who raise plants, trees, foods, and medicines from the earth using nothing but sound, music, and voice. In their famed terraced song-gardens, nothing is dug, forced, or fertilised in the ordinary way. It is sung into being, coaxed upward, note by note, until the living thing answers the chorus and grows.
 
 **SongSeeds**
 
@@ -99,9 +77,11 @@ This is the particular grief of the Sanctuaries, and their particular defiance. 
 
 ## The Order of the Humming Hem
 
-See also: [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned) · [The Song Sanctuaries](https://github.com/endlessm/threadbare/wiki/The-Song-Sanctuaries) · [The Void](https://github.com/endlessm/threadbare/wiki/The-Void) · [The Fraying](https://github.com/endlessm/threadbare/wiki/The-Fraying) · [The Eternal Loom](https://github.com/endlessm/threadbare/wiki/The-Eternal-Loom) · [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths)
-
-"The world does not end where the cloth runs out. It ends where the humming stops. So we do not stop." — the First Vow of the Humming Hem
+> "I. We are the hem.
+II. Where the cloth ends, the Hem begins.
+III. We hum melodies to remember what was, root what is, and raise what is yet to be.
+IV. While one voice hums, the ending is not yet. So we are the hem, and we do not fall still."
+-- the First Vow of the Humming Hem
 
 The Order of the Humming Hem is a hallowed order of the Attuned that keeps to the verges of the Weave — the hems of the world, where the fabric thins toward the Void — and uses sound and music to hold the forgetting back. Their temples rise across the Song Sanctuaries, quiet and low, built where the land begins to fray. But the Order is not bound to its homeland. Wherever the Weave wears thin, a monk of the Humming Hem may be found, sitting at the edge of things, humming.
 
