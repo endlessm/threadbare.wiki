@@ -105,3 +105,79 @@ With Tool: Adding the tool to the bearded character.
 Full Set: Adding the hat variation.
 
 ![Image](https://github.com/user-attachments/assets/4df6c86b-4f8f-4792-8953-943e4d69a3a4)
+
+## Write five snippets of lore that players can find in the game
+
+By @edwardvilcamonje-max
+
+https://github.com/endlessm/threadbare/issues/1054#issuecomment-5427167171
+
+*This is how it would look after the changes. The Kingdom of Eridya*
+
+*1.- The Origin of Eridya*
+
+*Where to find it:* Ancient book inside an abandoned library in the Remnant
+Realms.
+
+"Hundreds of years ago, Eridya rose among the ancient kingdoms of the
+Remnant Realms, built around the Elarion Tree, an ancient source of energy
+that protected the land from darkness. For generations, its inhabitants
+lived in peace thanks to its power. However, no one imagined that the very
+force that gave them life would one day become the cause of their
+destruction."
+
+*2.- The Fall of the Kingdom*
+
+*Where to find it:* Burned letter in the ruins of Eridya's old castle.
+
+"The king ordered the Elarion Tree to be protected at any cost. But the
+ambition of some nobles sparked a war within the kingdom itself. When the
+Tree was attacked, a massive explosion of energy engulfed Eridya and
+reduced its cities to ruins. The kingdom became another lost realm among
+the ruins of the Remnant Realms."
+
+*3.- The Last King*
+
+*Where to find it:* Tomb of the former king, hidden beneath an old church.
+
+"King Alister IV did not die defending his throne. He died trying to stop
+the corruption of the Elarion Tree. Before he vanished, he entrusted his
+sword to his most loyal guard and asked them to protect the survivors until
+someone capable of restoring Eridya appeared."
+
+*4.- The Lost Village*
+
+*Where to find it:* Journal found in an abandoned house within the ruins of
+Eridya.
+
+"The monsters arrived during the night. We don't know where they came from,
+but they all seem to be heading toward the mountains. My brother says that
+a part of the Elarion Tree still exists there. If that's true, perhaps
+that's why the creatures are awakening."
+
+*5.- The Secret of the Mountains*
+
+*Where to find it:* Inscription carved into a cave wall in the mountains.
+
+"When the Elarion Tree's light went out, its heart did not die. A small
+part of its power remained buried beneath the mountains. Whoever awakens
+that power can save Eridya... or destroy what little remains of it."
+
+*6.- The Secret Enemy*
+
+*Where to find it:* Secret scroll hidden inside an abandoned tower.
+
+"For years, we believed the corruption came from the Elarion Tree. Now I
+know the truth. Someone is using its energy to control the creatures and
+turn them into soldiers. The one responsible is still among us."
+
+*7.- A Warning for the Player*
+
+*Where to find it:* Ancient statue near the entrance to Eridya's ruined
+castle.
+
+"If you have come this far, it means the story of Eridya is not yet over.
+Do not trust everyone who claims to want to save the kingdom. Some wish to
+restore Eridya, while others only wish to control the power that slumbers
+beneath its ruins."
+
