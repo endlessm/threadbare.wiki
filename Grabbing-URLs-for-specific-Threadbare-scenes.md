@@ -14,6 +14,6 @@ So in this case it is:
 
 https://play.threadbare.game/branches/endlessm/main/#scenes/quests/lore_quests/quest_001/3_stealth_level/stealth_level.tscn
 
-Opening it you will see that the `scene/` part is removed, so it also works without it. This works too:
+Opening it you will see that the `scene/` part is removed from the middle, and `.tscn` is removed from the end. So it also works without them. This works too:
 
-https://play.threadbare.game/branches/endlessm/main/#quests/lore_quests/quest_001/3_stealth_level/stealth_level.tscn
+https://play.threadbare.game/branches/endlessm/main/#quests/lore_quests/quest_001/3_stealth_level/stealth_level
