@@ -8,12 +8,12 @@ Let's say you want a direct link to the Stealth Level of the Musician quest. Fro
 
 `res://scenes/quests/lore_quests/quest_001/3_stealth_level/stealth_level.tscn`
 
-To build the direct link the format is: Base URL + `#` + Scene Path without "res://"
+To build the direct link the format is: Base URL + `#` + Scene Path
 
 So in this case it is:
 
-https://play.threadbare.game/branches/endlessm/main/#scenes/quests/lore_quests/quest_001/3_stealth_level/stealth_level.tscn
+https://play.threadbare.game/branches/endlessm/main/#res://scenes/quests/lore_quests/quest_001/3_stealth_level/stealth_level.tscn
 
-Opening it you will see that the `scene/` part is removed from the middle, and `.tscn` is removed from the end. So it also works without them. This works too:
+Opening it you will see that the `res://scene/` part is removed from the middle, and `.tscn` is removed from the end. So it also works without them. This works too:
 
 https://play.threadbare.game/branches/endlessm/main/#quests/lore_quests/quest_001/3_stealth_level/stealth_level
