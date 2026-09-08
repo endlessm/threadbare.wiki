@@ -98,7 +98,7 @@ Top lighting: When you do the 3-colors cel shading, imagine the sun is lighting 
 
 #### Reference Colors
 
-The following are taken from the StoryWeaver source file. Except for the line light color which was sent to us by PixelFrog for the townies randomizer and is part of the `CelShadingRecolor` script.
+The following are taken from the StoryWeaver source file. Except for the line light color which was sent to us by PixelFrog for the townies randomizer and is part of the `CelShadingRecolor` script. Use the light variant of lines when the fill color is close to black.
 
 - Line color: `#161c2eff` - `RGBA(22, 28, 46, 255)`
 - Line color light: `#364356ff` - `RGBA(54, 67, 86, 255)`
