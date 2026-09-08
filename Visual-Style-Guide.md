@@ -96,6 +96,13 @@ No dithering! Dithering is a method for pixel artwork with a limited palette to 
 
 Top lighting: When you do the 3-colors cel shading, imagine the sun is lighting the objects from above.
 
+#### Reference Colors
+
+The following are taken from the StoryWeaver source file.
+
+- Outline color: `#161c2eff` - `RGBA(22, 28, 46, 255)`
+- Shadow color: `#161c2e45` - `RGBA(22, 28, 46, 69)`
+
 ### Animations
 
 Characters that move usually face towards the camera. This is unlike other RPGs where characters turn back the camera when going up. The left and right poses are usually reused by flipping the asset. The main character from the Lore quests, the StoryWeaver, has a needle in one hand and a button in the other: when flipped, it looks like it changed hands with their tools, and this is fine! It is part of the player's suspension of disbelief.
