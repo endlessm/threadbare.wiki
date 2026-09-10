@@ -104,6 +104,7 @@ Quick reference guides for working with Threadbare in the Godot editor:
 - [[How to make a StoryQuest where you only collect 1 or 2 threads]] — Focused guide for simpler quest structures
 - [[Connect signals to callbacks through the editor interface]]
 - [[Grabbing URLs for specific Threadbare scenes]]
+- [[Debugging Threadbare aspect ratio]] — Find out how far will players see your level when decorating it
 
 ---
 
