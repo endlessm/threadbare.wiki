@@ -119,3 +119,14 @@ Quick and subtle deformations are allowed (again not a pixel-perfect game):
 * Quick: bouncy squash-and-stretch effect when a thread is collected
 
 Existing character animations need a specific amount of frames. For example, the player character walk cycle requires 6 frames. This is because they are played along with other things being animated, like sound effects. This doesn’t mean you need to provide 6 different drawings! For instance, the player template has 3 drawings, and they are reused like this: 123123.
+
+#### Threadbare Aspect Ratio
+
+Threadbare's base resolution is [720p](https://en.wikipedia.org/wiki/720p) which has an aspect ratio of 16:9. And it's configured to expand to cover the available space. This means that in wider monitors there won't be [letterboxing](https://en.wikipedia.org/wiki/Letterboxing_(filming)) (black bars at the left and right sides) in fullscreen. Same in web, the available space can be wider depending on how much of the browser space is taken by the user interface (address bar, tabs row, etc). Also when windowed, the user could resize the window to their liking.
+
+So Treadbare supports a range of aspect ratios between:
+- Minimum: 1.25 or 5:4 . The ratio of 1280×1024, 1024×768, and other pre-widescreen monitors.
+- Maximum: 2.2 An arbitrary wide ratio, lower than 21:9 ("ultrawide").
+
+At the time of this writing. Check [settings.gd](https://github.com/endlessm/threadbare/blob/main/scenes/globals/settings/settings.gd) for the actual values. And see [[Debugging Threadbare aspect ratio]].
+
