@@ -60,6 +60,8 @@ Assets under the following licenses cannot be used in Threadbare:
   not allow commercial use. We would like to keep open the option of making a
   paid version of Threadbare available.
 
+  * Similarly, [Creative Commons Sampling Plus](https://creativecommons.org/licenses/sampling+/1.0/) is unsuitable.
+
 * The [Pixabay Content License][], which states:
 
   > You cannot sell or distribute Content (either in digital or physical form)
