@@ -109,39 +109,7 @@ To github.com:Gimms11/threadbare.git
 
 ## Checking for unneeded files
 
-Learners may commit extra files than the ones actually used in the StoryQuest. Within the Godot Editor you can check for orphans using Project -> Tools -> Orphan Resource Explorer. The problem with that tool is that there might be false positives, for resources not explicitely referenced. For example, for `tscn` files that are referenced through the `next_scene` property of the Cinematic node, which is how we chain scenes. But it should work fine for assets like PNG or WAV files. Except that it is not easy to copy the paths from that popup dialog. So here is a rudimentary EditorScript that tries to do that. Very rudimentary, it should be improved!
-
-```gdscript
-@tool
-extends EditorScript
-
-
-func is_orphan(path: String) -> bool:
-	var uid_str := ResourceUID.path_to_uid(path)
-	var output := []
-	var exit_code := OS.execute("/usr/bin/git", ["grep", uid_str, ":!*.import", ":!*.uid"], output)
-	return exit_code == 1 and output.size() == 1 and output[0] == ""
-
-
-func find_files(base_path: String) -> PackedStringArray:
-	var found_files: PackedStringArray
-	for item_name in ResourceLoader.list_directory(base_path):
-		var sub_path := base_path.path_join(item_name)
-		if item_name.ends_with("/"):
-			found_files.append_array(find_files(sub_path))
-		else:
-			found_files.append(sub_path)
-	return found_files
-
-
-func _run() -> void:
-	print_rich("[b]Assets without an explicit ownership[/b]")
-	for path: String in find_files("res:///scenes/quests/story_quests/shjourney/"):
-		if path.get_extension().to_lower() not in ["png", "wav", "mp3", "ogg"]:
-			continue
-		if is_orphan(path):
-			print(path)
-```
+Learners may commit extra files than the ones actually used in the StoryQuest. Within the Godot Editor you can check for orphans using Project -> Tools -> Orphan Resource Explorer. The problem with that tool is that there might be false positives, for resources not explicitely referenced. For example, for `tscn` files that are referenced through the `next_scene` property of the Cinematic node, which is how we chain scenes. But it should work fine for assets like PNG or WAV files. Except that it is not easy to copy the paths from that popup dialog. We added an editor script `tools/check_orphan_assets.gd`. You should change the `ROOT_FOLDER` in it before running it.
 
 Also is worth checking for duplicated assets. Some dups are OK, and the automation to create StoryQuests ends up with duplicated assets. In Linux, the `fdupes` command line tool is helpful:
 
