@@ -23,6 +23,11 @@ other people's work helps everybody:
   are just two developers, and there are only so many hours in the day, so
   community review is much appreciated!
 
+## Giving and receiving feedback
+
+This GDC talk is a good reference:
+* [Maximizing Artistic Critique: Improving Communication for Everyone Involved in Critical Feedback](https://www.youtube.com/watch?v=5ZDls8L5ONE)
+
 ## Playtesting
 
 Play the game, focusing on the scenes related to the proposed change:
