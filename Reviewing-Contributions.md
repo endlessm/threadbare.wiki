@@ -88,6 +88,10 @@ normally ask the submitter to make these changes themself. As each contributor
 gains experience with the project and its workflow, we will tend to ask them to
 address more feedback themself.
 
+There is a caveat though because of LFS. Even if the GitHub page says "Maintainers are allowed to edit this pull request":
+- If the change doesn't involve LFS objects (a PNG, for example), pushing to a fork must can done by passing `--no-verify`. This is because we don't have write access to the LFS endpoint on forks and write access is needed to check for file locks.
+- If the change does involve LFS objects, unfortunately there is no workaround!
+
 ## Merge strategy
 
 Ensure that the pull request title and description matches our style
