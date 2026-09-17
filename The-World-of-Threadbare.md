@@ -105,16 +105,18 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[SongSmiths]] - Weftborn architects of music, who bind Spirit into lasting Song.
 - [[SeedSingers]] - Weftborn cultivators who sing the living world into being, shaping each SongSeed with the Spirit sung into it. Producing food, medicine, textiles, dyes, and more.  
 
-### Characters
+### Key Characters
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
 - [[Frith FrayWalker]] - Ancient Elder - Guardian of the Eternal Loom. Lost to the Void. 
 - [[Bobbin Blench]] - Citizen of LoomLit. Overseer of the LoomLight Festival. Credited with the downfall of the festival...and the world. Also known as Wisp Bane.  
+- [[Bree ButtonBoon]] - The Button Collector. Wandering around Threadbare, trading collected buttons for various wares. 
 - [[Alfeus AllPatch]] - High Rector of the University of the Unseen. Grand philosopher. Professor of KnitWitch Studies.
 - [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven. Grand Matriarch of Mend Magic. Revered Threadbare historian. 
 - [[Lint ReWeaver]] - 
+- [[Moss Mothball]] - Wandering monk of the Order of the Humming Hem, currently based in Linenville on the Linen Lakes.  
 - [[Willomena WanderWeave]] - Elder and Chief Cartographer at the Observatory of the Unseen
-- [[Pippa PatchWork]] - Architect, Frays End.
+- [[Pippa PatchWork]] - Chief Architect of Frays End, and lecturer at the University of the Unseen.
 - [[Perrin PageSpun]] - 
 - [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.  
 - [[Null]] - Dark Elder and follower of The Void. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale.
