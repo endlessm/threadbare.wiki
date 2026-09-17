@@ -19,7 +19,7 @@ This is the deep expression of Spirit that defines their homeland. The Attuned d
 
 Most Attuned find their life's work in one of three traditions, though the borders between them are soft and many move between:
 
-The [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths) — architects of music, who bind Spirit into Song and give it lasting, structured form.
+The [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths) - architects of music, who bind Spirit into Song and give it lasting, structured form.
 The [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers) - agriculturalists of sound, who sing the living world into growth.
 The [Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem) - the hallowed order that carries the Attuned song to the fraying edges of the Weave.
 
@@ -29,5 +29,3 @@ Beyond their homeland, the Attuned are recognised at once. They are the ones who
 
 > "A tune half-remembered is not a tune half-lost. It is a tune half-kept. Sing the part you have." <br >
 -- Old saying among the Attuned
-
--- 
