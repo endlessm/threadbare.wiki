@@ -159,6 +159,10 @@ good commit message:
 
 Some projects, following the [Conventional Commits specification](https://www.conventionalcommits.org/), like to add a prefix such as `fix:`, `feat:`, `chore:`, etc. to commit messages. Threadbare does not use this convention.
 
+### Discuss code as text
+
+When discussing code in issues or PR comments, please use text rather than screen captures. If unsure, open a pull request as draft to start a conversation. Is hard to comment about programming code without the ability to copy-paste text or compare using diff.
+
 ### Multiple authors
 
 If multiple people have contributed to a single change, special care must be
