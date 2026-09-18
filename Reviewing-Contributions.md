@@ -7,7 +7,7 @@ This document sets out the process of reviewing a contribution.
 
 ## Anyone can review a pull request
 
-Although the Threadbare maintainers at Endless Access need to approve a change
+Although the Games team at Endless Access need to approve a change
 for it to be merged to the game, **anybody can review pull requests**. Reviewing
 other people's work helps everybody:
 
@@ -19,8 +19,9 @@ other people's work helps everybody:
   other ways to contribute, too.
 
 - For the Threadbare maintainers, community reviews of pull requests helps us to
-  focus on areas where our attention and assistance is particularly needed. We
-  are just two developers, and there are only so many hours in the day, so
+  focus on areas where our attention and assistance is particularly needed. There
+  is currently only one full-time developer, and there are only so many hours in
+  the day, so
   community review is much appreciated!
 
 ## Giving and receiving feedback
