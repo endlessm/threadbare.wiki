@@ -5,7 +5,7 @@ Moss MothBane belongs to the Order of the Humming Hem, a monastic line devoted t
 
 ## A Late and Quiet Calling
 
-Moss came to the Order later than most of her brothers and sisters, having spent her early years as a Threadling of few words and fewer songs. Threadlings born in the Sanctuaries are expected to hum before they can properly speak, so a silent Threadling was, by Sanctuary standards, something of a small scandal. The other novices of the Hem still bring it up with fondness, mostly because Moss has since travelled so completely in the opposite direction - the quiet child became a monk who is rarely found not humming, and has created some of the most powerful tunes of healing known across Threadbare.
+Moss came to the Order later than most of her brothers and sisters, having spent her early years as a Threadling of few words and fewer songs. Threadlings born in the Sanctuaries are expected to hum before they can properly speak, so a silent Threadling was, by Sanctuary standards, something of a small scandal. The other novices of the Hem still bring it up with fondness, mostly because Moss has since travelled so completely in the opposite direction - the quiet child became a monk who is rarely found not humming, and has created some of the most powerful hymns of healing known across Threadbare.
 
 She herself tells it differently. She says she wasn't silent back then so much as listening, and that a good hum has to be earned by first knowing exactly what needs mending.
 
@@ -25,10 +25,5 @@ In recent years Moss has taken a quiet, consuming interest in the history of the
 
 Whether such a song is possible, or whether the very idea misunderstands what mending is for, is a subject of gentle disagreement within the Order. Moss doesn't seem troubled by the disagreement. She has said more than once that a monk who waits for certainty before she starts humming will die having sung nothing.
 
-"I was quiet for a long time because I thought silence was the opposite of a mistake. It took me years to learn that silence is only ever the opposite of a song, and the world was never asking me not to make mistakes. It was asking me to hum."
-
-
-
-Currently
-
-Moss can be found in LinenVille, working the region's fraying edges the way she works everywhere, slowly, patiently, and almost always humming.
+> "I was quiet for a long time because I thought silence was the opposite of a mistake. It took me years to learn that silence is only ever the opposite of a song, and the world was never asking me not to make mistakes. It was asking me to hum."
+-- — Moss MothBane - Sister of the Order of the Humming Hem
