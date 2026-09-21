@@ -1,10 +1,11 @@
-Moss MothBane belongs to the Order of the Humming Hem, a monastic line devoted to the belief that the world is not broken so much as out of tune, and that healing is, in the end, a matter of finding the right note and pitch, then holding it long enough for the world to remember it. Woven to life in the Song Sanctuaries, she now walks the fraying edges of existence, most recently through LinenVille, humming the region slowly back toward health.
+Moss MothBane belongs to the Order of the Humming Hem, a monastic line devoted to the belief that the world is not broken, even as the Void creeps and blooms its way closer to Frays End, but simply out of tune, and that healing is a matter of finding the right note, then holding it long enough for the world to remember. Woven to life in the Song Sanctuaries, she now walks the fraying edges of existence, most recently through LinenVille, humming the world slowly back to health.
 
-"A hem doesn't stop a thing from fraying. It just tells the thread where to stop, gently, before it forgets. That's all I've ever tried to be for this world, a place where the unravelling remembers to stop."
+> "A hem doesn't stop a thing from fraying. It just strengthens the garment where it counts, at the end. That's all I've ever tried to be for this world, the one you can count on to be there at the end."  <br >
+— Moss MothBane - Sister of the Order of the Humming Hem
 
 ## A Late and Quiet Calling
 
-Moss came to the Order later than most of her brothers and sisters, having spent her early years as a Threadling of few words and fewer songs. Threadlings born in the Sanctuaries are expected to hum before they can properly speak, so a silent Threadling was, by Sanctuary standards, something of a small scandal. The other novices of the Hem still bring it up with real fondness, mostly because Moss has since traveled so completely in the opposite direction: the quiet child became a monk who is rarely found not humming, as though she is making up, one note at a time, for every song she didn't sing as a Threadling.
+Moss came to the Order later than most of her brothers and sisters, having spent her early years as a Threadling of few words and fewer songs. Threadlings born in the Sanctuaries are expected to hum before they can properly speak, so a silent Threadling was, by Sanctuary standards, something of a small scandal. The other novices of the Hem still bring it up with fondness, mostly because Moss has since travelled so completely in the opposite direction - the quiet child became a monk who is rarely found not humming, and has created some of the most powerful tunes of healing known across Threadbare.
 
 She herself tells it differently. She says she wasn't silent back then so much as listening, and that a good hum has to be earned by first knowing exactly what needs mending.
 
