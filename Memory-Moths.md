@@ -1,1 +1,37 @@
-Memory Moths are small, flickering creatures whose wings are made of torn book-pages - some printed, some handwritten, some still drying with ink. They rise in soft drifts from the Memoir Mines, riding the upward currents of whispered names, and they search the world for StoryWeavers who might know what to do with the half-pages they carry. Each moth bears a fragment of an unfinished tale: a line of dialogue without a speaker, a closing sentence without a beginning. Catch one gently, and you may find yourself holding the missing piece of a story someone has been waiting a long, long time to remember.
+Memory Moths
+
+Classification: Void-feeder. Primary range: the Memoir Mines. Diet: memory.
+
+Memory Moths are creatures born of the Void, the entropic force that consumes matter, meaning, and memory across Threadbare. Where the Fray haunt the barren edges of the Fraying, and Word Eaters and Dream Hunters strip language and metaphor from the walls of the Allegory Abyss, Memory Moths are the Void's answer to memory itself. They do not eat cloth or flesh. They eat what a memory is made of and what it means, the way a real moth eats the wool from a coat left too long in the dark.
+
+## Origin and Nature
+
+No one in Fray's End claims to know where the first Memory Moth came from, only that they gather wherever memory has gone thin. The Observatory of the Unseen has logged a strong correlation between cultural neglect and Void growth, and Memory Moths are the clearest expression of that finding: they do not simply appear near forgetting, they seem to be drawn to it, hatching (or arriving, the Observatory's notes are careful not to claim which) in places where a memory has already started to fray at the edges. This is why their heartland is the Memoir Mines, that vast underground country where each shaft was once a life, each chamber a year, each glittering vein a remembered face. The Mines are dim now and largely forgotten, which is precisely why the Moths thrive there.
+
+## Appearance
+
+A Memory Moth at rest looks almost soft: a compact, plush-bodied creature in warm cream and rust-orange, its fur or fabric-nap worn thin in patches like an old, much-loved coat. Two curved, stiffened tendrils rise from its head, held close and still, more like horns or antennae than wings. Look closer and the illusion breaks. Those "horns" are furled wings, thin as paper and marked with the faded ghost of handwriting, a half-legible name, the corner of a face, that unfurl only when the Moth takes flight. Its forearms end in small hooked claws, unassuming when it is grazing quietly on a decayed memory-vein, wickedly fast when it swipes at a Threadling or StoryWeaver who gets too close.
+
+## The Two Faces of Feeding
+
+Threadbare's Elders describe Memory Moths as keeping two very different natures, and both are true.
+
+In the Mines, they are custodians. Alone or in small colonies, Memory Moths drift through the Memoir Mines feeding on veins that have already frayed past saving, threads of memory too degraded to be woven back by even the most devoted StoryWeaver. In this role they behave almost like caretakers, thinning what cannot be recovered so it does not spread its decay to memories still worth keeping. When a Moth feeds this way, fragments of what it has consumed cling to its wings, a half-remembered word, the outline of a face, a scrap of a story's ending, and it carries these fragments through the dark tunnels like a living index of everything the Mines have lost. This is the gentler, older meaning behind calling them "guardians" of the Memoir Mines: not protectors of memory, but of the line between memory and Void.
+
+In the open world, they are a plague. When enough memory goes neglected at once, an abandoned festival, a forgotten name, an entire village nobody visits anymore, Memory Moths stop feeding quietly and start swarming. A swarm does not wait for a memory to fray on its own. It descends and eats, indiscriminately, threads that are still vital along with threads already dying, and the holes it leaves behind widen with time rather than healing. Left unchecked, a swarm moves across a landscape the way locusts move across a field, and it does not stop at any single memory. It keeps eating until a village is forgotten twice over: forgotten by the people who once lived there, and forgotten by everyone else who might have remembered them.
+
+## Attack and Encounter
+
+A lone Memory Moth is a nuisance, quick to flee into the dark once disturbed, but a cornered one, or one defending a feeding site, will strike with a fast clawed swipe aimed at whoever intrudes. The wound is rarely physical in any lasting sense. What it costs a Threadling or StoryWeaver is a sliver of something remembered: a recently formed bond, a detail of a place just visited, a fragment of story not yet fully told. It is this that makes Memory Moths unsettling even to seasoned travelers of Fray's End. The damage they do does not always show up where you would expect it, and it does not always show up right away.
+
+Swarms are far more dangerous, not because any single Moth grows stronger, but because a hundred small bites add up to the kind of wound no single healer can stitch closed in time.
+
+## Wards and Countermeasures
+
+Threadbare's magic runs on the same logic as its threat: what the Void unravels, story, song, and communal memory can reweave. Memory Moths are no exception. The Observatory's research notes that storytelling and communal weaving can produce localized reversals of Void growth, and travelers who work the Memoir Mines swear by the same principle at a smaller scale: told stories, sung names, and shared memory are the only things a Memory Moth reliably avoids.
+
+This is very likely the reason behind Moss MothBane's name and her long fascination with the Void. As a wandering monk of the Order of the Humming Hem, her Whole Hum, a song of Void-restoration, would be a natural and fitting ward against exactly this creature: memory made audible and kept alive faster than a Moth can strip it away. Any future page for her should make this connection explicit, since right now it lives only in the shape of her surname.
+
+## A Village Unmade
+
+Among the half-remembered stories told in Fray's End is one about a settlement whose name nobody can quite agree on anymore, some say it began as Loomlit's sister town, others say it stood somewhere in the Remnant Realms, which is itself telling. The story goes that its people stopped gathering to tell their own history long before the Void ever reached them, and by the time anyone noticed the Moths circling, there was already too little memory left to defend. Within a season the village was gone from every account of it, its name absent even from the road signs that once pointed travelers there. Whether this happened to one village or is simply the shape every forgotten village takes in hindsight is left deliberately open. It is offered here as a legend the Elders tell, not as settled history, in keeping with how much of Threadbare's geography still carries a TBC.
