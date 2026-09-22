@@ -41,8 +41,8 @@ Adventure Packs are major content expansions that introduce new areas, new mecha
 ➡️ [[Adventure Packs]]
 
 **Current packs:**
-- **[[The Void Pack]]** — The first Adventure Pack. Introduces The Void Runner and the Grappling Hook mechanics.
-- **[[Library Pack]]** — Currently in development. Introduces the Everlasting Library, building interiors, artifacts, and StoryQuest storage.
+- **[[The Void Pack]]** - The first Adventure Pack. Introduces The Void Runner and the Grappling Hook mechanics.
+- **[[Library Pack]]** - Currently in development. Introduces the Everlasting Library, building interiors, artifacts, and StoryQuest storage.
 
 ---
 
@@ -55,9 +55,9 @@ Threadbare supports multiple input methods. The recommended setup for PC is keyb
 | Keyboard + Mouse | ✅ Recommended for PC |
 | Keyboard Only | ✅ Supported (arrow keys to move) |
 | Joypad / Controller | 🚧 In development |
-| Mobile Touch | 🚧 Not yet supported — follow [issue #806](https://github.com/endlessm/threadbare/issues/806) |
+| Mobile Touch | 🚧 Not yet supported - follow [issue #806](https://github.com/endlessm/threadbare/issues/806) |
 
-➡️ [[Input Handling]] — full controls reference
+➡️ [[Input Handling]] - full controls reference
 
 ---
 
@@ -65,11 +65,11 @@ Threadbare supports multiple input methods. The recommended setup for PC is keyb
 
 As you play, you'll travel through a range of locations across Threadbare:
 
-- **Fray's End** — Your starting hub. Time passes here and weather changes as you return between quests.
-- **The Lucent Lakes** — Once a place of light and festivals, now shadowed by The Void.
-- **The Forgotten Forests** — Dark woodland on the fringes of Void influence.
-- **The Song Sanctuaries** — Places of music and story, under threat.
-- **The Lost Library** — Repository of ancient knowledge.
+- **Fray's End** - Your starting hub. Time passes here and weather changes as you return between quests.
+- **The Lucent Lakes** - Once a place of light and festivals, now shadowed by The Void.
+- **The Forgotten Forests** - Dark woodland on the fringes of Void influence.
+- **The Song Sanctuaries** - Places of music and story, under threat.
+- **The Lost Library** - Repository of ancient knowledge.
 
 For more about the world's lore and characters, see [[The World of Threadbare]].
 
@@ -86,19 +86,19 @@ In Threadbare's hub areas (like Fray's End), time passes and weather changes dyn
 ## Game Feel & Mechanics
 
 ### Threads
-Threads are the core resource and metaphor of the game. Collecting threads rebuilds the world — each one recovered is a small act of resistance against The Void.
+Threads are the core resource and metaphor of the game. Collecting threads rebuilds the world, each one recovered is a small act of resistance against The Void.
 
 ### Combat
-Combat in Threadbare is fantastical and cartoonish in nature. Enemies like InkDrinkers throw blobs of ink at the StoryWeaver. When defeated, the StoryWeaver unravels into a pile of thread — and returns to try again.
+Combat in Threadbare is fantastical and cartoonish in nature. Enemies like InkDrinkers throw blobs of ink at the StoryWeaver. When defeated, the StoryWeaver unravels into a pile of thread, and returns to try again.
 
 ### Stealth
 Some LoreQuest sequences involve stealth challenges where the StoryWeaver must avoid detection.
 
 ### The Void Runner
-Introduced in [[The Void Pack]] — a tense sequence where the StoryWeaver must outrun an all-consuming Void. Being caught means being unraveled.
+Introduced in [[The Void Pack]] - a tense sequence where the StoryWeaver must outrun an all-consuming Void. Being caught means being unraveled.
 
 ### The Grappling Hook
-Also introduced in [[The Void Pack]] — a traversal mechanic allowing the StoryWeaver to cross gaps and reach new areas.
+Also introduced in [[The Void Pack]] - a traversal mechanic allowing the StoryWeaver to cross gaps and reach new areas.
 
 ---
 
@@ -106,7 +106,7 @@ Also introduced in [[The Void Pack]] — a traversal mechanic allowing the Story
 
 If you want to play a development build or record a playthrough for feedback:
 
-- ➡️ [[Record a playthrough]] — How to capture your gameplay session
+- ➡️ [[Record a playthrough]] - How to capture your gameplay session
 
 ---
 
