@@ -1,7 +1,7 @@
 See also: [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned) · [The Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem) · [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths) · [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers) · [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms) · [The Musician](https://github.com/endlessm/threadbare/wiki/The-Musician) · [The Void](https://github.com/endlessm/threadbare/wiki/The-Void)
 
 > "We do not sing because the world is beautiful. The world is beautiful because we sing."  <br >
-— Melody MadeWell - Sister of the Humming Hem
+- Melody MadeWell - Sister of the Humming Hem
 
 ---
 
@@ -23,7 +23,7 @@ To be Attuned is to be born already in relationship with sound. Attuned infants 
 
 This is the deep expression of Spirit that defines their homeland. The Attuned do not merely Threadlings who make make music, they are people through whom the world's Spirit passes into audible form, and is shaped into life.
 
-Like all Threadlings, the Attuned move through the five generational stages — Patchling, Stitchling, Yarnling, Threadling, and Weaveling. "Born singing" is a regional grace laid over that universal pattern, not a replacement for it. An Attuned Patchling is a Patchling still; they simply hum in the cradle. An Attuned Weaveling, whose thread has gone deep into the fabric of the Great Weave, is often the keeper of the oldest songs — melodies so ancient that to lose the singer is to lose the tune entire, and to lose the tune is to lose everything the tune remembered.
+Like all Threadlings, the Attuned move through the five generational stages - Patchling, Stitchling, Yarnling, Threadling, and Weaveling. "Born singing" is a regional grace laid over that universal pattern, not a replacement for it. An Attuned Patchling is a Patchling still; they simply hum in the cradle. An Attuned Weaveling, whose thread has gone deep into the fabric of the Great Weave, is often the keeper of the oldest songs - melodies so ancient that to lose the singer is to lose the tune entire, and to lose the tune is to lose everything the tune remembered.
 
 Beyond their homeland, the Attuned are recognised at once: they are the ones who answer a question with a phrase of melody, who will not sign a thing they have not first sung, and who fall quiet - truly, carefully quiet - only when they fear the Void is near enough to hear.
 
@@ -51,7 +51,7 @@ The bond between SongSmiths and [SeedSingers](https://github.com/endlessm/thread
 **SeedSingers**
 
 > "Anyone can bury a seed. SeedSingers sing seeds gently into the soil and ask them what they would like to become." <br >
-—  Fi FurrowVerse - SeedSinger - To a visiting group of Frays End Yarnlings on a school trip
+-  Fi FurrowVerse - SeedSinger - To a visiting group of Frays End Yarnlings on a school trip
 
 The SeedSingers are the agriculturalists of the Attuned. Growers who raise plants, trees, foods, and medicines from the earth using nothing but sound, music, and voice. In their famed terraced song-gardens, nothing is dug, forced, or fertilised in the ordinary way. It is sung into being, coaxed upward, note by note, until the living thing answers the chorus and grows.
 
@@ -59,17 +59,17 @@ The SeedSingers are the agriculturalists of the Attuned. Growers who raise plant
 
 The heart of the craft is the SongSeed: an ordinary seed into which a SeedSinger has sung a measure of their own Spirit, shaping in advance what the seed will become. To make a SongSeed is an act of intention as much as skill. The singer holds in mind, and in melody, the exact form they hope to grow: the sweetness of a particular fruit, the reach of a particular branch, the precise property of a medicine meant to mend a particular wound. That intention passes, on the breath, into the seed. What is planted is not merely a seed but a promise, tuned toward an outcome.
 
-Because the outcome lives in the Spirit sung into it, no two SeedSingers grow quite the same garden. A melody sung in grief yields differently from the same melody sung in hope. The best SeedSingers are prized not for the volume of their harvest but for the precision of their tuning — for growing exactly the food that will nourish, or exactly the remedy that will heal.
+Because the outcome lives in the Spirit sung into it, no two SeedSingers grow quite the same garden. A melody sung in grief yields differently from the same melody sung in hope. The best SeedSingers are prized not for the volume of their harvest but for the precision of their tuning, for growing exactly the food that will nourish, or exactly the remedy that will heal.
 
 ## The Living Sanctuaries
 
-Much of what makes the Song Sanctuaries so improbably alive is SeedSinger work: the trilling grasses, the orchard-choruses, the medicine-groves whose blossoms are said to hum as they open. Where the wild [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms) bloom only in answer to music they happen to hear, a SeedSinger's crops are sung deliberately into being from the first — cultivated resonance rather than chance.
+Much of what makes the Song Sanctuaries so improbably alive is SeedSinger work: the trilling grasses, the orchard-choruses, the medicine-groves whose blossoms are said to hum as they open. Where the wild [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms) bloom only in answer to music they happen to hear, a SeedSinger's crops are sung deliberately into being from the first, cultivated resonance rather than chance.
 
 A SeedSinger depends on the [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths) for the strength of the melodies they carry, and their harvest falters first and worst when the Void draws near: a grove sung full of life is, after all, a grove with everything to lose to the silence. To watch a SeedSinger stand in a garden that has stopped answering their voice is to understand, in a single image, what the Sanctuaries stand to lose.
 
 ## Voices in the Void
 
-The Void does not hunt the Sanctuaries. It has no ear to offend and no malice to spend. It simply spreads, the way forgetting spreads — and where it reaches, the songs falter into hush, and entire groves go silent forever. A silenced grove does not wither dramatically. It merely stops. The rivers run without their choruses. The grasses no longer answer a footstep. And in time, no one can quite recall the tune the place once held, which is the same as the place never having been.
+The Void does not hunt the Sanctuaries. It has no ear to offend and no malice to spend. It simply spreads, the way forgetting spreads, and where it reaches, the songs falter into hush, and entire groves go silent forever. A silenced grove does not wither dramatically. It merely stops. The rivers run without their choruses. The grasses no longer answer a footstep. And in time, no one can quite recall the tune the place once held, which is the same as the place never having been.
 
 This is the particular grief of the Sanctuaries, and their particular defiance. The StoryWeaver who walks these lands must listen carefully: every fading note is a story slipping away, and every note held is a story kept a little longer in the world.
 
@@ -83,24 +83,24 @@ III. We hum melodies to remember what was, root what is, and raise what is yet t
 IV. While one voice hums, the ending is not yet. So we are the hem, and we do not fall still."
 -- the First Vow of the Humming Hem
 
-The Order of the Humming Hem is a hallowed order of the Attuned that keeps to the verges of the Weave — the hems of the world, where the fabric thins toward the Void — and uses sound and music to hold the forgetting back. Their temples rise across the Song Sanctuaries, quiet and low, built where the land begins to fray. But the Order is not bound to its homeland. Wherever the Weave wears thin, a monk of the Humming Hem may be found, sitting at the edge of things, humming.
+The Order of the Humming Hem is a hallowed order of the Attuned that keeps to the verges of the Weave - the hems of the world, where the fabric thins toward the Void - and uses sound and music to hold the forgetting back. Their temples rise across the Song Sanctuaries, quiet and low, built where the land begins to fray. But the Order is not bound to its homeland. Wherever the Weave wears thin, a monk of the Humming Hem may be found, sitting at the edge of things, humming.
 
 ## The Hem of the World
 
-The Weave, like any cloth, has an edge — and it is at the edge that a garment first comes apart. The world's frontier peoples have long known this frayed border by its fabric name: the Imagined Isles are said to drift beyond the tattered hem of the Fraying. The Order takes both its name and its purpose from that same seam. They are the ones who tend the hem: who walk to the exact line where the world begins to unravel, and there do the one thing that slows the unravelling — they keep it in sound.
+The Weave, like any cloth, has an edge - and it is at the edge that a garment first comes apart. The world's frontier peoples have long known this frayed border by its fabric name: the Imagined Isles are said to drift beyond the tattered hem of the Fraying. The Order takes both its name and its purpose from that same seam. They are the ones who tend the hem: who walk to the exact line where the world begins to unravel, and there do the one thing that slows the unravelling - they keep it in sound.
 
-For a hem monk, silence is not peace. Silence is the shape the world takes just before it is forgotten. So they hum — a low, continuous, deliberate tone, kept unbroken for as long as breath and relief allow — carrying rhythm into places where rhythm is failing, and keeping a fraying edge singing so that it does not fall still and slip away.
+For a hem monk, silence is not peace. Silence is the shape the world takes just before it is forgotten. So they hum - a low, continuous, deliberate tone, kept unbroken for as long as breath and relief allow - carrying rhythm into places where rhythm is failing, and keeping a fraying edge singing so that it does not fall still and slip away.
 
 **Running Through the Threads**
 
-The Order's discipline is one of motion and pulse. Its monks speak of running through the threads — moving along the lengthwise lines of the Weave to reach a failing edge before the hush sets in, arriving with a steadied breath and a held note. Their practice is built on heartbeat, footfall, and the long-carried tone: the rhythms of a living body set against the stillness the Void brings. Theirs is a walking, running, breathing devotion, never a still one.
+The Order's discipline is one of motion and pulse. Its monks speak of running through the threads - moving along the lengthwise lines of the Weave to reach a failing edge before the hush sets in, arriving with a steadied breath and a held note. Their practice is built on heartbeat, footfall, and the long-carried tone: the rhythms of a living body set against the stillness the Void brings. Theirs is a walking, running, breathing devotion, never a still one.
 
-It is in this work that the Order harvests and harmonises Spirit. At the verges, where the fabric is thinnest, Spirit gathers loose and unclaimed, shaken free of the forms that once held it. A hem monk gathers it — harvests it — and sings it back into harmony, weaving the freed Spirit into their humming so that what the Void has loosened is, note by note, bound back into the world. To harvest is to catch what is coming undone. To harmonise is to make it part of the song again.
+It is in this work that the Order harvests and harmonises Spirit. At the verges, where the fabric is thinnest, Spirit gathers loose and unclaimed, shaken free of the forms that once held it. A hem monk gathers it, harvests it, and sings it back into harmony, weaving the freed Spirit into their humming so that what the Void has loosened is, note by note, bound back into the world. To harvest is to catch what is coming undone. To harmonise is to make it part of the song again.
 
 **The Hum at the Edge**
 
-The most solemn moment of a hem monk's life is the one they train their whole lives toward: to stand at a grove going silent, at the very moment the Void draws near, and to hold. As the songs around them falter into hush, the monk keeps humming — carrying the rhythm the place is losing, refusing the silence its final say. Sometimes the grove answers, and the singing returns. Sometimes it does not, and the monk hums a place all the way to its ending, so that at least one voice remembered it aloud. Both are counted as the work. Neither is counted as failure.
+The most solemn moment of a hem monk's life is the one they train their whole lives toward: to stand at a grove going silent, at the very moment the Void draws near, and to hold. As the songs around them falter into hush, the monk keeps humming - carrying the rhythm the place is losing, refusing the silence its final say. Sometimes the grove answers, and the singing returns. Sometimes it does not, and the monk hums a place all the way to its ending, so that at least one voice remembered it aloud. Both are counted as the work. Neither is counted as failure.
 
 **The Order Among the Attuned**
 
-Monks of the Humming Hem are Attuned like all their kin, and move through the same generational stages as any Threadling — many are Yarnlings when they first walk to the edge, and the Order's Weavelings are among the most revered figures of the Sanctuaries, keepers of hums so old that the tunes predate the temples. What sets the Order apart is not their nature but their vow: where a SongSmith builds and a SeedSinger grows, the Humming Hem simply keeps — keeps humming, keeps moving, keeps the edge of the world in sound for as long as there is breath to spend on it.
+Monks of the Humming Hem are Attuned like all their kin, and move through the same generational stages as any Threadling - many are Yarnlings when they first walk to the edge, and the Order's Weavelings are among the most revered figures of the Sanctuaries, keepers of hums so old that the tunes predate the temples. What sets the Order apart is not their nature but their vow: where a SongSmith builds and a SeedSinger grows, the Humming Hem simply keeps - keeps humming, keeps moving, keeps the edge of the world in sound for as long as there is breath to spend on it.
