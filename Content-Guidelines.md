@@ -38,6 +38,13 @@ These apply to every quest, LoreQuest or StoryQuest.
 
 ---
 
+## General Rules
+
+Whether you want to create and submit your own StoryQuest, or delve into the Lore o Threadbare with a LoreQuest, there are rules you must follow for content publication within the Threadbare game:
+
+* Language - Never use profanity 
+* 
+
 ## 1. LoreQuests
 
 LoreQuests are the heart of Threadbare. Because they tell the shared story of one world, they follow the house style closely, so every part of the world feels like it was woven from the same cloth.
@@ -46,7 +53,7 @@ LoreQuests are the heart of Threadbare. Because they tell the shared story of on
 
 #### Narrative tone and voice
 
-* The tone is **warm, imaginative, and slightly whimsical**, with real emotional weight. Think of a story told around a fire: mildly scary in places, never bleak.
+* The tone is **cute, cosy, warm, imaginative, and often whimsical**, with real emotional weight. Think of a story told around a fire: mildly scary in places, never bleak, horror, or terror.
 * Characters speak in a slightly heightened, literary register: thoughtful and considered, but not archaic.
 * Humor is gentle and character-driven, not sarcastic.
 * The weaving metaphor shapes the world: breaking is "unraveling", building is "weaving", the world is the Fabric, and destruction is the Void. Use it naturally; don't force it.
@@ -120,6 +127,8 @@ The game does not depict or make references to:
 * Hate, discrimination, or stereotyping
 * Gambling or gambling-like mechanics
 * Real-world politics
+
+All content submissions containing any of the above will be denied. 
 
 ---
 
