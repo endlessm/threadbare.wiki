@@ -1,17 +1,17 @@
 # The Void
 
 > *"The Void is not the beast at the gate, but the gate left unlocked, the watch unkept, the beacon unlit, the alarm unsung."*
-> — Frith Fraywalker
+> - Frith Fraywalker
 
-The Void is the central threat of Threadbare. It is not a monster, a storm, a thief, or a tyrant. It is the **absence of culture, community, and care** — the loss of memory, the fading of imagination, the unraveling of spirit.
+The Void is the central threat of Threadbare. It is not a monster, a storm, a thief, or a tyrant. It is the **absence of culture, community, and care** - the loss of memory, the fading of imagination, the unraveling of spirit.
 
-The Void does not think, feel, or plan. It does not hunt or scheme. It simply fills the spaces left by forgetting, indifference, and disconnection — and once it takes hold, it is nearly impossible to stop.
+The Void does not think, feel, or plan. It does not hunt or scheme. It simply fills the spaces left by forgetting, indifference, and disconnection, and once it takes hold, it is nearly impossible to stop.
 
 ---
 
 ## What is The Void?
 
-*"The Void is not an other... The Void is us."* — Frith Fraywalker
+*"The Void is not an other... The Void is us."* - Frith Fraywalker
 
 The Void is the consequence of collective neglect. It grows wherever culture is abandoned, stories are forgotten, communities collapse, and people stop caring for one another. It is described variously as:
 
@@ -33,18 +33,18 @@ Scientific study of The Void (see [[Observing the Unseen]]) has identified three
 | **Void Blisters** | Bulbous swellings along Creep lines, filled with ink-black substance; rupture to spread new Creep |
 | **Void Bloom** | Catastrophic petal-like expansions from a central rupture; areas are voided within minutes |
 
-Statistical analysis shows a correlation of 0.93 between cultural abandonment and Void growth velocity. The Void appears to be drawn towards living mass — particularly people and creatures.
+Statistical analysis shows a correlation of 0.93 between cultural abandonment and Void growth velocity. The Void appears to be drawn towards living mass, particularly people and creatures.
 
 ---
 
 ## What The Void Does to People
 
-Contact with The Void causes progressive "unweaving" — the physical and metaphysical unraveling of a person, erasing their body, their memory, and even others' memories of them.
+Contact with The Void causes progressive "unweaving" - the physical and metaphysical unraveling of a person, erasing their body, their memory, and even others' memories of them.
 
 Cases documented in [[When Fabric Fades]]:
-- **Void Creep contact** — Desaturation, transparency, numbness, unraveling within 72 hours
-- **Void Blister exposure** — Memory loss, progressive neurological fading
-- **Void Bloom proximity** — Complete severance from Memory, Imagination, and Spirit; total erasure
+- **Void Creep contact** - Desaturation, transparency, numbness, unraveling within 72 hours
+- **Void Blister exposure** - Memory loss, progressive neurological fading
+- **Void Bloom proximity** - Complete severance from Memory, Imagination, and Spirit; total erasure
 
 ---
 
@@ -54,15 +54,15 @@ The Void is not invincible. Evidence from field reports suggests it can be slowe
 
 - Reading to patients appears to slow deterioration
 - Storytelling, song circles, and communal weaving have shown localised reversals of Creep activity
-- "Reverse Bloom" events — in which collective remembrance reignites extinguished light — have been reported but remain unverified
+- "Reverse Bloom" events - in which collective remembrance reignites extinguished light - have been reported but remain unverified
 
-*"The very act of writing these words is one of defiance... To care, to connect, to create — these are the tenets of rebellion."* — Frith Fraywalker
+*"The very act of writing these words is one of defiance... To care, to connect, to create - these are the tenets of rebellion."* - Frith Fraywalker
 
 ---
 
 ## In-World Lore Documents
 
-These primary sources provide different perspectives on The Void — personal, historical, scientific, and medical:
+These primary sources provide different perspectives on The Void - personal, historical, scientific, and medical:
 
 | Document | Narrator | Perspective |
 |---|---|---|
