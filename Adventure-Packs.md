@@ -8,18 +8,18 @@ See also: <br>
 
 ---
 
-Adventure Packs are the major content releases that carry Threadbare forward — planned expansions that arrive on a rolling roadmap, each one deepening the world, extending the story, and introducing new mechanics, locations, characters, and lore. They are how Threadbare grows.
-Each Adventure Pack is a self-contained chapter in the larger story of the StoryWeaver's journey — complete enough to be experienced on its own terms, connected enough to enrich everything that came before and everything that will come after. They are not patches or updates in the conventional sense. They are new fabric, woven into the world.
+Adventure Packs are the major content releases that carry Threadbare forward - planned expansions that arrive on a rolling roadmap, each one deepening the world, extending the story, and introducing new mechanics, locations, characters, and lore. They are how Threadbare grows.
+Each Adventure Pack is a self-contained chapter in the larger story of the StoryWeaver's journey - complete enough to be experienced on its own terms, connected enough to enrich everything that came before and everything that will come after. They are not patches or updates in the conventional sense. They are new fabric, woven into the world.
 
 ### What an Adventure Pack Contains
 
 No two Adventure Packs are identical in scope or structure, but each one typically introduces some combination of the following:
 
-* **New Lore and LoreQuests** - extensions of the main narrative, advancing the StoryWeaver's story and deepening the canonical lore of Threadbare. LoreQuests introduced in an adventure Pack are permanent additions to the world — once woven in, they stay.
+* **New Lore and LoreQuests** - extensions of the main narrative, advancing the StoryWeaver's story and deepening the canonical lore of Threadbare. LoreQuests introduced in an adventure Pack are permanent additions to the world - once woven in, they stay.
 * **New Locations** - regions, settlements, and key sites to explore, each with their own history, inhabitants, and relationship to the wider world. Adventure Packs have introduced everything from entirely new regions to a single, richly detailed building with stories layered into every room.
 * **New Characters** - NPCs, allies, enemies, and figures whose stories intersect with the StoryWeaver's journey in ways that range from brief and memorable to central and lasting.
 * **New Mechanics** - gameplay systems that change how the world is navigated and experienced. The Void Runner, the Grappling Hook, and other core mechanics of the game did not arrive at launch - they arrived in Adventure Packs, introduced by the demands of new stories that needed new ways to be told.
-* **New Creatures and Enemies** — additions to the world's ecology, both the allied creatures who accompany and assist the StoryWeaver and the enemies who serve the Void's advance.
+* **New Creatures and Enemies** - additions to the world's ecology, both the allied creatures who accompany and assist the StoryWeaver and the enemies who serve the Void's advance.
 * New Lore Artifacts and Documents  - in-world texts, letters, observations, and accounts that expand the world's history and mythology beyond what the quests themselves can carry.
 
 ---
@@ -64,7 +64,7 @@ If you are a contributor interested in building toward an upcoming Adventure Pac
 
 LoreQuests introduced through Adventure Packs are canonical. They form part of the permanent, official story of Threadbare and should be treated as fixed lore. Future contributions set within the lore of the world of Threadbare.
 While StoryQuests do not 
-StoryQuests set within an Adventure Pack's new content are non-canonical — they exist alongside the main story, enriching the world without binding it. They are no less valued for that. The canonical story is the skeleton. The StoryQuests are the fabric stretched across it, giving it colour and texture and life.
+StoryQuests set within an Adventure Pack's new content are non-canonical - they exist alongside the main story, enriching the world without binding it. They are no less valued for that. The canonical story is the skeleton. The StoryQuests are the fabric stretched across it, giving it colour and texture and life.
 
 ---
 
