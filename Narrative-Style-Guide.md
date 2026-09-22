@@ -1,6 +1,6 @@
 # Narrative Style Guide
 
-This guide covers the narrative and dialogue conventions for Threadbare. It applies to the main game narrative (LoreQuests) and serves as a reference for StoryQuest contributors — though StoryQuests may choose their own voice and style.
+This guide covers the narrative and dialogue conventions for Threadbare. It applies to the main game narrative (LoreQuests) and serves as a reference for StoryQuest contributors, though StoryQuests may choose their own voice and style.
 
 For content rules (what themes and language are permitted), see [[Content Guidelines]]. For the game's thematic foundations, see [[Core Threads]].
 
@@ -23,17 +23,17 @@ This matters because dialogue text is animated character by character in Threadb
 Threadbare's world is built from the language of fabric, weaving, and storytelling. This shapes how characters speak, how places are named, and how the world is described.
 
 ### Tone
-The overall tone of Threadbare is **warm, imaginative, and slightly whimsical** — but with genuine emotional depth. The world is in real danger, and the stakes are real, but the response to that danger is creativity, connection, and care — not darkness or despair.
+The overall tone of Threadbare is **warm, imaginative, and slightly whimsical** - but with genuine emotional depth. The world is in real danger, and the stakes are real, but the response to that danger is creativity, connection, and care - not darkness or despair.
 
 Think: the warmth of a good story told around a fire. The game is mildly scary in places (The Void is genuinely threatening) but never bleak or hopeless.
 
 ### Register
-- Characters speak in a **slightly heightened, literary register** — not archaic or Shakespearean, but thoughtful and considered. They use language carefully.
+- Characters speak in a **slightly heightened, literary register** - not archaic or Shakespearean, but thoughtful and considered. They use language carefully.
 - **Humour is welcome** and encouraged, but it should be gentle and character-driven rather than sarcastic or ironic.
 - Characters do not use profanity, strong language, or innuendo.
 
 ### The Weaving Metaphor
-The world's central metaphor is weaving and fabric. This should be woven (!) into names, descriptions, and dialogue naturally — not forced:
+The world's central metaphor is weaving and fabric. This should be woven (!) into names, descriptions, and dialogue naturally, not forced:
 
 | Real-world concept | Threadbare equivalent |
 |---|---|
@@ -52,16 +52,16 @@ The world's central metaphor is weaving and fabric. This should be woven (!) int
 The player character. Silent in most interactions (the player projects themselves onto the StoryWeaver). When the StoryWeaver does have dialogue, keep it minimal and expressive.
 
 ### The Elders
-Ancient, dignified, and deeply sad — the weight of all they have seen and lost is evident in how they speak. They are not cold or formal; they are *tired*, but still warm. They care deeply.
+Ancient, dignified, and deeply sad - the weight of all they have seen and lost is evident in how they speak. They are not cold or formal; they are *tired*, but still warm. They care deeply.
 
 ### Inkkeepers
-More informal and commercial than the Elders — they are traders and purveyors. Friendly, slightly eccentric, with a merchant's patter. They can be amusing without being clowns.
+More informal and commercial than the Elders - they are traders and purveyors. Friendly, slightly eccentric, with a merchant's patter. They can be amusing without being clowns.
 
 ### Frith FrayWalker
-As seen in [[Frith FrayWalker's Letter]] — poetic, urgent, and defiant even in extremis. A voice that finds beauty in resistance. Uses the first person with intimacy and directness.
+As seen in [[Frith FrayWalker's Letter]] - poetic, urgent, and defiant even in extremis. A voice that finds beauty in resistance. Uses the first person with intimacy and directness.
 
 ### The Voice of Academic/Scientific Documents
-As seen in [[Observing the Unseen]] and [[When Fabric Fades]] — dry, precise, and increasingly unreliable as the Void consumes the authors themselves. The horror is in the gaps.
+As seen in [[Observing the Unseen]] and [[When Fabric Fades]] - dry, precise, and increasingly unreliable as the Void consumes the authors themselves. The horror is in the gaps.
 
 ---
 
@@ -95,7 +95,7 @@ Good Threadbare lore:
 - Expands the world without contradicting established canon
 - Has an in-world author, date, and location
 - Uses the fabric/weaving metaphor naturally
-- Leaves room for imagination — it doesn't over-explain
+- Leaves room for imagination - it doesn't over-explain
 
 ---
 
