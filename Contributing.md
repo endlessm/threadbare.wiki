@@ -163,6 +163,19 @@ Some projects, following the [Conventional Commits specification](https://www.co
 
 When discussing code in issues or PR comments, please use text rather than screen captures. If unsure, open a pull request as draft to start a conversation. Is hard to comment about programming code without the ability to copy-paste text or compare using diff.
 
+### Concept Contributions
+
+Contributions that don't go directly to the game repository are welcome too! Examples:
+- Concept art for a new enemy.
+- Concept for a new level design.
+- Tutorial explaining how to do pixel art for Threadbare.
+- Mockup of a new cutscene.
+- A piece of lore narrative.
+- A new sound effect.
+- A new sprite.
+
+They should be delivered in GitHub, as comments or attachments. Please don't rely on external websites for sending files. This has some constrains though. Check https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files for the existing constrains. Talk to maintainers if you can't attach your contribution.
+
 ### Multiple authors
 
 If multiple people have contributed to a single change, special care must be
