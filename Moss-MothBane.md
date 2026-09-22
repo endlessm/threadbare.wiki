@@ -26,4 +26,4 @@ In recent years Moss has taken a quiet, consuming interest in the history of the
 Whether such a song is possible, or whether the very idea misunderstands what mending is for, is a subject of gentle disagreement within the Order. Moss doesn't seem troubled by the disagreement. She has said more than once that a monk who waits for certainty before she starts humming will die having sung nothing.
 
 > "I was quiet for a long time because I thought silence was the opposite of a mistake. It took me years to learn that silence is only ever the opposite of a song, and the world was never asking me not to make mistakes. It was asking me to hum."
--- — Moss MothBane - Sister of the Order of the Humming Hem
+— Moss MothBane - Sister of the Order of the Humming Hem
