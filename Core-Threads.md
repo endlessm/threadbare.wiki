@@ -30,11 +30,11 @@ The world of Threadbare is literally forgetting itself. The Elders preserve the 
 
 **In gameplay:** 
 
-Collecting threads, recovering lost stories, and completing quests are all acts of remembering. Each StoryQuest is itself an act of memory — a learner's story woven into the fabric of the world.
+Collecting threads, recovering lost stories, and completing quests are all acts of remembering. Each StoryQuest is itself an act of memory, a learner's story woven into the fabric of the world.
 
 **For contributors:** 
 
-New content should feel like a recovery or celebration of something worth remembering — a culture, a tradition, a character, a piece of knowledge.
+New content should feel like a recovery or celebration of something worth remembering - a culture, a tradition, a character, a piece of knowledge.
 
 ---
 
@@ -52,7 +52,7 @@ Imagination is the spark that resists The Void. Where The Void is absence and em
 ---
 
 ### ❤️ Spirit
-*"To connect, to care, to create — these are the tenets of rebellion."*
+*"To connect, to care, to create - these are the tenets of rebellion."*
 
 Spirit is community, connection, and care. The Void is not just the absence of memory or imagination - it is the absence of Spirit: the slow erosion of community, the retreat into indifference, the replacement of care with convenience.
 
