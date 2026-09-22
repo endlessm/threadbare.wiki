@@ -181,3 +181,11 @@ Do not trust everyone who claims to want to save the kingdom. Some wish to
 restore Eridya, while others only wish to control the power that slumbers
 beneath its ruins."
 
+## Design game-over transition
+
+By @tef1cita
+
+https://github.com/endlessm/threadbare/issues/1390
+
+https://github.com/user-attachments/assets/e32b3078-1288-4483-bd73-41e52633b5b2
+
