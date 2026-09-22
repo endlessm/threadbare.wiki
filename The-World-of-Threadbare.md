@@ -114,7 +114,7 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 - [[Alfeus AllPatch]] - High Rector of the University of the Unseen. Grand philosopher. Professor of KnitWitch Studies.
 - [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven. Grand Matriarch of Mend Magic. Revered Threadbare historian. 
 - [[Lint ReWeaver]] - 
-- [[Moss Mothball]] - Wandering monk of the Order of the Humming Hem, currently based in Linenville on the Linen Lakes.  
+- [[Moss MothBane]] - Wandering monk of the Order of the Humming Hem, currently based in Linenville.  
 - [[Willomena WanderWeave]] - Elder and Chief Cartographer at the Observatory of the Unseen
 - [[Pippa PatchWork]] - Chief Architect of Frays End, and lecturer at the University of the Unseen.
 - [[Perrin PageSpun]] - 
