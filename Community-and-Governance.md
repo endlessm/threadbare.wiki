@@ -1,6 +1,6 @@
-# 🌐 Core Thread 5 — Community & Governance
+# 🌐 Core Thread 5 - Community & Governance
 
-Threadbare is an open-source project built by the Endless Access team and a growing community of contributors from around the world — including learners, educators, artists, musicians, developers, and game designers.
+Threadbare is an open-source project built by the Endless Access team and a growing community of contributors from around the world - including learners, educators, artists, musicians, developers, and game designers.
 
 This Core Thread covers how the Threadbare community is organised, how we work together, and the rules and processes that keep contributions fair, legal, and high quality.
 
@@ -25,10 +25,10 @@ Anyone can join the community to find a place to help out. See the [Threadbare r
 | [Discord](https://discord.gg/threadbare) | Real-time discussion with the team |
 | Pull Requests | Contribute code, assets, or StoryQuests |
 
-**New contributors** — browse [good first issues](https://github.com/endlessm/threadbare/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to find something to tackle.
+**New contributors** - browse [good first issues](https://github.com/endlessm/threadbare/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to find something to tackle.
 
 ### Language
-Threadbare's code, comments, and development discussion are written in **English**. If English is not your first language, don't worry — it's not the first language for about half of the core team at Endless Access, and contributions in other languages are welcome for StoryQuest content.
+Threadbare's code, comments, and development discussion are written in **English**. If English is not your first language, don't worry - it's not the first language for about half of the core team at Endless Access, and contributions in other languages are welcome for StoryQuest content.
 
 ---
 
@@ -46,12 +46,12 @@ In brief: all dialogue in the game and all community interaction should be respe
 
 All contributions to Threadbare must be under open-source licenses that allow the game to be distributed freely on the web, PC, mobile, and potentially consoles.
 
-➡️ [[Licensing]] — Full guide to asset and code licensing, acceptable licenses, AI-generated assets, and how to annotate files
+➡️ [[Licensing]] - Full guide to asset and code licensing, acceptable licenses, AI-generated assets, and how to annotate files
 
 **In brief:**
 - Original **code** → [MPL 2.0](https://www.mozilla.org/en-US/MPL/2.0/)
 - Original **assets** (art, audio) → [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-- Third-party assets must be under a compatible license — **check before you use them**
+- Third-party assets must be under a compatible license - **check before you use them**
 - Assets may not knowingly infringe somebody else's intellectual property
 
 ---
@@ -60,27 +60,27 @@ All contributions to Threadbare must be under open-source licenses that allow th
 
 Threadbare is a game for people aged **13 and older**, designed for use in homes, classrooms, and beyond.
 
-➡️ [[Content Guidelines]] — Full guide to themes, violence, language, and appropriate content
+➡️ [[Content Guidelines]] - Full guide to themes, violence, language, and appropriate content
 
 ---
 
 ## Contributing
 
-➡️ [[Contributing]] — The full contribution guide covering coding style, language conventions, Godot conventions, PR format, and co-authorship
+➡️ [[Contributing]] - The full contribution guide covering coding style, language conventions, Godot conventions, PR format, and co-authorship
 
 ---
 
 ## The Review Process
 
 ### Reviewing General Contributions
-Anyone can review pull requests — not just maintainers. Community review helps contributors improve their work and helps maintainers focus their attention where it's most needed.
+Anyone can review pull requests, not just maintainers. Community review helps contributors improve their work and helps maintainers focus their attention where it's most needed.
 
-➡️ [[Reviewing Contributions]] — Playtesting checklist, style/legal/attribution review, fixing issues on behalf of submitters, and the squash-merge strategy
+➡️ [[Reviewing Contributions]] - Playtesting checklist, style/legal/attribution review, fixing issues on behalf of submitters, and the squash-merge strategy
 
 ### Reviewing StoryQuest Submissions
 StoryQuest PRs can be large and complex. This guide covers the technical process of reviewing them locally.
 
-➡️ [[Reviewing a StoryQuest submission]] — Git commands for checking file scope, detecting orphan resources, finding large files, and crediting multiple authors
+➡️ [[Reviewing a StoryQuest submission]] - Git commands for checking file scope, detecting orphan resources, finding large files, and crediting multiple authors
 
 ---
 
@@ -105,7 +105,7 @@ All pull requests are merged using **Squash and merge**. The PR title and descri
 
 A running record of artwork, sound, and game design contributed to Threadbare by the community.
 
-➡️ [[Contributed artwork]] — Enemy concepts, UI assets, sound effects, music, level designs, and more
+➡️ [[Contributed artwork]] - Enemy concepts, UI assets, sound effects, music, level designs, and more
 
 ---
 
