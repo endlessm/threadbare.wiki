@@ -22,9 +22,9 @@ Empirical observation across the Threadbare continuum confirms that the Void pro
 See Fig. II: Comparative Vein Morphology under Low Wisp Illumination
 
 ### Void Blisters
-The secondary manifestation, Void Blisters, appear as bulbous swellings along areas of advanced Creep. Each blister is a half-spherical protuberance, semi-translucent and filled with a viscous, ink-black substance of indeterminate origin. The rhythm of their pulsation has been measured at approximately 3.4 beats per minute—roughly in time with a Wisp’s resting luminance cycle.
+The secondary manifestation, Void Blisters, appear as bulbous swellings along areas of advanced Creep. Each blister is a half-spherical protuberance, semi-translucent and filled with a viscous, ink-black substance of indeterminate origin. The rhythm of their pulsation has been measured at approximately 3.4 beats per minute, roughly in time with a Wisp’s resting luminance cycle.
 
-Upon rupture, a Blister releases its tar-like contents, which immediately spread new filaments of Void Creep along the surrounding weave. Attempts at containment (see Mend Experiments, Vol. LXIV) proved futile, as the material desiccates rapidly, leaving behind no residue—only the faint scent of scorched paper and rain on stone.
+Upon rupture, a Blister releases its tar-like contents, which immediately spread new filaments of Void Creep along the surrounding weave. Attempts at containment (see Mend Experiments, Vol. LXIV) proved futile, as the material desiccates rapidly, leaving behind no residue, only the faint scent of scorched paper and rain on stone.
 
 See Appendix IV: Chemical V Analysis by Prof. Spindlewort, Everlasting Library - University of the Unseen
 
