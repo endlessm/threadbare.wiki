@@ -8,7 +8,7 @@ Godot has excellent documentation on [importing audio samples](https://docs.godo
 
 Sound effects should be submitted in WAV format. WAV is an uncompressed lossless audio format, but Godot compresses the files during export. 16-bit samples at 44 kHz is plenty.
 
-Each sound effect should be short - typically 1—2 seconds at most.
+Each sound effect should be short - typically 1-2 seconds at most.
 
 ### Music
 
