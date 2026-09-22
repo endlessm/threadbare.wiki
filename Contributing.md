@@ -182,6 +182,6 @@ Co-authored-by: Alice Jones <alice.jones@example.com>
 If you're not sure how to do this, the Threadbare maintainers will be happy to
 help.
 
-In [Reviewing a StoryQuest submission](#Reviewing-a-StoryQuest-submission#giving-credit-to-multiple-learners) there is a command to obtain the line for any GitHub user given.
+In [[Reviewing-a-StoryQuest-submission#giving-credit-to-multiple-learners]] there is a command to obtain the line for any GitHub user given.
 
 [co-authored-by]: https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors
