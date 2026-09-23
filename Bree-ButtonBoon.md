@@ -32,6 +32,9 @@ In return, her wares range from the practical (mending potions, stitch-tonics, s
 
 ## The Button Archive
 
+> "Ah, now this old one is not a very big button, but it was a very big day." <br >
+-- Bree ButtonBoon, when asked about a certain button in her collection.
+
 Bree calls her collection the Archive, though never within earshot of the Everlasting Library. To everyone else it looks like chaos: a thimble-sized pearl button sits beside one carved from river-stone, a button from a child's first coat rests against one prised from a soldier's collar. To Bree, the order is perfectly clear. Buttons are kept beside the buttons whose stories they "get on with."
 
 Among the Threadlings of Fray's End it is widely believed that as long as Bree keeps a button, its story cannot be fully lost to the Void. Whether this is true, or simply a comfort people tell each other, no one has proven. The Observatory of the Unseen has noted, without drawing conclusions, that Void Creep seems reluctant to follow her.
@@ -49,9 +52,6 @@ Hester follows Bree's route as best she can, usually arriving a few days late. T
 
 > "Don't show me the button. Tell me about the coat." 
 -- Bree ButtonBoon
-
-> "Ah, now this old one is not a very big button, but it was a very big day." 
--- Bree ButtonBoon, when asked about a certain button in her collection.
 
 
 
