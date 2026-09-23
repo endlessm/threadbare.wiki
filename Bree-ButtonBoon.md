@@ -71,7 +71,7 @@ Hester follows Bree's route as best she can, usually arriving a few days late. T
 - Gus GrommetGrab, traveller.
 
 5 Spools 
-<img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" />
+<img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" />
 
 "I'd rather not say what I traded. She'd rather not say either, which is why I trust her. Five stars. The fifth is folded away on a shelf, where it belongs."
 -- Prue PleatPress, Threadling of Linenville, discreet customer.
