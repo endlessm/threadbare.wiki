@@ -48,7 +48,7 @@ The Brown Button. The single four-hole button on the front of her own coat. Not 
 
 Dr. Hester HookenEye, researcher at the [Observatory of the Unseen](https://github.com/endlessm/threadbare/wiki/The-Observatory-of-the-Unseen) has committed her entire life's work to cataloguing the origin of every button Bree has ever held. Her dissertation, A Taxonomy of the ButtonBoon Collection, Volume One, is currently several hundred years in progress and has not yet finished its introduction.
 
-> "Don't show me the button. Tell me about the coat." 
+> "Don't show me the button. Tell me about the coat." <br >
 -- Bree ButtonBoon
 
 ---
