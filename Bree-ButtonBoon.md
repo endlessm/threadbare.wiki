@@ -58,21 +58,19 @@ Hester follows Bree's route as best she can, usually arriving a few days late. T
 
 ## Reviews 
 
-5 Spools
+<img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" />
 "I went in with solid silver cufflinks and came out with nothing. Went back next week with the button my little brother swallowed when we were six, and she gave me a potion, a map, and a hug. I still don't know what the exchange rate is." 
 -- Tobin TaggleThread, Threadling of Frays End.
 
-5 Spools
+<img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" />
 "Brought her three jars of buttons, my whole life's savings. She picked one. One! A tiny glass one off the lantern coat my great, great grandfather wore on the shores of the Lucent Lakes, back before... well, she gave me a bundle of Memory Twill and told me to keep the other jars for future trades."
 -- Lottie LaceLoop, Threadling of LoomLit.
 
-1 Spool
+<img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" />
 "Brought her a sack of forty buttons I'd found on the road. She asked where each one came from. I told her I'd found them, on the road.' She said that wasn't much of a story and walked away."
 - Gus GrommetGrab, traveller.
-
-5 Spools 
+ 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" />
-
 "I'd rather not say what I traded. She'd rather not say either, which is why I trust her. Five stars. The fifth is folded away on a shelf, where it belongs."
 -- Prue PleatPress, Threadling of Linenville, discreet customer.
 
