@@ -80,17 +80,17 @@ Dr. Hester HookenEye, researcher at the [Observatory of the Unseen](https://gith
 -- Tilly ToggleTuft, aged seven, Threadling of Fray's End.
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
-"Found a button deep in the Memoir Mines, on a vein nobody's worked in a thousand years. I couldn't tell her whose it was. She looked at it through her loupe for a long time, then she told me. Now I can't stop thinking about them." <br >
--- Clem ClaspCobble, miner.
+"Found a button deep in the Memoir Mines, on a seam of Memory nobody's worked in a thousand years. I couldn't tell her whose it was. She looked at it for a long time, then she told me." <br >
+-- _Clem ClaspCobble, miner, The Memoir Mines._
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "Went back ten years later to buy back my father's button. She found it in seconds among a thousand pockets. Wouldn't sell it, but let me hold it while she told me the story I'd told her. She told it better." <br >
--- Hollis HemHollow, Threadling of Frays End, returning customer
+-- _Hollis HemHollow, Frays End_
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "Her prices make no sense and she's ruining the market. Also, she remembered my name from a button I lost when I was four. Anyway. She's ruining the market." <br >
--- Silas SatinSlip, Merchant - LinenVille
+-- _Silas SatinSlip, Merchant, LinenVille_
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "Traded her the button off my wedding coat. She asked who sewed it on. I said my mother, the night before, by candlelight, crying the whole time. Bree gave the button back and said I'd need it more than she would. Then she gave me the potion anyway." <br >
--- Wilf WickerWeave, Threadling of Frays End
+-- _Wilf WickerWeave, Frays End_
