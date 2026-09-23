@@ -1,4 +1,4 @@
-> "Every button is the last thing holding something together. I just like to know what."</em></p>
+> "A button's just a promise that two sides will stay together. Most of them keep that promise longer than people do." 
 -- Bree ButtonBoon
 
 ---
@@ -15,6 +15,9 @@ She is small, quick, and slightly stooped, as if permanently leaning in to liste
 She wears a jeweller's loupe on a ribbon around her neck and a thimble on every finger of her left hand, and pulls a small, overloaded handcart known affectionately as the Rattle, stacked with tins, jars, and drawers that do not always close.
 
 ## The Button Trade
+
+> "Gold is cheap. Anyone can find gold. Try finding the button off your grandmother's Sunday dress. Now that's treasure." 
+-- Bree ButtonBoon
 
 Bree's prices are famous for making no sense at all. A cracked horn button from a stranger's boot might buy a Threadling a potion that would cost a week's wages in Fray's End. A gleaming silver button from a nobleman's cuff might buy nothing, because the nobleman "never noticed it was gone, so what's there to tell?"
 
@@ -50,11 +53,9 @@ Hester follows Bree's route as best she can, usually arriving a few days late. T
 > "Ah, now this old one is not a very big button, but it was a very big day." 
 -- Bree ButtonBoon, when asked about a certain button in her collection.
 
-> "Gold is cheap. Anyone can find gold. Try finding the button off your grandmother's Sunday dress. Now that's treasure." 
--- Bree ButtonBoon
 
-> "A button's just a promise that two sides will stay together. Most of them keep that promise longer than people do." 
--- Bree ButtonBoon
+
+
 
 ## Reviews 
 
