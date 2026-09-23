@@ -72,13 +72,13 @@ Hester follows Bree's route as best she can, usually arriving a few days late. T
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "Brought her a sack of forty buttons I'd found on the road. She asked where each one came from. I told her I'd found them, on the road.' She said that wasn't much of a story and walked away." <br >
-- Gus GrommetGrab, traveller. <br >
+-- Gus GrommetGrab, traveller. <br >
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "Told her a made-up story about a pirate's button. She handed it back with and said 'Lovely. Now the real one.' The real one was that I found it in my soup. She gave me two potions."
 -- Barney BuckleBright, Threadling of Frays End.
 
-"I gave her the button off my bear's eye. She gave me a sweet and a new eye for my bear, and said to tell him she's keeping the old one safe. He can see better now. He says thank you."
+"I gave her the button that had been my teddy bear's eye. I couldn't sew it back on. She gave me a sweet and a sewed on a new button eye for my bear."
 
 Tilly ToggleTuft, aged seven, Threadling of Fray's End, very satisfied customer
 
