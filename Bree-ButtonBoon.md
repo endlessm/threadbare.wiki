@@ -78,28 +78,22 @@ Hester follows Bree's route as best she can, usually arriving a few days late. T
 "Told her a made-up story about a pirate's button. She handed it back with and said 'Lovely. Now the real one.' The real one was that I found it in my soup. She gave me two potions."
 -- Barney BuckleBright, Threadling of Frays End.
 
+<img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "I gave her the button that had been my teddy bear's eye. I couldn't sew it back on. She gave me a sweet and a sewed on a new button eye for my bear."
+-- Tilly ToggleTuft, aged seven, Threadling of Fray's End.
 
-Tilly ToggleTuft, aged seven, Threadling of Fray's End, very satisfied customer
-
-"Found a button deep in the Memoir Mines, on a vein nobody's worked in a hundred years. I couldn't tell her whose it was. She looked at it through her loupe for a long time, then she told me. Now I can't stop thinking about them."
-
-Clem ClaspCobble, miner, unsettled customer
+<img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
+"Found a button deep in the Memoir Mines, on a vein nobody's worked in a thousand years. I couldn't tell her whose it was. She looked at it through her loupe for a long time, then she told me. Now I can't stop thinking about them."
+-- Clem ClaspCobble, miner.
 
 "Went back ten years later to buy back my father's button. She found it in seconds among a thousand pockets. Wouldn't sell it, but let me hold it while she told me the story I'd told her. She told it better."
-
-Hollis HemHollow, Threadling of Frays End, returning customer
+-- Hollis HemHollow, Threadling of Frays End, returning customer
 
 "Her prices make no sense and she's ruining the market. Also, she remembered my name from a button I lost when I was four. Anyway. She's ruining the market."
+-- Silas SatinSlip, rival merchant, reluctant admirer
 
-Silas SatinSlip, rival merchant, reluctant admirer
-
-"I mended her coat once. It took three days. Before I stitched shut each pocket, she told me what was in it. I have never been so tired, or so well-read."
-
-Maud MendWell, KnitWitch
 
 "Traded her the button off my wedding coat. She asked who sewed it on. I said my mother, the night before, by candlelight, crying the whole time. Bree gave the button back and said I'd need it more than she would. Then she gave me the potion anyway."
-
-Wilf WickerWeave, Threadling of Fray's End, customer, sort of
+-- Wilf WickerWeave, Threadling of Fray's End, customer, sort of
 
 "Page 4,112. Still establishing terminology." Dr. Hester HookenEye, Observatory of the Unseen, on the progress of her dissertation
