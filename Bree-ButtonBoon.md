@@ -69,7 +69,8 @@ Hester follows Bree's route as best she can, usually arriving a few days late. T
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" />
 "Brought her a sack of forty buttons I'd found on the road. She asked where each one came from. I told her I'd found them, on the road.' She said that wasn't much of a story and walked away." <br >
 - Gus GrommetGrab, traveller.
-<br >
+
+
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" />
 "I'd rather not say what I traded. She'd rather not say either, which is why I trust her."
 -- Prue PleatPress, Threadling of Linenville, discreet customer.
