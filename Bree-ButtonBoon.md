@@ -86,7 +86,8 @@ Hester follows Bree's route as best she can, usually arriving a few days late. T
 "Found a button deep in the Memoir Mines, on a vein nobody's worked in a thousand years. I couldn't tell her whose it was. She looked at it through her loupe for a long time, then she told me. Now I can't stop thinking about them."
 -- Clem ClaspCobble, miner.
 
-"Went back ten years later to buy back my father's button. She found it in seconds among a thousand pockets. Wouldn't sell it, but let me hold it while she told me the story I'd told her. She told it better."
+<img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
+"Went back ten years later to buy back my father's button. She found it in seconds among a thousand pockets. Wouldn't sell it, but let me hold it while she told me the story I'd told her. She told it better." <br >
 -- Hollis HemHollow, Threadling of Frays End, returning customer
 
 "Her prices make no sense and she's ruining the market. Also, she remembered my name from a button I lost when I was four. Anyway. She's ruining the market."
