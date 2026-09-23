@@ -59,15 +59,15 @@ Hester follows Bree's route as best she can, usually arriving a few days late. T
 ## Reviews 
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" />
-"I went in with solid silver cufflinks and came out with nothing. Went back next week with the button my little brother swallowed when we were six, and she gave me a potion, a map, and a hug. I still don't know what the exchange rate is." 
+"I went in with solid silver cufflinks and came out with nothing. Went back next week with the button my little brother swallowed when we were six, and she gave me a potion, a map, and a hug. I still don't know what the exchange rate is." <br >
 -- Tobin TaggleThread, Threadling of Frays End.
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" />
-"Brought her three jars of buttons, my whole life's savings. She picked one. One! A tiny glass one off the lantern coat my great, great grandfather wore on the shores of the Lucent Lakes, back before... well, she gave me a bundle of Memory Twill and told me to keep the other jars for future trades."
+"Brought her three jars of buttons, my whole life's savings. She picked one. One! A tiny glass one off the lantern coat my great, great grandfather wore on the shores of the Lucent Lakes, back before... well, she gave me a bundle of Memory Twill and told me to keep the other jars for future trades." <br >
 -- Lottie LaceLoop, Threadling of LoomLit.
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" />
-"Brought her a sack of forty buttons I'd found on the road. She asked where each one came from. I told her I'd found them, on the road.' She said that wasn't much of a story and walked away."
+"Brought her a sack of forty buttons I'd found on the road. She asked where each one came from. I told her I'd found them, on the road.' She said that wasn't much of a story and walked away." <br >
 - Gus GrommetGrab, traveller.
  
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" />
