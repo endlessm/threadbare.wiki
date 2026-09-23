@@ -1,4 +1,4 @@
-> "A button's just a promise that two sides will stay together. Most of them keep that promise longer than people do." 
+> "A button's just a promise that two sides will stay together. Most of them keep that promise longer than people do." <br >
 -- Bree ButtonBoon
 
 ---
@@ -16,7 +16,7 @@ She wears a jeweller's loupe on a ribbon around her neck and a thimble on every 
 
 ## The Button Trade
 
-> "Gold is cheap. Anyone can find gold. Try finding the button off your grandmother's Sunday dress. Now that's treasure." 
+> "Gold is cheap. Anyone can find gold. Try finding the button off your grandmother's Sunday dress. Now that's treasure." <br >
 -- Bree ButtonBoon
 
 Bree's prices are famous for making no sense at all. A cracked horn button from a stranger's boot might buy a Threadling a potion that would cost a week's wages in Fray's End. A gleaming silver button from a nobleman's cuff might buy nothing, because the nobleman "never noticed it was gone, so what's there to tell?"
