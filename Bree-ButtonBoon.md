@@ -1,4 +1,4 @@
-> "A button's just a promise that two sides will stay together. Most of them keep that promise longer than people do." <br >
+> "A button's just a promise that two sides will stay together. Most of them keep that promise longer than Threadlings do." <br >
 -- Bree ButtonBoon
 
 ---
