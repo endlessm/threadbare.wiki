@@ -67,34 +67,33 @@ Hester follows Bree's route as best she can, usually arriving a few days late. T
 -- Lottie LaceLoop, Threadling of LoomLit.
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
-"I'd rather not say what I traded. She'd rather not say either, which is why I trust her."
--- Prue PleatPress, Threadling of Linenville, discreet customer. <br >
+"I'd rather not say what I traded. She'd rather not say either, which is why I trust her." <br >
+-- Prue PleatPress, Threadling of Linenville, discreet customer. 
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "Brought her a sack of forty buttons I'd found on the road. She asked where each one came from. I told her I'd found them, on the road.' She said that wasn't much of a story and walked away." <br >
 -- Gus GrommetGrab, traveller. <br >
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
-"Told her a made-up story about a pirate's button. She handed it back with and said 'Lovely. Now the real one.' The real one was that I found it in my soup. She gave me two potions."
+"Told her a made-up story about a pirate's button. She handed it back with and said 'Lovely. Now the real one.' The real one was that I found it in my soup. She gave me two potions." <br >
 -- Barney BuckleBright, Threadling of Frays End.
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
-"I gave her the button that had been my teddy bear's eye. I couldn't sew it back on. She gave me a sweet and a sewed on a new button eye for my bear."
+"I gave her the button that had been my teddy bear's eye. I couldn't sew it back on. She gave me a sweet and a sewed on a new button eye for my bear." <br >
 -- Tilly ToggleTuft, aged seven, Threadling of Fray's End.
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
-"Found a button deep in the Memoir Mines, on a vein nobody's worked in a thousand years. I couldn't tell her whose it was. She looked at it through her loupe for a long time, then she told me. Now I can't stop thinking about them."
+"Found a button deep in the Memoir Mines, on a vein nobody's worked in a thousand years. I couldn't tell her whose it was. She looked at it through her loupe for a long time, then she told me. Now I can't stop thinking about them." <br >
 -- Clem ClaspCobble, miner.
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "Went back ten years later to buy back my father's button. She found it in seconds among a thousand pockets. Wouldn't sell it, but let me hold it while she told me the story I'd told her. She told it better." <br >
 -- Hollis HemHollow, Threadling of Frays End, returning customer
 
-"Her prices make no sense and she's ruining the market. Also, she remembered my name from a button I lost when I was four. Anyway. She's ruining the market."
--- Silas SatinSlip, rival merchant, reluctant admirer
+<img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
+"Her prices make no sense and she's ruining the market. Also, she remembered my name from a button I lost when I was four. Anyway. She's ruining the market." <br >
+-- Silas SatinSlip, Merchant - LinenVille
 
-
-"Traded her the button off my wedding coat. She asked who sewed it on. I said my mother, the night before, by candlelight, crying the whole time. Bree gave the button back and said I'd need it more than she would. Then she gave me the potion anyway."
--- Wilf WickerWeave, Threadling of Fray's End, customer, sort of
-
-"Page 4,112. Still establishing terminology." Dr. Hester HookenEye, Observatory of the Unseen, on the progress of her dissertation
+<img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
+"Traded her the button off my wedding coat. She asked who sewed it on. I said my mother, the night before, by candlelight, crying the whole time. Bree gave the button back and said I'd need it more than she would. Then she gave me the potion anyway." <br >
+-- Wilf WickerWeave, Threadling of Frays End
