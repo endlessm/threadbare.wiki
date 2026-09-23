@@ -3,16 +3,15 @@
 
 ---
 
-Known across Threadbare as the Button Collector, Bree ButtonBoon can be found wandering nearly anywhere in the fraying world, trading unusual wares, potions, powerups, and even rare stories for buttons. Her collection is vast, deliberately mismatched, and entirely without a system anyone else has ever been able to identify. A scholar at the Observatory of the Unseen has devoted her whole career to tracing the origins of every button in it, and is currently several hundred years into her dissertation.
+Known across Threadbare as the Button Collector, Bree ButtonBoon can be found wandering nearly anywhere in the fraying world, trading unusual wares, potions, powerups, and even rare stories for buttons. Her collection is vast, deliberately mismatched, and entirely without a system anyone else has ever been able to identify. A scholar at the Observatory of the Unseen has devoted her whole career to tracing the origins of every button in it, and is currently several hundred years into her studies.
 
-Threadlings who trade with Bree quickly learn that the buttons themselves are never quite the point. She asks after a button's history before she'll take it: where it came from, what it was sewn to, who lost it, and how. It is said that Bree remembers every single story behind every single button in her keeping. Some believe her collection is less an economy than a private, portable archive. A library of buttons, not books. Small fastenings holding the last thread of stories that might otherwise have come entirely undone.
-Appearance
+Threadlings who trade with Bree quickly learn that the buttons themselves are never quite the point. She asks after a button's history before she'll take it: where it came from, what it was sewn to, who lost it, and how. It is said that Bree remembers every single story behind every single button in her keeping. Some believe her collection is less an economic system than a private, portable archive. A library of buttons, not books. Small fastenings holding the last thread of stories that might otherwise have come entirely undone.
 
-You usually hear Bree before you see her. She moves through the world with a soft, constant clatter, like a jar of teeth being gently shaken, or rain on a tin roof that has not quite made up its mind.
+You usually hear Bree before you see her. She moves through the world with a soft, constant clatter, like a jar of beads being gently shaken.
 
-She is small, quick, and slightly stooped, as if permanently leaning in to listen. Her coat is the first thing anyone remembers: a long, patched greatcoat whose lining is nothing but pockets, hundreds of them, sewn inside pockets inside pockets, each one fastened with a different button. Nobody, Bree included, has ever counted them. Her outer coat carries only a single button, a plain brown one with four holes, which she has never traded and never explained.
+She is small, quick, and slightly stooped, as if permanently leaning in to listen. Her coat is the first thing anyone remembers: a long, patched greatcoat covered in pockets, hundreds of them, pockets on top of and inside other pockets, each one fastened with a different button. Nobody, Bree included, has ever counted them.
 
-She wears a jeweller's loupe on a ribbon around her neck and a thimble on every finger of her left hand, and pulls a small, overloaded handcart known affectionately as the Rattle, stacked with tins, jars, and drawers that do not always close.
+She wears buttons as jewelry, and a button rings on every finger of her left hand, and pulls a small, overloaded handcart known affectionately as The Rattler, an old trading cart, filled with bits and bobs, trinkets, buttons (mostly), and bottles and scrolls, etc. Worn and well travelled. To be placed near her when she appears in the game. Bree is a wandering Button Trader.
 
 ## The Button Trade
 
@@ -40,22 +39,19 @@ Bree calls her collection the Archive, though never within earshot of the Everla
 Among the Threadlings of Fray's End it is widely believed that as long as Bree keeps a button, its story cannot be fully lost to the Void. Whether this is true, or simply a comfort people tell each other, no one has proven. The Observatory of the Unseen has noted, without drawing conclusions, that Void Creep seems reluctant to follow her.
 
 Notable Buttons (as told by Bree)
-The Lantern Button. A small brass button, still faintly warm, said to have come from the coat of the last lamplighter of [LoomLit](https://github.com/endlessm/threadbare/wiki/LoomLit) on the night the first lights failed.
-The Starched Button. A perfectly white button from [Linenville](https://github.com/endlessm/threadbare/wiki/Linenville), traded by a resident who asked Bree not to tell anyone where it came from. She hasn't. She has told everyone it came from Linenville, which she maintains is not the same thing.
-The Wandering Button. A toggle of pale bone, said by some to have come from the coat of one of Willomena Wanderweave's missing expedition crew in the Mythical Meadows. Bree will neither confirm nor deny this, and changes the subject to the weather.
+**The Lantern Button**. A small brass button, still faintly warm, said to have come from the coat of the last lamplighter of [LoomLit](https://github.com/endlessm/threadbare/wiki/LoomLit) on the night the first lights failed.
+**The Starched Button**. A perfectly white button from [Linenville](https://github.com/endlessm/threadbare/wiki/Linenville), traded by a resident who asked Bree not to tell anyone where it came from. She hasn't. She has told everyone it came from Linenville, which she maintains is not the same thing.
+**The Wandering Button**. A toggle of pale bone, said by some to have come from the coat of one of Willomena Wanderweave's missing expedition crew in the Mythical Meadows. Bree will neither confirm nor deny this, and changes the subject to the weather.
 The Brown Button. The single four-hole button on the front of her own coat. Not for sale. Not for discussion.
-The Scholar
 
-Dr. Hester HookenEye of the [Observatory of the Unseen](https://github.com/endlessm/threadbare/wiki/The-Observatory-of-the-Unseen) has committed her entire life's work to cataloguing the origin of every button Bree has ever held. Her dissertation, A Provisional Taxonomy of the ButtonBoon Collection, Volume One, is currently several hundred years in progress and has not yet finished its introduction.
+## The Scholar
 
-Hester follows Bree's route as best she can, usually arriving a few days late. The two have met exactly four times. On each occasion Hester has asked to see the full catalogue, and on each occasion Bree has offered to tell her one story instead.
+Dr. Hester HookenEye, researcher at the [Observatory of the Unseen](https://github.com/endlessm/threadbare/wiki/The-Observatory-of-the-Unseen) has committed her entire life's work to cataloguing the origin of every button Bree has ever held. Her dissertation, A Taxonomy of the ButtonBoon Collection, Volume One, is currently several hundred years in progress and has not yet finished its introduction.
 
 > "Don't show me the button. Tell me about the coat." 
 -- Bree ButtonBoon
 
-
-
-
+---
 
 ## Reviews 
 
