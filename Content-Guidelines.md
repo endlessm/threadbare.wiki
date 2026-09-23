@@ -38,13 +38,6 @@ These apply to every quest, LoreQuest or StoryQuest.
 
 ---
 
-## General Rules
-
-Whether you want to create and submit your own StoryQuest, or delve into the Lore o Threadbare with a LoreQuest, there are rules you must follow for content publication within the Threadbare game:
-
-* Language - Never use profanity 
-* 
-
 ## 1. LoreQuests
 
 LoreQuests are the heart of Threadbare. Because they tell the shared story of one world, they follow the house style closely, so every part of the world feels like it was woven from the same cloth.
