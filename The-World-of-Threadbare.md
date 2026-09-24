@@ -52,7 +52,7 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[The Ink Well]] - A damp, dark region of Threadbare. At the centre of this glistening, oily swampland is the Ink Well, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
 - [[The Song Sanctuaries]] - Beautiful and fertile land where almost everything communicates in song. Plants, animals, and of course, people. Their earliest tribal stories told through rhyme and lyric.
 - [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Frays End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.
-- [[The Isles of Imagination]] - A remote and mysterious archipelago far off the Western coast, where they say you can will to life anything you can imagine.
+- [[The Imagine Isles]] - A remote and mysterious archipelago far off the Western coast, where they say you can will to life anything you can imagine. Also known as the Dev Islands. 
 - [[The WeaveWatch Wale]] - A vast mountain range crowning the top of the Great Weave. Home to the Absurdity Abyss and the Observatory of the Obscure, home to Null.
 - [[The Absurdity Abyss]] - An all consuming Void pit in the WeaveWatch Wale. Where the ruined Observatory of the Obscure perches - lair of Null and the Obscurists.
 - [[The SunSpun Sands]] - A seemingly endless desert region of Threadbare, cast in eternal sunshine, within which can be found the fabled Performance Playa, the Diwan Dunes, the SunBleached Bookshop, and the Ballad Barrens.  
