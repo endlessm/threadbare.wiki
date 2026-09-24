@@ -64,7 +64,8 @@ For contributors, If is the patron of every StoryQuest. Each new story brought i
 
 ---
 
-Connections
+##Connections <br>
+
 [Once](https://github.com/endlessm/threadbare/wiki/Once) - the Warp-Setter; set If's first thread as warp
 [Ever](https://github.com/endlessm/threadbare/wiki/Ever) - the Binder; carried the weft across it
 The FirstSpun - the three ultimate beings of the Great Weaving
