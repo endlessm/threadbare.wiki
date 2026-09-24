@@ -2,6 +2,8 @@ FirstSpun - The Spinner - Imagination <br>
 Lord of Imagination, Possibility, Invention, Refuge, Rebellion <br> 
 Most often depicted sitting at a spindle. <br>
 
+## Origins
+
 Before there was anything to remember, and before there was anything to hold together, there was...If.
 
 If is the first of the FirstSpun, the three ultimate beings from whom the Great Weave began. Where Once gave the world its memory and Ever gave it the will to last, If gave it an origin, by wondering what might be there.
