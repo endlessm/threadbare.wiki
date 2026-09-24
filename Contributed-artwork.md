@@ -200,3 +200,9 @@ https://github.com/endlessm/threadbare/issues/1031#issuecomment-5641816848
 By @edwardvilcamonje-max
 
 https://github.com/endlessm/threadbare/issues/1055#issuecomment-5593251942
+
+## Guide on how to design, create, and upload pixel art assets into the game
+
+By @Nox871
+
+https://github.com/endlessm/threadbare/issues/1042#issuecomment-5807200123
