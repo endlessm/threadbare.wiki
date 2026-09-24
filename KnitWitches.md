@@ -1,3 +1,5 @@
+<p align="center"><img width="800" height="133" alt="Knitwitch_Purple_Idle" src="https://github.com/user-attachments/assets/1ffe2895-99c6-4f5f-8637-1bef358cc95f" /></p>
+
 Overview
 
 The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven of needle-and-purl practitioners who can knit a moment back into being, restitch an entire timeline, and cast on a future event where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches fix  its small everyday tears: mend a memory, sooth a spirit, heal a heart.
@@ -66,3 +68,39 @@ Hence the parting gift. A visitor who brings a KnitWitch a true problem rarely l
 **Relationship to the Loom**
 
 The KnitWitches and the Eternal Loom are often spoken of as rivals, and they are not. The Loom weaves; the KnitWitches mend. The Loom cannot stop to fix a single dropped stitch in a bolt of cloth leagues wide, and so the coven walks behind it, needles out, catching what the great weaving lets fall. Threadbare endures because both are true at once: the world is woven whole, and the world is held together by hand.
+
+---
+
+## Resources
+
+### Images
+
+**Knitwitch_Blue_Appear.png**<br>
+<a href="https://github.com/user-attachments/assets/51b71ce7-e893-4e00-8229-61e373cbae0f"><img width="600" height="67" alt="Knitwitch_Blue_Appear" src="https://github.com/user-attachments/assets/51b71ce7-e893-4e00-8229-61e373cbae0f" /></a>
+
+**Knitwitch_Blue_Idle.png**<br>
+<a href="https://github.com/user-attachments/assets/8135df65-7c07-4f39-9e41-36a5288dd500"><img width="600" height="100" alt="Knitwitch_Blue_Idle" src="https://github.com/user-attachments/assets/8135df65-7c07-4f39-9e41-36a5288dd500" /></a>
+
+**Knitwitch_Brown_Appear.png**<br>
+<a href="https://github.com/user-attachments/assets/0ca37e0d-6ed0-47d8-9a8d-3e11cd4b28ab"><img width="600" height="67" alt="Knitwitch_Brown_Appear" src="https://github.com/user-attachments/assets/0ca37e0d-6ed0-47d8-9a8d-3e11cd4b28ab" /></a>
+
+**Knitwitch_Brown_Idle.png**<br>
+<a href="https://github.com/user-attachments/assets/daba9f0b-fc5d-4d5b-80ef-78c8980e28f6"><img width="600" height="100" alt="Knitwitch_Brown_Idle" src="https://github.com/user-attachments/assets/daba9f0b-fc5d-4d5b-80ef-78c8980e28f6" /></a>
+
+**Knitwitch_Green_Appear.png**<br>
+<a href="https://github.com/user-attachments/assets/17eb2449-5a2e-46d2-82ff-35f5fa1233e0"><img width="600" height="67" alt="Knitwitch_Green_Appear" src="https://github.com/user-attachments/assets/17eb2449-5a2e-46d2-82ff-35f5fa1233e0" /></a>
+
+**Knitwitch_Green_Idle.png**<br>
+<a href="https://github.com/user-attachments/assets/cecfd38b-bcbf-4288-ab1b-64054ece7269"><img width="600" height="100" alt="Knitwitch_Green_Idle" src="https://github.com/user-attachments/assets/cecfd38b-bcbf-4288-ab1b-64054ece7269" /></a>
+
+**Knitwitch_Pink_Appear.png**<br>
+<a href="https://github.com/user-attachments/assets/b98984da-2c48-4d47-8ed7-0d0a24bdabe5"><img width="600" height="67" alt="Knitwitch_Pink_Appear" src="https://github.com/user-attachments/assets/b98984da-2c48-4d47-8ed7-0d0a24bdabe5" /></a>
+
+**Knitwitch_Pink_Idle.png**<br>
+<a href="https://github.com/user-attachments/assets/3a500d5b-9761-40d2-ae9d-7a96f128e0c4"><img width="600" height="100" alt="Knitwitch_Pink_Idle" src="https://github.com/user-attachments/assets/3a500d5b-9761-40d2-ae9d-7a96f128e0c4" /></a>
+
+**Knitwitch_Purple_Appear.png**<br>
+<a href="https://github.com/user-attachments/assets/aef53434-a16d-4f96-bb7e-0abb5374f3ce"><img width="600" height="67" alt="Knitwitch_Purple_Appear" src="https://github.com/user-attachments/assets/aef53434-a16d-4f96-bb7e-0abb5374f3ce" /></a>
+
+**Knitwitch_Purple_Idle.png**<br>
+<a href="https://github.com/user-attachments/assets/1ffe2895-99c6-4f5f-8637-1bef358cc95f"><img width="600" height="100" alt="Knitwitch_Purple_Idle" src="https://github.com/user-attachments/assets/1ffe2895-99c6-4f5f-8637-1bef358cc95f" /></a>
