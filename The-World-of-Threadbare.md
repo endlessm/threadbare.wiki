@@ -39,7 +39,7 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 
 ## The FirstSpun
 
-The FirstSpun are the three ultimate beings of Threadbare, the Creators of the Great Weave and the first of all things. From their work came Imagination, Memory, and Spirit, the Core Threads that everything in the world is made of. Scripture and song still argue about how it happened, and the KnitWitches say that is how it should be, since no single telling could hold them. The FirstSpun are not worshipped so much as just ever present and acknowledged - in a child's "what if?", in each "once upon a time", and in every hero's journey. They left behind the Eternal Loom, and the Elders keep it turning, so that the Great Weaving remains an open invitation to anyone who picks up a thread.
+The FirstSpun are the three ultimate beings of Threadbare, the Creators of the Great Weave and the first of all things. From their work came Imagination, Memory, and Spirit, the Core Threads that everything in the world is made of. Scripture and song still argue about how it happened, and the KnitWitches say that is how it should be, since no single telling could hold them. The FirstSpun are not worshipped so much as just ever present and acknowledged - in a child's "what if?", in each "once upon a time", and in every "happy ever after". They left behind the Eternal Loom, and the Elders keep it turning, so that the Great Weaving remains an open invitation to anyone who wants to pick up a thread.
 
 - [[If]] - FirstSpun - Creator of the Great Weave - Keeper of Imagination
 - [[Once]] - FirstSpun - Creator of the Great Weave - Keeper of Memory
