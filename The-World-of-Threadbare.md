@@ -37,7 +37,9 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 
 ---
 
-## The Creators
+## The FirstSpun
+
+The FirstSpun are the three ultimate beings of Threadbare, the Creators of the Great Weave and the first of all things
 
 - [[If]] - FirstSpun - Creator of the Great Weave - Keeper of Imaginaton
 - [[Once]] - FirstSpun - Creator of the Great Weave - Keeper of Memory
