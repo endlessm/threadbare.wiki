@@ -54,13 +54,15 @@ Null does not deny If. Null does something worse: asks If's question, and refuse
 
 What if there were nothing? Null has sat with that question for so long, at the edge of the Absurdity Abyss, that it has hardened into an answer. The Obscurists teach that everything imagined is only a pretty cloth thrown over the empty, and that the honest thing is to pull the cloth away. The KnitWitches put it more simply: If asks what might be. Null asks only what isn't.
 
-Narrative Function
+## Narrative Function
 
 If is not encountered as a character, at least not in any form that can be pointed at. If is learned about, sung about, and felt. Contributors should treat If the way Threadbare treats the Great Weaving itself: a story whose tellings are allowed to differ.
 
 In the main narrative, If's presence runs through every region rich in Imagination, and the StoryWeaver's allies of Imagination echo If's role. In the closing LoomLight Festival, the re-enactment of the Great Weaving casts one ally as the Spinner.
 
 For contributors, If is the patron of every StoryQuest. Each new story brought into Threadbare, drawn from a learner's own life, culture, or wildest imagining, is If's gift at work.
+
+---
 
 Connections
 [Once](https://github.com/endlessm/threadbare/wiki/Once) - the Warp-Setter; set If's first thread as warp
