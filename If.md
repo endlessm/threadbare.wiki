@@ -1,4 +1,4 @@
-If <br> FirstSpun <br> The Spinner <br> Imagination <br> Lord of Imagination, Possibility, Invention, Refuge, Rebellion <br>
+If - FirstSpun - The Spinner - Imagination - Lord of Imagination, Possibility, Invention, Refuge, Rebellion <br>
 
 Before there was anything to remember, and before there was anything to hold together, there was If.
 
