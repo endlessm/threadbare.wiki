@@ -1,3 +1,5 @@
+<p align="center"><img width="800" height="100" alt="mothsache_attack" src="https://github.com/user-attachments/assets/fb5e7e4a-75de-44bd-bb38-ff975b6c5782" /></p>
+
 Memory Moths
 
 Classification: Void-feeder. Primary range: the Memoir Mines. Diet: memory.
@@ -35,3 +37,25 @@ This is very likely the reason behind Moss MothBane's name and her long fascinat
 ## A Village Unmade
 
 Among the half-remembered stories told in Fray's End is one about a settlement whose name nobody can quite agree on anymore, some say it began as Loomlit's sister town, others say it stood somewhere in the Remnant Realms, which is itself telling. The story goes that its people stopped gathering to tell their own history long before the Void ever reached them, and by the time anyone noticed the Moths circling, there was already too little memory left to defend. Within a season the village was gone from every account of it, its name absent even from the road signs that once pointed travelers there. Whether this happened to one village or is simply the shape every forgotten village takes in hindsight is left deliberately open. It is offered here as a legend the Elders tell, not as settled history, in keeping with how much of Threadbare's geography still carries a TBC.
+
+---
+
+## Resources
+
+### Images
+
+**mothsache_attack.png**<br>
+<a href="https://github.com/user-attachments/assets/fb5e7e4a-75de-44bd-bb38-ff975b6c5782"><img width="600" height="75" alt="mothsache_attack" src="https://github.com/user-attachments/assets/fb5e7e4a-75de-44bd-bb38-ff975b6c5782" /></a>
+
+**mothsache_defeat.png**<br>
+<a href="https://github.com/user-attachments/assets/464135d5-10f2-4e42-87c7-53afc830851a"><img width="600" height="450" alt="mothsache_defeat" src="https://github.com/user-attachments/assets/464135d5-10f2-4e42-87c7-53afc830851a" /></a>
+
+**mothsache_idle.png**<br>
+<a href="https://github.com/user-attachments/assets/0129cbde-22c4-4b57-867c-2e1921434860"><img width="600" height="86" alt="mothsache_idle" src="https://github.com/user-attachments/assets/0129cbde-22c4-4b57-867c-2e1921434860" /></a>
+
+**mothsache_move.png**<br>
+<a href="https://github.com/user-attachments/assets/2644c6ec-d9c6-44ab-94ab-1ef082ebc7bd"><img width="576" height="384" alt="mothsache_move" src="https://github.com/user-attachments/assets/2644c6ec-d9c6-44ab-94ab-1ef082ebc7bd" /></a>
+
+### Audio and source files
+
+- [Memory-Moths-audio-and-source-files.zip](https://github.com/user-attachments/files/32623058/Memory-Moths-audio-and-source-files.zip) - Mothsache.aseprite
