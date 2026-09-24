@@ -1,3 +1,5 @@
+<p align="center"><img width="800" height="73" alt="girl_with_button" src="https://github.com/user-attachments/assets/7d6750ce-6eef-4923-883e-5f252932e4b2" /></p>
+
 > "A button's just a promise that two sides will stay together. Most of them keep that promise longer than Threadlings do." <br >
 -- Bree ButtonBoon
 
@@ -99,3 +101,16 @@ Dr. Hester HookenEye, researcher at the [Observatory of the Unseen](https://gith
 
 <img width="41" height="40" alt="Button_Blue_Unthreaded" src="https://github.com/user-attachments/assets/64106763-0ce7-42a4-97f8-d08cb24f9d3c" />
 <img width="41" height="40" alt="Button_Blue_Threaded" src="https://github.com/user-attachments/assets/fd57795b-77b7-4d13-a6b6-c54b9862efe9" />
+
+---
+
+## Resources
+
+### Images
+
+**girl_with_button.png**<br>
+<a href="https://github.com/user-attachments/assets/7d6750ce-6eef-4923-883e-5f252932e4b2"><img width="600" height="55" alt="girl_with_button" src="https://github.com/user-attachments/assets/7d6750ce-6eef-4923-883e-5f252932e4b2" /></a>
+
+### Audio and source files
+
+- [Bree-ButtonBoon-audio-and-source-files.zip](https://github.com/user-attachments/files/32622941/Bree-ButtonBoon-audio-and-source-files.zip) - girl_with_button.aseprite
