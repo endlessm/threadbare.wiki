@@ -1,4 +1,6 @@
-FirstSpun - The Spinner - Imagination <br> Lord of Imagination, Possibility, Invention, Refuge, Rebellion <br>
+FirstSpun - The Spinner - Imagination <br> 
+Lord of Imagination, Possibility, Invention, Refuge, Rebellion <br> 
+Most often depicted sitting at a spindle. <br>
 
 Before there was anything to remember, and before there was anything to hold together, there was...If.
 
@@ -9,7 +11,7 @@ If is the first of the FirstSpun, the three ultimate beings from whom the Great 
 
 Scripture and song differ, as they always do, on how it happened. The telling most often heard around the campfires of the Performance Playa goes like this.
 
-If sat at the very edge of nothing, holding a spindle with no fibre on it. There was nothing to spin, and no one to spin for. So If asked a question into the nothing: what if? And the question itself became fibre. Soft, pale, barely there, like the first fluff of a dandelion clock. If caught it, gave it a twist, and let the spindle drop. The spindle turned. The fibre held. And there, turning slowly in the empty, was the first thread.
+If sat at the very edge of nothing, holding nothing. There was nothing to spin, and no one to spin for. So If asked a question into the nothing..."what if?" And the answer was fibre. Soft, pale, barely visible in the darkness. If caught it, gently moving it through elegant fingers. This was the first thread. If asked 
 
 Spinners in Frays End still teach this story to their apprentices, for a practical reason. Fibre without twist is only fluff. It falls apart at the first tug. It is the twist that makes a thread, and it was If who gave the first fibre its twist. Every thread spun since, of wool or wonder, has been spun the same way.
 
