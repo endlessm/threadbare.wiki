@@ -189,3 +189,8 @@ https://github.com/endlessm/threadbare/issues/1390
 
 https://github.com/user-attachments/assets/e32b3078-1288-4483-bd73-41e52633b5b2
 
+## Design of a New Stealth Minigame Variant
+
+By @ElMatixpe
+
+https://github.com/endlessm/threadbare/issues/1031#issuecomment-5641816848
