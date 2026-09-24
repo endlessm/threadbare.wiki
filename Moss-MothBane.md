@@ -1,3 +1,5 @@
+<p align="center"><img width="800" height="67" alt="monk_idle" src="https://github.com/user-attachments/assets/ec2ab45e-afc1-4dd5-8eed-497987c62301" /></p>
+
 Moss MothBane belongs to the Order of the Humming Hem, a monastic line devoted to the belief that the world is not broken, even as the Void creeps and blooms its way closer to Frays End, but simply out of tune, and that healing is a matter of finding the right note, then holding it long enough for the world to remember. Woven to life in the Song Sanctuaries, she now walks the fraying edges of existence, most recently through LinenVille, humming the world slowly back to health.
 
 > "A hem doesn't stop a thing from fraying. It just strengthens the garment where it counts, at the end. That's all I've ever tried to be for this world, the one you can count on to be there at the end."  <br >
@@ -32,3 +34,16 @@ Whether such a song is possible is a subject of much disagreement within the Ord
 
 > "I was quiet for such a long time because to me, silence was the first and most important step. To hear the world hum in the beating of a bees wings, the flapping of a sheet in the wind, the cry of a newly woven Patchling, or the breathy whisper of the Void, that is the key to learning how to hum back at it with any meaning or impact."  
 — Moss MothBane - Sister of the Order of the Humming Hem
+
+---
+
+## Resources
+
+### Images
+
+**monk_idle.png**<br>
+<a href="https://github.com/user-attachments/assets/ec2ab45e-afc1-4dd5-8eed-497987c62301"><img width="600" height="50" alt="monk_idle" src="https://github.com/user-attachments/assets/ec2ab45e-afc1-4dd5-8eed-497987c62301" /></a>
+
+### Audio and source files
+
+- [Moss-MothBane-audio-and-source-files.zip](https://github.com/user-attachments/files/32623067/Moss-MothBane-audio-and-source-files.zip) - monk.aseprite
