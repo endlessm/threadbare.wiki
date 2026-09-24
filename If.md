@@ -21,18 +21,18 @@ No two tellings describe If the same way, and the KnitWitches say this is entire
 
 Of the three FirstSpun, If is the most playful. The Elders of the Eternal Loom tell young Threadlings that the Imagine Isles carry If's temperament. A region of hope, exploration, imagination, and wonder. 
 
-## What If Gave
+## If's Gift
 
 When the first Threadlings were woven into the world - the Elders, children of the creators - each of the FirstSpun gave them a gift. If's gift was the ability to picture a world slightly different from the one in front of them. To create for themselves using the threads of the world around them. Some say If is why they themselves exist. 
 
 > "The world began with an if, and so did you." <br>
 -- Old Threadling saying from parent to child. 
 
-If is the oldest and most powerful gift a Threadling has - The first shelter was a hollow until someone saw a home in it. The first mended coat was a torn one until someone patched it up. Every tool, every cure, every road, every song began as an if in someone's mind. The Observists of the University of the Unseen are fond of saying that imagination is not fantasy, but architecture, designs drafted before there is even ground to build on.
+If's gift is the oldest and most powerful gift a Threadling has - The first shelter was a hollow until someone saw a home in it. The first mended coat was a torn one until someone patched it up. Every tool, every cure, every road, every song began as an if in someone's mind. The Observists of the University of the Unseen are fond of saying that imagination is not fantasy, but architecture, designs drafted before there is even ground to build on.
 
-If and the Others
+## If, Once, and Ever
 
-If spins. Once takes what If has spun and sets it long and taut as warp, so that it will be remembered. Ever carries the weft across it, binding thread to thread, so that it will last. Without the other two, If's threads would drift off like seed on the wind, beautiful and gone. Imagination without Memory is creativity without roots.
+If spins. Once takes what If has been spun and sets it long and taut as warp, so that it will be remembered. Ever carries the weft across it, binding thread to thread, so that it will last. Without the other two, If's threads would drift off like smoke on the wind, temporary and lost. Imagination without Memory is creativity without canvas.
 
 There is an old nursery rhyme, sung in the Song Sanctuaries, about the three of them at work:
 
@@ -44,7 +44,7 @@ And together the wove Threadbare, a long time ago. <br>
 
 Where If is Felt
 
-If is not worshipped so much as noticed. Threadlings say If leans in whenever a child asks what if?, and that the quiet thrill of a new idea arriving is the brush of If's spindle passing close by.
+If is not worshipped so much as noticed and acknowledged. Threadlings say If leans in whenever a child asks what if?, and that the quiet thrill of a new idea arriving is the brush of If's spindle passing close by.
 
 If's spinning is felt most strongly in the places where the Weave is still unsettled. The Mythical Meadows, alive the way a dream is alive, are said to be where If's spindle never quite stopped turning. The tents of the Performance Playa change shape overnight in If's honour. And the Isles of Imagination, adrift and ever-changing, are called by some sailors If's Scraps: the offcuts of a world If is still deciding on.
 
