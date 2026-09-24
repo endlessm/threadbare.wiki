@@ -174,7 +174,7 @@ Contributions that don't go directly to the game repository are welcome too! Exa
 - A new sound effect.
 - A new sprite.
 
-They should be delivered in GitHub, as comments or attachments. Please don't rely on external websites for sending files. This has some constraints though. Check https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files for the existing constraints. Talk to maintainers if you can't attach your contribution.
+They should be delivered in GitHub, as comments or attachments. Please don't rely on external websites for sending files. This has some constraints though. Check https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files for the existing constraints. Talk to maintainers if you can't attach your contribution. Also you can check how others did it in [[Contributed artwork]].
 
 ### Multiple authors
 
