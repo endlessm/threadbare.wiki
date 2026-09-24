@@ -15,17 +15,20 @@ If sat at the very edge of nothing, holding nothing. There was nothing to spin, 
 
 Spinners in Frays End still teach this story to their apprentices, for a practical reason. Fibre without twist is only fluff. It falls apart at the first tug. It is the twist that makes a thread, and it was If who gave the first fibre its twist. Every thread spun since, of wool or wonder, has been spun the same way.
 
-Nature
+## Depictions
 
-No two tellings describe If the same way, and the KnitWitches say this is entirely the point. If is most often pictured as a figure whose outline is never quite finished, as though still being imagined, trailing a spindle that turns in the air on a thread of light. Some tellings give If a laugh like a door opening onto a room you did not know was there. Others say If never finishes a sentence, because the end of a sentence is where a new question begins.
+No two tellings describe If the same way, and the KnitWitches say this is entirely the point. If is most often pictured as a figure whose outline is never quite finished, as though still being imagined, trailing a spindle that turns a thread of light. Some tell of If as a laughing entity, often depicted with a wide smile, while others show their mouth and sometimes eyes as open doors. Rare depictions show If as a child, a Patchling playing with a wheel, and sometimes the wheel is a world. 
 
-Of the three FirstSpun, If is the most playful, and the most dangerous. The Elders of the Eternal Loom warn young StoryWeavers that the Isles of Imagination still carry If's temperament: imagine carefully, and the Isles will build you a bridge where there was only cliff; imagine carelessly, and they will imagine you right back.
+Of the three FirstSpun, If is the most playful. The Elders of the Eternal Loom tell young Threadlings that the Imagine Isles carry If's temperament. A region of hope, exploration, imagination, and wonder. 
 
-What If Gave
+## What If Gave
 
-When the first Threadlings were woven into the world, each of the FirstSpun gave them a thread of their own. If's gift was the ability to picture a world slightly different from the one in front of them.
+When the first Threadlings were woven into the world - the Elders, children of the creators - each of the FirstSpun gave them a gift. If's gift was the ability to picture a world slightly different from the one in front of them. To create for themselves using the threads of the world around them. Some say If is why they themselves exist. 
 
-It is the oldest and most dangerous gift a Threadling carries. The first shelter was a hollow until someone saw a home in it. The first mended coat was a torn one until someone pictured it whole. Every tool, every cure, every road, every song began as a picture in someone's mind, and every picture began with If. Observists at the University of the Unseen are fond of saying that imagination is not fantasy, but architecture, drafted before there is ground to build on.
+> "The world began with an if, and so did you." <br>
+-- Old Threadling saying from parent to child. 
+
+If is the oldest and most powerful gift a Threadling has - The first shelter was a hollow until someone saw a home in it. The first mended coat was a torn one until someone patched it up. Every tool, every cure, every road, every song began as an if in someone's mind. The Observists of the University of the Unseen are fond of saying that imagination is not fantasy, but architecture, designs drafted before there is even ground to build on.
 
 If and the Others
 
@@ -33,7 +36,11 @@ If spins. Once takes what If has spun and sets it long and taut as warp, so that
 
 There is an old nursery rhyme, sung in the Song Sanctuaries, about the three of them at work:
 
-If said, "Let's." <br> Once said, "Wait." <br> Ever said, "Together." <br> And so they did.
+> If spun a thread from nothing, thin as air,
+Once laid it out so it would always be there,
+Ever wove across it, added knots, to and fro,
+And together the wove Threadbare, a long time ago. <br>
+-- Childrens nursery rhyme 
 
 Where If is Felt
 
