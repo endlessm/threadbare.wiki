@@ -1,10 +1,11 @@
 FirstSpun - The Spinner - Imagination <br> Lord of Imagination, Possibility, Invention, Refuge, Rebellion <br>
 
-Before there was anything to remember, and before there was anything to hold together, there was If.
+Before there was anything to remember, and before there was anything to hold together, there was...If.
 
-If is the first of the FirstSpun, the three ultimate beings from whom the Great Weave began. Where Once gave the world its memory and Ever gave it the will to last, If gave it the only thing that has to come first: a reason to begin. Out of nothing, not darkness, not silence, but nothing at all, If drew the first thread of all creation, simply by wondering what might be there, if something were.
+If is the first of the FirstSpun, the three ultimate beings from whom the Great Weave began. Where Once gave the world its memory and Ever gave it the will to last, If gave it an origin, by wondering what might be there.
 
-"Every story ever told began with a question nobody had thought to ask yet. The very first question belonged to If." <br>
+> "Every story ever told began with a question nobody had thought to ask yet. This is the power of If." <br>
+-- Elder of the Eternal Loom
 
 Willomena WanderWeave - Elder and Chief Cartographer of the Observatory of the Unseen
 The First Question
