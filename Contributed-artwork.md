@@ -194,3 +194,9 @@ https://github.com/user-attachments/assets/e32b3078-1288-4483-bd73-41e52633b5b2
 By @ElMatixpe
 
 https://github.com/endlessm/threadbare/issues/1031#issuecomment-5641816848
+
+## Write five snippets of lore a player could find in the game
+
+By @edwardvilcamonje-max
+
+https://github.com/endlessm/threadbare/issues/1055#issuecomment-5593251942
