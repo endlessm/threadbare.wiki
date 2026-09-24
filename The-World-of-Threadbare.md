@@ -37,6 +37,12 @@ No one remembers how the world came to be called Threadbare. That story, too, is
 
 ---
 
+## The Creators
+
+- [[If]] - FirstSpun - Creator of the Great Weave - Keeper of Imaginaton
+- [[Once]] - FirstSpun - Creator of the Great Weave - Keeper of Memory
+- [[Ever]] - FirstSpun - Creator of the Great Weave - Keeper of Spirit
+
 ## Geography of Threadbare
 
 ### Regions
