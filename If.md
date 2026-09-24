@@ -5,7 +5,7 @@ Before there was anything to remember, and before there was anything to hold tog
 If is the first of the FirstSpun, the three ultimate beings from whom the Great Weave began. Where Once gave the world its memory and Ever gave it the will to last, If gave it an origin, by wondering what might be there.
 
 > "Every story ever told began with a question nobody had thought to ask yet. This is the power of If." <br>
--- Willomena WanderWeave - Chief Cartographer of the Observatory of the Unseen
+-- Willomena WanderWeave - Chief Cartographer of the University of the Unseen
 
 Scripture and song differ, as they always do, on how it happened. The telling most often heard around the campfires of the Performance Playa goes like this.
 
