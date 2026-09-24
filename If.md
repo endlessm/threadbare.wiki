@@ -63,16 +63,3 @@ In the main narrative, If's presence runs through every region rich in Imaginati
 For contributors, If is the patron of every StoryQuest. Each new story brought into Threadbare, drawn from a learner's own life, culture, or wildest imagining, is If's gift at work.
 
 ---
-
-##Connections <br>
-
-[Once](https://github.com/endlessm/threadbare/wiki/Once) - the Warp-Setter; set If's first thread as warp
-[Ever](https://github.com/endlessm/threadbare/wiki/Ever) - the Binder; carried the weft across it
-The FirstSpun - the three ultimate beings of the Great Weaving
-[The Great Weaving](https://github.com/endlessm/threadbare/wiki/The-Great-Weaving) - the founding act If began
-[The Eternal Loom](https://github.com/endlessm/threadbare/wiki/The-Eternal-Loom) - the loom the FirstSpun left behind
-[Core Threads](https://github.com/endlessm/threadbare/wiki/Core-Threads) - Imagination
-[The Isles of Imagination](https://github.com/endlessm/threadbare/wiki/The-Isles-of-Imagination) - If's Scraps
-[The Mythical Meadows](https://github.com/endlessm/threadbare/wiki/The-Mythical-Meadows) - where If's spindle never stopped
-[Performance Playa](https://github.com/endlessm/threadbare/wiki/Performance-Playa) - tents that change shape in If's honour
-[Null](https://github.com/endlessm/threadbare/wiki/Null) - who asked If's question and refused to answer it
