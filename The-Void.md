@@ -1,3 +1,5 @@
+<p align="center"><img width="192" height="64" alt="dust-cloud" src="https://github.com/user-attachments/assets/e7952db3-3929-4694-be82-17260db737ed" /></p>
+
 # The Void
 
 > *"The Void is not the beast at the gate, but the gate left unlocked, the watch unkept, the beacon unlit, the alarm unsung."*
@@ -82,3 +84,16 @@ These primary sources provide different perspectives on The Void - personal, his
 ---
 
 *Part of [[The Game World]] | See also: [[Core Pillars]], [[The Void Pack]], [[World]]*
+
+---
+
+## Resources
+
+### Images
+
+**dust-cloud.png**<br>
+<a href="https://github.com/user-attachments/assets/e7952db3-3929-4694-be82-17260db737ed"><img width="192" height="64" alt="dust-cloud" src="https://github.com/user-attachments/assets/e7952db3-3929-4694-be82-17260db737ed" /></a>
+
+### Audio and source files
+
+- [The-Void-audio-and-source-files.zip](https://github.com/user-attachments/files/32623075/The-Void-audio-and-source-files.zip) (The_Void_Bloom.ogg, The_Void_Creep_Intro.ogg, The_Void_Creep_Loop.ogg, The_Void_Creep_Outro.ogg, The_Void_Still.ogg)
