@@ -1,3 +1,5 @@
+<p align="center"><img width="288" height="96" alt="skin_tones_test" src="https://github.com/user-attachments/assets/62fbfe90-063a-4c35-90fc-8de2ac98fea2" /></p>
+
 ##Threadlings
 
 See also: <br>
@@ -96,3 +98,97 @@ The generational names are also capitalised when used as nouns. "She was a Yarnl
 When used as adjectives they remain capitalised. "The Patchling ward of Fray's End hospital."
 Not every character's generational stage needs to be stated explicitly, but it should be known by the writer and should inform how the character is written.
 The Elders of the Eternal Loom are Weavelings, as are any other elderly figures of significance. The word Elder refers to their role; Weaveling refers to their stage of life. Both can be used, and both carry meaning.
+
+---
+
+## Resources
+
+### Images
+
+**skin_tones_test.png**<br>
+<a href="https://github.com/user-attachments/assets/62fbfe90-063a-4c35-90fc-8de2ac98fea2"><img width="288" height="96" alt="skin_tones_test" src="https://github.com/user-attachments/assets/62fbfe90-063a-4c35-90fc-8de2ac98fea2" /></a>
+
+**townie-idle-body_001.png**<br>
+<a href="https://github.com/user-attachments/assets/6bfdf4a4-353f-4e0e-ac4e-b03e104833d2"><img width="288" height="96" alt="townie-idle-body_001" src="https://github.com/user-attachments/assets/6bfdf4a4-353f-4e0e-ac4e-b03e104833d2" /></a>
+
+**townie-idle-body_002.png**<br>
+<a href="https://github.com/user-attachments/assets/c195b5c4-6fa5-4337-bab2-ded56080163f"><img width="288" height="96" alt="townie-idle-body_002" src="https://github.com/user-attachments/assets/c195b5c4-6fa5-4337-bab2-ded56080163f" /></a>
+
+**townie-idle-body_002.dy_-12.png**<br>
+<a href="https://github.com/user-attachments/assets/93131f70-5e47-442c-a825-f4a158e1317c"><img width="288" height="96" alt="townie-idle-body_002 dy_-12" src="https://github.com/user-attachments/assets/93131f70-5e47-442c-a825-f4a158e1317c" /></a>
+
+**townie-idle-body_003.dx_-4.dy_-16.png**<br>
+<a href="https://github.com/user-attachments/assets/0faa6140-1b71-4893-a5d5-62077d80c441"><img width="288" height="96" alt="townie-idle-body_003 dx_-4 dy_-16" src="https://github.com/user-attachments/assets/0faa6140-1b71-4893-a5d5-62077d80c441" /></a>
+
+**townie-idle-hair_001.png**<br>
+<a href="https://github.com/user-attachments/assets/aaaf6031-00f8-4a45-8883-109895301c58"><img width="288" height="96" alt="townie-idle-hair_001" src="https://github.com/user-attachments/assets/aaaf6031-00f8-4a45-8883-109895301c58" /></a>
+
+**townie-idle-hair_002.png**<br>
+<a href="https://github.com/user-attachments/assets/c08c0f67-8a25-42db-b487-e9c2a7097edd"><img width="288" height="96" alt="townie-idle-hair_002" src="https://github.com/user-attachments/assets/c08c0f67-8a25-42db-b487-e9c2a7097edd" /></a>
+
+**townie-idle-hair_003.png**<br>
+<a href="https://github.com/user-attachments/assets/3c65753b-30b4-4bc7-84a4-b2864856e6c7"><img width="288" height="96" alt="townie-idle-hair_003" src="https://github.com/user-attachments/assets/3c65753b-30b4-4bc7-84a4-b2864856e6c7" /></a>
+
+**townie-idle-hair_004.png**<br>
+<a href="https://github.com/user-attachments/assets/c2ab835a-c336-4832-91f2-c0228edc0406"><img width="288" height="96" alt="townie-idle-hair_004" src="https://github.com/user-attachments/assets/c2ab835a-c336-4832-91f2-c0228edc0406" /></a>
+
+**townie-idle-hair_005.png**<br>
+<a href="https://github.com/user-attachments/assets/057b49cb-0d64-4b2a-a85b-879326554bb7"><img width="288" height="96" alt="townie-idle-hair_005" src="https://github.com/user-attachments/assets/057b49cb-0d64-4b2a-a85b-879326554bb7" /></a>
+
+**townie-idle-hair_006.png**<br>
+<a href="https://github.com/user-attachments/assets/b76eb1f2-94db-4351-a86f-59a6989c3fec"><img width="288" height="96" alt="townie-idle-hair_006" src="https://github.com/user-attachments/assets/b76eb1f2-94db-4351-a86f-59a6989c3fec" /></a>
+
+**townie-idle-hair_007.png**<br>
+<a href="https://github.com/user-attachments/assets/ee82b2e8-6091-45e5-96cf-d972530fe11f"><img width="288" height="96" alt="townie-idle-hair_007" src="https://github.com/user-attachments/assets/ee82b2e8-6091-45e5-96cf-d972530fe11f" /></a>
+
+**townie-idle-hair_008.png**<br>
+<a href="https://github.com/user-attachments/assets/641c874e-bf77-41ad-a225-27c4f751a14c"><img width="288" height="96" alt="townie-idle-hair_008" src="https://github.com/user-attachments/assets/641c874e-bf77-41ad-a225-27c4f751a14c" /></a>
+
+**townie-idle-hair_009.png**<br>
+<a href="https://github.com/user-attachments/assets/b30fa258-f80e-48e8-a8ab-3100a67f1ac4"><img width="288" height="96" alt="townie-idle-hair_009" src="https://github.com/user-attachments/assets/b30fa258-f80e-48e8-a8ab-3100a67f1ac4" /></a>
+
+**townie-idle-hair_010.png**<br>
+<a href="https://github.com/user-attachments/assets/41266d8b-5063-40e7-9cb0-86fff82ba3f7"><img width="288" height="96" alt="townie-idle-hair_010" src="https://github.com/user-attachments/assets/41266d8b-5063-40e7-9cb0-86fff82ba3f7" /></a>
+
+**townie-idle-head_001.png**<br>
+<a href="https://github.com/user-attachments/assets/e09be74b-7ccd-4385-9d00-2d752460e2be"><img width="288" height="96" alt="townie-idle-head_001" src="https://github.com/user-attachments/assets/e09be74b-7ccd-4385-9d00-2d752460e2be" /></a>
+
+**townie-idle-head_002.png**<br>
+<a href="https://github.com/user-attachments/assets/a48ca111-babd-41dd-9f5c-2a3e00fdc727"><img width="288" height="96" alt="townie-idle-head_002" src="https://github.com/user-attachments/assets/a48ca111-babd-41dd-9f5c-2a3e00fdc727" /></a>
+
+**townie-idle-head_003.png**<br>
+<a href="https://github.com/user-attachments/assets/1e7c9eaf-5be8-43fe-8e6d-88e90d314d2a"><img width="288" height="96" alt="townie-idle-head_003" src="https://github.com/user-attachments/assets/1e7c9eaf-5be8-43fe-8e6d-88e90d314d2a" /></a>
+
+**townie-idle-head_004.png**<br>
+<a href="https://github.com/user-attachments/assets/87585d34-8452-4fae-878f-634feab04568"><img width="288" height="96" alt="townie-idle-head_004" src="https://github.com/user-attachments/assets/87585d34-8452-4fae-878f-634feab04568" /></a>
+
+**townie-idle-head_005.png**<br>
+<a href="https://github.com/user-attachments/assets/9ed25b00-f53e-4459-8c5a-81d26478f5c6"><img width="288" height="96" alt="townie-idle-head_005" src="https://github.com/user-attachments/assets/9ed25b00-f53e-4459-8c5a-81d26478f5c6" /></a>
+
+**townie-idle-head_006.png**<br>
+<a href="https://github.com/user-attachments/assets/951dd3e5-702f-4942-be43-ca89c50f0bdb"><img width="288" height="96" alt="townie-idle-head_006" src="https://github.com/user-attachments/assets/951dd3e5-702f-4942-be43-ca89c50f0bdb" /></a>
+
+**townie-idle-head_007.png**<br>
+<a href="https://github.com/user-attachments/assets/752e99fc-5276-46e4-a2e4-aa8cd8c06642"><img width="288" height="96" alt="townie-idle-head_007" src="https://github.com/user-attachments/assets/752e99fc-5276-46e4-a2e4-aa8cd8c06642" /></a>
+
+**townie-idle-legs_001.png**<br>
+<a href="https://github.com/user-attachments/assets/8862d43b-0664-43e8-b152-f1014d9eb985"><img width="288" height="96" alt="townie-idle-legs_001" src="https://github.com/user-attachments/assets/8862d43b-0664-43e8-b152-f1014d9eb985" /></a>
+
+**townie-idle-legs_002.dy_-6.png**<br>
+<a href="https://github.com/user-attachments/assets/e73afed1-f82c-4d88-9d67-ccd45b6f01da"><img width="288" height="96" alt="townie-idle-legs_002 dy_-6" src="https://github.com/user-attachments/assets/e73afed1-f82c-4d88-9d67-ccd45b6f01da" /></a>
+
+**townie-idle-legs_003.dy_-12.png**<br>
+<a href="https://github.com/user-attachments/assets/9ebb915a-0784-4873-8ea8-6af4362d9b4d"><img width="288" height="96" alt="townie-idle-legs_003 dy_-12" src="https://github.com/user-attachments/assets/9ebb915a-0784-4873-8ea8-6af4362d9b4d" /></a>
+
+**townie-walk-legs_001.png**<br>
+<a href="https://github.com/user-attachments/assets/7873e6ad-ba82-48ec-bd57-5dc1b21fd0d5"><img width="288" height="96" alt="townie-walk-legs_001" src="https://github.com/user-attachments/assets/7873e6ad-ba82-48ec-bd57-5dc1b21fd0d5" /></a>
+
+**townie-walk-legs_002.dy_-6.png**<br>
+<a href="https://github.com/user-attachments/assets/7cb8cf65-653a-4fff-a868-183b6a50b1dc"><img width="288" height="96" alt="townie-walk-legs_002 dy_-6" src="https://github.com/user-attachments/assets/7cb8cf65-653a-4fff-a868-183b6a50b1dc" /></a>
+
+**townie-walk-legs_003.dy_-12.png**<br>
+<a href="https://github.com/user-attachments/assets/62c63d8b-421f-43fb-a63b-485bac15b3b6"><img width="288" height="96" alt="townie-walk-legs_003 dy_-12" src="https://github.com/user-attachments/assets/62c63d8b-421f-43fb-a63b-485bac15b3b6" /></a>
+
+### Audio and source files
+
+- [Threadlings-audio-and-source-files.zip](https://github.com/user-attachments/files/32623069/Threadlings-audio-and-source-files.zip) (AxeWood.ogg, HammerSound.ogg, skin_tones_test.aseprite, townie.aseprite)
