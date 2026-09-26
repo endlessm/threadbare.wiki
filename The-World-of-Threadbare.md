@@ -66,7 +66,7 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[The Parable Pass]] - A crossing point referenced in accounts of Void events.
 - [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now largely consumed by The Void.
 - [[The Remnant Realms]] A land of crumbling citadels, lost empires, and relics buried in dust. Ancient roads still lead through ruins, where odd remnants of old stories are scattered. Some say these are the stories that were never finished.
-- [[The Allegory Abyss]] A deep gouge in the landscape, filled with poetry and prose. Once home of the great Bards of Threadbare, this land is said to be riddled now with Word Eaters and Dream Hunters.
+- [[The Allegory Abyss]] A deep gouge in the landscape, filled with poetry and prose. Once home of the great Bards of Threadbare, this land is said to be riddled now with Dream Hunters.
 - [[The Memoir Mines]] A vast system of forgotten tunnels, each the result of memory mining. Each tunnel now echoes with the lost fragments of a life story - personal histories and biographical tales. Watched over by Memory Moths, floating on wings made of books, on drafts of whispering voices.
 
 ### Towns and Cities
@@ -99,13 +99,13 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[KnitWitches]] - Keepers of the continuity of Threadbare. Ancient practitioners of Magic, including Mend Magic, Purl Power, WeftWards, and Seam Sight - a discipline devoted to binding moments, memories, and living things into the fabric of the world so that they cannot be forgotten.
 - [[Wish Wisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
 - [[Hushrooms]] - Sentient fungi that warn the StoryWeaver of danger nearby.
-- [[InkDrinkers]] - Mosquito-like creatures that swarm from The Void to drain the ink from books, leaving them blank and empty — draining the Spirit of the world.
+- [[InkDrinkers]] - Mosquito-like creatures that swarm from The Void to drain the ink from books, leaving them blank and empty - draining the Spirit of the world.
 - [[Storyvores]] - Savage, goblin-like creatures made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
 - [[Memory Moths]] - Tiny flying creatures with pages for wings, carrying the missing parts of unfinished stories to StoryWeavers.
 - [[Inkling]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
 
 ### Factions and Houses
-- [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
+- [[The Elders]] - Ancient story keepers woven on the Eternal Loom by the FirstSpun, bearing books that contain the last remaining stories of Threadbare.
 - [[The Fray]] - The collective name for the creatures born from The Fraying. Enemies of the StoryWeaver. Mischievous denizens of the Void. 
 - [[ClothBorn Coven]] - The ancient and magical house of the High KnitWitches. Sanctuary of all manner of magical creatures. Led by the High KnitWitch Noria NeedleNest.  
 - [[InkKeepers]] - The merchants, miners, and hosts of Threadbare. Ancient custodians of the world's ink supply, and the quiet, indispensable backbone of its creative culture.
@@ -148,11 +148,11 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 
 ## The Void
 
-The central threat of Threadbare. Not a monster, not a storm, not a tyrant — but the absence of culture, memory, and care made manifest.
+The central threat of Threadbare. Not a monster, not a storm, not a tyrant - but the absence of culture, memory, and care made manifest.
 
 ➡️ [[The Void]]
 
-### Lore Exemplars — Understanding The Void
+### Lore Exemplars - Understanding The Void
 
 These in-world documents illuminate the nature of The Void through the eyes of Threadbare's characters. Each is written by Stephen Reid, Creative Director of Threadbare, as a narrative exemplar for contributors.
 
