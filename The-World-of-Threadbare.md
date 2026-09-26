@@ -45,6 +45,8 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[Once]] - FirstSpun - Creator of the Great Weave - Keeper of Memory
 - [[Ever]] - FirstSpun - Creator of the Great Weave - Keeper of Spirit
 
+---
+
 ## Geography of Threadbare
 
 ### Regions
@@ -97,7 +99,6 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[Storyvores]] - Savage, goblin-like creatures made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
 - [[Memory Moths]] - Tiny flying creatures with pages for wings, carrying the missing parts of unfinished stories to StoryWeavers.
 - [[Inkling]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
-
 
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers confined to the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
