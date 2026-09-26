@@ -44,6 +44,6 @@ For contributors, Vigil is the right voice for perseverance, courage in the dark
 - [[Ever]] - his parent, the Binder
 - [[The Elders]] - his order
 - [[The Eternal Loom]] - which he keeps as a LoomWarden
-- [[Whim WonderWeft]] and [[Echo OnceHeard]] - his fellow LoomWardens
+- [[Whim]] and [[Echo OnceHeard]] - his fellow LoomWardens
 - [[Threadbare Plot]] - and the recovery of Ever's Shuttle
 - [[Null]] - who stole the Shuttle, and whose third denial is *Never*
