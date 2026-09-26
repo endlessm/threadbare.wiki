@@ -1,6 +1,6 @@
 **Name:** The Imagine Isles <br>
 **Type:** Region (archipelago) <br>
-**Formerly Known As:** Dev Island, Dev Archipelago (retired terms; see *A Note on Names*) <br>
+**Also Known As:** The Dev Archipelago, a series of islands within the Imagine Isles. Formerly Dev Island (see *A Note on Names*) <br>
 **Location:** Adrift in the deep currents of the Void, beyond the tattered hem of the Fraying. One shore is tethered to Frays End by a single bridge <br>
 **Core Thread:** Imagination <br>
 **Patron:** If, the Spinner of What Might Be <br>
@@ -118,7 +118,7 @@ The Imagine Isles are the in-world home of Threadbare's game design templates an
 
 ## A Note on Names
 
-This region was previously called **Dev Island** and later the **Dev Archipelago**, and those names still appear in older resources, learning materials and parts of the project's files (for example `dev_archipelago.tscn`). They are retired. **The Imagine Isles** is the preferred name in all new writing, dialogue and documentation. A single inhabitant is an **Imagine Islander**.
+Both names are correct. **The Imagine Isles** is the name of the whole region. **The Dev Archipelago** is a series of islands within the Imagine Isles: Threadbare's learning and exploration zone for game development learners, and the name used in parts of the project's files (for example `dev_archipelago.tscn`). The older name **Dev Island** is retired. A single inhabitant is an **Imagine Islander**.
 
 Older lore has also used *the Imagined Isles* and *the Isles of Imagination*. These should be read as the same place, and updated to *the Imagine Isles* when those pages are next edited.
 
