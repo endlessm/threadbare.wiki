@@ -7,7 +7,7 @@ Ruby RagRuffle is the loudest pen in Frays End, and the star reporter of the Dai
 
 ## Rags to Rags
 
-Ruby did not start out writing the news. She started out collecting it, in the most literal sense. As a young Threadling she worked as a rag-picker for the Daily Rag's paper mill, gathering cast-off cloth from the gutters and mending-bins of Frays End to be pulped and pressed into the paper the city reads each morning. The Rag has always been printed on rag paper, which means that every edition is made, quite literally, from the old coats, worn-out curtains, and outgrown Sunday best of the city itself.
+Ruby did not start out writing the news. She started out collecting it, in the most literal sense. As a young Threadling she worked as a rag-picker for the Daily Rag's paper mill, gathering cast-off cloth from the gutters and mending-bins of Frays End to be pulped and pressed into the paper the city reads each morning. The Rag has always been printed on rag paper, which means that every edition is made, quite literally, from the old coats, worn-out curtains, and outgrown jumpers of the city itself.
 
 Ruby could never bring herself to pulp a scrap without first wondering whose it had been. She began asking. Then she began writing the answers down, in the margins of delivery slips, on the backs of her hands, and eventually on the editor's desk, uninvited, where they were printed the following morning under the headline MYSTERY OF THE ONE-SLEEVED WEDDING COAT: WHO WORE IT, AND WHERE IS THE OTHER ARM? It sold out by noon. She has not stopped since.
 
