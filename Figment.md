@@ -1,50 +1,50 @@
 **Name:** Figment <br>
 **Threadling-given name:** To come <br>
-**Title / Role:** Elder of the Eternal Loom, the Templates Elder of the Imagine Isles <br>
+**Title / Role:** Elder of the Eternal Loom, Archivist of Ideas <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[If]] <br>
 **Core Thread:** Imagination <br>
-**Home:** The Imagine Isles, including the Dev Archipelago <br>
+**Home:** The Everlasting Library, Frays End <br>
 **Status:** Active <br>
-**Themes:** Invention, Practice, Experiment, Openness, Teaching <br>
+**Themes:** Ideas, Possibility, Patience, Second Chances, Hope <br>
 
 ---
 
-> *"Everything real was a figment first. The trick is to keep imagining it until it gives in."* <br>
+> *"No idea is ever wasted. Some of them are simply early."* <br>
 -- Figment
 
 ## Identity
 
-Figment is a child of If, and the only Elder of the Eternal Loom who lives on the Imagine Isles rather than in Frays End. He is the Templates Elder: the keeper of the patterns every island is built from, and of the practice swatches from which all learning on the Isles begins. The Island Keepers who tend each of the charted isles all learned their craft from him.
+Figment is a child of If, and the archivist of ideas at the Everlasting Library. Where Page keeps the stories that were told and Muse keeps the stories that were made, Figment keeps everything that came before them: the notions, sketches, half-thoughts and what-ifs that were imagined once and never carried any further.
 
-He is patient, eccentric, and occasionally forgetful. He cannot always remember what a particular tool was *for*, only that a StoryWeaver will surely work it out. He is never happier than when a StoryWeaver takes one of his patterns and turns it into something he never imagined.
+He is quiet, fussy, and deeply sentimental, with a magpie's eye for anything unfinished. He has been known to follow a Threadling for an entire afternoon because they muttered *"I had an idea once..."* and then stopped.
 
-## The Figments of the Isles
+## The Archive of the Unfinished
 
-A figment is something that exists only in the imagination. Figment has spent his whole long life proving that this need not stay true.
+A figment is something that exists only in the imagination. Most of them fade. A Threadling pictures a better roof, a stranger song, a different ending, and then gets distracted, and the picture drifts away.
 
-The Elders say he was the first to discover what the Imagine Isles could do. Adrift in the currents beyond the Fraying, on the thinnest and least settled cloth in the world, anything imagined carefully enough begins to take shape. Figment imagined a bridge where there was only cliff, and it held. He imagined a meadow where there was only sand, and it grew. And then, not carefully enough, he imagined a sheep.
+The Elders say that in the earliest days, these lost figments simply returned to If, to be spun again one day. But Figment could not bear to see them go. He began to catch them, gently, the way one might catch a dandelion seed, and to keep them. Over the long ages his collection grew into an archive of its own within the Everlasting Library: shelf upon shelf of ideas no one finished, each labelled in his tiny, careful hand.
 
-The String-Stealing Sheep of the Isles are said to be Figment's earliest figments, and the one experiment he has never managed to un-imagine. He is secretly very proud of them.
+Figment does not keep them to hoard them. He keeps them to give away. When a Threadling comes to the Library stuck, uninspired, or certain they have nothing new to offer, Figment takes down an old, unfinished idea, blows the dust off, and asks if they would like to try it. Much of what is beautiful in *Threadbare* began, the Elders say, as someone else's figment.
 
-From these beginnings came everything the Isles teach. Figment realised that if he could imagine a thing into being, he could also show others how he had done it. Every practice quest, every pattern, every template on the Isles is one of his figments, left deliberately open so that any StoryWeaver can turn the cloth, see how it was made, and imagine something new of their own.
+Since the Void came, Figment's work has become urgent. Forgotten things are what the Void feeds on, and an idea no one remembers is the easiest thing in the world to lose. His archive is one of the last places in *Threadbare* where the unfinished is still safe.
 
 ## Depictions
 
-Figment wears the colours of the order, almost entirely hidden under practice pieces: squares and scraps of every weave, pinned, tacked and tied all over his robes, many unfinished, some deliberately wrong. A sheep is usually somewhere nearby. His book is a pattern book, and every pattern in it has been copied, changed and returned by someone else.
+Figment is bowed like all Elders, and more stooped than most, from years spent peering at small labels on high shelves. He wears the colours of the order, with a pair of spectacles pushed up onto his forehead and forgotten there. His book is a catalogue, thousands of entries long, and every entry begins with the same two words: *what if*.
 
 ## Narrative Function
 
-Figment is the resident Elder of the Imagine Isles, and the keeper of *Threadbare*'s templates and learning curriculum. He is the Elder StoryWeavers meet when they cross the bridge from Frays End to learn, practise, and play.
+Figment is the Elder of ideas and possibilities within the Everlasting Library. He is a natural source of hints, lost designs, and forgotten plans, and a quiet ally against Null's first denial, *Not*: every idea he keeps is proof that the world could still be otherwise.
 
-For contributors, Figment is the voice of every template, practice quest and learning module. When a new island drifts in from the Blank Bolts, it is Figment who imagines its first pattern.
+For contributors, Figment belongs to anyone who has ever abandoned an idea. He is the patron of drafts, concepts, prototypes and second attempts.
 
 ---
 
 ## Connections
 
-- [[If]] - his parent, whose swatches the Isles are
+- [[If]] - his parent
 - [[The Elders]] - his order
-- [[The Imagine Isles]] - his home, including the Dev Archipelago
-- [[Creating a StoryQuest]] - where every learner's first figment begins
-- [[Venture]] - who waits on the Selvedge Strand beside him
+- [[The Everlasting Library]] - his home, and his archive
+- [[Muse]] - his brother of If, who helps makers finish what they start
+- [[Null]] - whose denial *Not* his archive quietly refutes
