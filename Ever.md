@@ -20,14 +20,14 @@ This is Ever's work, and Ever's nature. Spirit is not any single thread. It is w
 
 ## Depictions
 
-Ever is never pictured at rest. While the most popular imagery shows a wowan in flight above a vibrant landscape or at the top of a maps of the Great Weave, Ever is often glimpsed only in motion - a blur, a swoosh, a beam of light, or a flicker between two Threadlings in conversation. The tellings say that Ever exists in the warmth that stays in a room after the last guest leaves, the hum of a crowd after the song has ended, or the changing skyline on every horizon. Others say Ever has no form at all, only a direction, which is always forward, no matter which way you are facing. 
+Ever is never pictured at rest. While the most popular imagery shows a wowan in flight above a vibrant landscape or at the top of a maps of the Great Weave, Ever is often glimpsed only in motion - a blur, a swoosh, a beam of light, or a flicker between two Threadlings in conversation. The tellings say that Ever exists in the warmth that stays in a room after the last guest leaves, the hum of a crowd after the song has ended, or the changing skyline on every horizon. Others say Ever has no form at all, only a direction, which is always forward, no matter which way you are facing. Where Ever is given hands, they carry Ever's Shuttle: the shuttle of the First Loom, on which the Great Weave was made, that first carried the weft across Once's warp. The shuttles of the Eternal Loom are said to descend from it. It was kept for ages at Frays End by the LoomWardens, until Null stole it (see [[Threadbare Plot]]). 
 
 >"Ever Onward".
 -- Travellers collective cry before the wagons are spurred to move. The last words of the Rag King before a performance begins. 
 
 ## Ever and the Elders
 
-When the FirstSpun wove the first Elders on the Eternal Loom, it was Ever who passed the final shuttle across each of them and tied them off. Then Ever did something no weaver does with a finished cloth: cut it free of the Loom. The Elders were woven in the Loom, but they were never bound to it. Ever would not make anything that could not walk towards someone else.
+When the FirstSpun wove the first Elders on the Eternal Loom, it was Ever who passed the final shuttle across each of them and tied them off. Then Ever did something no weaver does with a finished cloth: cut it free of the Loom. The Elders were woven in the Loom, but they were never bound to it. Ever would not make anything that could not walk towards someone else. Ever's own children among the Elders, Frith, Vigil, and Kindle among them, carry that direction in them more than most. It was a child of Ever who walked the Fraying further than any Elder before her.
 
 ## Ever After
 
