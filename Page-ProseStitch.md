@@ -41,5 +41,5 @@ For contributors, Page is the face of the LoreQuests: the stories crafted by the
 - [[The Elders]] - his order
 - [[LoreQuests]] - which he keeps
 - [[The Everlasting Library]] - his home
-- [[Fable FarFetch]] - his counterpart, keeper of the StoryQuests
+- [[Muse]] - his counterpart, keeper of the StoryQuests
 - [[Echo OnceHeard]] - his sister of Once, who keeps memory in the voice
