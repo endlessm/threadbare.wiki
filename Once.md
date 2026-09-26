@@ -1,5 +1,5 @@
 FirstSpun - The Weaver - Memory. <br>
-Lord of the Warp, Identity, Education, Patience. <br>
+Lord of the Warp, Identity, Survival, Education, Patience. <br>
 Most often depicted facing backward, or sat at a loom, head turned, looking behind. <br>
 
 ## Origins
