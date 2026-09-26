@@ -1,4 +1,3 @@
-````markdown
 # Milly MinuteMender
 
 *"Don't chase me, dear. You'll only make it longer."*
@@ -147,4 +146,20 @@ In conversation she also uses homelier measures: a kettle, a yawn, a sigh, a lon
 - **A contributor hook.** "Write a page of *Volume Today*": one short, dated moment from a learner's own life. Small, personal, and immediately canon.
 - **A lesson in timing.** For a game that teaches programming, a character whose whole story is about timing, delay, and state that only matches when nothing is changing is a natural bridge to real concepts.
 
+## Name
 
+*Milly* is short, soft, and old-fashioned, in keeping with *Threadbare*'s cozy naming conventions, and doubles as *milli-*, a thousandth, a unit of fine measurement. *MinuteMender* follows the convention that scholars carry measurement words: *minute* is both a unit of time and something very small and precise, and *mender* ties her to the craft of the Weave.
+
+## Open Threads
+
+- What the Last Row actually says, and whether it proves the Fall was nobody's fault.
+- Whether Milly can ever catch back up to the present, and what it would take. Perhaps, in keeping with Ever, someone would have to pass her the shuttle.
+- Whether Null knows exactly where she is, and is simply content to let her stay a minute behind forever.
+- Where the old Timing Room is, and whether it is the only place her traces gather.
+
+## Wiki Notes
+
+- **Title after the Fall.** The Once page credits her as *Horologist of the Observatory of the Unseen*, but the Observatory has fallen and is now the Observatory of the Obscure. This page treats the title as deliberate: she refuses to give it up, and the Once quote comes from a page of *Volume Yesterday* published after the Fall.
+- **Hester HookenEye.** Bree ButtonBoon's page also places Hester "of the Observatory of the Unseen." After the Fall, she should probably be of the University of the Unseen instead.
+- **Geography of Threadbare.** Our project geography doc still describes the Observatory of the Unseen as standing and led by Alfeus AllPatch. It needs updating to match The Fall of the Observatory of the Unseen page.
+- **Time in Threadbare.** That wiki page currently has four section headings (String Theory, Seasons, Continuity, The KnitWitches and Time) with no text beneath them. Milly's units of time and her "starlight" explanation are offered here as possible content for it.
