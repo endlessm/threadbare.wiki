@@ -1,0 +1,47 @@
+**Name:** Reverie <br>
+**Threadling-given name:** To come <br>
+**Title / Role:** Elder of the Eternal Loom, Keeper of Dreams <br>
+**Order:** The Elders of the Eternal Loom <br>
+**Parent:** [[If]] <br>
+**Core Thread:** Imagination <br>
+**Home:** The Mythical Meadows <br>
+**Status:** Active <br>
+**Themes:** Dreams, Daydreams, Rest, Myth, Possibility <br>
+
+---
+
+> *"You call it drifting off. I call it arriving somewhere."* <br>
+-- Reverie
+
+## Identity
+
+Reverie is a child of If, and the Elder of dreams: the daydream in an idle afternoon, the half-sleep before waking, the long, wandering thought that goes nowhere useful and comes back with something wonderful. She is soft-spoken, unhurried, and has a disconcerting habit of drifting off mid-sentence and finishing it, perfectly, an hour later.
+
+Reverie keeps no house. She lives in the Mythical Meadows, which are alive the way a dream is alive, and she can usually be found lying in the long grass, watching the clouds rearrange themselves into stories.
+
+## The Keeper of Waking Dreams
+
+Every night, the Threadlings of *Threadbare* dream, and every morning, most of those dreams are lost. The Elders say this is natural, and mostly harmless: a dream forgotten on waking returns to If, and is spun again another night. But some dreams are too good to lose, and some are not finished when the dreamer wakes.
+
+Those dreams, the tellings say, drift out across the world, and Reverie gathers them. She keeps them in the Mythical Meadows, where they take root, bloom, and sometimes walk about. The KnitWitches claim that half the strange creatures of the Meadows began as someone's dream that Reverie would not let go to waste. Reverie will neither confirm nor deny it, and usually falls asleep before she can be asked twice.
+
+Since the Void came, Reverie's work has grown harder. Where the Void spreads, Threadlings dream less, and the dreams they do have are thin and grey. Reverie has begun to travel, for the first time in many ages, looking for dreamers who still dream in colour.
+
+## Depictions
+
+Reverie is bowed like all Elders, but she is almost never pictured standing: she is lying back, or sitting with her chin in her hand and her eyes half-closed. She wears the colours of the order, faded and softened as if by long sunlight, and her hair is often full of meadow flowers. Her book is written in handwriting that changes from page to page, because she only ever writes in it while half asleep.
+
+## Narrative Function
+
+Reverie is the Elder of the Mythical Meadows, and of dreams, rest, and daydreaming. She is a gentle, surreal presence, and a natural guide into the stranger, more dreamlike corners of *Threadbare*.
+
+For contributors, Reverie belongs in stories about dreams and dreamlike places, and in any quest where the answer comes not from effort, but from stopping, resting, and letting the mind wander.
+
+---
+
+## Connections
+
+- [[If]] - her parent
+- [[The Elders]] - her order
+- [[The Mythical Meadows]] - her home, where dreams take root
+- [[The Void]] - which thins the dreams of every place it touches
