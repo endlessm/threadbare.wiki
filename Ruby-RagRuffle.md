@@ -3,7 +3,7 @@
 Ruby RagRuffle is the loudest pen in Frays End, and the star reporter of the Daily Rag, the city's sensationalist daily newspaper. Where others see a quiet morning, Ruby sees a front page. Her headlines are too big, her adjectives too many, and her deadlines always yesterday, yet Threadlings who roll their eyes at breakfast have a habit of quietly clipping her stories out and keeping them. Somewhere beneath the exclamation marks sits a Threadling who believes, with her whole heart, that the most dangerous thing a story can be in *Threadbare* is ignored.
 
 > "A whisper is a story halfway to the Void already. So I don't whisper, love. I print it in letters three inches high and dare the dark to try and unpick it." <br >
-- Ruby RagRuffle - Senior Correspondent, the Daily Rag
+-- Ruby RagRuffle - Senior Correspondent, the Daily Rag
 
 ## Rags to Rags
 
