@@ -2,6 +2,12 @@
 
 The StoryWeaver is you - the wandering, weaving heart of Threadbare's last hope. Equipped not with sword or shield but with Memory, Imagination, and Spirit, the StoryWeaver journeys out from Frays End through fraying lands to gather lost stories and stitch them back into the world. They are part historian, part adventurer, part stubborn dreamer; the kind of person who hears a half-finished tale and cannot rest until the ending is found. Where they walk, the Void grows a little less certain of itself. Where they sit and listen, threads remember how to weave.
 
+## Many StoryWeavers
+
+There have been many StoryWeavers, and there has only ever been one of each. The role is not inherited, and it is not passed from parent to child or from teacher to student. Each StoryWeaver arises in their own time, from their own place and people, unrelated to any who came before, and usually by circumstance long before choice. What they share is not blood but a calling: whenever the Weave is in need, someone takes up the thread.
+
+The Elders remember every StoryWeaver there has ever been, and keep their stories. They are careful never to tell a new StoryWeaver that they are like any of the others, because they never are.
+
 ---
 
 ## Resources
