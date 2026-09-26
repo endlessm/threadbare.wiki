@@ -41,7 +41,7 @@ StoryQuests are built in stages called **milestones**. Each milestone is a point
 
 Before building, explore the world. The lore exemplars are a great starting point for understanding the themes and tone of Threadbare, and for finding inspiration for your own story.
 
-- [[Frith Fraywalker's Letter]] - A personal letter from an Elder consumed by The Void
+- [[Frith FrayWalker's Letter]] - A personal letter from an Elder consumed by The Void
 - [[The Legacy of Bobbin Blench]] - A historical account of cultural decay
 - [[Observing the Unseen]] - A scientific study of how The Void spreads
 - [[When Fabric Fades]] - A medical report on Void contact
