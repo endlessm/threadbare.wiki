@@ -1,6 +1,6 @@
-Threadbare contribution isa process open to all, but our learning programs are aimed at learners aged 13 and older. We hope for it to be experienced, enjoyed, and extended at home, in the classroom, and beyond, and the content of the game reflects this goal. This page is the framework for what kinds of content, style, and themes may be included in Threadbare.
+Threadbare contribution is a process open to all, but our learning programs are aimed at learners aged 13 and older. We hope for it to be experienced, enjoyed, and extended at home, in the classroom, and beyond, and the content of the game reflects this goal. This page is the framework for what kinds of content, style, and themes may be included in Threadbare.
 
-There are two kinds of quest in the game:
+There are two kinds of quests in the game:
 
 * **LoreQuests** form the main narrative of the game. They take place in the shared world of Threadbare and recover its lost history, culture, and language.
 * **StoryQuests** are self-contained stories that exist outside the main narrative, with their own characters, enemies, settings, and themes.
