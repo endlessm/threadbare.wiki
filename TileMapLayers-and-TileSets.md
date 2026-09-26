@@ -34,7 +34,7 @@ They differ in the shape of their **Physics Layer 2** (`non_walkable_floor`). Wh
 
 <img width="212" height="136.5" alt="image" src="https://github.com/user-attachments/assets/285da960-f567-49fc-b3f9-d386918ab573" />
 
-The purpose of these alternatives is to make bridges work. You can see all three tiles in Fray's End. In the screenshot below, the tiles marked with a yellow box use the first alternative (no collision shape), so that you can walk across the bridge; while the tile marked with a red box uses the second alternative (collision shape at the bottom), so that you can walk up to the end of the bridge but no further:
+The purpose of these alternatives is to make bridges work. You can see all three tiles in Frays End. In the screenshot below, the tiles marked with a yellow box use the first alternative (no collision shape), so that you can walk across the bridge; while the tile marked with a red box uses the second alternative (collision shape at the bottom), so that you can walk up to the end of the bridge but no further:
 
 <img width="869" height="408" alt="image" src="https://github.com/user-attachments/assets/0d3bb240-a8d1-45e3-9b55-3d83a32e3082" />
 
