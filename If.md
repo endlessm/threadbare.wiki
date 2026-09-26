@@ -1,5 +1,5 @@
-FirstSpun - The Spinner - Imagination <br> 
-Lord of Imagination, Possibility, Invention, Refuge, Rebellion <br> 
+FirstSpun - The Spinner - Imagination. <br> 
+Lord of Imagination, Possibility, Invention, Refuge, Rebellion. <br> 
 Most often depicted sitting at a spindle. <br>
 
 ## Origins
