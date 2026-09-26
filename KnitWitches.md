@@ -1,6 +1,6 @@
 <p align="center"><img width="800" height="133" alt="Knitwitch_Purple_Idle" src="https://github.com/user-attachments/assets/1ffe2895-99c6-4f5f-8637-1bef358cc95f" /></p>
 
-Overview
+## Overview
 
 The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven of needle-and-purl practitioners who can knit a moment back into being, restitch an entire timeline, and cast on a future event where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches fix  its small everyday tears: mend a memory, sooth a spirit, heal a heart.
 
