@@ -66,7 +66,7 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 ### Towns and Cities
 - [[Frays End]] - The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
 - [[LoomLit]] - A small settlement in the Lucent Lakes region of Threadbare and the origin of the Void itself.
-- [[LinenVille]] - TBC
+- [[LinenVille]] - A quiet, sun-bleached town of spinners and bleachers, where every history is folded neatly on the shelves of the Press, kept with great care and almost never told.
 
 ### Key Locations
 - [[The Eternal Loom]] - The Eternal Loom is the beating heart of Threadbare. Considered it's greatest structure and most ancient institution. The living mechanism through which the world's stories are woven into reality itself. It is at once a building, a philosophy, and a force. To stand inside it is to stand inside the world's will to continue existing. Charge of the Elders. 
