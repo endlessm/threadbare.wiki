@@ -1,6 +1,6 @@
 <p align="center"><img width="768" height="192" alt="storyweaver_blue_attack_01" src="https://github.com/user-attachments/assets/8d3302a7-5a25-4711-8107-f9ccbdfa2d4e" /></p>
 
-The StoryWeaver is you - the wandering, weaving heart of Threadbare's last hope. Equipped not with sword or shield but with Memory, Imagination, and Spirit, the StoryWeaver journeys out from Fray's End through fraying lands to gather lost stories and stitch them back into the world. They are part historian, part adventurer, part stubborn dreamer; the kind of person who hears a half-finished tale and cannot rest until the ending is found. Where they walk, the Void grows a little less certain of itself. Where they sit and listen, threads remember how to weave.
+The StoryWeaver is you - the wandering, weaving heart of Threadbare's last hope. Equipped not with sword or shield but with Memory, Imagination, and Spirit, the StoryWeaver journeys out from Frays End through fraying lands to gather lost stories and stitch them back into the world. They are part historian, part adventurer, part stubborn dreamer; the kind of person who hears a half-finished tale and cannot rest until the ending is found. Where they walk, the Void grows a little less certain of itself. Where they sit and listen, threads remember how to weave.
 
 ---
 
