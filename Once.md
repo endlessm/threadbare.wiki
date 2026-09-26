@@ -45,7 +45,7 @@ Most of all, Once is felt in the Eternal Loom. The Elders say that its warp has 
 
 ## Once and Null
 
-Of all the FirstSpun, it is Once whom Null's rebellion wounds most deeply, because Null was an Elder, Once's own children.
+Of all the FirstSpun, it is Once whom Null's rebellion wounds most deeply, because Null was an Elder, one of Once's own children.
 
 Where the other Elders hold that forgetting is a wound to be mended, Null teaches that forgetting is simply the truth of things, and that holding on to what is gone is its own kind of cruelty. Once is only a word for what is over, the Obscurists say. Null believes that the Void is part of the natural order of finally forgetting, and so the undoing of all of Once's work. Null, in his final confrontation with his fellow Elders before marching his forces North to take the Observatory of the Unseen, was said to have implored his brothers and sisters to consider the peace of a world of nothing. 
 
