@@ -2,6 +2,8 @@
 
 The Eternal Loom is the slow, breathing heart of all creation - an ancient mechanism of beams, shuttles, and threads beyond counting, housed at the centre of Frays End. It is older than any record and stranger than any blueprint; some Elders insist it was not built so much as discovered. Upon its frame, Memory, Imagination, and Spirit are still being woven, and any story rediscovered in Threadbare returns here to be stitched back into the world. The Elders tend it day and night, their hands moving from habit and love. But the Loom requires more than hands. It requires stories. And stories require Storyweavers.
 
+The Loom is tended by all the Elders, but kept by three: the **LoomWardens**, Keepers of the Eternal Loom - Whim for Imagination, Echo for Memory, and Vigil for Spirit. The Eternal Loom mends the Great Weave, but it is not the First Loom on which the Weave was made. The three tools of that First Loom, If's Spindle, Once's Warp Stones, and Ever's Shuttle, were kept here by the LoomWardens until Null stole them (see [[Threadbare Plot]]).
+
 ---
 
 ## Resources
