@@ -1,3 +1,7 @@
+FirstSpun - The Weaver - Memory. <br>
+Lord of the Warp, Identity, Education, Patience. <br>
+Most often depicted facing backward, or sat at a loom, head turned, looking behind. <br>
+
 Once <br> Title: The Warp-Setter of What Was <br> Order: The FirstSpun <br> Core Thread: Memory <br> Weaving Act: The setting of the warp <br> Resting Place: The WeaveWatch Wale, by most accounts <br> Themes: Memory, Identity, Survival, Education, Patience <br>
 
 Every story begins with Once.
