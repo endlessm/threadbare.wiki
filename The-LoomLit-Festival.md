@@ -1,1 +1,0 @@
-The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
