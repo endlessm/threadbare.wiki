@@ -4,7 +4,7 @@ Memory Moths
 
 Classification: Void-feeder. Primary range: the Memoir Mines. Diet: memory.
 
-Memory Moths are creatures born of the Void, the entropic force that consumes matter, meaning, and memory across Threadbare. Where the Fray haunt the barren edges of the Fraying, and Word Eaters and Dream Hunters strip language and metaphor from the walls of the Allegory Abyss, Memory Moths are the Void's answer to memory itself. They do not eat cloth or flesh. They eat what a memory is made of and what it means, the way a real moth eats the wool from a coat left too long in the dark.
+Memory Moths are creatures born of the Void, the entropic force that consumes matter, meaning, and memory across Threadbare. Where the Fray haunt the barren edges of the Fraying, and Dream Hunters strip metaphor from the walls of the Allegory Abyss, Memory Moths are the Void's answer to memory itself. They do not eat cloth or flesh. They eat what a memory is made of and what it means, the way a real moth eats the wool from a coat left too long in the dark.
 
 ## Origin and Nature
 
