@@ -3,7 +3,7 @@
 # The Void
 
 > *"The Void is not the beast at the gate, but the gate left unlocked, the watch unkept, the beacon unlit, the alarm unsung."*
-> - Frith Fraywalker
+> - Frith FrayWalker
 
 The Void is the central threat of Threadbare. It is not a monster, a storm, a thief, or a tyrant. It is the **absence of culture, community, and care** - the loss of memory, the fading of imagination, the unraveling of spirit.
 
@@ -13,7 +13,7 @@ The Void does not think, feel, or plan. It does not hunt or scheme. It simply fi
 
 ## What is The Void?
 
-*"The Void is not an other... The Void is us."* - Frith Fraywalker
+*"The Void is not an other... The Void is us."* - Frith FrayWalker
 
 The Void is the consequence of collective neglect. It grows wherever culture is abandoned, stories are forgotten, communities collapse, and people stop caring for one another. It is described variously as:
 
@@ -58,7 +58,7 @@ The Void is not invincible. Evidence from field reports suggests it can be slowe
 - Storytelling, song circles, and communal weaving have shown localised reversals of Creep activity
 - "Reverse Bloom" events - in which collective remembrance reignites extinguished light - have been reported but remain unverified
 
-*"The very act of writing these words is one of defiance... To care, to connect, to create - these are the tenets of rebellion."* - Frith Fraywalker
+*"The very act of writing these words is one of defiance... To care, to connect, to create - these are the tenets of rebellion."* - Frith FrayWalker
 
 ---
 
@@ -68,7 +68,7 @@ These primary sources provide different perspectives on The Void - personal, his
 
 | Document | Narrator | Perspective |
 |---|---|---|
-| [[Frith Fraywalker’s Letter]] | Frith Fraywalker, Elder | Personal, first-hand account from inside The Void |
+| [[Frith FrayWalker’s Letter]] | Frith FrayWalker, Elder | Personal, first-hand account from inside The Void |
 | [[The Legacy of Bobbin Blench]] | Noria NeedleNest, High KnitWitch | Historical: how neglect invited The Void to Loomlit |
 | [[Observing the Unseen]] | Prof. Alfeus Allpatch | Scientific: the mechanics of Void propagation |
 | [[When Fabric Fades]] | Dr. Lint Reweaver | Medical: effects of Void contact on individuals |
