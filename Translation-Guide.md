@@ -6,7 +6,7 @@ The materials for developers in Dev Archipelago are translated to Spanish to sup
 
 ## Guía de traducción al español
 
-- No traducir nombres del lore como "StoryWeaver" o "Fray's End"
+- No traducir nombres del lore como "StoryWeaver" o "Frays End"
 - Se aceptan anglicismos cuando sean propios del desarrollo de juegos como "customizar" o "spawnear"
 - Si se referencian elementos de la interfaz de Godot, debe coincidir con el editor corriendo en español y el Inspector localizado.
   - Por ejemplo, no traducir los nombres de los nodos como TileMapLayers
