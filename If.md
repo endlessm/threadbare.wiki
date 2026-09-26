@@ -25,7 +25,9 @@ Of the three FirstSpun, If is the most playful. The Elders of the Eternal Loom t
 
 ## If's Gift
 
-When the first Threadlings were woven into the world - the Elders, children of the creators - each of the FirstSpun gave them a gift. If's gift was the ability to picture a world slightly different from the one in front of them. To create for themselves using the threads of the world around them. Some say If is why they themselves exist. 
+The first Threadlings of all were the Elders, children of the creators, and they were not born. They were woven, on the Eternal Loom itself, by all three of the FirstSpun working together. If spun the thread that each Elder is made from, which is why every Elder, however old, can still be surprised.
+
+When the first Threadlings were woven into the world, each of the FirstSpun gave them a gift. If's gift was the ability to picture a world slightly different from the one in front of them. To create for themselves using the threads of the world around them. Some say If is why they themselves exist. 
 
 > "The world began with an if, and so did you." <br>
 -- Old Threadling saying from parent to child. 
