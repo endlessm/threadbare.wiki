@@ -1,5 +1,5 @@
 FirstSpun - The Spinner - Imagination. <br> 
-Lord of Imagination, Possibility, Invention, Wonder, and Curiosity. <br> 
+Patron of Imagination, Possibility, Invention, Wonder, and Curiosity. <br> 
 Most often depicted as a child sitting at a spindle. <br>
 
 ## Origins
