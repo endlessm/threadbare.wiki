@@ -44,6 +44,6 @@ For contributors, Echo is the right voice for oral histories, songs, spoken trad
 - [[Once]] - her parent, the Weaver of Memory
 - [[The Elders]] - her order
 - [[The Eternal Loom]] - which she keeps as a LoomWarden
-- [[Whim WonderWeft]] and [[Vigil LongWatch]] - her fellow LoomWardens
+- [[Whim]] and [[Vigil LongWatch]] - her fellow LoomWardens
 - [[Threadbare Plot]] - and the recovery of Once's Warp Stones
 - [[Null]] - who stole the Warp Stones, and whose second denial is *None*
