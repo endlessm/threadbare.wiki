@@ -65,7 +65,7 @@ Threadbare supports multiple input methods. The recommended setup for PC is keyb
 
 As you play, you'll travel through a range of locations across Threadbare:
 
-- **Fray's End** - Your starting hub. Time passes here and weather changes as you return between quests.
+- **Frays End** - Your starting hub. Time passes here and weather changes as you return between quests.
 - **The Lucent Lakes** - Once a place of light and festivals, now shadowed by The Void.
 - **The Forgotten Forests** - Dark woodland on the fringes of Void influence.
 - **The Song Sanctuaries** - Places of music and story, under threat.
@@ -77,7 +77,7 @@ For more about the world's lore and characters, see [[The World of Threadbare]].
 
 ## Time & Weather
 
-In Threadbare's hub areas (like Fray's End), time passes and weather changes dynamically. This is a cosmetic effect and does not affect gameplay. Within quests, time and weather are fixed to suit the narrative and puzzle conditions of each level.
+In Threadbare's hub areas (like Frays End), time passes and weather changes dynamically. This is a cosmetic effect and does not affect gameplay. Within quests, time and weather are fixed to suit the narrative and puzzle conditions of each level.
 
 ➡️ [[Time and Weather]]
 
