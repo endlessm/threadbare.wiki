@@ -20,7 +20,7 @@ She wears buttons as jewelry, and a button rings on every finger of her left han
 > "Gold is cheap. Anyone can find gold. Try finding the button off your grandmother's Sunday dress. Now that's treasure." <br >
 -- Bree ButtonBoon
 
-Bree's prices are famous for making no sense at all. A cracked horn button from a stranger's boot might buy a Threadling a potion that would cost a week's wages in Fray's End. A gleaming silver button from a nobleman's cuff might buy nothing, because the nobleman "never noticed it was gone, so what's there to tell?"
+Bree's prices are famous for making no sense at all. A cracked horn button from a stranger's boot might buy a Threadling a potion that would cost a week's wages in Frays End. A gleaming silver button from a nobleman's cuff might buy nothing, because the nobleman "never noticed it was gone, so what's there to tell?"
 
 What Bree is actually valuing is the story. The rules, as far as anyone can piece them together:
 
@@ -38,12 +38,12 @@ In return, her wares range from the practical (mending potions, stitch-tonics, s
 
 Bree calls her collection the Archive, though never within earshot of the Everlasting Library. To everyone else it looks like chaos: a thimble-sized pearl button sits beside one carved from river-stone, a button from a child's first coat rests against one prised from a soldier's collar. To Bree, the order is perfectly clear. Buttons are kept beside the buttons whose stories they "get on with."
 
-Among the Threadlings of Fray's End it is widely believed that as long as Bree keeps a button, its story cannot be fully lost to the Void. Whether this is true, or simply a comfort people tell each other, no one has proven. The Observatory of the Unseen has noted, without drawing conclusions, that Void Creep seems reluctant to follow her.
+Among the Threadlings of Frays End it is widely believed that as long as Bree keeps a button, its story cannot be fully lost to the Void. Whether this is true, or simply a comfort people tell each other, no one has proven. The Observatory of the Unseen has noted, without drawing conclusions, that Void Creep seems reluctant to follow her.
 
 Notable Buttons (as told by Bree)
 **The Lantern Button**. A small brass button, still faintly warm, said to have come from the coat of the last lamplighter of [LoomLit](https://github.com/endlessm/threadbare/wiki/LoomLit) on the night the first lights failed.
 **The Starched Button**. A perfectly white button from [Linenville](https://github.com/endlessm/threadbare/wiki/Linenville), traded by a resident who asked Bree not to tell anyone where it came from. She hasn't. She has told everyone it came from Linenville, which she maintains is not the same thing.
-**The Wandering Button**. A toggle of pale bone, said by some to have come from the coat of one of Willomena Wanderweave's missing expedition crew in the Mythical Meadows. Bree will neither confirm nor deny this, and changes the subject to the weather.
+**The Wandering Button**. A toggle of pale bone, said by some to have come from the coat of one of Willomena WanderWeave's missing expedition crew in the Mythical Meadows. Bree will neither confirm nor deny this, and changes the subject to the weather.
 The Brown Button. The single four-hole button on the front of her own coat. Not for sale. Not for discussion.
 
 ## The Scholar
@@ -79,7 +79,7 @@ Dr. Hester HookenEye, researcher at the [Observatory of the Unseen](https://gith
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "I gave her the button that had been my teddy bear's eye. I couldn't sew it back on. She gave me a sweet and a sewed on a new button eye for my bear." <br >
--- Tilly ToggleTuft, aged seven, Threadling of Fray's End.
+-- Tilly ToggleTuft, aged seven, Threadling of Frays End.
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "Found a button deep in the Memoir Mines, on a seam of Memory nobody's worked in a thousand years. I couldn't tell her whose it was. She looked at it for a long time, then she told me." <br >
