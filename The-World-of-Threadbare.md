@@ -47,6 +47,10 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 
 ---
 
+## The Elders
+- [[Frith FrayWalker]] - Elder - Guardian of the Eternal Loom. Lost to the Void. 
+- [[Null]] - Dark Elder and follower of The Void. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Mountains.
+
 ## Geography of Threadbare
 
 ### Regions
@@ -116,11 +120,10 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 
 ### Key Characters
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
+- [[Alfeus AllPatch]] - Elder High Rector of the University of the Unseen. Grand philosopher. Professor of KnitWitch Studies.
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
-- [[Frith FrayWalker]] - Ancient Elder - Guardian of the Eternal Loom. Lost to the Void. 
 - [[Bobbin Blench]] - Citizen of LoomLit. Overseer of the LoomLight Festival. Credited with the downfall of the festival...and the world. Also known as Wisp Bane.  
 - [[Bree ButtonBoon]] - The Button Collector. Wandering around Threadbare, trading collected buttons for various wares. 
-- [[Alfeus AllPatch]] - High Rector of the University of the Unseen. Grand philosopher. Professor of KnitWitch Studies.
 - [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven. Grand Matriarch of Mend Magic. Revered Threadbare historian. 
 - [[Lint ReWeaver]] - Frays End's gentlest field-physician, who tends those touched by the Void. Author of 'When Fabric Fades'.
 - [[Moss MothBane]] - Wandering monk of the Order of the Humming Hem.  
@@ -129,9 +132,8 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[Perrin PageSpun]] - Chief Archivist of the everlasting Library. Can find and recover any story from a single surviving fragment of a page.
 - [[Ruby RagRuffle]] - Journalist at the Daily Rag, Frays End's sensationalist daily newspaper. 
 - [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.
-- [[Milly MinuteMender]] - Horologist of the Observatory of the Unseen. Profeessor of KnitWitch studies.
-- [[Rook RagRavel]] - His Tattered Majesty, the Rag King of the Performance Playa, is the silver-tongued, sharp-eyed ringleader who gathers every castoff, stray and forgotten act the world has thrown away and stitches them into the greatest show in Threadbare, and one that never ends.
-- [[Null]] - Dark Elder and follower of The Void. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Mountains.
+- [[Milly MinuteMender]] - Horologist of the Observatory of the Unseen. Professor of KnitWitch studies.
+- [[Rook RagRavel]] - His Tattered Majesty, the Rag King of the Performance Playa and the Carnival of Curiosity. The silver-tongued, sharp-eyed ringleader who gathers every castoff, stray and forgotten act the world has thrown away and stitches them into the greatest show in Threadbare, and one that never ends.
 
 ---
 
