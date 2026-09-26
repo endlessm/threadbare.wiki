@@ -1,8 +1,5 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>The Fraying</h1>
-<p><em>Region draft for the</em> Threadbare <em>wiki. Replaces the current "TBC - The Fraying" stub. The opening paragraph matches the single-paragraph format of other region pages (e.g. The Memoir Mines) and can go up on its own; the sections below are optional expansion.</em></p>
-<hr>
+## Overview
+
 <p>Cold, barren, and colorless, the Fraying is the ever-encroaching borderland of <em>Threadbare</em>, all that remains where the Void has crept across the landscape. Here the world does not end so much as come undone. Fields thin to loose weave, then to scattered fibers, then to single threads drifting out into the nothing like hair in slow water. Color goes first, then texture, then shape, until all that is left is the grey memory of cloth. No map has ever marked where the Fraying begins, because it never stays put: each season it creeps a little further inward, and each season the streets of Frays End lean a little closer together. This is the birthplace of the Fray, the mischievous, Void-fed creatures who harry any StoryWeaver brave enough to walk the unraveling edge. And yet the Fraying is not quite empty. Hushrooms cluster along its seams, glowing faintly, and small, stubborn stories still hide in the snagged places, waiting for someone to pick them up before they slip away for good.</p>
 <hr>
 <h2>At a Glance</h2>
