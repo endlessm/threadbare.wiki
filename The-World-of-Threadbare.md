@@ -54,7 +54,7 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 ## The Elders
 The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom by the FirstSpun but not bound to it. Each Elder is a child of one FirstSpun in particular, and carries both a true name and a name given by Threadlings over a long life. See [[The Elders]].
 
-**The LoomWardens, Keepers of the Eternal Loom:** [[Whim WonderWeft]] (Imagination), [[Echo OnceHeard]] (Memory), and [[Vigil LongWatch]] (Spirit).
+**The LoomWardens, Keepers of the Eternal Loom:** [[Whim]] (Imagination), [[Echo OnceHeard]] (Memory), and [[Vigil LongWatch]] (Spirit).
 
 **Woven by all three FirstSpun**
 - [[Null]] - The Dark Elder, woven by all three FirstSpun. Leader of the Obscurists, who uses the Void but does not command it. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale.
@@ -64,7 +64,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Muse]] - Keeper of the StoryQuests - Walker among makers, spreading inspiration and ideation with quiet presence.
 - [[Figment]] - Archivist of ideas - Elder of the Everlasting Library.
 - [[Venture]] - Elder of the Imagine Isles - Overseer of the Dev Archipelago.
-- [[Reverie]] - 
+- [[Reverie]] - Keeper of Dreams - Elder of the Mythical Meadows, who gathers the dreams Threadlings leave unfinished on waking.
 
 **Children of Once (Memory)**
 - [[Echo]] - LoomWarden of Memory, who hears a story once and keeps it forever. Keeper of Once's Warp Stones until they were stolen.
