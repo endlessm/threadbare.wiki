@@ -14,8 +14,8 @@ Elders
 <img width="50%" src="https://github.com/user-attachments/assets/7af1447b-7009-4341-8dc8-2d162ca55c8c" alt="Concept art of elderly person, bent over with books on their back and a staff in their hand.">
 
 The ancient story keepers, children of the FirstSpun and guardians of the Eternal
-Loom. Now bound to the Loom at Frays End, bearing books that hold the last
-remaining stories of Threadbare.
+Loom. Woven on the Loom at Frays End, though never bound to it, they bear books
+that hold the last remaining stories of Threadbare.
 
 Inkkeepers
 ----------
