@@ -113,6 +113,7 @@ For contributors, InkDrinkers show one of *Threadbare's* quieter truths: that st
 - [[Ever]] - whose weft loosens where InkDrinkers feed
 
 ← [[The World of Threadbare]] | Creature
+
 ---
 
 ## Resources
