@@ -1,6 +1,6 @@
 <p align="center"><img width="800" height="53" alt="eternal_loom_purple" src="https://github.com/user-attachments/assets/e42fcbea-693b-4864-bce7-0174db120d7b" /></p>
 
-The Eternal Loom is the slow, breathing heart of all creation - an ancient mechanism of beams, shuttles, and threads beyond counting, housed at the centre of Fray's End. It is older than any record and stranger than any blueprint; some Elders insist it was not built so much as discovered. Upon its frame, Memory, Imagination, and Spirit are still being woven, and any story rediscovered in Threadbare returns here to be stitched back into the world. The Elders tend it day and night, their hands moving from habit and love. But the Loom requires more than hands. It requires stories. And stories require Storyweavers.
+The Eternal Loom is the slow, breathing heart of all creation - an ancient mechanism of beams, shuttles, and threads beyond counting, housed at the centre of Frays End. It is older than any record and stranger than any blueprint; some Elders insist it was not built so much as discovered. Upon its frame, Memory, Imagination, and Spirit are still being woven, and any story rediscovered in Threadbare returns here to be stitched back into the world. The Elders tend it day and night, their hands moving from habit and love. But the Loom requires more than hands. It requires stories. And stories require Storyweavers.
 
 ---
 
