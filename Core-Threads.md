@@ -56,7 +56,7 @@ Imagination is the spark that resists The Void. Where The Void is absence and em
 
 Spirit is community, connection, and care. The Void is not just the absence of memory or imagination - it is the absence of Spirit: the slow erosion of community, the retreat into indifference, the replacement of care with convenience.
 
-**In the narrative:** The Legacy of Bobbin Blench shows how The Void spreads through neglect and disconnection. The Festival of Light in Loomlight thrived because of communal care - and fell because one person stopped caring. Frith Fraywalker's Letter closes with the defiant act of writing itself - connection across the darkness.
+**In the narrative:** The Legacy of Bobbin Blench shows how The Void spreads through neglect and disconnection. The Festival of Light in Loomlight thrived because of communal care - and fell because one person stopped caring. Frith FrayWalker's Letter closes with the defiant act of writing itself - connection across the darkness.
 
 **In gameplay:** Threadbare is built collaboratively by a global community. Every StoryQuest contributor adds their Spirit to the world. The open-source nature of the project is itself an expression of this pillar.
 
