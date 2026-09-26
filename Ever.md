@@ -9,7 +9,7 @@ Most often depicted as a woman in flight over a landscape or globe. <br>
 
 Ever is the last of the FirstSpun, the three ultimate beings from whom the Great Weave began. When If had spun the first thread, and Once had set it long and taut as warp, Ever took up the shuttle and began their work. Over one thread, under the next, and back again. Each pass bound thread to thread, until the loose lines of the world held together as fabric, and the fabric held together as a world. Then Ever kept going, and by every account, Ever is going still.
 
-"A song, a story, a  poem ends. Yet the singing, the telling, the reciting, that doesn't. That is Ever." <br>
+>"A song, a story, a  poem ends. Yet the singing, the telling, the reciting, that doesn't. That is Ever." <br>
 -- Melody MadeWell - Sister of the Order of the Humming Hem
 
 ## Origins
