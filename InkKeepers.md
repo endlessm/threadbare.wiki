@@ -44,4 +44,58 @@ The InkKeepers have a saying: *the Well is for writing, and the Keep is for tell
 
 InkKeepers deal in three things.
 
-- **Inks.** Well-black is the deepest and rarest, drawn only from the Well itself, every colour held together and undivided. Spring inks come from the swamp's edges, each
+- **Inks.** Well-black is the deepest and rarest, drawn only from the Well itself, every colour held together and undivided. Spring inks come from the swamp's edges, each one a colour the ground has slowly woken, with its own shade and temperament.
+- **Dyes.** Most colour, though, comes from the Climb. In every Keep, long strips of felt hang from the rafters with their ends in pans of well-black, and overnight the colours climb the cloth and settle into bands. These are cut, steeped, and bottled one by one. On its own, a woken colour runs. Steeped with gall-oak bark, it holds fast to thread for good, which is why the [[KnitWitches]] of the ClothBorn Coven, and every dyer in *Threadbare*, buy their colours from the InkKeepers. [[The Everlasting Library]] is their largest customer of all.
+- **The odd trinket.** Reed pens, stoppers, seals, blotting cloths, and the occasional thing no one can explain. Every InkKeeper has a drawer of oddments, and every one of them swears it came with the Keep.
+
+An InkKeeper will always ask what the ink is for. It is not nosiness, or not only. They like to match the ink to the story, and they have been known to refuse well-black to anyone who means to write a lie with it.
+
+---
+
+## Customs
+
+- **The stained hand.** You can always tell an InkKeeper by their fingers, stained blue-black to the second knuckle, just as the ReedKin's were. They soften it with ink-balm, but they never scrub it off. A clean-handed InkKeeper, they say, is one who has stopped working.
+- **The first reed.** An apprentice's training begins at the Well, in silence, cutting their first reed and adding one line to the walls of the old ReedKin houses.
+- **The Climb.** Apprentices are taught it on their first night in a Keep. Watching the colours rise out of the black, the InkKeepers say, is how you learn that nothing is ever only one thing.
+- **The toast to the Unsigned.** Spoken whenever a new spring is opened: *"To the Unsigned, who wrote it first, and left the rest of the page for us."*
+- **The Evening Stopper.** At dusk, every spring is corked, every bottle sealed, and every lantern lit. Then the Keeps fill with stories told aloud, and *The Stopper Song* is sung, usually badly, always loudly.
+- **Copy-nights.** When the InkDrinkers have taken a line from the old walls, the Keeps fill with Yarnlings, fresh quills in hand, recopying what is fading onto new cloth.
+- **Reading the splash.** An old InkKeeper can look at a splatter of hollow ink and tell you where the swarm last fed, from its colour alone: the gold of a Library binding, the rose of a [[LinenVille|Linenville]] ledger, the red of KnitWitch dye.
+
+---
+
+## Keepers, Not Fighters
+
+The InkKeepers are no fighters. When the [[InkDrinkers]] come whining out of the [[Void|The Void]], the InkKeepers protect the Well the way a beekeeper tends a hive: with ward-herbs on every railing, gall-smoke along the punt routes, veil-cloth over the drying lines, reed-chimes to keep the air moving, and every spring stoppered tight before dark.
+
+Their greatest defence, though, is the loudest one. A spoken story has no ink to drink, and a Keep full of stories is the one place the InkDrinkers never trouble.
+
+> "We're no' soldiers, pet. We're housekeepers. It's only that our house happens to be the whole of written memory." <br>
+- Elspeth EbonDrop - Keepmistress of the Ferry Keep
+
+---
+
+## Notable InkKeepers
+
+- **Ossian OakGall.** InkKeeper of the Lower Keep. Warm, unhurried, and fond of calling everyone "love." Keeper of the deepest springs, and the one most likely to know what a stranger's ink is really for.
+- **Elspeth EbonDrop.** Keepmistress of the Ferry Keep. Sharp-tongued, big-hearted, and the loudest voice in any chorus of *The Stopper Song*.
+
+---
+
+## Narrative Function
+
+For the [[StoryWeaver]], the InkKeepers are allies of Memory: suppliers, hosts, and keepers of local knowledge. Their Keeps make natural hubs in the Ink Well, places to rest, trade, hear rumours, and pick up [[LoreQuests]]. For contributors, the InkKeepers are a way into any part of *Threadbare* where something is written down, since wherever there is ink, an InkKeeper was probably there first.
+
+---
+
+## Connections
+
+- [[The Ink Well]] - their home, and the source of all ink
+- [[ReedKin]] - their ancestors, the first writers
+- [[Inkling]] - the tiny creatures of magic that live in every drop they bottle
+- [[InkDrinkers]] - the Void swarms they keep at bay
+- [[KnitWitches]] - of the ClothBorn Coven; old customers for dye and veil-cloth
+- [[The Everlasting Library]] - their largest customer
+- [[Frith FrayWalker's Letter]] - found near the Tangled Temple, in InkKeeper waters
+
+← [[The World of Threadbare]] | Order
