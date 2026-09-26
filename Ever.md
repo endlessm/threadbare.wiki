@@ -4,7 +4,7 @@ Most often depicted as a woman in flight over a landscape or globe. <br>
 
 ## Origins
 
-> "A warp on its own is only a harp of threads. It holds the hope of a new world, and the memory of one that might have been. It is Ever who makes it cloth. Breathes life into it. Promises there will be a tomorrow."
+> "A warp on its own is only a harp of threads. It holds the hope of a new world, and the memory of one that might have been. It is Ever who makes it cloth. Breathes life into it. Promises there will be a tomorrow." <br>
 -- From the Opus Originalis - The Everlasting Library
 
 Ever is the last of the FirstSpun, the three ultimate beings from whom the Great Weave began. When If had spun the first thread, and Once had set it long and taut as warp, Ever took up the shuttle and began their work. Over one thread, under the next, and back again. Each pass bound thread to thread, until the loose lines of the world held together as fabric, and the fabric held together as a world. Then Ever kept going, and by every account, Ever is going still.
