@@ -40,7 +40,7 @@ She is fond of saying that the Void was not born from something done, but from s
 It is said, though never by Ruby, that she learned this the hard way. Early in her career she wrote a small, careful, perfectly accurate piece about a quiet hamlet a few days' walk beyond Frays End, where the lamps had begun to flicker and the neighbours had begun to forget each other's names. It ran on page nine. Almost no one read it. Within the month, the hamlet was gone, and hardly anyone in the city could remember it had ever been there. Ruby has never written a small headline since.
 
 > "Tidy stories are for tidy worlds. Ours is fraying at the hems, pet, and a fraying world needs a story it can't possibly sleep through." <br >
-- Ruby RagRuffle - Senior Correspondent, the Daily Rag
+-- Ruby RagRuffle - Senior Correspondent, the Daily Rag
 
 ## On the StoryWeaver's Trail
 
