@@ -28,7 +28,7 @@ Before there was cloth to write on, there was stone.
 
 Around the Well the ReedKin raised a great ring of standing stones, and it was on these that the first words in *Threadbare* were ever written. The oldest marks are not letters at all. They are rows of small notches cut along the edges of the stones, running up one side and down the other like stitching along a seam. The InkKeepers call it stitch-script, and they say it is where the Weave first learned to read itself.
 
-Later marks cover the faces of the stones: needles and spools, thimbles and shears, crescents and discs, and a long-snouted swamp beast that no one has ever seen alive. Each symbol turns up again and again, in pairs and threes, as if it meant something exact. What that meaning was, no one living can say. Scholars from the [[University of the Unseen]] still come to copy the stones. Few leave with the same understanding they arrived with.
+Later marks cover the faces of the stones: needles and spools, thimbles and shears, crescents and discs, and a long-snouted swamp beast that no one has ever seen alive. Each symbol turns up again and again, in pairs and threes, as if it meant something exact. What that meaning was, no one living can say. Scholars from [[The University of the Unseen]] still come to copy the stones. Few leave with the same understanding they arrived with.
 
 When the stones were full, the ReedKin turned to their own homes. Inside the ring, their low stone houses still stand in part, and their walls are covered floor to ceiling in ink: lists, lullabies, recipes, arguments, names. For the ReedKin, a home was not finished until its walls held a story.
 
