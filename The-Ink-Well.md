@@ -22,7 +22,7 @@ The ReedKin are remembered only in fragments. The oldest accounts describe them 
 ## The First Canvas
 
 > "I have copied the stones for forty years. I understand them a little less every season, and I have never once been bored." <br>
-- Tamsin TallyStitch - Observist of the University of the Unseen
+-- Tamsin TallyStitch - Observist of the University of the Unseen
 
 Before there was cloth to write on, there was stone.
 
