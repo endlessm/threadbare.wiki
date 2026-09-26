@@ -39,7 +39,7 @@ It is still the custom for young writers to make the journey to the Well before 
 ## The Unsigned
 
 > "To the Unsigned, who wrote it first, and left the rest of the page for us." <br>
-- Traditional InkKeepers' toast, spoken at the opening of every new spring
+-- Traditional InkKeepers' toast, spoken at the opening of every new spring
 
 For all that the ReedKin wrote, no one knows who wrote first.
 
@@ -49,10 +49,10 @@ Whichever telling is true, the InkKeepers honour it. When a new spring is opened
 
 ## The Tangled Temple
 
-> "Two things ye dinnae do at the Temple, pet. Ye dinnae ask who built it, and ye dinnae wait for an answer." <br>
-- Fergus FenPole - Punter of the Deep Channels
+> "Two things ye dinnae do at the Temple, yin is ask who built it, and the ither is wait for an answer." <br>
+-- Fergus FenFilcher - Punter of the Deep Channels
 
-Deeper in the swamp, where the mangroves close overhead and the black water goes perfectly still, stands the Tangled Temple. It is ancient, older by most reckonings than the ring of stones, and so wrapped in roots and creeping reed that it is hard to say where the building ends and the swamp begins. No one agrees on who built it, or what it was for. Some say the ReedKin used it as a private place of study. Others say it was here before them, and that they came to the Ink Well because of it. A few whisper that the name of the Unsigned is kept somewhere inside.
+Deeper in the swamp, where the mangroves close overhead and the black water goes perfectly still, stands The Tangled Temple. It is ancient, older by most reckonings than the ring of stones, and so wrapped in roots and creeping reed that it is hard to say where the building ends and the swamp begins. No one agrees on who built it, or what it was for. Some say the ReedKin used it as a private place of study. Others say it was here before them, and that they came to the Ink Well because of it. A few whisper that the name of the Unsigned is kept somewhere inside.
 
 The Temple is best known now for what was found near it. [[Frith FrayWalker's Letter]] was discovered floating in the still water beside the Tangled Temple, weeks after [[Frith|Frith FrayWalker]], Elder of the [[Eternal Loom|The Eternal Loom]], failed to return from the [[Void|The Void]]. How it came to be there, so far from where Frith was last seen, remains one of the Ink Well's most troubling mysteries.
 
