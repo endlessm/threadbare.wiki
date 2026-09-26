@@ -63,7 +63,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Whim]] - LoomWarden, embodiment of spontaneity and guardian of If's Spindle...until it was stolen.
 - [[Muse]] - Keeper of the StoryQuests - Walker among makers, spreading inspiration and ideation with quiet presence.
 - [[Figment]] - Archivist of ideas - Elder of the Everlasting Library.
-- [[Vagary]] - Elder of the Imagine Isles - Overseer of the Dev Archipelago.
+- [[Venture]] - Elder of the Imagine Isles - Overseer of the Dev Archipelago.
 - [[Reverie]] - 
 
 **Children of Once (Memory)**
