@@ -4,7 +4,7 @@
 **Location:** Adrift in the deep currents of the Void, beyond the tattered hem of the Fraying. One shore is tethered to Frays End by a single bridge <br>
 **Core Thread:** Imagination <br>
 **Patron:** If, the Spinner of What Might Be <br>
-**Notable Inhabitants:** The Templates Elder, the Island Keepers, the Imagine Islander, the String-Stealing Sheep <br>
+**Notable Inhabitants:** Swatch TurnCloth (the Templates Elder), the Island Keepers, the Imagine Islander, the String-Stealing Sheep <br>
 **Themes:** Imagination, Play, Experimentation, Practice, Invention <br>
 
 ---
@@ -62,13 +62,13 @@ The Isles also keep an old weaver's habit alive: *turning the cloth*. Any weaver
 
 ## Inhabitants
 
-**The Templates Elder** - The only Elder of the Eternal Loom who lives on the drift rather than in Frays End. The Templates Elder holds the patterns every island is built from, the swatches from which all practice begins, and keeps a storybook of practice quests for any StoryWeaver who asks. Patient, a little eccentric, and occasionally forgetful, this Elder is quietly delighted whenever a StoryWeaver takes a lesson and makes it into something no one on the Isles ever thought of. *(Name to come.)*
+**[[Swatch TurnCloth]], the Templates Elder** - The only Elder of the Eternal Loom who lives on the drift rather than in Frays End. The Templates Elder holds the patterns every island is built from, the swatches from which all practice begins, and keeps a storybook of practice quests for any StoryWeaver who asks. Patient, a little eccentric, and occasionally forgetful, this Elder is quietly delighted whenever a StoryWeaver takes a lesson and makes it into something no one on the Isles ever thought of.
 
 **The Island Keepers** - Threadlings who each keep one of the charted isles, and who learned their craft from the Templates Elder. Every keeper holds a storybook of practice quests for their own island. The Basics Keeper cannot always remember what a particular tool was *for*, only that a StoryWeaver will surely work it out. *(Names to come.)*
 
 **The Imagine Islander** - A cheerful local who meets most newcomers near the Strand and gives the same three pieces of advice: when you are lost, abandon the quest and come back; when you find something you like, turn the cloth and look at how it was made; and when the signs do not say enough, look closer, because there is usually more written underneath. The Islander always finishes the same way: *"Let your imagination lead you."*
 
-**The StoryQuest Elder** - An Elder who does not live on the Isles, but comes to the Strand to wait for StoryWeavers returning from quests of their own making, and congratulates each one. This Elder appears on the Isles only on journeys where the Isles themselves are home.
+**[[Fable FarFetch]], the StoryQuest Elder** - An Elder who does not live on the Isles, but comes to the Strand to wait for StoryWeavers returning from quests of their own making, and congratulates each one. This Elder appears on the Isles only on journeys where the Isles themselves are home.
 
 ---
 
