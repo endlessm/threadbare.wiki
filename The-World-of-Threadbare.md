@@ -77,7 +77,7 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[The Diwan Dunes]] - A StoryQuest region dedicated to stories of Arabic culture from the world of Earth.
 
 ### Key Events
-- [[The LoomLit Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
+- [[The LoomLight Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
 - [[The Great Weaving]] - 
 - [[Void Birth]] - 
 - [[The Fraying]] - 
