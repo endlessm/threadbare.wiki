@@ -2,6 +2,8 @@
 
 **[[Threadbare Plot]]** - The first full plot for the main body of the game: the three stolen tools of the First Loom, the LoomWardens, Null, and the StoryWeaver's journey.
 
+---
+
 > "To care, to connect, to create - these are the tenets of rebellion." <br>
 -- Frith FrayWalker, Elder of the Eternal Loom
 
