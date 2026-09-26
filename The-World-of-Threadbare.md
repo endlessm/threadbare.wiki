@@ -54,8 +54,12 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Frays End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.
 - [[The Imagine Isles]] - A remote and mysterious archipelago far off the Western coast, where they say you can will to life anything you can imagine. Also known as the Dev Islands. 
 - [[The WeaveWatch Wale]] - A vast mountain range crowning the top of the Great Weave. Home to the Absurdity Abyss and the Observatory of the Obscure, home to Null.
-- [[The Absurdity Abyss]] - An all consuming Void pit in the WeaveWatch Wale. Where the ruined Observatory of the Obscure perches - lair of Null and the Obscurists.
-- [[The SunSpun Sands]] - A seemingly endless desert region of Threadbare, cast in eternal sunshine, within which can be found the fabled Performance Playa, the Diwan Dunes, the SunBleached Bookshop, and the Ballad Barrens.  
+- [[The Absurdity Abyss]] - An all consuming Void pit in the WeaveWatch Mountains. Where the ruined Observatory of the Obscure perches - lair of Null and the Obscurists.
+- [[The SunSpun Sands]] - A seemingly endless desert region of Threadbare, cast in eternal sunshine, within which can be found the fabled Performance Playa, the Diwan Dunes, the SunBleached Bookshop, and the Ballad Barrens.
+- [[Performance Playa]] - TBC
+- [[Diwan Dunes]] - TBC
+- [[The SUnbleached Bookshop]] - TBC
+- [[The Ballad Barrens]] - TBC
 - [[The Forgotten Forests]] - Dark woodland regions on the fringes of Void influence.
 - [[The Parable Pass]] - A crossing point referenced in accounts of Void events.
 - [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now largely consumed by The Void.
@@ -121,13 +125,14 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[Bree ButtonBoon]] - The Button Collector. Wandering around Threadbare, trading collected buttons for various wares. 
 - [[Alfeus AllPatch]] - High Rector of the University of the Unseen. Grand philosopher. Professor of KnitWitch Studies.
 - [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven. Grand Matriarch of Mend Magic. Revered Threadbare historian. 
-- [[Lint ReWeaver]] - Frays End's gentlest field-physician, who tends those touched by the Void. Author of When Fabric Fades.
-- [[Moss MothBane]] - Wandering monk of the Order of the Humming Hem, currently based in Linenville.  
-- [[Willomena WanderWeave]] - Elder and Chief Cartographer at the Observatory of the Unseen
+- [[Lint ReWeaver]] - Frays End's gentlest field-physician, who tends those touched by the Void. Author of 'When Fabric Fades'.
+- [[Moss MothBane]] - Wandering monk of the Order of the Humming Hem.  
+- [[Willomena WanderWeave]] - Chief Cartographer at the Observatory of the Unseen
 - [[Pippa PatchWork]] - Chief Architect of Frays End, and lecturer at the University of the Unseen.
-- [[Perrin PageSpun]] - Cataloguer of fragments at the Everlasting Library, who can find any story that left a single surviving page.
-- [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.  
-- [[Null]] - Dark Elder and follower of The Void. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale.
+- [[Perrin PageSpun]] - Chief Archivist of the everlasting Library. Can find and recover any story from a single surviving fragment of a page.
+- [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.
+- [[Milly MinuteMender]] - Horologist of the Observatory of the Unseen. Profeessor of KnitWitch studies.   
+- [[Null]] - Dark Elder and follower of The Void. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Mountains.
 
 ---
 
