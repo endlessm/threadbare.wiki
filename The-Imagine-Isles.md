@@ -32,7 +32,7 @@ Spinners in Frays End still teach apprentices the same way. *Weave a swatch firs
 
 ## Geography and the Drift
 
-The Isles do not keep still. They drift on the Void's deep currents, turning slowly around one another like leaves in an eddy. An island seen to the east at dawn may lie south by dusk. Chief Cartographer Willomena WanderWeave charted them three times and got three different maps. She kept all three, on the grounds that each was correct when she drew it.
+The Isles do not keep still. They drift on the Void's deep currents, turning slowly around one another like leaves in an eddy. An island seen to the east at dawn may lie south by dusk. Willomena WanderWeave, Chief Cartographer of the University of the Unseen, charted them three times and got three different maps. She kept all three, on the grounds that each was correct when she drew it.
 
 The only fixed point is the **Selvedge Strand**, the sandy shore where the bridge from Frays End comes to ground. A selvedge is the finished edge of a cloth, woven so that it will not fray. The Strand is the one edge of the Isles that holds its shape, so travellers arrive there, return there, and set out from there.
 
