@@ -16,7 +16,7 @@ For the full overview of the game world - including characters, creatures, locat
 
 ## The Void
 - [[The Void]] - Hub page for all Void lore
-  - [[Frith Fraywalker's Letter]] - A personal account of The Void from an Elder of the Eternal Loom
+  - [[Frith FrayWalker's Letter]] - A personal account of The Void from an Elder of the Eternal Loom
   - [[The Legacy of Bobbin Blench]] - Historical account of how cultural neglect invites The Void
   - [[Observing the Unseen]] - Scientific observations of Void propagation (Creep, Blister, Bloom)
   - [[When Fabric Fades]] - Medical report on the effects of Void contact
