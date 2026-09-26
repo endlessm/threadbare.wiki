@@ -41,9 +41,9 @@ InkDrinkers guard what they feed on. When anyone comes near a swarm at its meal,
 
 But the ink that comes out is not the ink that went in. The Inklings are gone from it, and so are the words. InkKeepers call it hollow ink: all the colour of a story, and none of the story. It cannot be written with, and it will not wash out. Wherever a blob lands it leaves a bright splatter, and a splatter across an open book turns every line it touches into a smear no one can read.
 
-A blob can be dodged, but a swarm has far more blobs than a traveller has room to dodge. The InkKeepers' answer is the Blotter, the same broad paddle they use every day to stir and skim the springs. Swung with the wooden face, it knocks a blob aside to burst harmlessly on the water. Turned to the felt face, it catches a blob and soaks it up. Anyone who spends a season in the Ink Well learns to handle a Blotter, and a [[StoryWeaver]] who hopes to face a swarm must learn it first.
+A blob can be dodged, but a swarm has far more blobs than anyone has room to dodge. That is why those who know the Ink Well never go near a feeding swarm if they can help it, and why every open page is covered long before dusk.
 
-> "Wood to turn it, felt to catch it, and never, ever leave yer book open." <br>
+> "Never leave yer book open, pet. Not at dusk, not ever." <br>
 - Elspeth EbonDrop - Keepmistress of the Ferry Keep
 
 ---
@@ -66,7 +66,7 @@ Each season they come a little further from the Void, and a little deeper into [
 
 ## Keeping Them Away
 
-An InkDrinker swarm can be held off, Blotter in hand, blob by blob, and the InkKeepers do it often. But a swarm is always bigger than it looks, and there are always more behind it. So those who keep them at bay rely as much on patience as on the Blotter, and on three things above all:
+An InkDrinker can be driven off, but a swarm is always bigger than it looks, and there are always more behind it. So those who keep them at bay rely on three things:
 
 - **Sealed bottles.** Ink that is corked cannot be drunk. Neither can a page kept closed, covered, or wrapped in veil-cloth.
 - **Fresh quills.** What is drained can be written again. Copying a fading page onto new cloth gives its words new ink and new Inklings to carry them.
@@ -97,7 +97,7 @@ A Memory Moth carries what it takes. An InkDrinker empties, and spoils what it c
 
 ## Narrative Function
 
-InkDrinkers are a challenge the StoryWeaver meets by protecting and restoring, and, when a swarm is roused, by standing their ground with a Blotter, turning aside blob after blob of hollow ink. The rest of the work is quieter: sealing ink before dusk, copying fading pages, and filling quiet places with stories.
+InkDrinkers are a challenge met by protecting and restoring: sealing ink before dusk, turning aside blobs of hollow ink when a swarm is roused, copying fading pages, and filling quiet places with stories.
 
 For contributors, InkDrinkers show one of *Threadbare's* quieter truths: that stories are kept alive by being used, shared, and passed on, and that anything left unread and unattended is the easiest thing for the Void to take.
 
@@ -107,7 +107,7 @@ For contributors, InkDrinkers show one of *Threadbare's* quieter truths: that st
 
 - [[The Void]] - from whose edges they swarm
 - [[The Ink Well]] - their richest feeding ground
-- [[InkKeepers]] - who keep them at bay, Blotter in hand
+- [[InkKeepers]] - who keep them at bay without fighting
 - [[Inkling]] - drained from the page along with the ink
 - [[Memory Moths]] - often confused with them, but different
 - [[Ever]] - whose weft loosens where InkDrinkers feed
