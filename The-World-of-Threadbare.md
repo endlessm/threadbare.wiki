@@ -78,11 +78,11 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 
 ### Key Events
 - [[The LoomLight Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
-- [[The Great Weaving]] - 
-- [[Void Birth]] - 
-- [[The Fraying]] - 
-- [[The Unweaving]] - 
-- [[The Fall of the Observatory of the Unseen]] -  
+- [[The Great Weaving]] - The founding act of all things, when Memory, Imagination, and Spirit were first drawn together into the Great Weave.
+- [[Void Birth]] - The first frayed edge. The night the LoomLight Festival went dark and the Void became a presence in the world.
+- [[The Fraying]] - The slow, spreading unravelling of the world's edges as the Void advances.
+- [[The Unweaving]] - The doctrine of Null and the Obscurists. A deliberate, total unpicking of the Great Weave.
+- [[The Fall of the Observatory of the Unseen]] - The day the University of the Unseen lost its summit campus to the Absurdity Abyss, and it became the Observatory of the Obscure.
 
 ---
 
