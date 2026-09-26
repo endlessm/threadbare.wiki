@@ -1,6 +1,8 @@
 <p align="center"><img width="800" height="44" alt="elder_idle" src="https://github.com/user-attachments/assets/dda58cb1-6ca0-4990-a45c-bf8516ed26ec" /></p>
 
-The Elders are the last keepers of story in Threadbare, ancient and quiet figures bound to the Eternal Loom at the heart of Frays End. Each carries a book - worn, irreplaceable - that holds the final surviving fragments of a strand of the world's memory. They do not leave the Loom; some say they cannot. They speak slowly, listen carefully, and forget nothing they have promised to remember. As their numbers dwindle, the Elders look ever more often to the StoryWeaver: the hands that still wander, the heart that still hears.
+The Elders of the Eternal Loom, sometimes called the Eternal Elders, are the first of all Threadlings: ancient and quiet keepers of story, woven on the Eternal Loom at the heart of Frays End by the FirstSpun themselves. If spun the thread each Elder is made from, Once set it as warp, and Ever wove them whole and then cut them free. The Elders were woven in the Loom, but they are not bound to it. Most choose to stay at Frays End and tend it. A few have always walked further: to the Fraying, to the Imagine Isles, and in the case of Frith FrayWalker, into the Void itself.
+
+Each Elder carries a book - worn, irreplaceable - that holds the surviving fragments of a strand of the world's memory. Each is known as a man or a woman, save Null, of whom no telling agrees. No one now knows how large the circle of Elders once was, only that it was far larger than the handful who remain; Null, who turned from the Loom, is remembered as the Eighth Elder. They speak slowly, listen carefully, and forget nothing they have promised to remember. As their numbers dwindle, the Elders look ever more often to the StoryWeaver: the hands that still wander, the heart that still hears.
 
 ---
 
