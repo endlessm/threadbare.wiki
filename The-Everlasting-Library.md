@@ -2,7 +2,7 @@
 
 *"What is remembered lives. What is imagined waits. What is dreamed only sleeps."* - inscription over the Threshold of Unbinding
 
-The Everlasting Library is the eternal repository of story, standing at the heart of **Fray's End**, the settlement that exists at the fraying edge of the map where the world runs out of certainty. It is not merely a building that holds books. It is a living archive of every tale that has ever been told, every tale that was half-told and abandoned mid-breath, every tale that has not yet been told, every tale imagined in idle daydream, and every tale ever stolen from someone else's sleep. The Library does not simply store these stories - it keeps them alive, tended and re-woven by the librarians and archivists known collectively as the **Threadbare**.
+The Everlasting Library is the eternal repository of story, standing at the heart of **Frays End**, the settlement that exists at the fraying edge of the map where the world runs out of certainty. It is not merely a building that holds books. It is a living archive of every tale that has ever been told, every tale that was half-told and abandoned mid-breath, every tale that has not yet been told, every tale imagined in idle daydream, and every tale ever stolen from someone else's sleep. The Library does not simply store these stories - it keeps them alive, tended and re-woven by the librarians and archivists known collectively as the **Threadbare**.
 
 ## Overview
 
@@ -18,9 +18,9 @@ Every tale in the Library, no matter how small or strange, is bound by three thr
 
 A story missing even one thread cannot survive on the shelves for long. A tale with Memory and Imagination but no Spirit fades to a whisper within a season. A tale with Spirit and Memory but no Imagination hardens into mere record and sinks to the Library's foundations, forgotten. Only when all three threads are present does a story become permanent, and it is the sacred duty of the Threadbare to find, mend, and reweave these threads wherever they fray.
 
-## Fray's End
+## Frays End
 
-Fray's End is less a town than a seam - the place where the ordinary world and the world of story wear thin against one another. It is said that every road, if walked long enough while thinking of nothing but a half-remembered tale, will eventually lead there. The settlement itself is small: a scattering of leaning houses, a market that sells ink, thread, and second-hand dreams, and the great doors of the Library rising above it all like a spine holding the town upright. Travelers arrive at Fray's End not by distance but by need - those who are searching for a story, running from one, or carrying one they no longer wish to hold.
+Frays End is less a town than a seam - the place where the ordinary world and the world of story wear thin against one another. It is said that every road, if walked long enough while thinking of nothing but a half-remembered tale, will eventually lead there. The settlement itself is small: a scattering of leaning houses, a market that sells ink, thread, and second-hand dreams, and the great doors of the Library rising above it all like a spine holding the town upright. Travelers arrive at Frays End not by distance but by need - those who are searching for a story, running from one, or carrying one they no longer wish to hold.
 
 ## Architecture and Exploration
 
@@ -49,19 +49,19 @@ A glittering, uneasy corridor holding tales stolen from dreams - visions plucked
 
 The founding of the Everlasting Library is not a single event but a slow accumulation, the way a single loose thread becomes, over centuries, a tapestry. The oldest accounts among the Threadbare hold that the Library was never built at all - that it was woven, thread by thread, the moment the first story was told around the first fire, and that it has simply been growing ever since, gathering every tale told afterward into its expanding halls.
 
-In its early age, the Library is remembered as little more than a single room and a single keeper, tending a handful of tales too precious to lose. As more stories were told, half-told, imagined, and dreamed across the world, the Library grew to meet them, and Fray's End grew up around its doors to house those drawn to serve it. The first true order of keepers, who named themselves the Threadbare in honor of the fraying threads they were sworn to mend, is remembered as having formed during what archivists call the Long Unraveling - an age when countless tales were on the verge of being lost to war, silence, and forgetting, and a scattered handful of tellers, listeners, and dreamers bound themselves together to save what they could.
+In its early age, the Library is remembered as little more than a single room and a single keeper, tending a handful of tales too precious to lose. As more stories were told, half-told, imagined, and dreamed across the world, the Library grew to meet them, and Frays End grew up around its doors to house those drawn to serve it. The first true order of keepers, who named themselves the Threadbare in honor of the fraying threads they were sworn to mend, is remembered as having formed during what archivists call the Long Unraveling - an age when countless tales were on the verge of being lost to war, silence, and forgetting, and a scattered handful of tellers, listeners, and dreamers bound themselves together to save what they could.
 
 Since then, the Library has never stopped growing, and the Threadbare have never stopped mending. Every era adds its own wing, its own hall, its own restless corner of unfinished or stolen tales, and every era has produced its own archivists to tend them.
 
 ## The Threadbare: Librarians and Archivists
 
-The Threadbare are not merely librarians in the ordinary sense - they are menders, weavers, and shepherds of story, sworn to keep every tale from unraveling into nothing. Membership is not inherited but called; it is said the Library itself chooses its keepers, drawing those with an unusual devotion to stories toward Fray's End until they arrive at its doors, often without quite knowing why they came.
+The Threadbare are not merely librarians in the ordinary sense - they are menders, weavers, and shepherds of story, sworn to keep every tale from unraveling into nothing. Membership is not inherited but called; it is said the Library itself chooses its keepers, drawing those with an unusual devotion to stories toward Frays End until they arrive at its doors, often without quite knowing why they came.
 
 Among their ranks are several recognized orders.
 
 - **The Binders** tend the Stackwood, patching torn covers and re-inking faded pages so that finished tales do not crumble with age.
 - **The Menders** work the Loom Beneath, spinning loose Memory, Imagination, and Spirit back into whole thread for tales that have begun to fray.
-- **The Listeners** walk out from Fray's End into the wider world to gather new stories before they are lost, half-told, to time.
+- **The Listeners** walk out from Frays End into the wider world to gather new stories before they are lost, half-told, to time.
 - **The Watchers** guard the Not-Yet Wing and the Gallery of Stolen Sleep, keeping unwritten and dream-stolen tales from slipping free before their time.
 - **The Unbound**, eldest and rarest of the orders, are said to have spent so long among the stacks that they have become partly story themselves, and are the only archivists permitted to walk the Hall of Half-Told Things without fear of being asked to finish what they find.
 
