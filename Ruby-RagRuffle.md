@@ -49,7 +49,7 @@ Ruby has taken a keen and entirely unapologetic interest in the StoryWeaver. Whe
 This has not slowed Ruby down in the least. If anything, she seems to find a silent hero the most promising story of her career.
 
 > "They won't say a word. Not one! Do you know how rare that is? Everyone in Frays End wants to be in the paper. A Threadling who doesn't is either hiding something, or doing something that matters. Either way, that's my front page." <br >
-- Ruby RagRuffle - Senior Correspondent, the Daily Rag
+-- Ruby RagRuffle - Senior Correspondent, the Daily Rag
 
 ---
 
