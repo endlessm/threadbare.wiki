@@ -6,10 +6,10 @@ See also: <br>
 [The Great Weave](https://github.com/wiki/The-Great-Weave) <br>
 [The Eternal Loom](https://github.com/wiki/The-Eternal-Loom) <br>
 [The Void](https://github.com/wiki/The-Void) <br>
-[Fray's End](https://github.com/wiki/Frays-End) <br>
+[Frays End](https://github.com/wiki/Frays-End) <br>
 
 _"We are not born into the world. We are woven into it. There is a difference, and it matters."_ <br>
-Mitten MythMender - Elder and Timekeeper of the Observatory of the Unseen - The Book of Ages, Volume Yesterday
+Milly MinuteMender - Horologist of the Observatory of the Unseen - The Book of Ages, Volume Yesterday
 
 Threadlings are the people of Threadbare. They are the dominant species of the world, and the heart of everything the game is about. They are the storytellers, the builders, the wanderers, and keepers, and dreamers and more, whose lives make up the fabric of the Great Weave. They are, in the most literal sense, what the world is made of.
 
@@ -94,8 +94,8 @@ A Weaveling taken by the Void, by contrast, is among the most devastating losses
 The generational framework is canonical and should be used consistently across all wiki pages, lore documents, and StoryQuest content. A few practical notes:
 
 Threadling (capitalised) refers to the species as a whole when used as a noun. "A group of Threadlings gathered at the Keep."
-The generational names are also capitalised when used as nouns. "She was a Yarnling when she first arrived in Fray's End."
-When used as adjectives they remain capitalised. "The Patchling ward of Fray's End hospital."
+The generational names are also capitalised when used as nouns. "She was a Yarnling when she first arrived in Frays End."
+When used as adjectives they remain capitalised. "The Patchling ward of Frays End hospital."
 Not every character's generational stage needs to be stated explicitly, but it should be known by the writer and should inform how the character is written.
 The Elders of the Eternal Loom are Weavelings, as are any other elderly figures of significance. The word Elder refers to their role; Weaveling refers to their stage of life. Both can be used, and both carry meaning.
 
