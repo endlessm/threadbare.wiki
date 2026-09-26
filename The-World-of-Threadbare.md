@@ -127,8 +127,10 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[Willomena WanderWeave]] - Chief Cartographer at the Observatory of the Unseen
 - [[Pippa PatchWork]] - Chief Architect of Frays End, and lecturer at the University of the Unseen.
 - [[Perrin PageSpun]] - Chief Archivist of the everlasting Library. Can find and recover any story from a single surviving fragment of a page.
+- [[Ruby RagRuffle]] - Journalist at the Daily Rag, Frays End's sensationalist daily newspaper. 
 - [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.
-- [[Milly MinuteMender]] - Horologist of the Observatory of the Unseen. Profeessor of KnitWitch studies.   
+- [[Milly MinuteMender]] - Horologist of the Observatory of the Unseen. Profeessor of KnitWitch studies.
+- [[Rook RagRavel]] - His Tattered Majesty, the Rag King of the Performance Playa, is the silver-tongued, sharp-eyed ringleader who gathers every castoff, stray and forgotten act the world has thrown away and stitches them into the greatest show in Threadbare, and one that never ends.
 - [[Null]] - Dark Elder and follower of The Void. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Mountains.
 
 ---
