@@ -98,16 +98,6 @@ LinenVille is a Memory settlement with a Spirit problem. Where [LoomLit](LoomLit
 
 ---
 
-## Open Threads
-
-- Where LinenVille sits on the map. Its endless sunshine and bleached look could place it on the edge of [the SunSpun Sands](The-SunSpun-Sands), but nothing is confirmed.
-- Why Airing Day began, and who first decided that what is folded must be aired.
-- Whether the flax of LinenVille was ever sung up by [SeedSingers](SeedSingers), and if so, why they stopped coming.
-- The name of the Linenvillian who traded Bree the Starched Button, and what they were trying to keep quiet.
-- Whether Moss MothBane's work in the Press will become one of her Hymns of Healing, or part of *Hurry Home*.
-
----
-
 ## Connections
 
 - [The World of *Threadbare*](The-World-of-Threadbare) - towns and cities
