@@ -10,7 +10,7 @@ Cold, barren, and colorless, the Fraying is the ever-encroaching borderland of *
 | **Location** | The outer hem of the world, wherever the edge currently lies |
 | **Climate** | Cold, still, colorless |
 | **Core Threads** | All three present, all worn thin |
-| **Native to** | The Fray (InkDrinkers, Storyvores, Word Eaters, Dream Hunters); Hushrooms along its seams |
+| **Native to** | The Fray (InkDrinkers, Storyvores, Dream Hunters); Hushrooms along its seams |
 | **Hazards** | Void Creep, Void Blisters, the Fray, drifting |
 | **Associated with** | Frith FrayWalker, the Order of the Humming Hem, the Imagined Isles |
 
@@ -36,9 +36,7 @@ The Fraying's own children, and the collective name for every creature born here
 
 **Storyvores.** Savage, goblin-like pack hunters, made almost entirely of mouth and belly, who roam the frayed roads in chattering, hungry packs. They devour stories in any form, spoken, sung, painted, half-remembered, and leave communities with only a vague sense of what they have lost. Dangerous in numbers, cowardly alone, they fear two things: a story told all the way to its end, and a StoryWeaver who keeps silent.
 
-**Word Eaters.** Hunters of language, most notorious in the Allegory Abyss, where they strip the poetry from the canyon walls stanza by stanza.
-
-**Dream Hunters.** Stalkers of metaphor and imagination, found alongside the Word Eaters in the Allegory Abyss.
+**Dream Hunters.** Stalkers of metaphor and imagination, most notorious in the Allegory Abyss, where they strip the poetry from the canyon walls stanza by stanza.
 
 ### Other Life at the Edge
 
