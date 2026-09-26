@@ -1,50 +1,51 @@
 **Name:** Venture <br>
 **Threadling-given name:** To come <br>
-**Title / Role:** Elder of the Eternal Loom, Keeper of the StoryQuests <br>
+**Title / Role:** Elder of the Eternal Loom, Elder of the Imagine Isles, Overseer of the Dev Archipelago <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[If]] <br>
 **Core Thread:** Imagination <br>
-**Home:** The Everlasting Library, Frays End. Often found waiting on the Selvedge Strand of the Imagine Isles <br>
+**Home:** The Imagine Isles <br>
 **Status:** Active <br>
-**Themes:** Journeys, Welcome, Diversity, Courage, New Voices <br>
+**Themes:** Exploration, Experiment, Courage, Practice, Discovery <br>
 
 ---
 
-> *"Every story is a venture. Somebody had to set out before it could be told. Go on, then."* <br>
--- Venture, to every StoryWeaver setting out on a quest of their own
+> *"Nothing was ever learned by someone who stayed on the shore. Go on, then. The Strand will be here when you get back."* <br>
+-- Venture, to every new StoryWeaver on the Selvedge Strand
 
 ## Identity
 
-Venture is a child of If, and the Elder who keeps the StoryQuests: the stories brought into *Threadbare* from every life, culture and imagination, which live alongside the main tale of the StoryWeaver's journey. Where Page keeps the canon of the world, Venture keeps its endless new arrivals, and she welcomes every one of them.
+Venture is a child of If, and the only Elder of the Eternal Loom who lives on the Imagine Isles rather than in Frays End. She oversees the Isles and the Dev Archipelago among them: the keeper of the patterns every island is built from, and of the practice swatches from which all learning on the Isles begins. The Island Keepers who tend each of the charted isles all learned their craft from her.
 
-She is warm, restless and endlessly curious, with a traveller's boots and a host's heart. She treats every new story as a guest who has come a very long way, because, she says, every one of them has.
+She is bold, restless and cheerfully impatient with caution, with a traveller's boots and a teacher's heart. She is also, in the way of those who have walked very far, a little forgetful. She cannot always remember what a particular tool was *for*, only that a StoryWeaver will surely work it out.
 
-## Beyond the Edge of the Cloth
+## Beyond the Hem
 
-Every cloth has an edge. The Elders say the Great Weave has one too, though no Threadling has ever seen it, and the oldest tellings disagree about what lies past it. Some say nothing. Some say more cloth, woven by other hands.
+Every cloth has an edge. The Great Weave has one too: the tattered hem beyond the Fraying, where the fabric gives way to the Void. For as long as anyone could remember, no Threadling had crossed it and come back.
 
-Venture wanted to know. Long before the Void came, while her fellow Elders tended the Loom, she walked to the furthest edge of the known world, and then kept going. She was gone for a very long time. When she came back, she carried stories no Threadling had ever heard: tales of deserts and dunes, of other peoples and other gods, of worlds woven differently from this one. The Elders call these worlds *other cloth*, and the stories Venture brought back from them were the first StoryQuests.
+Venture wanted to know what lay beyond it. Long ago, she walked to the furthest edge of the known world, past the last of the Fraying, and kept going. She was gone for a very long time. When she came back, it was across a bridge that had not been there before, and she brought news no Elder had expected: beyond the hem, adrift in the deep currents of the Void, were islands. Thin, gossamer, unsettled cloth, loose on the loom, where anything imagined carefully enough began to take shape.
 
-She has been venturing ever since, and she has taught others to do the same. That, she says, is all a StoryQuest is: a venture beyond the edge of the cloth you know, and the story you bring home to share.
+These were the Imagine Isles, If's swatches, and Venture was the first to set foot on them. The tellings say a sheep was already waiting for her on the very first shore. No one knows where it came from, and the String-Stealing Sheep of the Isles have been causing trouble ever since.
+
+Venture never came back to live in Frays End. She stayed, charted what could be charted, and began to teach. Every practice quest, pattern and template on the Isles is part of her work, left deliberately open so that any StoryWeaver can venture in, turn the cloth, see how it was made, and imagine something new.
 
 ## Depictions
 
-Venture wears the colours of the order under a traveller's cloak, its lining sewn all over with small patches, one for every place a story has come from, many of them in weaves no Threadling recognises. Her book is the heaviest of any Elder's and still growing: it seems to gain a page each time it is opened, and has never been read to the end.
+Venture wears the colours of the order under a salt-stiff traveller's cloak, almost entirely hidden under practice pieces: squares and scraps of every weave, pinned, tacked and tied all over it, many unfinished, some deliberately wrong. A sheep is usually somewhere nearby. Her book is a pattern book, and every pattern in it has been copied, changed and returned by someone else.
 
 ## Narrative Function
 
-Venture is the StoryQuest Elder. In the StoryQuest Kit, she waits on the Selvedge Strand of the Imagine Isles for StoryWeavers returning from quests of their own making, and congratulates each one. In the main game, she keeps the StoryQuests at the Everlasting Library.
+Venture is the resident Elder of the Imagine Isles, and the keeper of *Threadbare*'s templates and learning curriculum, including the Dev Archipelago. She is the Elder StoryWeavers meet when they cross the bridge from Frays End to learn, practise, and play.
 
-For contributors, Venture is the face of every StoryQuest submission. Every new story brought into *Threadbare*, drawn from a learner's own life, culture, or wildest imagining, is a venture beyond the edge of the cloth, and she is waiting to welcome it home.
+For contributors, Venture is the voice of every template, practice quest and learning module. When a new island drifts in from the Blank Bolts, it is Venture who first sets foot on it.
 
 ---
 
 ## Connections
 
-- [[If]] - her parent, and patron of every StoryQuest
+- [[If]] - her parent, whose swatches the Isles are
 - [[The Elders]] - her order
-- [[StoryQuests]] - which she keeps
-- [[The Everlasting Library]] - her home
-- [[The Imagine Isles]] - where she waits on the Selvedge Strand
-- [[Page ProseStitch]] - her counterpart, keeper of the LoreQuests
-- [[The Diwan Dunes]] - one of the many StoryQuest regions she has welcomed
+- [[The Imagine Isles]] - her home, including the Dev Archipelago
+- [[The Fraying]] - whose hem she was the first to cross
+- [[Creating a StoryQuest]] - where every learner's first venture begins
+- [[Muse]] - who waits on the Selvedge Strand for returning StoryWeavers
