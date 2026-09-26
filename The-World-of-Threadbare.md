@@ -57,28 +57,28 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 **The LoomWardens, Keepers of the Eternal Loom:** [[Whim WonderWeft]] (Imagination), [[Echo OnceHeard]] (Memory), and [[Vigil LongWatch]] (Spirit).
 
 **Woven by all three FirstSpun**
-- [[Null]] - The Dark Elder, the Eighth Elder, woven by all three FirstSpun. Leader of the Obscurists, who uses the Void but does not command it. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale.
+- [[Null]] - The Dark Elder, woven by all three FirstSpun. Leader of the Obscurists, who uses the Void but does not command it. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale.
 
 **Children of If (Imagination)**
-- [[Whim WonderWeft]] - LoomWarden of Imagination. Keeper of If's Spindle until it was stolen.
-- [[Muse MaybeMaker]] - Walker among makers, who asks every creator what they were about to think of.
-- [[Fable FarFetch]] - Keeper of the StoryQuests, who waits on the Selvedge Strand for returning StoryWeavers.
-- [[Swatch TurnCloth]] - The Templates Elder of the Imagine Isles, including the Dev Archipelago.
-- [[Riddle KnotWit]] - Untangler of knots and puzzles, of the Parable Pass.
+- [[Whim]] - LoomWarden, embodiment of spontaneity and guardian of If's Spindle...until it was stolen.
+- [[Muse]] - Keeper of the StoryQuests - Walker among makers, spreading inspiration and ideation with quiet presence.
+- [[Figment]] - Archivist of ideas - Elder of the Everlasting Library.
+- [[Vagary]] - Elder of the Imagine Isles - Overseer of the Dev Archipelago.
+- [[Reverie]] - 
 
 **Children of Once (Memory)**
-- [[Echo OnceHeard]] - LoomWarden of Memory, who hears a story once and keeps it forever. Keeper of Once's Warp Stones until they were stolen.
-- [[Page ProseStitch]] - Keeper of the LoreQuests, at the Everlasting Library.
-- [[Rune RidgeScribe]] - Carver of memory into stone, of the Memoir Mines and the WeaveWatch Wale.
-- [[Yore YesterWeave]] - Keeper of the deep past, in the Atrium of First Words.
-- [[Tally ThreadCount]] - Keeper of the record of every thread the Void has pulled.
+- [[Echo]] - LoomWarden of Memory, who hears a story once and keeps it forever. Keeper of Once's Warp Stones until they were stolen.
+- [[Page]] - Keeper of the LoreQuests, at the Everlasting Library.
+- [[Rune]] - Carver of memory into stone, of the Memoir Mines and the WeaveWatch Wale.
+- [[Yore]] - Keeper of the deep past, in the Atrium of First Words.
+- [[Tally]] - Keeper of the record of every thread the Void has pulled.
 
 **Children of Ever (Spirit)**
 - [[Frith FrayWalker]] - Walker of the Fraying. Lost to the Void; her final letter is all that remains.
-- [[Vigil LongWatch]] - LoomWarden of Spirit, who has never once left the Loom untended. Keeper of Ever's Shuttle until it was stolen.
-- [[Kindle KinStitch]] - Joiner of kin, who stitches strangers into communities.
-- [[Refrain RoundSong]] - Teacher of songs sung together, of the Song Sanctuaries.
-- [[Hearth HandBinder]] - Founder of the LoomLight Festival and first keeper of the Hand Binding.
+- [[Vigil]] - LoomWarden of Spirit, who has never once left the Loom untended. Keeper of Ever's Shuttle until it was stolen.
+- [[Kindle]] - Joiner of kin, who stitches strangers into communities.
+- [[Refrain]] - Teacher of songs sung together, of the Song Sanctuaries.
+- [[Hearth]] - Founder of the LoomLight Festival and first keeper of the Hand Binding.
 
 ## Geography of Threadbare
 
