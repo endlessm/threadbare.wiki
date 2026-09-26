@@ -26,9 +26,7 @@ They share a few habits:
 
 **[Storyvores](Storyvores).** Savage, goblin-like pack hunters, made almost entirely of mouth and belly, who roam the frayed roads in chattering, hungry packs. They devour stories in any form, spoken, sung, painted, half-remembered, briefly imagined. Dangerous in numbers, cowardly alone. *Hunger: story.*
 
-**Word Eaters.** Hunters of language, most notorious in [the Allegory Abyss](The-Allegory-Abyss), where they strip the poetry from the canyon walls stanza by stanza. *Hunger: language.*
-
-**Dream Hunters.** Stalkers of metaphor and imagination, found alongside the Word Eaters in the Allegory Abyss. *Hunger: dream.*
+**Dream Hunters.** Stalkers of metaphor and imagination, most notorious in [the Allegory Abyss](The-Allegory-Abyss), where they strip the poetry from the canyon walls stanza by stanza. *Hunger: dream.*
 
 ## Standing Against the Fray
 
