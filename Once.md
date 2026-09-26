@@ -2,16 +2,13 @@ FirstSpun - The Weaver - Memory. <br>
 Lord of the Warp, Identity, Education, Patience. <br>
 Most often depicted facing backward, or sat at a loom, head turned, looking behind. <br>
 
-Once <br> Title: The Warp-Setter of What Was <br> Order: The FirstSpun <br> Core Thread: Memory <br> Weaving Act: The setting of the warp <br> Resting Place: The WeaveWatch Wale, by most accounts <br> Themes: Memory, Identity, Survival, Education, Patience <br>
+## Once Upon a Time...
 
-Every story begins with Once.
+Once is the second of the FirstSpun, the three ultimate beings from whom the Great Weave began. Despite this, Once is often considered the oldest, often despicted as an old, crooked woman. After If spun the first thread out of nothing, Once studied it. Measured it, laid it long and taut across the frame of the world, and then laid another beside it, and another, until there was a warp: the long, strong, patient threads that everything in creation hangs from.
 
-Once is the second of the FirstSpun, the three ultimate beings from whom the Great Weave began, and the one who feels the oldest, though Once came after If. When If spun the first thread out of nothing, it would have drifted away as easily as it came. Once caught it. Once measured it, and laid it long and taut across the frame of the world, and then laid another beside it, and another, until there was a warp: the long, strong, patient threads that everything else in creation hangs from.
-
-"The world did not begin when it was made. It began the moment someone remembered making it." <br>
-
-Mitten MythMender - Elder and Timekeeper of the Observatory of the Unseen - The Book of Ages, Volume Yesterday
-The Warp
+> "The world did not begin with the first thread. It began the moment someone remembered making it." <br>
+-- Mitten MythMender - Horologist of the Observatory of the Unseen - The Book of Ages, Volume Yesterday
+The Warp <br>
 
 Any weaver in Frays End will tell you that the warp is the unglamorous part, and the most important. It must be laid first, before a single thread of weft can cross it. It must be strong. It must be held under even tension, neither slack nor strained. And a weaver who skimps on the warp will lose the cloth, however beautiful the pattern.
 
