@@ -10,7 +10,7 @@
 
 - **Type:** Historical
 - **Date/Location:** LoomLit, Lucent Lakes, Threadbare
-- **Source:** ‘The Legacy of Bobbin Blench’ by Noria NeedleNest, High Knitwitch of the Clothborne Coven, Fray’s End
+- **Source:** ‘The Legacy of Bobbin Blench’ by Noria NeedleNest, High Knitwitch of the Clothborne Coven, Frays End
 
 It all began with a Festival of Light. Oh, the irony.
  
