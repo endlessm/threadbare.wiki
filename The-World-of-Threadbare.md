@@ -81,6 +81,7 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[The Observatory of the Obscure]] - The dark heart of Threadbare. Set upon the floating peak of the highest of the WeaveWatch mountain range with a view of all of Threadbare. Once the primary campus of the University of the Unseen, now the ruined lair of Null and the Obscurists.
 - [[Performance Playa]] - The circus of all worlds. The gathering of theatrical troupes, circus acts, and storytellers from across time and space.  
 - [[The Diwan Dunes]] - A StoryQuest region dedicated to stories of Arabic culture from the world of Earth.
+- [[The Dev Archipelago|The Imagine Isles]] - A series of islands within the Imagine Isles, and Threadbare's learning and exploration zone for game development learners. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 
 ### Key Events
 - [[The LoomLight Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
@@ -120,7 +121,7 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 
 ### Key Characters
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
-- [[Alfeus AllPatch]] - Elder High Rector of the University of the Unseen. Grand philosopher. Professor of KnitWitch Studies.
+- [[Alfeus AllPatch]] - High Rector of the University of the Unseen. Grand philosopher. Professor of KnitWitch Studies.
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
 - [[Bobbin Blench]] - Citizen of LoomLit. Overseer of the LoomLight Festival. Credited with the downfall of the festival...and the world. Also known as Wisp Bane.  
 - [[Bree ButtonBoon]] - The Button Collector. Wandering around Threadbare, trading collected buttons for various wares. 
