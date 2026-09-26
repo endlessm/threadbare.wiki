@@ -4,6 +4,13 @@ The Elders of the Eternal Loom, sometimes called the Eternal Elders, are the fir
 
 Three Elders are set apart to tend the Loom itself: the **LoomWardens**, Keepers of the Eternal Loom. There is one for each Core Thread: Whim, a child of If, for Imagination; Echo, a child of Once, for Memory; and Vigil, a child of Ever, for Spirit. For ages the LoomWardens also kept the three tools of the First Loom, If's Spindle, Once's Warp Stones, and Ever's Shuttle, until Null stole them (see [[Threadbare Plot]]).
 
+## The Known Elders
+
+- **Woven by all three FirstSpun:** [[Null]], the Eighth Elder
+- **Children of If:** [[Whim WonderWeft]], [[Muse MaybeMaker]], [[Fable FarFetch]], [[Swatch TurnCloth]], [[Riddle KnotWit]]
+- **Children of Once:** [[Echo OnceHeard]], [[Page ProseStitch]], [[Rune RidgeScribe]], [[Yore YesterWeave]], [[Tally ThreadCount]]
+- **Children of Ever:** [[Frith FrayWalker]], [[Vigil LongWatch]], [[Kindle KinStitch]], [[Refrain RoundSong]], [[Hearth HandBinder]]
+
 Each Elder carries a book - worn, irreplaceable - that holds the surviving fragments of a strand of the world's memory. Each is known as a man or a woman, save Null, of whom no telling agrees. No one now knows how large the circle of Elders once was, only that it was far larger than the handful who remain; Null, who turned from the Loom, is remembered as the Eighth Elder. They speak slowly, listen carefully, and forget nothing they have promised to remember. As their numbers dwindle, the Elders look ever more often to the StoryWeaver: the hands that still wander, the heart that still hears.
 
 ---
