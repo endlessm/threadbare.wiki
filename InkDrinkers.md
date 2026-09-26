@@ -17,11 +17,11 @@ InkDrinkers are spindly, mosquito-like creatures that swarm out from the Void in
 
 ## Appearance
 
-A hungry InkDrinker is almost invisible. Its body is thin as a hair and grey as Void Creep, its wings are glassy, and its long legs hang beneath it like loose threads. In the mist of the Ink Well, a swarm looks less like creatures than like a smudge in the air that will not go away.
+An InkDrinker is no ordinary insect. Most are the size of a songbird, and the oldest and hungriest grow as long as a [[Threadlings|Threadling]]'s forearm. Their bodies are long and jointed, grey as Void Creep, with glassy, rattling wings and legs that dangle beneath them like loose threads. At the front of the head is the needle: a long, hollow mouth, sharp as a nib, that it drives into the page to drink.
 
-Once it has fed, an InkDrinker changes. Its body swells with stolen ink until it hangs heavy and blue-black, like a drop about to fall from a nib. InkKeepers say a well-fed swarm at dusk looks like someone has flicked a pen across the sky.
+A hungry InkDrinker is lean and pale. Once it has fed, it changes. Its body swells until it hangs heavy and glistening, and it takes on the colour of whatever it last drank: blue-black from the Well, red from a KnitWitch dye-house, gold from a Library binding, rose from a [[LinenVille|Linenville]] ledger. No two swarms look quite alike, and a swarm that has fed in many places crosses the dusk sky like a scatter of coloured beads.
 
-Then there is the sound. Every InkDrinker whines, high and thin and constant, and those who know them say it is exactly the sound of a pen scratching across a page with no ink left in it.
+Then there is the sound. Every InkDrinker whines, high and thin and constant, and those who know them say it is exactly the sound of a pen scratching across a page with no ink left in it. A whole swarm, heard across open water, is enough to set an InkKeeper's teeth on edge.
 
 ---
 
@@ -35,56 +35,69 @@ With the ink go the [[Inkling]]s that lived in it. Whether they are destroyed, c
 
 ---
 
+## The Squirt
+
+InkDrinkers guard what they feed on. When anyone comes near a swarm at its meal, the InkDrinkers turn and squirt the ink they have stolen, in big, wobbling blobs from the tip of the needle. Each blob is the colour of the ink that went into it, and a swarm that has fed widely will fill the air with blobs of every colour.
+
+But the ink that comes out is not the ink that went in. The Inklings are gone from it, and so are the words. InkKeepers call it hollow ink: all the colour of a story, and none of the story. It cannot be written with, and it will not wash out. Wherever a blob lands it leaves a bright splatter, and a splatter across an open book turns every line it touches into a smear no one can read.
+
+A blob can be dodged, but a swarm has far more blobs than a traveller has room to dodge. The InkKeepers' answer is the Blotter, the same broad paddle they use every day to stir and skim the springs. Swung with the wooden face, it knocks a blob aside to burst harmlessly on the water. Turned to the felt face, it catches a blob and soaks it up. Anyone who spends a season in the Ink Well learns to handle a Blotter, and a [[StoryWeaver]] who hopes to face a swarm must learn it first.
+
+> "Wood to turn it, felt to catch it, and never, ever leave yer book open." <br>
+- Elspeth EbonDrop - Keepmistress of the Ferry Keep
+
+---
+
 ## Why the Spirit Withers
 
-It might seem that creatures which feed on writing would starve a place of its Memory. The Elders say the harm goes somewhere else first.
+It might seem that creatures which feed on writing would starve a place of its Memory. The [[Elders|The Elders]] say the harm goes somewhere else first.
 
-A place's letters, songbooks, ledgers, and notices are how its people speak to one another across distance and time: the note left on a neighbour's door, the song everyone knows the words to, the list of who owes whom a favour. When the InkDrinkers drain them, people stop hearing from each other. The shared songs go hollow. The promises go unsigned. The weft between Threadling and Threadling, the work of Ever, starts to loosen. A place can remember everything and still come apart, if its people no longer reach each other.
+A place's letters, songbooks, ledgers, and notices are how its people speak to one another across distance and time: the note left on a neighbour's door, the song everyone knows the words to, the list of who owes whom a favour. When the InkDrinkers drain them, people stop hearing from each other. The shared songs go hollow. The promises go unsigned. The weft between Threadling and Threadling, the work of [[Ever]], starts to loosen. A place can remember everything and still come apart, if its people no longer reach each other.
 
 ---
 
 ## Swarms and Seasons
 
-InkDrinkers are drawn to open ink, still air, and quiet. They rise thickest at dusk, when the air settles and the light goes grey, which is why the InkKeepers cork every spring and seal every bottle before dark in the Evening Stopper. They swarm hardest where writing has been left unread and unattended, and they avoid moving air, strong smoke, and noise.
+InkDrinkers are drawn to open ink, still air, and quiet. They rise thickest at dusk, when the air settles and the light goes grey, which is why the [[InkKeepers]] cork every spring and seal every bottle before dark in the Evening Stopper. They swarm hardest where writing has been left unread and unattended, and they avoid moving air, strong smoke, and noise.
 
-Each season they come a little further from the Void, and a little deeper into the Ink Well.
+Each season they come a little further from the Void, and a little deeper into [[The Ink Well]].
 
 ---
 
 ## Keeping Them Away
 
-The InkDrinkers cannot be fought the way a beast is fought. Swatting a swarm is like swatting mist. Instead, the brave folk who face them, and the patient folk who keep them at bay, rely on three things:
+An InkDrinker swarm can be held off, Blotter in hand, blob by blob, and the InkKeepers do it often. But a swarm is always bigger than it looks, and there are always more behind it. So those who keep them at bay rely as much on patience as on the Blotter, and on three things above all:
 
 - **Sealed bottles.** Ink that is corked cannot be drunk. Neither can a page kept closed, covered, or wrapped in veil-cloth.
 - **Fresh quills.** What is drained can be written again. Copying a fading page onto new cloth gives its words new ink and new Inklings to carry them.
 - **Stories worth shouting aloud.** A spoken story has no ink to drink. A room full of people telling stories is the one place an InkDrinker will never settle.
 
-The [[InkKeepers]] of the Ink Well have turned this into a whole way of life, with ward-herbs, gall-smoke lanterns, reed-chimes, stoppered springs, and Keeps so loud with stories that the swarms never come near.
+The InkKeepers of the Ink Well have turned this into a whole way of life, with ward-herbs, gall-smoke lanterns, reed-chimes, stoppered springs, and Keeps so loud with stories that the swarms never come near.
 
 > "They're not clever, and they're not cruel. They're only hungry. That's what makes them so hard to stop." <br>
-- Elspeth EbonDrop - Keepmistress of the Ferry Keep
+- Ossian OakGall - InkKeeper of the Lower Keep
 
 ---
 
 ## InkDrinkers and Memory Moths
 
-InkDrinkers are often confused with [[Memory Moths]], and the two are sometimes seen in the same places. The Observatory of the Unseen is careful to tell them apart:
+InkDrinkers are often confused with [[Memory Moths]], and the two are sometimes seen in the same places. The [[Observatory of the Unseen|The Observatory of the Unseen]] is careful to tell them apart:
 
 | | Memory Moths | InkDrinkers |
 |---|---|---|
 | **They take** | Memory itself, and what it means | The written record: ink on the page |
 | **What withers first** | Memory | Spirit |
 | **Nature** | Two natures: custodians in the Mines, a plague in swarms | One nature only: hunger |
-| **What they leave** | Fragments of stories carried on their wings | Nothing. A drained page keeps nothing. |
+| **What they leave** | Fragments of stories carried on their wings | Blank pages, and bright splatters of hollow ink |
 | **Kept away by** | Song and remembering aloud | Sealed ink, fresh copies, and stories told aloud |
 
-A Memory Moth carries what it takes. An InkDrinker simply empties.
+A Memory Moth carries what it takes. An InkDrinker empties, and spoils what it cannot empty.
 
 ---
 
 ## Narrative Function
 
-InkDrinkers are a challenge the StoryWeaver meets by protecting and restoring, not by fighting: sealing ink before dusk, copying fading pages, and filling quiet places with stories. They are a natural fit for non-combat gameplay in the Ink Well and anywhere writing matters.
+InkDrinkers are a challenge the StoryWeaver meets by protecting and restoring, and, when a swarm is roused, by standing their ground with a Blotter, turning aside blob after blob of hollow ink. The rest of the work is quieter: sealing ink before dusk, copying fading pages, and filling quiet places with stories.
 
 For contributors, InkDrinkers show one of *Threadbare's* quieter truths: that stories are kept alive by being used, shared, and passed on, and that anything left unread and unattended is the easiest thing for the Void to take.
 
@@ -94,7 +107,7 @@ For contributors, InkDrinkers show one of *Threadbare's* quieter truths: that st
 
 - [[The Void]] - from whose edges they swarm
 - [[The Ink Well]] - their richest feeding ground
-- [[InkKeepers]] - who keep them at bay without fighting
+- [[InkKeepers]] - who keep them at bay, Blotter in hand
 - [[Inkling]] - drained from the page along with the ink
 - [[Memory Moths]] - often confused with them, but different
 - [[Ever]] - whose weft loosens where InkDrinkers feed
