@@ -41,7 +41,7 @@ Statistical analysis shows a correlation of 0.93 between cultural abandonment an
 
 ## What The Void Does to People
 
-Contact with The Void causes progressive "unweaving" - the physical and metaphysical unraveling of a person, erasing their body, their memory, and even others' memories of them.
+Contact with The Void causes progressive unravelling - the physical and metaphysical undoing of a person, erasing their body, their memory, and even others' memories of them.
 
 Cases documented in [[When Fabric Fades]]:
 - **Void Creep contact** - Desaturation, transparency, numbness, unraveling within 72 hours
