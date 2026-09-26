@@ -1,5 +1,5 @@
 FirstSpun - The Weaver - Memory. <br>
-Lord of the Warp, Identity, Survival, Education, Patience. <br>
+Patron of the Warp, Identity, Survival, Education, Patience. <br>
 Most often depicted as an old man, facing backward, or head turned, looking behind. <br>
 
 ## Origins
