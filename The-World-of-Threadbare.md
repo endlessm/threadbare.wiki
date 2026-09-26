@@ -127,7 +127,7 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven. Grand Matriarch of Mend Magic. Revered Threadbare historian. 
 - [[Lint ReWeaver]] - Frays End's gentlest field-physician, who tends those touched by the Void. Author of 'When Fabric Fades'.
 - [[Moss MothBane]] - Wandering monk of the Order of the Humming Hem.  
-- [[Willomena WanderWeave]] - Chief Cartographer at the Observatory of the Unseen
+- [[Willomena WanderWeave]] - Chief Cartographer at the University of the Unseen
 - [[Pippa PatchWork]] - Chief Architect of Frays End, and lecturer at the University of the Unseen.
 - [[Perrin PageSpun]] - Chief Archivist of the everlasting Library. Can find and recover any story from a single surviving fragment of a page.
 - [[Ruby RagRuffle]] - Journalist at the Daily Rag, Frays End's sensationalist daily newspaper. 
