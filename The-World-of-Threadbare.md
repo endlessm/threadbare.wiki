@@ -1,5 +1,7 @@
 # 🧵 Founding Fabric One - The World of Threadbare
 
+**[[Threadbare Plot]]** - The first full plot for the main body of the game: the three stolen tools of the First Loom, the LoomWardens, Null, and the StoryWeaver's journey.
+
 > "To care, to connect, to create - these are the tenets of rebellion." <br>
 -- Frith FrayWalker, Elder of the Eternal Loom
 
@@ -29,7 +31,7 @@ What remains is the world of Threadbare.
 
 A worn and tattered world of scattered settlements and frayed ruins, the last remnant of the once-glorious Weave. Its landscape is divided into regions, each shaped by the elemental fabric of its nature - some woven from dense, ancient fibres that hold memory like stone holds heat; others gossamer-thin, near-translucent places where imagination bleeds through the world like light through silk; still others rough and raw, bound together by sheer stubborn spirit. These regions do not end cleanly, neatly sewn to the next, and the next again. Their borders are frayed. Torn, shredded, shifting and drifting. No map has ever fully captured them. No cartographer ever will.
 
-At the centre of what remains stands Frays End: the last city, the vigil in the void, hope. Here, the Elders, ancient keepers of the worlds history and knowledge, keep watch over the Eternal Loom - the eternal engine at the heart of all creation, still turning, reweaving what has been lost. But the Elders grow few as the Void consumes ever more land. The Loom requires more than hands. It requires stories. And stories require StoryWeavers.
+At the centre of what remains stands Frays End: the last bastion of hope against the ever-encroaching Void. Here, the Elders, ancient keepers of the worlds history and knowledge, keep watch over the Eternal Loom - the eternal engine at the heart of all creation, still turning, reweaving what has been lost. But the Elders grow few as the Void consumes ever more land. The Loom requires more than hands. It requires stories. And stories require StoryWeavers.
 
 The Void does not rest. In the outer regions, whole settlements have gone quiet without warning - not destroyed, not abandoned, simply unremembered and disappeared, as though they never existed at all. The frayed ruins that dot the landscape are its monuments: the hollow settings of great stories that no one can now recall, standing like empty frames where paintings once hung.
 
@@ -49,7 +51,7 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 
 ## The Elders
 - [[Frith FrayWalker]] - Elder - Guardian of the Eternal Loom. Lost to the Void. 
-- [[Null]] - Dark Elder and follower of The Void. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Mountains.
+- [[Null]] - The Dark Elder, the Eighth Elder, woven by all three FirstSpun. Leader of the Obscurists, who uses the Void but does not command it. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale.
 
 ## Geography of Threadbare
 
