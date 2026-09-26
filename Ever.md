@@ -25,6 +25,10 @@ Ever is never pictured at rest. While the most popular imagery shows a wowan in 
 >"Ever Onward".
 -- Travellers collective cry before the wagons are spurred to move. The last words of the Rag King before a performance begins. 
 
+## Ever and the Elders
+
+When the FirstSpun wove the first Elders on the Eternal Loom, it was Ever who passed the final shuttle across each of them and tied them off. Then Ever did something no weaver does with a finished cloth: cut it free of the Loom. The Elders were woven in the Loom, but they were never bound to it. Ever would not make anything that could not walk towards someone else.
+
 ## Ever After
 
 The oldest stories in Threadbare end with ever after, and the Elders insist that this is not an ending at all. It is a promise. To end a story with ever is to ask Ever to carry it across, from the one who told it to the one who heard it, so that it will outlast its telling.
