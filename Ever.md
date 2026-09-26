@@ -1,5 +1,5 @@
 FirstSpun - The Binder - Spirit. <br> 
-Lord of the Weft, Spirit, Hope, Defiance, Community, Connection, and Endurance. <br> 
+Patron of the Weft, Spirit, Hope, Defiance, Community, Connection, and Endurance. <br> 
 Most often depicted as a woman in flight over a landscape or globe. <br>
 
 ## Origins
