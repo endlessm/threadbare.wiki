@@ -121,11 +121,11 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 - [[Bree ButtonBoon]] - The Button Collector. Wandering around Threadbare, trading collected buttons for various wares. 
 - [[Alfeus AllPatch]] - High Rector of the University of the Unseen. Grand philosopher. Professor of KnitWitch Studies.
 - [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven. Grand Matriarch of Mend Magic. Revered Threadbare historian. 
-- [[Lint ReWeaver]] - 
+- [[Lint ReWeaver]] - Frays End's gentlest field-physician, who tends those touched by the Void. Author of When Fabric Fades.
 - [[Moss MothBane]] - Wandering monk of the Order of the Humming Hem, currently based in Linenville.  
 - [[Willomena WanderWeave]] - Elder and Chief Cartographer at the Observatory of the Unseen
 - [[Pippa PatchWork]] - Chief Architect of Frays End, and lecturer at the University of the Unseen.
-- [[Perrin PageSpun]] - 
+- [[Perrin PageSpun]] - Cataloguer of fragments at the Everlasting Library, who can find any story that left a single surviving page.
 - [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.  
 - [[Null]] - Dark Elder and follower of The Void. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale.
 
