@@ -8,7 +8,7 @@ Memory Moths are creatures born of the Void, the entropic force that consumes ma
 
 ## Origin and Nature
 
-No one in Fray's End claims to know where the first Memory Moth came from, only that they gather wherever memory has gone thin. The Observatory of the Unseen has logged a strong correlation between cultural neglect and Void growth, and Memory Moths are the clearest expression of that finding: they do not simply appear near forgetting, they seem to be drawn to it, hatching (or arriving, the Observatory's notes are careful not to claim which) in places where a memory has already started to fray at the edges. This is why their heartland is the Memoir Mines, that vast underground country where each shaft was once a life, each chamber a year, each glittering vein a remembered face. The Mines are dim now and largely forgotten, which is precisely why the Moths thrive there.
+No one in Frays End claims to know where the first Memory Moth came from, only that they gather wherever memory has gone thin. The Observatory of the Unseen has logged a strong correlation between cultural neglect and Void growth, and Memory Moths are the clearest expression of that finding: they do not simply appear near forgetting, they seem to be drawn to it, hatching (or arriving, the Observatory's notes are careful not to claim which) in places where a memory has already started to fray at the edges. This is why their heartland is the Memoir Mines, that vast underground country where each shaft was once a life, each chamber a year, each glittering vein a remembered face. The Mines are dim now and largely forgotten, which is precisely why the Moths thrive there.
 
 ## Appearance
 
@@ -24,7 +24,7 @@ In the open world, they are a plague. When enough memory goes neglected at once,
 
 ## Attack and Encounter
 
-A lone Memory Moth is a nuisance, quick to flee into the dark once disturbed, but a cornered one, or one defending a feeding site, will strike with a fast clawed swipe aimed at whoever intrudes. The wound is rarely physical in any lasting sense. What it costs a Threadling or StoryWeaver is a sliver of something remembered: a recently formed bond, a detail of a place just visited, a fragment of story not yet fully told. It is this that makes Memory Moths unsettling even to seasoned travelers of Fray's End. The damage they do does not always show up where you would expect it, and it does not always show up right away.
+A lone Memory Moth is a nuisance, quick to flee into the dark once disturbed, but a cornered one, or one defending a feeding site, will strike with a fast clawed swipe aimed at whoever intrudes. The wound is rarely physical in any lasting sense. What it costs a Threadling or StoryWeaver is a sliver of something remembered: a recently formed bond, a detail of a place just visited, a fragment of story not yet fully told. It is this that makes Memory Moths unsettling even to seasoned travelers of Frays End. The damage they do does not always show up where you would expect it, and it does not always show up right away.
 
 Swarms are far more dangerous, not because any single Moth grows stronger, but because a hundred small bites add up to the kind of wound no single healer can stitch closed in time.
 
@@ -36,7 +36,7 @@ This is very likely the reason behind Moss MothBane's name and her long fascinat
 
 ## A Village Unmade
 
-Among the half-remembered stories told in Fray's End is one about a settlement whose name nobody can quite agree on anymore, some say it began as Loomlit's sister town, others say it stood somewhere in the Remnant Realms, which is itself telling. The story goes that its people stopped gathering to tell their own history long before the Void ever reached them, and by the time anyone noticed the Moths circling, there was already too little memory left to defend. Within a season the village was gone from every account of it, its name absent even from the road signs that once pointed travelers there. Whether this happened to one village or is simply the shape every forgotten village takes in hindsight is left deliberately open. It is offered here as a legend the Elders tell, not as settled history, in keeping with how much of Threadbare's geography still carries a TBC.
+Among the half-remembered stories told in Frays End is one about a settlement whose name nobody can quite agree on anymore, some say it began as Loomlit's sister town, others say it stood somewhere in the Remnant Realms, which is itself telling. The story goes that its people stopped gathering to tell their own history long before the Void ever reached them, and by the time anyone noticed the Moths circling, there was already too little memory left to defend. Within a season the village was gone from every account of it, its name absent even from the road signs that once pointed travelers there. Whether this happened to one village or is simply the shape every forgotten village takes in hindsight is left deliberately open. It is offered here as a legend the Elders tell, not as settled history, in keeping with how much of Threadbare's geography still carries a TBC.
 
 ---
 
