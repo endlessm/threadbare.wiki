@@ -1,6 +1,6 @@
 # 🧵 Founding Fabric One - The World of Threadbare
 
-> *"To care, to connect, to create - these are the tenets of rebellion."*
+> "To care, to connect, to create - these are the tenets of rebellion." <br>
 -- Frith FrayWalker, Elder of the Eternal Loom
 
 Threadbare is set in a world unravelling at the seams. A creeping, invisible force known as [[The Void]] - born of forgetting, indifference, and the slow collapse of culture and community - is draining the fabric of reality itself. Memory fades. Stories vanish. People are unmade.
