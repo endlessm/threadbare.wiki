@@ -7,9 +7,9 @@ Most often depicted as a woman in flight over a landscape or globe. <br>
 > "A warp on its own is only a harp of threads. It holds the hope of a new world, and the memory of one that might have been. It is Ever who makes it cloth. Breathes life into it. Promises there will be a tomorrow." <br>
 -- From the Opus Originalis - The Everlasting Library
 
-Ever is the last of the FirstSpun, the three ultimate beings from whom the Great Weave began. When If had spun the first thread, and Once had set it long and taut as warp, Ever took up the shuttle and began their work. Over one thread, under the next, and back again. Each pass bound thread to thread, until the loose lines of the world held together as fabric, and the fabric held together as a world. Then Ever kept going, and by every account, Ever is going still.
+Ever is the last of the FirstSpun to awaken, the three ultimate beings from whom the Great Weave began. When If had spun the first thread, and Once had set it long and taut as warp, Ever took up the shuttle and began their work. Over one thread, under the next, and back again. Each pass bound thread to thread, until the loose lines of the world held together as fabric, and the fabric held together as a world. Then they kept going, and by every account, Ever is going still.
 
->"A song, a story, a  poem ends. Yet the singing, the telling, the reciting, that doesn't. That is Ever." <br>
+>"A song, a story, a poem ends. Yet the singing, the telling, the reciting, that doesn't. That is Ever." <br>
 -- Melody MadeWell - Sister of the Order of the Humming Hem
 
 ## Origins
@@ -18,23 +18,24 @@ Weavers call the thread that crosses the warp the weft, and they will tell you i
 
 This is Ever's work, and Ever's nature. Spirit is not any single thread. It is what happens between them. Community, connection, and care are the weft of Threadbare: small, daily crossings, passed hand to hand, that turn a collection of threads into something that can keep a world warm.
 
-Nature
+## Depictions
 
-Ever is never pictured at rest. In the tellings, Ever is glimpsed only in motion: a flicker between two Threadlings who have just shared something, the warmth that stays in a room after the last guest leaves, the hum a crowd keeps humming after the song has ended. Some tellings give Ever a shuttle of light that never stops crossing. Others say Ever has no form at all, only a direction, which is always towards someone else.
+Ever is never pictured at rest. While the most popular imagery shows a wowan in flight above a vibrant landscape or at the top of a maps of the Great Weave, Ever is often glimpsed only in motion - a blur, a swoosh, a beam of light, or a flicker between two Threadlings in conversation. The tellings say that Ever exists in the warmth that stays in a room after the last guest leaves, the hum of a crowd after the song has ended, or the changing skyline on every horizon. Others say Ever has no form at all, only a direction, which is always forward, no matter which way you are facing. 
 
-Of the three FirstSpun, Ever is the most ordinary to look for and the hardest to see. The KnitWitches say this is why Ever is so often forgotten, and so badly missed.
+>"Ever Onward".
+-- Travellers collective cry before the wagons are spurred to move. The last words of the Rag King before a performance begins. 
 
-Ever After
+## Ever After
 
 The oldest stories in Threadbare end with ever after, and the Elders insist that this is not an ending at all. It is a promise. To end a story with ever is to ask Ever to carry it across, from the one who told it to the one who heard it, so that it will outlast its telling.
 
 The Everlasting Library bears Ever's name for the same reason. Every tale kept there is bound by the Thread of Spirit, which the librarians of the Threadbare describe as the thread that gives a story the will to endure. The shuttles of the Eternal Loom, beyond counting, are said to be descended from Ever's own.
 
-What Ever Gave
+## Ever's Gift
 
-When the first Threadlings were woven into the world, each of the FirstSpun gave them a thread of their own. Ever's gift was spirit: the wanting to keep going, and the wanting to go on together.
+When the first Threadlings were woven into the world, each of the FirstSpun gave them a thread of their own. Ever's gift was spirit: Hope, the desire to keep going, and to do so together.
 
-Spirit is endurance: what remains when a Threadling has lost the map, the memory, and even the wish to imagine, and still stands up. Spirit is communion: a song sung together, a hand on a shoulder, a crowd that will not disperse. And spirit is defiance: the refusal to let a story, a people, or a friend be quietly unpicked. It is the gift a Threadling cannot keep by holding it. Spirit only lasts by being passed on.
+Spirit is endurance: what remains when a Threadling has lost the map, faces overwhelming odds, or . Spirit is communion: a song sung together, a hand on a shoulder, a crowd that will not disperse. And spirit is defiance: the refusal to let a story, a people, or a friend be quietly unpicked. It is the gift a Threadling cannot keep by holding it. Spirit only lasts by being passed on.
 
 Ever and the LoomLight
 
