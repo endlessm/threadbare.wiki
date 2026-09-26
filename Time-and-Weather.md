@@ -1,6 +1,6 @@
 ## Time of Day and Weather in Threadbare
 
-Time passes and weather changes in the main areas of the game. Like in the starting point and recurring area, Fray's End. This is a cosmetic effect and it doesn't affect gameplay at all.
+Time passes and weather changes in the main areas of the game. Like in the starting point and recurring area, Frays End. This is a cosmetic effect and it doesn't affect gameplay at all.
 
 When involved in a quest, the player goes through a sequence of levels. In those, time and weather are supposed to stay still (although StoryQuests can do whatever they want!). This is for two reasons:
 - Quest levels usually have puzzle mechanics that need certain visual conditions. For example: a stealth level should happen in the dark. 
