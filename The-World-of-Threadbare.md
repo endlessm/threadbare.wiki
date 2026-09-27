@@ -76,8 +76,8 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 **Children of Ever (Spirit)**
 - [[Vigil]] - LoomWarden of Spirit, who has never once left the Loom untended. Keeper of Ever's Shuttle until it was stolen.
 - [[Frith FrayWalker]] - Elder of the Fraying, Lost to the Void.
-- [[Kindle]] - Joiner of kin, who stitches strangers into communities.
-- [[Refrain]] - Teacher of songs sung together, of the Song Sanctuaries.
+- [[Kindle KinStitch]] - Joiner of kin, who stitches strangers into communities.
+- [[Refrain RoundSong]] - Teacher of songs sung together, of the Song Sanctuaries.
 - [[Hearth]] - Founder of the LoomLight Festival and first keeper of the Hand Binding.
 
 ## Geography of Threadbare
