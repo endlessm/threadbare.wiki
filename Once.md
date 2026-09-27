@@ -59,3 +59,19 @@ Once is not encountered as a character. Once is learned about, and read about, a
 In the main narrative, Once's presence runs through every region, and in particular those rich in Memory, and the StoryWeaver's adventures echo Once's work.
 
 For contributors, Once is the patron of every LoreQuest, the main narrative of Threadbare. Each lost history, tradition, or name recovered and woven back into Threadbare is a warp thread restored and reinforced.
+
+---
+
+## Connections
+
+- [[Echo]] - LoomWarden of Memory, child of Once
+- [[Page]] - Keeper of the LoreQuests, child of Once
+- [[Rune]] - Carver of Memory, child of Once
+- [[Yearning]] - Keeper of What Is Missed, child of Once
+- [[Halcyon]] - Keeper of the Halcyon Days, child of Once
+- [[If]] - the FirstSpun of Imagination, the Spinner
+- [[Ever]] - the FirstSpun of Spirit, the Binder
+- [[The Great Weaving]] - the founding act of all creation
+- [[LoreQuests]] - the main narrative, dominion of Once
+- [[The WeaveWatch Wale]] - the mountains that crown the world, Once's oldest threads
+- [[Null]] - the Dark Elder and enduring antagonist
