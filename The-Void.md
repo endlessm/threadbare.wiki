@@ -87,6 +87,21 @@ These primary sources provide different perspectives on The Void - personal, his
 
 ---
 
+## Connections
+
+- [[Void Birth]] - the first frayed edge
+- [[The Fraying]] - the ever-encroaching borderland of the Void
+- [[The Fray]] - the creatures born of the Fraying
+- [[Null]] - the Dark Elder and enduring antagonist
+- [[The Unweaving]] - the Obscurists' doctrine of total unmaking
+- [[Frith FrayWalker's Letter]] - the letter sent back from the Void
+- [[Observing the Unseen]] - Professor AllPatch's study of the Void
+- [[When Fabric Fades]] - case reports of the Void's effect on Threadlings
+- [[The Legacy of Bobbin Blench]] - Noria NeedleNest's account of the Void's birth
+- [[The Lucent Lakes]] - the lost lakes where the Void was born
+
+---
+
 ## Resources
 
 ### Images
