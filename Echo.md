@@ -66,3 +66,15 @@ For contributors, Echo is the right voice for oral histories, songs, spoken trad
 
 ---
 
+---
+
+## Connections
+
+- [[Once]] - the FirstSpun of Memory, the Weaver
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
+- [[Whim]] - LoomWarden of Imagination, child of If
+- [[Vigil]] - LoomWarden of Spirit, child of Ever
+- [[Frith FrayWalker]] - Elder lost to the Void
+- [[Threadbare Plot]] - the main story of the game
+- [[Null]] - the Dark Elder and enduring antagonist
