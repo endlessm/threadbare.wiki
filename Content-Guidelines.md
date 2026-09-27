@@ -20,6 +20,7 @@ While we have tried to make these guidelines clear, with firm lines drawn where 
 | **Peril and fear** | Excitement, suspense, mild scares, being chased | Sustained horror, jump scares, dark StoryQuest themes | Gore, body horror, disturbing or graphic imagery |
 | **Conflict** | Cartoon or fantastical combat (ink blobs, water pistols, cartoon dynamite) | Weapons that look close to real ones, even when stylized | Realistic violence or harm, blood, knives, guns, torture |
 | **Defeat** | Unraveling into thread, a shocked pose, a "try again" | Characters who are permanently lost as part of the story | Realistic injury or death animations |
+| **Loss** | Being unwoven, unravelled, or taken by the Void; grief, missing someone, remembrance | Characters permanently lost to the Void as part of the story | Death, dying, killing, dead bodies, and euphemisms for death (including sleep) |
 | **Language** | Gentle, character-driven humor and wordplay | Invented in-world exclamations that sound like real swearing | Swearing, profanity, slurs, innuendo, insults aimed at groups of people |
 | **Mature topics** | Loss, grief, fear, loneliness, courage, friendship | Illness, family conflict, difficult real-world history | Drugs, alcohol, smoking, sex, nudity, self-harm |
 | **Real world** | Myths, folktales, and traditions from cultures around the world, told respectfully | Real religions, real public figures, real places | Real-world politics, hate, stereotypes, gambling mechanics |
@@ -105,6 +106,39 @@ The combat that is present in Threadbare is fantastical or cartoon in nature. Fo
 
 When characters are defeated (such as when StoryWeaver is caught in a stealth challenge or by the Void), the animations are cartoonish and appropriate to the theme: StoryWeaver unravels into a pile of thread. Characters may not come to realistic harm.
 
+#### Death, loss, and the Void
+
+*Threadbare* does not talk about death. No character dies, is killed, or is described as dead, and death is never used as a threat, a punishment, or a plot device. This includes familiar euphemisms that clearly mean death, such as "passed away", "gone to a better place", or "fell asleep and never woke up".
+
+But loss sits at the very heart of *Threadbare*. The Void is the existential threat to the world, and it can and does take people, places, creatures and stories. The Elder Frith FrayWalker walked into the Void and did not return, and her letter is the first thing many players learn about it. This is the model: a real and felt loss, told in the language of the world.
+
+**Use the world's own language.** *Threadbare* is made of thread, and so is its vocabulary of loss:
+
+| Instead of... | Use... |
+|---|---|
+| died, was killed | was unwoven, was unravelled, was taken by the Void, was lost to the Void |
+| the dead | the unwoven, the lost, those the Void has taken |
+| death, dying | unweaving, unravelling, being taken |
+| a town was destroyed, its people died | its threads were pulled; it was lost to the Void |
+| an elderly character died of old age | was fully woven in *(use sparingly; see [[Threadlings]])* |
+| a grave, a funeral | a remembrance: a name stitched into a lantern, a story retold, a patch sewn into a quilt |
+
+**Suggested themes.** Loss in *Threadbare* works best when it is about what remains:
+
+* **Missing someone**, and the longing that proves they mattered (see [[Yearning]])
+* **Remembrance**: keeping a person, place or story alive by telling it again (see [[Echo]])
+* **Courage and sacrifice**: choosing to face the Void for the sake of others (see [[Frith FrayWalker]])
+* **Absence in a community**: the empty chair, the song no one else knows the words to
+* **Hope of restoration**: what the Void takes is not always gone for good. Threads can be woven back, and stories recovered
+
+**Guidance for contributors:**
+
+* Being taken by the Void should feel like a loss, not a horror. Show fading, unravelling, and absence, never pain or suffering.
+* Keep the moment of loss gentle, fantastical, or off-screen. Let the story dwell on what is left behind.
+* Leave room for hope wherever you can.
+* The StoryWeaver's own defeat is always a "try again": unravelling into a pile of thread, never a loss.
+* Never use sleep as a euphemism for death. The Void can still take sleepers, as it takes anyone, but sleep itself always means rest and renewal (see [[The Drowsy Downs]]).
+
 #### Language
 
 Threadbare does not contain strong language, swearing, profanity, or innuendo. Jokes and humor are encouraged, but should not be insulting to particular groups of people. All dialogue in the game should respect our community code of conduct.
@@ -181,6 +215,10 @@ StoryQuests may be inspired by real experiences, family stories, folklore, myths
 #### Violence
 
 The same rules apply as in LoreQuests. Combat must be fantastical or cartoon in nature. For example, the "El Juguete Perdido" StoryQuest features cartoon goblins throwing cartoon sticks of dynamite at the player. When characters are defeated, the result should be cartoonish: when Stella is spotted by a guard, she looks around her, shocked. Characters may not come to realistic harm.
+
+#### Death, loss, and the Void
+
+The same rules apply as in LoreQuests (see 1.2). StoryQuests may draw on real experiences of loss, such as a grandparent, a home, or a way of life that has gone. When they do, tell the story as a remembrance: what the person or place gave, the stories they left, and how they are kept alive. Use the world's own language of loss, and don't depict death itself.
 
 #### Language
 
