@@ -1,5 +1,4 @@
 **Name:** Rune <br>
-**Threadling-given name:** TBC <br>
 **Title / Role:** Elder of the Eternal Loom, Carver of Memory <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
