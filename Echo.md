@@ -66,8 +66,6 @@ For contributors, Echo is the right voice for oral histories, songs, spoken trad
 
 ---
 
----
-
 ## Connections
 
 - [[Once]] - the FirstSpun of Memory, the Weaver
