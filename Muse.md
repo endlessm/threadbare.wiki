@@ -58,8 +58,6 @@ For contributors, Muse is the face of every StoryQuest submission, and a patron 
 
 ---
 
----
-
 ## Connections
 
 - [[If]] - the FirstSpun of Imagination, the Spinner
