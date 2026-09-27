@@ -34,11 +34,11 @@ The Downs are gentle, and they are generous. A night's sleep here is said to be 
 
 ## Inhabitants
 
-**Noddlings** - The drowsy, gentle Threadlings of the Downs. They keep night hours, speak softly, and greet one another with a slow nod. They are the finest storytellers of bedtime tales in *Threadbare*, and consider it a sacred duty to send every visitor to sleep with a good one.
-
 **[[Reverie]]** - Keeper of the Quiet Quilt, and the Elder of the Downs. See her page.
 
 ## Creatures
+
+**[[Noddlings]]** - Small, soft, sleepy creatures who live inside sleep itself. No one has ever seen a Noddling awake. They drift from one sleeper's dream to the next the way a moth drifts between lanterns, and in every dream they visit, they stitch a small record of what they find onto a patch of cloth: a colour, a shape, a single bright moment. When a patch is full, they carry it out through the Waking Edge at dawn, and it is sewn into the Quiet Quilt. The Drowsy Downs, the Noddlings like to say, are made entirely of other people's dreams, and they should know, because they stitched them. See [[Noddlings]].
 
 **[[Hushrooms]]** grow thickly here: drowsy, faintly perfumed, and watchful. A grove of Hushrooms falling suddenly silent is as sure a warning in the Downs as anywhere.
 
@@ -46,9 +46,9 @@ The Downs are gentle, and they are generous. A night's sleep here is said to be 
 
 ## The Downs and the Void
 
-Where the Void touches the Downs, Threadlings stop dreaming. Sleep still comes, but it is grey and blank, and wakes no one rested. The Noddlings call these patches the **Grey Nights**, and they are spreading.
+Where the Void touches the Downs, a thin, silver frost settles over the sleepers. It is beautiful, in its way: it glitters in the moonlight, and it makes no sound at all. But under it, dreams stop. Colours fade to the pale of moonlight, Counting Sheep freeze mid-leap and hang in the air like ornaments, and the Noddlings find the dreams they were stitching gone still and cold around them. The sleeper wakes having dreamed nothing, and rested not at all. The Noddlings call it **Dreamfrost**, and it is spreading.
 
-A people who no longer dream have stopped imagining that anything could be otherwise. It is no surprise that the Obscurists find the Grey Nights so useful, or that the Downs are where Null's first denial, *Not*, is felt most keenly.
+A people who no longer dream have stopped imagining that anything could be otherwise. It is no surprise that the Obscurists find the Dreamfrost so useful, or that the Downs are where Null's first denial, *Not*, is felt most keenly.
 
 ## Narrative Function
 
@@ -60,7 +60,7 @@ In gameplay, the Downs suit a waking and dreaming mechanic: the same space shift
 
 - The Downs welcome StoryQuests of lullabies, bedtime stories, and dream lore from cultures around the world. As with all cultural material, research carefully and represent it respectfully.
 - **A note of caution:** *Threadbare* does not talk about death, and sleep has long been used as a euphemism for it. In the Drowsy Downs, sleep must always mean rest, renewal, and imagination. Never write sleep as a way of saying someone has died, and never describe anyone as sleeping forever or never waking up.
-- Bad dreams belong in the Tangled Sheets, and should stay gentle: unsettling at most, never frightening, and always with a knot that can be untied.
+- Bad dreams belong in the Knotted Knolls, and should stay gentle: unsettling at most, never frightening, and always with a knot that can be untied.
 
 ---
 
@@ -71,4 +71,5 @@ In gameplay, the Downs suit a waking and dreaming mechanic: the same space shift
 - [[Hushrooms]] - native to the Downs
 - [[The Imagine Isles]] - home of the Counting Sheep's troublesome cousins
 - [[The Mythical Meadows]] - the Downs' waking neighbour in spirit, home to the myths of other worlds
-- [[Null]] - and the denial *Not*, felt in the Grey Nights
+- [[Noddlings]] - who live inside sleep, and stitch the Quiet Quilt's patches
+- [[Null]] - and the denial *Not*, felt in the Dreamfrost
