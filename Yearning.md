@@ -55,12 +55,6 @@ Yearning is the exception. The Wisps trust her as they trust no one else, becaus
 
 It is not a way of changing what happened, and it cannot bring back what the Void has taken. But it lets a Threadling feel, fully and truly, what it was like, and carry that feeling home again. The Elders say it is one of the gentlest gifts in *Threadbare*, and one of the most powerful. A memory relived is a memory the Void finds very much harder to take.
 
-### The StoryWeaver and the Wisps
-
-The Wisps do not follow just anyone, and they give their wishes to even fewer. In the StoryWeaver's journey, Yearning must first be found, and the StoryWeaver must help her with a task of great importance to her and to the Wisps. Since the Void began its spread, many Wisps have been scattered, lost and dimming in Void-touched places beyond Frays End. In **Gather the Scattered Wisps**, the StoryWeaver seeks them out and guides each one home to Yearning's shore (see [[Threadbare Plot]]).
-
-When the last Wisp is home, one of them chooses to travel with the StoryWeaver as a companion. And because Yearning has vouched for them, it offers the StoryWeaver the same gift it offers her: its wishes, freely given, whenever they are needed, each one followed by the slow rekindling of its light.
-
 > *"They miss home, just as I do. We keep each other company while we wait for the world to remember where it was."* <br>
 -- Yearning
 
@@ -70,6 +64,8 @@ Yearning is the Elder of longing, loss and hope, and a gentle, grounding presenc
 
 For contributors, Yearning is the right voice for stories of homesickness, absence and hope, handled with the gentleness *Threadbare* requires. Her longing is always for something that might yet be found, never for someone who has died.
 
-The Wisps do not follow just anyone. They follow those Yearning trusts. In the StoryWeaver's journey, Yearning must first be found, and the StoryWeaver must help her with a task of great importance to her and to the Wisps. Since the Void began its spread, many Wisps have been scattered, lost and dimming in Void-touched places beyond Frays End. In **Gather the Scattered Wisps**, the StoryWeaver seeks them out and guides each one home to Yearning's shore (see [[Threadbare Plot]]). Only then will the Wisps begin to accompany the StoryWeaver as companions, lending their glow and their passive gifts along the way.
+The Wisps do not follow just anyone, and they give their wishes to even fewer. In the StoryWeaver's journey, Yearning must first be found, and the StoryWeaver must help her with a task of great importance to her and to the Wisps. Since the Void began its spread, many Wisps have been scattered, lost and dimming in Void-touched places beyond Frays End. In **Gather the Scattered Wisps**, the StoryWeaver seeks them out and guides each one home to Yearning's shore (see [[Threadbare Plot]]).
+
+When the last Wisp is home, one of them chooses to travel with the StoryWeaver as a companion. And because Yearning has vouched for them, it offers the StoryWeaver the same gift it offers her: its wishes, freely given, whenever they are needed, each one followed by the slow rekindling of its light. More Wisps can be deployed with more passive or active powers per wish. 
 
 ---
