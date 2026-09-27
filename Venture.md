@@ -1,5 +1,4 @@
 **Name:** Venture <br>
-**Threadling-given name:** TBC <br>
 **Title / Role:** Elder of the Eternal Loom, Elder of the Imagine Isles, Overseer of the Dev Archipelago <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[If]] <br>
