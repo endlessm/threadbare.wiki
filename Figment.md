@@ -31,7 +31,7 @@ Figment does not keep them to hoard them. He keeps them to give away. When a Thr
 
 Since the Void came, Figment's work has become urgent. Forgotten things are what the Void feeds on, and an idea no one remembers is the easiest thing in the world to lose. His archive is one of the last places in *Threadbare* where the unfinished is still safe.
 
-> "The Void takes what no one remembers. So I remember. All of it. Every tiny, lovely, unfinished thing. That's my fight."
+> "The Void takes what no one remembers. So I remember. All of it. Every tiny, lovely, unfinished thing. That's my fight." <br>
 -- Figment
 
 ## Narrative Function
