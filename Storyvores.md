@@ -4,6 +4,16 @@ Storyvores are savage, goblin-like creatures who hunt the frayed roads of Thread
 
 ---
 
+## Connections
+
+- [[The Fray]] - the creatures born of the Fraying
+- [[The Fraying]] - the ever-encroaching borderland of the Void
+- [[InkDrinkers]] - Void creatures that drain ink
+- [[The Void]] - the existential threat to Threadbare
+- [[StoryWeaver]] - the player, woven when the Weave has need
+
+---
+
 ## Resources
 
 ### Images
