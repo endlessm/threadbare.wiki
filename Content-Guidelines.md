@@ -21,6 +21,7 @@ While we have tried to make these guidelines clear, with firm lines drawn where 
 | **Conflict** | Cartoon or fantastical combat (ink blobs, water pistols, cartoon dynamite) | Weapons that look close to real ones, even when stylized | Realistic violence or harm, blood, knives, guns, torture |
 | **Defeat** | Unraveling into thread, a shocked pose, a "try again" | Characters who are permanently lost as part of the story | Realistic injury or death animations |
 | **Loss** | Being unwoven, unravelled, or taken by the Void; grief, missing someone, remembrance | Characters permanently lost to the Void as part of the story | Death, dying, killing, dead bodies, and euphemisms for death (including sleep) |
+| **Animals** | Animals and creatures being cared for, rescued, protected, or simply living their lives; creatures of the Void being repelled or evaded | Animals or creatures lost to the Void as part of the story | Any harm to animals, in visuals, text, or sound |
 | **Language** | Gentle, character-driven humor and wordplay | Invented in-world exclamations that sound like real swearing | Swearing, profanity, slurs, innuendo, insults aimed at groups of people |
 | **Mature topics** | Loss, grief, fear, loneliness, courage, friendship | Illness, family conflict, difficult real-world history | Drugs, alcohol, smoking, sex, nudity, self-harm |
 | **Real world** | Myths, folktales, and traditions from cultures around the world, told respectfully | Real religions, real public figures, real places | Real-world politics, hate, stereotypes, gambling mechanics |
@@ -139,6 +140,14 @@ But loss sits at the very heart of *Threadbare*. The Void is the existential thr
 * The StoryWeaver's own defeat is always a "try again": unravelling into a pile of thread, never a loss.
 * Never use sleep as a euphemism for death. The Void can still take sleepers, as it takes anyone, but sleep itself always means rest and renewal (see [[The Drowsy Downs]]).
 
+#### Harm to animals
+
+We do not accept, and will not publish, any depiction of harm to animals, whether in visuals, text, or sound. This covers the real animals of our world and the creatures of *Threadbare*, from the Counting Sheep and SpindleHops to the Wisps and the Noddlings. Animals are not to be hurt, hunted, trapped, mistreated, or used as targets, and they are never the object of a joke at their own expense.
+
+This sits alongside our stance on death and loss. Like people, animals and creatures may be taken by the Void, or lost to it, as part of a story, told gently and in the world's own language (see *Death, loss, and the Void*). But direct harm is never acceptable.
+
+The creatures of the Void, such as InkDrinkers and Storyvores, are a different matter: they are the Void's manifestations, not animals, and may be repelled, evaded, or cartoonishly defeated under the rules for violence. Even then, keep it fantastical and never cruel. Where the world's ordinary animals are in danger, the story should be about helping them: protecting, rescuing, and bringing them home.
+
 #### Language
 
 Threadbare does not contain strong language, swearing, profanity, or innuendo. Jokes and humor are encouraged, but should not be insulting to particular groups of people. All dialogue in the game should respect our community code of conduct.
@@ -150,6 +159,7 @@ The game does not depict or make references to:
 * Drugs, alcohol, or smoking
 * Sex, sexual content, or nudity
 * Realistic violence, blood, or gore
+* Harm to animals, in visuals, text, or sound
 * Self-harm
 * Hate, discrimination, or stereotyping
 * Gambling or gambling-like mechanics
@@ -220,13 +230,17 @@ The same rules apply as in LoreQuests. Combat must be fantastical or cartoon in 
 
 The same rules apply as in LoreQuests (see 1.2). StoryQuests may draw on real experiences of loss, such as a grandparent, a home, or a way of life that has gone. When they do, tell the story as a remembrance: what the person or place gave, the stories they left, and how they are kept alive. Use the world's own language of loss, and don't depict death itself.
 
+#### Harm to animals
+
+The same rules apply as in LoreQuests (see 1.2). StoryQuests must not depict harm to animals in visuals, text, or sound, including in stories drawn from real life or real traditions.
+
 #### Language
 
 The same rules apply as in LoreQuests. No strong language, swearing, profanity, or innuendo. Humor is encouraged, but must not insult particular groups of people. Invented exclamations are fine as long as they don't read as stand-ins for real swear words.
 
 #### Not included
 
-As with the whole game, StoryQuests do not depict or make references to drugs, alcohol or smoking, sex or nudity, realistic violence or gore, self-harm, hate or discrimination, gambling mechanics, or real-world politics.
+As with the whole game, StoryQuests do not depict or make references to drugs, alcohol or smoking, sex or nudity, realistic violence or gore, harm to animals, self-harm, hate or discrimination, gambling mechanics, or real-world politics.
 
 #### Original work
 
