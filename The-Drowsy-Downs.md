@@ -60,6 +60,7 @@ In gameplay, the Downs suit a waking and dreaming mechanic: the same space shift
 
 - The Downs welcome StoryQuests of lullabies, bedtime stories, and dream lore from cultures around the world. As with all cultural material, research carefully and represent it respectfully.
 - **A note of caution:** *Threadbare* does not talk about death, and sleep has long been used as a euphemism for it. In the Drowsy Downs, sleep must always mean rest, renewal, and imagination. Never write sleep as a way of saying someone has died, and never describe anyone as sleeping forever or never waking up.
+- The Void can still take sleepers, as it takes anyone. Being unwoven, unravelled, or taken by the Void is acceptable language; only sleep itself must never stand in for death. See [[Content Guidelines]].
 - Bad dreams belong in the Knotted Knolls, and should stay gentle: unsettling at most, never frightening, and always with a knot that can be untied.
 
 ---
