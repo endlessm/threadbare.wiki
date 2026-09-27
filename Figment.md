@@ -29,10 +29,14 @@ The Elders say that in the earliest days, these lost figments simply returned to
 
 Figment does not keep them to hoard them. He keeps them to give away. When a Threadling comes to the Library stuck, uninspired, or certain they have nothing new to offer, Figment takes down an old, unfinished idea, blows the dust off, and asks if they would like to try it.
 
+## Figment and the Void
+
 Since the Void came, Figment's work has become urgent. Forgotten things are what the Void feeds on, and an idea no one remembers is the easiest thing in the world to lose. His archive is one of the last places in *Threadbare* where the unfinished is still safe.
 
 > "The Void takes what no one remembers. So I remember. All of it. Every tiny, lovely, unfinished thing. That's my fight." <br>
 -- Figment
+
+Where the Void spreads, the ideas themselves begin to fade. Labels on Figment's shelves have started to blur, jars have been found empty, and some of the oldest books in his archive hold nothing but the words *what if...?* with nothing after them. It is Null's first denial, *Not*, working quietly on the unfinished: if nothing could ever be otherwise, then no idea is worth keeping. Figment disagrees, fussily and absolutely. He has begun giving his ideas away faster than ever, because an idea in someone's hands is far harder for the Void to reach than an idea on a shelf.
 
 ## Narrative Function
 
