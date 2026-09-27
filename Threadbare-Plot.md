@@ -82,3 +82,21 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 - The First Loom: where it stood, and what became of it
 - How Null took the tools from the LoomWardens
 - The Observist's name, and the other Elders' roles in the story
+
+---
+
+## Connections
+
+- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[Null]] - the Dark Elder and enduring antagonist
+- [[The Obscurists]] - Null's followers
+- [[Frays End]] - the last bastion of hope against the Void
+- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
+- [[Yearning]] - Keeper of What Is Missed, child of Once
+- [[Wish Wisps]] - lights of hope, born of the Lucent Lakes
+- [[The Observatory of the Obscure]] - Null's lair, formerly the Observatory of the Unseen
+- [[If]] - the FirstSpun of Imagination, the Spinner
+- [[Once]] - the FirstSpun of Memory, the Weaver
+- [[Ever]] - the FirstSpun of Spirit, the Binder
