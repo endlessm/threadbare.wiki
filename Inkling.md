@@ -17,7 +17,7 @@ Inklings swim in their billions through the depths of [[The Ink Well]], and in e
 
 ## Nature
 
-An Inkling is far too small to see. Scholars at the [[University of the Unseen]] have tried with their finest lenses and seen only ink. What they have learned instead comes from watching the Well itself.
+An Inkling is far too small to see. Scholars at the [[The University of the Unseen]] have tried with their finest lenses and seen only ink. What they have learned instead comes from watching the Well itself.
 
 On still nights, the surface of the Well carries a faint, restless shimmer, like breath on a cold window, and it is brightest when someone nearby is thinking hard. A freshly opened bottle sometimes seems to glint just before the first word is written. And ink that has sat corked and unused for too long goes dull and sluggish, as if whatever lives in it has fallen asleep.
 
