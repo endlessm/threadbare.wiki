@@ -19,12 +19,15 @@ Yearning is a child of Once, and the Elder of Longing - the ache for a place, a 
 
 She is quiet, tender, and very still, with a gaze that always seems to rest a little past whoever she is talking to, as though she is looking somewhere far off and in the past. Threadlings who have lost something often find their way to her without knowing why. She rarely offers advice. She simply sits with them, and listens to what they miss, for as long as that takes. Despite her often sad demeanor, she is also noted for her sense of humour among Elder and Threading alike.
 
-"I miss everything. Places, people, songs, the second slice of cake I didn't have in the year of the long winter. Especially the cake." <br>
---   
+> "I miss everything. Places, people, songs, the second slice of cake I didn't have in the year of the long winter. Especially the cake." <br>
+-- Yearning  
 
 Hidden in the emotion of loss, Yearning also sews the threads of hope. All yearning is both an acknowledgment of what is lost, and a glimmer of hope that we will find it once more.  
 
 Yearning is bowed like all Elders, and is most often pictured standing at water's edge, a lantern in her hands. Portrait depictions show her head raised to the sky, tears on each cheek. She wears a black shawl adorned with stars that seem all too real, and even slowly move across the fabric as time passes, as though she really is shrouded in the night sky. Her book is more a ribbon-wrapped pile of letters, every one addressed to someone or somewhere lost, and none of them ever sent. She reads them aloud to the lake.
+
+> "Halcyon remembers everything as better than it was. I remember everything as further away than it is. Between us, we're impossible at parties." <br>
+-- Yearning
 
 ## The Lanterns of Frays End
 
