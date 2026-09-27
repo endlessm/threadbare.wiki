@@ -26,6 +26,9 @@ Venture is bowed like all Elders, though less by the weight of her book than by 
 
 ## The Travelling Teacher
 
+> "I go first so you don't have to go alone."
+-- Venture
+
 In the earliest days, when the Elders were first woven, most of them took their station at the Eternal Loom, and there they remained. Venture turned immediately towards the horizon. She was the first Elder to walk to the edges of the known world and come back with more than she left with - not treasure, but understanding. And the first thing she did with each discovery was to find someone and teach it to.
 
 ## Venture and Rune
