@@ -37,3 +37,14 @@ The Meadows are made of stories. Every myth, every folktale, every creature’s 
 There are no wrong answers. There is no wrong direction. The flowers already know which way you're going. You only have to make land and start walking.
 
 The Mythical Meadows awaits.
+
+---
+
+## Connections
+
+- [[Frays End]] - the last bastion of hope against the Void
+- [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
+- [[Willomena WanderWeave]] - Chief Cartographer of the University of the Unseen
+- [[The University of the Unseen]] - the scientific and academic heart of Threadbare
+- [[The Observatory of the Obscure]] - Null's lair, formerly the Observatory of the Unseen
+- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven
