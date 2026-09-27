@@ -23,13 +23,13 @@ Reverie lives in the Drowsy Downs, where she is the Keeper of the Quiet Quilt: t
 
 Every night, the Threadlings of *Threadbare* dream, and every morning, most of those dreams are lost. The Elders say this is natural, and mostly harmless: a dream forgotten on waking returns to If, and is spun again another night. But some dreams are too good to lose, and some are not finished when the dreamer wakes.
 
-Those dreams drift loose at the Waking Edge, the border of the Downs where dreams fade as their dreamers wake. Each dawn, Reverie walks the Waking Edge with a basket on her arm and gathers them up, then stitches each one into the Downs as a new patch, so that it can go on being dreamed.
+Those dreams drift loose at the Waking Edge, the border of the Downs where dreams fade as their dreamers wake. Each dawn, Reverie walks the Waking Edge with a basket on her arm and gathers them up, then stitches each one into the Downs as a new patch, so that it can go on being dreamed. She is not alone in the work. Every dawn, the Noddlings, who live inside sleep itself, tumble out through the Waking Edge with the patches they have stitched in the dreams they visited overnight, and Reverie sews those into the Quiet Quilt too.
 
 The Downs have been growing this way for longer than any Threadling can remember. The Noddlings say that if you sleep at its heart, you will dream a little of everyone who ever dreamed before you, and wake with an idea you could never have had alone. Reverie will neither confirm nor deny it, and usually falls asleep before she can be asked twice.
 
-## Reverie and the Grey Nights
+## Reverie and the Dreamfrost
 
-Since the Void came, Reverie's work has grown harder. Where the Void touches the Downs, Threadlings stop dreaming entirley, and sleep comes grey and blank. The Noddlings call these patches the Grey Nights. Fewer dreams drift to the Waking Edge each dawn, and the patches Reverie stitches are thinner and paler than they were.
+Since the Void came, Reverie's work has grown harder. Where the Void touches the Downs, a thin, silver frost settles over the sleepers, and their dreams go still and pale beneath it. The Noddlings call it the Dreamfrost. Fewer dreams drift to the Waking Edge each dawn, and the patches Reverie stitches are thinner and paler than they were.
 
 For the first time in many ages, Reverie has begun to leave the Downs, looking for dreamers who still dream in colour. She is certain that as long as someone somewhere is still dreaming, the Downs can be saved. She is less certain how long that will be.
 
@@ -51,5 +51,6 @@ For contributors, Reverie belongs in stories about dreams and dreamlike places, 
 - [[The Elders]] - her order
 - [[The Drowsy Downs]] - her home
 - [[Hushrooms]] - who grow thick around the Quiet Quilt
-- [[The Void]] - and the Grey Nights it brings to the Downs
-- [[Null]] - whose denial *Not* the Grey Nights embody
+- [[The Void]] - and the Dreamfrost it brings to the Downs
+- [[Noddlings]] - who bring her the patches they stitch inside sleep
+- [[Null]] - whose denial *Not* the Dreamfrost embodies
