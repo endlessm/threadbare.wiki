@@ -27,7 +27,7 @@ Ever is never pictured at rest. While the most popular imagery shows a wowan in 
 
 ## Ever and the Elders
 
-When the FirstSpun wove the first Elders on the Eternal Loom, it was Ever who passed the final shuttle across each of them and tied them off. Then Ever did something no weaver does with a finished cloth: cut it free of the Loom. The Elders were woven in the Loom, but they were never bound to it. Ever would not make anything that could not walk towards someone else. Ever's own children among the Elders, [[Frith FrayWalker|Frith]], [[Vigil LongWatch|Vigil]], and [[Kindle KinStitch|Kindle]] among them, carry that direction in them more than most. It was a child of Ever who walked the Fraying further than any Elder before her.
+When the FirstSpun wove the first Elders on the Eternal Loom, it was Ever who passed the final shuttle across each of them and tied them off. Then Ever did something no weaver does with a finished cloth: cut it free of the Loom. The Elders were woven in the Loom, but they were never bound to it. Ever would not make anything that could not walk towards someone else. Ever's own children among the Elders, [[Frith|Frith FrayWalker]], [[Vigil LongWatch|Vigil]], and [[Kindle|Kindle KinStitch]] among them, carry that direction in them more than most. It was a child of Ever who walked the Fraying further than any Elder before her.
 
 ## Ever After
 
