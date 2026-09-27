@@ -4,6 +4,14 @@ The Musician is a quiet figure who drifts through the Song Sanctuaries with an i
 
 ---
 
+## Connections
+
+- [[The Song Sanctuaries]] - the land where everything sings
+- [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
+- [[The Attuned]] - the Threadlings of the Song Sanctuaries
+
+---
+
 ## Resources
 
 ### Images
