@@ -76,3 +76,18 @@ Not every KnitWitch keeps a circle. Some, like [[Maud MendWell]], are solitary w
 ---
 
 *← [[The World of Threadbare]] | Faction*
+
+---
+
+## Connections
+
+- [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
+- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven
+- [[Maud MendWell]] - solitary KnitWitch
+- [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
+- [[Frays End]] - the last bastion of hope against the Void
+- [[The Legacy of Bobbin Blench]] - Noria NeedleNest's account of the Void's birth
+- [[Bobbin Blench]] - the festival's last keeper
+- [[Threadlings]] - the people of Threadbare
+- [[The Void]] - the existential threat to Threadbare
+- [[Hushrooms]] - watchful fungi that warn of danger
