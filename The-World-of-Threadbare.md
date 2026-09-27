@@ -70,8 +70,8 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Echo]] - LoomWarden of Memory, who hears a story once and keeps it forever. Keeper of Once's Warp Stones until they were stolen.
 - [[Page]] - Keeper of the LoreQuests, at the Everlasting Library.
 - [[Rune]] - Carver of memory into stone, of the Memoir Mines and the WeaveWatch Wale.
-- [[Yore]] - Keeper of the deep past, in the Atrium of First Words.
-- [[Tally]] - Keeper of the record of every thread the Void has pulled.
+- [[Yearning]] - Keeper of the deep past, in the Atrium of First Words.
+- [[Halcyon]] - Keeper of the record of every thread the Void has pulled.
 
 **Children of Ever (Spirit)**
 - [[Frith FrayWalker]] - Walker of the Fraying. Lost to the Void; her final letter is all that remains.
