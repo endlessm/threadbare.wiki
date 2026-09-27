@@ -39,7 +39,18 @@ A story told once is a single strand, and it is only as strong as the memory of 
 
 ## Echo and the Void
 
+> "I have called into the Void, and it did not call back. So now I call to everyone else, and I don't stop. That is the only answer the Void has ever feared: not a louder voice, but more of them." <br>
+-- Echo
 
+An echo needs something to return from. A voice must strike a surface before it can come back: a cliff face, a valley wall, the far side of a still lake, or simply someone who is listening. Everywhere in Threadbare, Echo has found that surface. It is the first thing she ever learned about the world, and the thing she has relied on ever since: speak, and something, somewhere, will answer.
+
+The Void is the only place where that isn't true.
+
+The Void has no walls and no far side. It has no mass, density, or volume. No one exists in it to listen. It is not hostile and it does not refuse; it simply isn't there to be struck. A voice sent into it does not fade or fall silent. It goes out and never meets anything at all. The first time Echo stood at the edge of the Fraying and called into the dark, she waited a very long time. Nothing came back. The other Elders say it was the only time in her long life that Echo was ever truly afraid.
+
+She understood then what the Void is, better than almost anyone. The Void does not destroy stories. It waits for a story to be spoken into a place where no one is left to hear it, and for the story to find nothing to return from. A story that is never echoed is a single strand, and the Void has always found single strands the easiest to pull. So Echo made the Void her life's opposition, in the only way she knows how. She repeats. Every story she has ever been told, she tells again, and again, and again, to a new audience each time.
+
+There is one exception to the Void's silence, and Echo holds it dearer than anything. When Frith FrayWalker walked into the Void, she sent back a letter, and it was found floating in the still water beside the Tangled Temple. It is the only thing that has ever come back out of the Void - the only echo it has ever given. Echo has read it aloud every day since, to anyone who will listen, and she means to go on until every Threadling in Threadbare has heard it at least once.
 
 ## The Loss of the Warp Stones
 
