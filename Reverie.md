@@ -54,8 +54,6 @@ For contributors, Reverie belongs in stories about dreams and dreamlike places, 
 
 ---
 
----
-
 ## Connections
 
 - [[If]] - the FirstSpun of Imagination, the Spinner
