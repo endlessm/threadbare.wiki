@@ -109,7 +109,8 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[The Everlasting Library]] - Eternal repository of ancient knowledge and stories from all times and places.
 - [[The University of the Unseen]] - The scientific and academic heart of Threadbare. Home of theorists, explorers, researchers, and philosophers. 
 - [[The Observatory of the Obscure]] - The dark heart of Threadbare. Set upon the floating peak of the highest of the WeaveWatch mountain range with a view of all of Threadbare. Once the primary campus of the University of the Unseen, now the ruined lair of Null and the Obscurists.
-- [[Performance Playa]] - The circus of all worlds. The gathering of theatrical troupes, circus acts, and storytellers from across time and space.  
+- [[Performance Playa]] - The stage of all worlds, and the beating heart of the SunSpun Sands. An opulent city of stages that reinvents itself every night, held together with string by Rook RagRavel and the Tattered Troupe, with the Canopy of Curiosity at its heart. 
+- [[The Canopy of Curiosity]] - The circus of the Performance Playa, and the one tent there that never changes shape. Behind each curtain around its ring waits a story from a different culture, and a home for StoryQuests alongside the Everlasting Library. 
 - [[The Diwan Dunes]] - A StoryQuest region dedicated to stories of Arabic culture from the world of Earth.
 - [[The Dev Archipelago|The Imagine Isles]] - A series of islands within the Imagine Isles, and Threadbare's learning and exploration zone for game development learners. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 
