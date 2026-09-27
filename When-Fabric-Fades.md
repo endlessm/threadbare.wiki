@@ -63,3 +63,14 @@ While it appears to act as an organism, or toxin, it presents more as a curse, o
 Traditional medicine cannot counter this; only reweaving, acts of memory, care, and connection show any measurable resistance in early exposures.
 
 Further research requires containment protocols that prevent emotional detachment during observation. Apathy appears to hasten spread, while reading to patients appears to slow it down.
+
+---
+
+## Connections
+
+- [[The Void]] - the existential threat to Threadbare
+- [[Lint ReWeaver]] - field-physician to those touched by the Void
+- [[Frays End]] - the last bastion of hope against the Void
+- [[The Song Sanctuaries]] - the land where everything sings
+- [[The Parable Pass]] - the crossing of layered stories
+- [[The Forgotten Forests]] - dark woodland at the Void's borders
