@@ -118,3 +118,18 @@ Spirit rarely survives alone. It passes between people like a flame passed hand 
 
 Spirit is Defiance
 To keep standing when standing serves no purpose but its own is the purest form of resistance there is. Spirit needs no plan, no memory of what was, no imagined picture of what could be - it only needs to refuse. The world of Threadbare lies in the shadow of this very threat: an order that can strip a people of their maps, their memories, and their dreams, but has never yet found a way to strip them of the will to keep going.
+
+---
+
+## Connections
+
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[Memory Moths]] - creatures of the Void that feed on memory
+- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[The Void]] - the existential threat to Threadbare
+- [[StoryQuests]] - stories from every world, dominion of If
+- [[The Legacy of Bobbin Blench]] - Noria NeedleNest's account of the Void's birth
+- [[Bobbin Blench]] - the festival's last keeper
+- [[Frith FrayWalker]] - Elder lost to the Void
+- [[Frith FrayWalker's Letter]] - the letter sent back from the Void
+- [[The World of Threadbare]] - the three Creators of the Great Weave
