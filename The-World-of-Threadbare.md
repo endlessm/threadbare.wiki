@@ -52,7 +52,7 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 ---
 
 ## The Elders
-The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom by the FirstSpun but not bound to it. Each Elder is a child of one FirstSpun in particular, and carries both a true name and a name given by Threadlings over a long life. See [[The Elders]].
+The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom by the FirstSpun but not bound to it. Each Elder is a child of one FirstSpun in particular, and is known by a single name. Only [[Frith FrayWalker]] carries a second, given by Threadlings for the Fraying she walked. See [[The Elders]].
 
 **The LoomWardens, Keepers of the Eternal Loom:** [[Whim]] (Imagination), [[Echo]] (Memory), and [[Vigil]] (Spirit).
 
@@ -76,8 +76,8 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 **Children of Ever (Spirit)**
 - [[Vigil]] - LoomWarden of Spirit, who has never once left the Loom untended. Keeper of Ever's Shuttle until it was stolen.
 - [[Frith FrayWalker]] - Elder of the Fraying, Lost to the Void.
-- [[Kindle KinStitch]] - Joiner of kin, who stitches strangers into communities.
-- [[Refrain RoundSong]] - Teacher of songs sung together, of the Song Sanctuaries.
+- [[Kindle]] - Joiner of kin, who stitches strangers into communities.
+- [[Refrain]] - Teacher of songs sung together, of the Song Sanctuaries.
 - [[Hearth]] - Founder of the LoomLight Festival and first keeper of the Hand Binding.
 
 ## Geography of Threadbare
