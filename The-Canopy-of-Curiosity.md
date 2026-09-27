@@ -97,8 +97,8 @@ The Canopy of Curiosity is a second home for the StoryQuests in the main game of
 StoryQuests are stories brought into *Threadbare* from all the other worlds, and they are allowed their own visual and audio style. The Canopy gives that a reason inside the world: each curtain leads into a different people's story, so each StoryQuest can look, sound and play like itself.
 
 - **The Everlasting Library remains the first home of the StoryQuests.** In Frays End, [[Muse]] keeps the StoryQuests at [[The Everlasting Library]], and waits there to welcome StoryWeavers back from them. The Canopy does not replace the Library. It is an additional home, where StoryQuests, and especially stories drawn from the cultures of every world, can also be performed.
-- **The Imagine Isles are the swatch.** The [[The Imagine Isles|Imagine Isles]] remain *Threadbare*'s practice ground, where StoryWeavers learn how the world is made, and the home scene of the StoryQuest Kit.
-- **From curtain to region.** Some cultures already have a whole region of their own in *Threadbare*, such as the [[The Diwan Dunes|Diwan Dunes]], home to the stories of Arabic culture from the world of Earth. A culture whose stories fill many curtains in the Canopy may, in time, grow into a region of its own.
+- **The Imagine Isles are the swatch.** The [[Imagine Isles|The Imagine Isles]] remain *Threadbare*'s practice ground, where StoryWeavers learn how the world is made, and the home scene of the StoryQuest Kit.
+- **From curtain to region.** Some cultures already have a whole region of their own in *Threadbare*, such as the [[Diwan Dunes|The Diwan Dunes]], home to the stories of Arabic culture from the world of Earth. A culture whose stories fill many curtains in the Canopy may, in time, grow into a region of its own.
 - **Frays End remains the hub.** The Canopy is a destination at the Performance Playa, not a replacement for Frays End.
 - **Muse keeps the StoryQuests. Rook stages some of them.** Muse remains the StoryQuest Elder and the face of every StoryQuest submission. At the Canopy, Rook is the host who opens the curtain.
 
