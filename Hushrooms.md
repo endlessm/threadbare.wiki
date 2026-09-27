@@ -4,6 +4,15 @@ Hushrooms are sentient, soft-capped fungi that grow in clusters at the edges of 
 
 ---
 
+## Connections
+
+- [[The Drowsy Downs]] - the region of sleep and dreams
+- [[The Fraying]] - the ever-encroaching borderland of the Void
+- [[The LoomLight Festival]] - Threadbare's lost festival of light
+- [[StoryWeaver]] - the player, woven when the Weave has need
+
+---
+
 ## Resources
 
 ### Images
