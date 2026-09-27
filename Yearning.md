@@ -44,13 +44,3 @@ Yearning is the Elder of longing, loss and hope, and a gentle, grounding presenc
 For contributors, Yearning is the right voice for stories of homesickness, absence and hope, handled with the gentleness *Threadbare* requires. Her longing is always for something that might yet be found, never for someone who has died.
 
 ---
-
-## Connections
-
-- [[Once]] - her parent
-- [[The Elders]] - her order
-- [[Frays End]] - her home
-- [[The Lucent Lakes]] - the lost lakes she faces each evening
-- [[LoomLit]] - the lost town she keeps faith with
-- [[The Legacy of Bobbin Blench]] - the story of how LoomLit was lost
-- [[Null]] - and the denial *None*, which she answers
