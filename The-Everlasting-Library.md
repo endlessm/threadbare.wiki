@@ -70,3 +70,17 @@ Each archivist wears a coat or cloak stitched from countless mismatched threads,
 ## Legends and Mysteries
 
 Many mysteries remain even to the Threadbare themselves. No archivist has ever found the Library's true center, if it has one; some believe the building has no single center at all, but many, one for every story being read at any given moment. Others whisper of a hidden wing where every story ends the same way, waiting to be discovered by whoever most needs to read it. And it is widely, quietly believed that somewhere in the deepest stacks rests a single blank book bound in all three sacred threads at once - a story not yet begun, waiting for the one person in all the world meant to tell it.
+
+---
+
+## Connections
+
+- [[Frays End]] - the last bastion of hope against the Void
+- [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
+- [[Page]] - Keeper of the LoreQuests, child of Once
+- [[Figment]] - Archivist of Ideas, child of If
+- [[Muse]] - Keeper of the StoryQuests, child of If
+- [[Perrin PageSpun]] - cataloguer of the Everlasting Library
+- [[The Lost Library]] - the great forgotten archive
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[The Void]] - the existential threat to Threadbare
