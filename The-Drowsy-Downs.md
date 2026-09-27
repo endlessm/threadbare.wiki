@@ -24,6 +24,7 @@ The name holds two meanings, and the Noddlings who live here enjoy both. Downs a
 - **The Quiet Quilt** - A vast patchwork of fields, laid out like a quilt across the heart of the Downs. Each patch holds a different dream. Stepping from one patch to the next can change the weather, the colours of the sky, and sometimes the rules of the world itself. The Quiet Quilt is tended by the Elder Reverie, who stitches new patches into it from dreams that would otherwise be lost.
 - **The Snoring Stones** - A ring of ancient standing stones that rumble softly all night long. No one knows what they are dreaming, and the Noddlings consider it very rude to wake them and ask.
 - **The Waking Edge** - The border of the Downs, where dreams fade as their dreamers wake. It is here that unfinished dreams drift loose, and here that Reverie walks each dawn to gather them.
+- **The Knotted Knolls** - These small hills are said to be hollow and hold the creatures that might haunt the dreamer. Unsettling dreams originate here, but Noddlings are quick to point out that there are valuable messages in bad dreams too. 
 
 ## Nature
 
