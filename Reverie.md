@@ -19,23 +19,23 @@ Reverie is a child of If, and the Elder of dreams: the daydream in an idle after
 
 Reverie lives in the Drowsy Downs, where she is the Keeper of the Counterpane: the vast patchwork of fields at the heart of the Downs, in which every patch holds a different dream.
 
-## Keeper of the Counterpane
+## Keeper of Dreams
 
 Every night, the Threadlings of *Threadbare* dream, and every morning, most of those dreams are lost. The Elders say this is natural, and mostly harmless: a dream forgotten on waking returns to If, and is spun again another night. But some dreams are too good to lose, and some are not finished when the dreamer wakes.
 
-Those dreams drift loose at the Waking Edge, the border of the Downs where dreams fade as their dreamers wake. Each dawn, Reverie walks the Waking Edge with a basket on her arm and gathers them up. Then she carries them into the Counterpane, and stitches each one in as a new patch, so that it can go on being dreamed.
+Those dreams drift loose at the Waking Edge, the border of the Downs where dreams fade as their dreamers wake. Each dawn, Reverie walks the Waking Edge with a basket on her arm and gathers them up, then stitches each one into the Downs as a new patch, so that it can go on being dreamed.
 
-The Counterpane has been growing this way for longer than any Threadling can remember. The Noddlings say that if you sleep at its heart, you will dream a little of everyone who ever dreamed before you, and wake with an idea you could never have had alone. Reverie will neither confirm nor deny it, and usually falls asleep before she can be asked twice.
+The Downs have been growing this way for longer than any Threadling can remember. The Noddlings say that if you sleep at its heart, you will dream a little of everyone who ever dreamed before you, and wake with an idea you could never have had alone. Reverie will neither confirm nor deny it, and usually falls asleep before she can be asked twice.
 
 ## Reverie and the Grey Nights
 
-Since the Void came, Reverie's work has grown harder. Where the Void touches the Downs, Threadlings stop dreaming, and sleep comes grey and blank. The Noddlings call these patches the Grey Nights. Fewer dreams drift to the Waking Edge each dawn, and the patches Reverie stitches are thinner and paler than they were.
+Since the Void came, Reverie's work has grown harder. Where the Void touches the Downs, Threadlings stop dreaming entirley, and sleep comes grey and blank. The Noddlings call these patches the Grey Nights. Fewer dreams drift to the Waking Edge each dawn, and the patches Reverie stitches are thinner and paler than they were.
 
-For the first time in many ages, Reverie has begun to leave the Downs, looking for dreamers who still dream in colour. She is certain that as long as someone somewhere is still dreaming, the Counterpane can be kept. She is less certain how long that will be.
+For the first time in many ages, Reverie has begun to leave the Downs, looking for dreamers who still dream in colour. She is certain that as long as someone somewhere is still dreaming, the Downs can be saved. She is less certain how long that will be.
 
 ## Depictions
 
-Reverie is bowed like all Elders, but she is almost never pictured standing: she is lying back in the grass of the Counterpane, or sitting with her chin in her hand and her eyes half-closed. She wears the colours of the order, faded and softened as if by long twilight, with a patchwork shawl made from dreams too small to stitch into the fields. Her book is written in handwriting that changes from page to page, because she only ever writes in it while half asleep.
+Reverie is bowed like all Elders, but she is almost never pictured standing: she is lying back cloud-like rolling hills of the Downs, or sitting with her chin in her hand and her eyes half-closed. She wears the colours of the dreamer, faded and softened as if by long twilight, with a patchwork shawl made from dreams too small to stitch into the fields. Her book is written in handwriting that changes from page to page, because she only ever writes in it while half asleep, and no page has ever been finished, instead trailing off with a tail of ink.
 
 ## Narrative Function
 
