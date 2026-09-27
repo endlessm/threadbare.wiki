@@ -60,18 +60,18 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Null]] - The Dark Elder, woven by all three FirstSpun. Leader of the Obscurists, who uses the Void but does not command it. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale.
 
 **Children of If (Imagination)**
-- [[Whim]] - LoomWarden, embodiment of spontaneity and guardian of If's Spindle...until it was stolen.
-- [[Muse]] - Keeper of the StoryQuests - Walker among makers, spreading inspiration and ideation with quiet presence.
+- [[Whim]] - LoomWarden, Elder of the Eternal Loom, Guardian of If's Spindle.
+- [[Muse]] - Keeper of the StoryQuests - Patron of Makers, Elder of the InkWell
 - [[Figment]] - Archivist of ideas - Elder of the Everlasting Library.
-- [[Venture]] - Elder of the Imagine Isles - Overseer of the Dev Archipelago.
-- [[Reverie]] - Keeper of Dreams - Elder of the Drowsy Downs.
+- [[Venture]] - Elder of the Imagine Isles, Overseer of the Dev Archipelago.
+- [[Reverie]] - Keeper of Dreams, Elder of the Drowsy Downs.
 
 **Children of Once (Memory)**
-- [[Echo]] - LoomWarden of Memory, who hears a story once and keeps it forever. Keeper of Once's Warp Stones until they were stolen.
-- [[Page]] - Keeper of the LoreQuests, at the Everlasting Library.
-- [[Rune]] - Carver of memory into stone, of the Memoir Mines and the WeaveWatch Wale.
-- [[Yearning]] - Keeper of What Is Missed, who sets a lantern on the water at Frays End each evening for the lost Lucent Lakes, and teaches that longing is proof that gone is not nothing.
-- [[Halcyon]] - Keeper of the Halcyon Days and Patron of Celebrations, holidays and special occasions, who remembers every happy day through rose-tinted glasses.
+- [[Echo]] - LoomWarden, Elder of the Eternal Loom, Guardian of Once's Warp Stones.
+- [[Page]] - Keeper of the LoreQuests, Elder of The Everlasting Library.
+- [[Rune]] - Carver of Memory into stone, Elder of the Memoir Mines.
+- [[Yearning]] - Keeper of What Is Missed, Elder of the Lucent Lakes, Mother of Wisps
+- [[Halcyon]] - Keeper of the Happier Times, Patron of Celebrations, Elder of the SunSpun Sands
 
 **Children of Ever (Spirit)**
 - [[Frith FrayWalker]] - Walker of the Fraying. Lost to the Void; her final letter is all that remains.
