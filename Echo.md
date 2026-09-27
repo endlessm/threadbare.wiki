@@ -1,5 +1,4 @@
 **Name:** Echo <br>
-**Threadling-given name:** TBC <br>
 **Title / Role:** LoomWarden of Memory, Keeper of the Eternal Loom <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
@@ -11,7 +10,7 @@
 ---
 
 > *"Tell it to me once. I will tell it back to you for as long as there is anyone left to listen."* <br>
--- Echo OnceHeard
+-- Echo
 
 ## Identity
 
