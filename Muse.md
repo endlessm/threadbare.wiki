@@ -57,3 +57,15 @@ Muse is the StoryQuest Elder. In the StoryQuest Kit, she waits in the Everlastin
 For contributors, Muse is the face of every StoryQuest submission, and a patron figure for everyone who creates for *Threadbare*: artists, writers, composers and developers alike.
 
 ---
+
+---
+
+## Connections
+
+- [[If]] - the FirstSpun of Imagination, the Spinner
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[StoryQuests]] - stories from every world, dominion of If
+- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[Page]] - Keeper of the LoreQuests, child of Once
+- [[Figment]] - Archivist of Ideas, child of If
+- [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
