@@ -61,8 +61,8 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 
 **Children of If (Imagination)**
 - [[Whim]] - LoomWarden, Elder of the Eternal Loom, Guardian of If's Spindle.
-- [[Muse]] - Keeper of the StoryQuests - Patron of Makers, Elder of the InkWell
-- [[Figment]] - Archivist of ideas - Elder of the Everlasting Library.
+- [[Muse]] - Keeper of the StoryQuests, Patron of Makers, Elder of the InkWell
+- [[Figment]] - Archivist of ideas, Elder of the Everlasting Library.
 - [[Venture]] - Elder of the Imagine Isles, Overseer of the Dev Archipelago.
 - [[Reverie]] - Keeper of Dreams, Elder of the Drowsy Downs.
 
@@ -74,8 +74,8 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Halcyon]] - Keeper of the Happier Times, Patron of Celebrations, Elder of the SunSpun Sands
 
 **Children of Ever (Spirit)**
-- [[Frith FrayWalker]] - Walker of the Fraying. Lost to the Void; her final letter is all that remains.
 - [[Vigil]] - LoomWarden of Spirit, who has never once left the Loom untended. Keeper of Ever's Shuttle until it was stolen.
+- [[Frith FrayWalker]] - Elder of the Fraying, Lost to the Void.
 - [[Kindle]] - Joiner of kin, who stitches strangers into communities.
 - [[Refrain]] - Teacher of songs sung together, of the Song Sanctuaries.
 - [[Hearth]] - Founder of the LoomLight Festival and first keeper of the Hand Binding.
