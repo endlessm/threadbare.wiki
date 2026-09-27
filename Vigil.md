@@ -1,5 +1,4 @@
 **Name:** Vigil <br>
-**Threadling-given name:** LongWatch <br>
 **Title / Role:** LoomWarden of Spirit, Keeper of the Eternal Loom <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Ever]] <br>
@@ -11,7 +10,7 @@
 ---
 
 > *"Somebody has to stay awake. It may as well be someone who does not mind the dark."* <br>
--- Vigil LongWatch
+-- Vigil
 
 ## Identity
 
@@ -19,9 +18,9 @@ Vigil is a child of Ever, and one of the three LoomWardens: the Elders set apart
 
 Vigil is steady, dry-humoured and immovable, a presence other Elders lean on without noticing. He speaks little and listens much, and in Frays End it is said that as long as there is a light burning at the Loom, Vigil is the one who lit it.
 
-## The Name
+## The Longest Watch
 
-Threadlings named him LongWatch because he has kept the longest watch in *Threadbare*. In all the ages since the LoomWardens were first set apart, Vigil has never once left the Eternal Loom untended. He does not seem to sleep, and when the younger Elders ask how, he tells them that watching is its own kind of rest, if you are watching over something you love.
+Vigil has kept the longest watch in *Threadbare*. In all the ages since the LoomWardens were first set apart, Vigil has never once left the Eternal Loom untended. He does not seem to sleep, and when the younger Elders ask how, he tells them that watching is its own kind of rest, if you are watching over something you love.
 
 ## The Loss of the Shuttle
 
