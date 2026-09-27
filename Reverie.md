@@ -15,9 +15,13 @@
 
 ## Identity
 
-Reverie is a child of If, and the Elder of dreams: the daydream in an idle afternoon, the half-sleep before waking, the long, wandering thought that goes nowhere useful and comes back with something wonderful. She is soft-spoken, unhurried, and has a disconcerting habit of drifting off mid-sentence and finishing it, perfectly, an hour later.
+Reverie is a child of If, and the Elder of dreams - the daydream in an idle afternoon, the heavy eyelids while reading in the evening, the long, wandering thought that goes nowhere useful as you stare out a window in class. He is soft-spoken, unhurried, and has a disconcerting habit of drifting off mid-sentence and finishing it, perfectly, an hour later.
 
-Reverie lives in the Drowsy Downs, where she is the Keeper of the Quiet Quilt: the vast patchwork of fields at the heart of the Downs, in which every patch holds a different dream.
+Reverie lives in the Drowsy Downs, where he is the Keeper of the Quiet Quilt - the vast patchwork of fields at the heart of the Downs, in which every patch holds a different dream. Depending on where you choose to lay down will determine the word you wake up in.
+
+Reverie is bowed like all Elders, but he is almost never encountered standing anyway. Wherever you might meet him, whether in the Ever;asting Library, or the Drowsy Downs themselves, he is most often found lying down and fast asleep, curled up in front of a fire, or leaning, heavy-headed on a desk, mid nap. When in discussion, one might mistake Reverie for not listening, and you'd be right. 
+
+He wears the colours of the dreamer, Soft and fading blues with whites, with a patchwork shawl made from the dreams too small to stitch into the fields. His book floats idly beside him and is written in handwriting that changes from page to page, because she only ever writes in it while half asleep, and no page has ever been finished, instead trailing off with a tail of ink.
 
 ## Keeper of Dreams
 
