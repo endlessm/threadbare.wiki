@@ -1,5 +1,4 @@
 **Name:** Reverie <br>
-**Threadling-given name:** To come <br>
 **Title / Role:** Elder of the Eternal Loom, Keeper of the Quiet Quilt <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[If]] <br>
