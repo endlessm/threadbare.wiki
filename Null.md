@@ -26,7 +26,7 @@ Every Elder of the Eternal Loom was woven on the Loom, and every Elder is, in th
 
 The oldest tellings say the other Elders once thought Null the most complete of them. It was Null who could picture the world otherwise, remember it as it was, and hold to it for as long as it took. And it was this that made the fall possible. Null knew each gift of the FirstSpun from the inside, closely enough to learn exactly how each one could be unpicked.
 
-No telling records the name Null was woven with. It is said to have been lost to the Void, or given to it. Nor do the tellings agree whether Null was ever spoken of as he or she, and the Obscurists refuse the question. Unlike every other Elder, Null carries no name given by Threadlings over a long life. Null has only a single, stark word, and that absence is itself the point.
+No telling records the name Null was woven with. It is said to have been lost to the Void, or given to it. Nor do the tellings agree whether Null was ever spoken of as he or she, and the Obscurists refuse the question. What Null carries now is not a name at all, only a single, stark word, and that absence is itself the point.
 
 ## The Fall
 
