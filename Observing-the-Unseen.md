@@ -43,3 +43,15 @@ Over the past hundred years, a marked increase in Void phenomena has been docume
 
 _See Field Report 221b: “The Night the Threads Remembered,” An anonymous submission from Parable Pass._
 
+---
+
+## Connections
+
+- [[The Void]] - the existential threat to Threadbare
+- [[Alfeus AllPatch]] - High Rector of the University of the Unseen
+- [[The Observatory of the Unseen]] - the University's observatory, before Null took it
+- [[Frays End]] - the last bastion of hope against the Void
+- [[The Lucent Lakes]] - the lost lakes where the Void was born
+- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[The University of the Unseen]] - the scientific and academic heart of Threadbare
+- [[The Parable Pass]] - the crossing of layered stories
