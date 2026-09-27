@@ -46,3 +46,17 @@ Contributors are welcome to add new Fray to *Threadbare*. A new creature belongs
 3. **Opposes the StoryWeaver**, and can be driven off by the thing it eats being kept whole, finished, or tended.
 
 Follow the [Naming Conventions](Naming-Conventions): Fray names should be compounds that say plainly what the creature does or eats, like *InkDrinkers* and *Storyvores*.
+
+---
+
+## Connections
+
+- [[The Fraying]] - the ever-encroaching borderland of the Void
+- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[The Void]] - the existential threat to Threadbare
+- [[The Observatory of the Unseen]] - the University's observatory, before Null took it
+- [[InkDrinkers]] - Void creatures that drain ink
+- [[Storyvores]] - Void creatures that devour stories
+- [[The Allegory Abyss]] - the canyon of poetry and prose
+- [[Frays End]] - the last bastion of hope against the Void
+- [[Hushrooms]] - watchful fungi that warn of danger
