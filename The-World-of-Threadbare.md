@@ -71,7 +71,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Page]] - Keeper of the LoreQuests, at the Everlasting Library.
 - [[Rune]] - Carver of memory into stone, of the Memoir Mines and the WeaveWatch Wale.
 - [[Yearning]] - Keeper of What Is Missed, who sets a lantern on the water at Frays End each evening for the lost Lucent Lakes, and teaches that longing is proof that gone is not nothing.
-- [[Halcyon]] - Keeper of the Halcyon Days, who remembers every peaceful and joyful day Threadbare has known, as the pattern to weave back towards.
+- [[Halcyon]] - Keeper of the Halcyon Days and Patron of Celebrations, holidays and special occasions, who remembers every happy day through rose-tinted glasses.
 
 **Children of Ever (Spirit)**
 - [[Frith FrayWalker]] - Walker of the Fraying. Lost to the Void; her final letter is all that remains.
