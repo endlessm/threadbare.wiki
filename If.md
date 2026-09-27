@@ -67,3 +67,19 @@ In the main narrative, If's presence runs through every region rich in Imaginati
 For contributors, If is the patron of every StoryQuest. Each new story brought into Threadbare, drawn from a learner's own life, culture, or wildest imagining, is If's gift at work.
 
 ---
+
+---
+
+## Connections
+
+- [[Whim]] - LoomWarden of Imagination, child of If
+- [[Muse]] - Keeper of the StoryQuests, child of If
+- [[Figment]] - Archivist of Ideas, child of If
+- [[Venture]] - Elder of the Imagine Isles, child of If
+- [[Reverie]] - Keeper of the Quiet Quilt, child of If
+- [[Once]] - the FirstSpun of Memory, the Weaver
+- [[Ever]] - the FirstSpun of Spirit, the Binder
+- [[The Great Weaving]] - the founding act of all creation
+- [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
+- [[StoryQuests]] - stories from every world, dominion of If
+- [[Null]] - the Dark Elder and enduring antagonist
