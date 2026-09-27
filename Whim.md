@@ -1,5 +1,4 @@
 **Name:** Whim <br>
-**Threadling-given name:** TBC <br>
 **Title / Role:** LoomWarden of Imagination, Keeper of the Eternal Loom <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[If]] <br>
