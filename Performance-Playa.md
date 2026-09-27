@@ -52,7 +52,7 @@ Most of the Playa's tents appear for a single night and are gone by morning. But
 
 ## The Playa and its Neighbours
 
-The Playa is the loudest of the SunSpun Sands' gathering places, but not the only one. Songs sung in reverence belong to the [[The Song Sanctuaries|Song Sanctuaries]] and the [[The Order of the Humming Hem|Order of the Humming Hem]], and the tales of the [[The Diwan Dunes|Diwan Dunes]] have their own home nearby. Performers from both are honoured guests on the Playa's stages, but the Playa does not replace them.
+The Playa is the loudest of the SunSpun Sands' gathering places, but not the only one. Songs sung in reverence belong to the [[Song Sanctuaries|The Song Sanctuaries]] and the [[Order of the Humming Hem|The Order of the Humming Hem]], and the tales of the [[Diwan Dunes|The Diwan Dunes]] have their own home nearby. Performers from both are honoured guests on the Playa's stages, but the Playa does not replace them.
 
 ## Narrative Function
 
