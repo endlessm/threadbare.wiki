@@ -39,7 +39,7 @@ A story told once is a single strand, and it is only as strong as the memory of 
 
 ## Echo and the Void
 
-> "I have called into the Void, and it did not call back. So now I call to everyone else, and I don't stop. That is the only answer the Void has ever feared: not a louder voice, but more of them." <br>
+> "I have called into the Void, and it did not call back." <br>
 -- Echo
 
 An echo needs something to return from. A voice must strike a surface before it can come back: a cliff face, a valley wall, the far side of a still lake, or simply someone who is listening. Everywhere in Threadbare, Echo has found that surface. It is the first thing she ever learned about the world, and the thing she has relied on ever since: speak, and something, somewhere, will answer.
