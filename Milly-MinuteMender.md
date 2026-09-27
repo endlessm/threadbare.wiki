@@ -146,3 +146,17 @@ In conversation she also uses homelier measures: a kettle, a yawn, a sigh, a lon
 - **A contributor hook.** "Write a page of *Volume Today*": one short, dated moment from a learner's own life. Small, personal, and immediately canon.
 - **A lesson in timing.** For a game that teaches programming, a character whose whole story is about timing, delay, and state that only matches when nothing is changing is a natural bridge to real concepts.
 
+---
+
+## Connections
+
+- [[The Observatory of the Unseen]] - the University's observatory, before Null took it
+- [[The University of the Unseen]] - the scientific and academic heart of Threadbare
+- [[The Observists]] - the scientists of the University of the Unseen
+- [[Bree ButtonBoon]] - the Button Collector
+- [[Once]] - the FirstSpun of Memory, the Weaver
+- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[The Void]] - the existential threat to Threadbare
+- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[The Obscurists]] - Null's followers
+- [[The World of Threadbare]] - the three Creators of the Great Weave
