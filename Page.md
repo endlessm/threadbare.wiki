@@ -44,3 +44,15 @@ Page is the LoreQuest Elder, and the keeper of *Threadbare*'s canon. He is the n
 For contributors, Page is the face of the LoreQuests: the stories crafted by the core team that form the canonical heart of the world. Any contribution offered for the main lore passes, in the language of the world, across Page's desk.
 
 ---
+
+---
+
+## Connections
+
+- [[Once]] - the FirstSpun of Memory, the Weaver
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[LoreQuests]] - the main narrative, dominion of Once
+- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[The Ink Well]] - where written language was born
+- [[Muse]] - Keeper of the StoryQuests, child of If
+- [[Echo]] - LoomWarden of Memory, child of Once
