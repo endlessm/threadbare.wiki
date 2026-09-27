@@ -1,5 +1,4 @@
 **Name:** Yearning <br>
-**Threadling-given name:** TBC <br>
 **Title / Role:** Elder of the Eternal Loom, Keeper of What Is Missed, Mother of Wisps <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
