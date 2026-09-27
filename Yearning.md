@@ -59,6 +59,6 @@ Yearning is the Elder of longing, loss and hope, and a gentle, grounding presenc
 
 For contributors, Yearning is the right voice for stories of homesickness, absence and hope, handled with the gentleness *Threadbare* requires. Her longing is always for something that might yet be found, never for someone who has died.
 
-
+The Wisps do not follow just anyone. They follow those Yearning trusts. In the StoryWeaver's journey, Yearning must first be found, and the StoryWeaver must help her with a task of great importance to her and to the Wisps. Since the Void began its spread, many Wisps have been scattered, lost and dimming in Void-touched places beyond Frays End. In **Gather the Scattered Wisps**, the StoryWeaver seeks them out and guides each one home to Yearning's shore (see [[Threadbare Plot]]). Only then will the Wisps begin to accompany the StoryWeaver as companions, lending their glow and their passive gifts along the way.
 
 ---
