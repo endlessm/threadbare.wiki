@@ -1,10 +1,10 @@
 **Name:** Reverie <br>
 **Threadling-given name:** To come <br>
-**Title / Role:** Elder of the Eternal Loom, Keeper of the Counterpane <br>
+**Title / Role:** Elder of the Eternal Loom, Keeper of the Quiet Quilt <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[If]] <br>
 **Core Thread:** Imagination <br>
-**Home:** The Counterpane, in the Drowsy Downs <br>
+**Home:** The Quiet Quilt, in the Drowsy Downs <br>
 **Status:** Active <br>
 **Themes:** Dreams, Daydreams, Rest, Renewal, Possibility <br>
 
@@ -17,7 +17,7 @@
 
 Reverie is a child of If, and the Elder of dreams: the daydream in an idle afternoon, the half-sleep before waking, the long, wandering thought that goes nowhere useful and comes back with something wonderful. She is soft-spoken, unhurried, and has a disconcerting habit of drifting off mid-sentence and finishing it, perfectly, an hour later.
 
-Reverie lives in the Drowsy Downs, where she is the Keeper of the Counterpane: the vast patchwork of fields at the heart of the Downs, in which every patch holds a different dream.
+Reverie lives in the Drowsy Downs, where she is the Keeper of the Quiet Quilt: the vast patchwork of fields at the heart of the Downs, in which every patch holds a different dream.
 
 ## Keeper of Dreams
 
@@ -50,6 +50,6 @@ For contributors, Reverie belongs in stories about dreams and dreamlike places, 
 - [[If]] - her parent
 - [[The Elders]] - her order
 - [[The Drowsy Downs]] - her home
-- [[Hushrooms]] - who grow thick around the Counterpane
+- [[Hushrooms]] - who grow thick around the Quiet Quilt
 - [[The Void]] - and the Grey Nights it brings to the Downs
 - [[Null]] - whose denial *Not* the Grey Nights embody
