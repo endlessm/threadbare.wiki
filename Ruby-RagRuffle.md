@@ -53,3 +53,16 @@ This has not slowed Ruby down in the least. If anything, she seems to find a sil
 
 ---
 
+---
+
+## Connections
+
+- [[Frays End]] - the last bastion of hope against the Void
+- [[Threadlings]] - the people of Threadbare
+- [[The Void]] - the existential threat to Threadbare
+- [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
+- [[Maud MendWell]] - solitary KnitWitch
+- [[Perrin PageSpun]] - cataloguer of the Everlasting Library
+- [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
+- [[Moss MothBane]] - Sister of the Order of the Humming Hem
+- [[StoryWeaver]] - the player, woven when the Weave has need
