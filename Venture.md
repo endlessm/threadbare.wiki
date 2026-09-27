@@ -1,5 +1,5 @@
 **Name:** Venture <br>
-**Threadling-given name:** To come <br>
+**Threadling-given name:** TBC <br>
 **Title / Role:** Elder of the Eternal Loom, Elder of the Imagine Isles, Overseer of the Dev Archipelago <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[If]] <br>
@@ -15,9 +15,9 @@
 
 ## Identity
 
-Venture is a child of If, and the only Elder of the Eternal Loom who lives on the Imagine Isles rather than in Frays End. She oversees the Isles and the Dev Archipelago among them: the keeper of the patterns every island is built from, and of the practice swatches from which all learning on the Isles begins. The Island Keepers who tend each of the charted isles all learned their craft from her.
+Venture is a child of If, and Elder of the Eternal Loom who lives on the Imagine Isles. He oversees the Isles and the Dev Archipelago among them - the keeper of the patterns every island is built from, and patron of all learning that takes place there.
 
-She is bold, restless and cheerfully impatient with caution, with a traveller's boots and a teacher's heart. She is also, in the way of those who have walked very far, a little forgetful. She cannot always remember what a particular tool was *for*, only that a StoryWeaver will surely work it out.
+She is bold, restless and cheerfully impatient with caution, with a traveller's boots and a teacher's heart. She forgets nothing, and is often . She cannot always remember what a particular tool was *for*, only that a StoryWeaver will surely need it.
 
 ## Beyond the Hem
 
