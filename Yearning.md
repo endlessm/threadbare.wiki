@@ -37,6 +37,29 @@ Of all the Elders, Yearning is the one who answers Null's second denial most dir
 
 To yearn for something, she says, is proof that it mattered, and proof that it has not been wholly forgotten. Longing is memory that refuses to let go, and it is the first thing that moves a Threadling to go looking for what was lost. Every restoration the StoryWeaver achieves, she points out, began with someone missing what the Void had taken. The Elders hold that her answer to Null is the oldest line in scripture, lived rather than spoken: *gone is not the same as nothing.*
 
+## Yearning and the Wish Wisps
+
+The Wish Wisps were born of the Lucent Lakes. For more generations than any record can count, the Lakes were their ancient home, where they were more numerous and brighter than anywhere else in *Threadbare*, and where the villagers of LoomLit cared for them as one society cares for another. When the Void came, the Wisps were among the first to leave. The Lakes are gone now, and the Wisps cannot go home.
+
+They have never stopped wanting to. Wisps drift wherever there is still hope to be drifted on, but every Wisp carries, somewhere in its glow, a small and constant longing for the still, shining waters it came from. And so, one by one, the Wisps found their way to the Elder who keeps that same longing: Yearning, at the water's edge in Frays End, facing south towards where the Lakes once shone.
+
+They gather around her in the evenings, drifting above the lanterns she sets on the water, and the Threadlings of Frays End say that on those nights the shore glows almost as brightly as the Lakes once did. The Wisps understand Yearning as no one else does. She misses the place they miss. In her company, their homesickness becomes something gentler, a shared remembering rather than a loss borne alone.
+
+### Once More
+
+It is this bond that allows Yearning to lean into the Wisps' oldest power: the power of wishes.
+
+A Wisp carries a single, potent wish, and to bestow it is to lay down its whole light in service of another, so Yearning never asks a Wisp for its wish. What she asks for is only a little of its glow. When a Threadling comes to her longing for a story from their past, a day, a song, a person, a place, Yearning holds that longing in her hands, and the Wisps lend their light to it. Together, her yearning and their glow illuminate the memory so brightly that, for a little while, the Threadling can step back into it and live that story from their past once more.
+
+It is not a way of changing what happened, and it cannot bring back what the Void has taken. But it lets a Threadling feel, fully and truly, what it was like, and carry that feeling home again. The Elders say it is one of the gentlest gifts in *Threadbare*, and one of the most powerful. A memory relived is a memory the Void finds very much harder to take.
+
+### The StoryWeaver and the Wisps
+
+The Wisps do not follow just anyone. They follow those Yearning trusts. In the StoryWeaver's journey, Yearning must first be found, and the StoryWeaver must help her with a task of great importance to her and to the Wisps *(task to be confirmed)*. Only then will the Wisps begin to accompany the StoryWeaver as companions, lending their glow and their passive gifts along the way.
+
+> *"They miss home, just as I do. We keep each other company while we wait for the world to remember where it was."* <br>
+-- Yearning
+
 ## Narrative Function
 
 Yearning is the Elder of longing, loss and hope, and a gentle, grounding presence for any part of the StoryWeaver's journey that touches what the Void has taken. She is a natural ally against Null's second denial, *None*, and a way into the story of LoomLit.
