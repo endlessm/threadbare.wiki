@@ -1,5 +1,4 @@
 **Name:** Refrain <br>
-**Threadling-given name:** RoundSong <br>
 **Title / Role:** Elder of the Eternal Loom, Teacher of Songs Sung Together <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Ever]] <br>
@@ -11,7 +10,7 @@
 ---
 
 > *"A song sung alone ends when you stop. A round never ends, so long as someone comes in behind you."* <br>
--- Refrain RoundSong
+-- Refrain
 
 ## Identity
 
@@ -19,9 +18,9 @@ Refrain is a child of Ever, and the Elder of songs sung together. He keeps his h
 
 Refrain is gentle, playful and endlessly patient with beginners. He cannot hold a tune on his own, and he says this is the whole point: every song he has ever taught is meant for many voices, so that no single singer has to carry it.
 
-## The Name
+## The Rounds
 
-Threadlings call him RoundSong, after the songs he is said to have taught first: rounds, in which each voice begins the same melody a little after the one before, so that the song overlaps itself and never quite ends. Travellers still hear his rounds sung across the Song Sanctuaries, begun by one singer and carried on by strangers, sometimes for days.
+Refrain is remembered for the songs he is said to have taught first: rounds, in which each voice begins the same melody a little after the one before, so that the song overlaps itself and never quite ends. Travellers still hear his rounds sung across the Song Sanctuaries, begun by one singer and carried on by strangers, sometimes for days.
 
 ## Depictions
 
