@@ -1,5 +1,4 @@
 **Name:** Muse <br>
-**Threadling-given name:** TBC <br>
 **Title / Role:** Elder of the Eternal Loom, Keeper of the StoryQuests, Patron of Makers <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[If]] <br>
