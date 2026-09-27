@@ -31,6 +31,12 @@ He has been writing ever since. Every page he writes is a promise that the story
 
 Page is bowed like all Elders, more than most, from the weight of the book he carries. He wears the colours of the order, with ink stained into his cuffs and a reed pen tucked behind his ear. His book is enormous, bound in layers of patched cloth and pressed leaves, and held shut with a length of red thread that he unties, with great ceremony, every time a new LoreQuest is written. The very first leaf is still inside, brittle and brown, and he never lets anyone else turn it.
 
+## Page and the Void
+
+The Void has always been hungriest for the written word. Where it spreads, ink fades from the page, whole books go blank, and the shelves of the Lost Library stand half-empty, paged through by the Void. The InkDrinkers that swarm out of the dark drain whatever writing they can find. For the Elder who wrote the first page, every blank one is a small grief.
+
+This is Null's second denial, *None*: *nothing remains*. Nothing written is ever truly kept, the Obscurists say, and so every page is only a promise that will one day be broken. Page answers the only way he knows how. He writes it again. Every story recovered by a StoryWeaver comes across his desk, and he copies it, and copies it again, and sends the copies out, so that no story in *Threadbare* ever lives on a single page.
+
 ## Narrative Function
 
 Page is the LoreQuest Elder, and the keeper of *Threadbare*'s canon. He is the natural source of the main narrative's history and lore within the Everlasting Library.
