@@ -59,4 +59,6 @@ Yearning is the Elder of longing, loss and hope, and a gentle, grounding presenc
 
 For contributors, Yearning is the right voice for stories of homesickness, absence and hope, handled with the gentleness *Threadbare* requires. Her longing is always for something that might yet be found, never for someone who has died.
 
+
+
 ---
