@@ -10,14 +10,17 @@
 
 ---
 
-> *"You cannot long for nothing. If you miss it, it was real. And if it was real, it can be found again."* <br>
+> *"You cannot long for nothing. If you miss it, it was something."* <br>
 -- Yearning
 
 ## Identity
 
 Yearning is a child of Once, and the Elder of Longing - the ache for a place, a person, a thing, or a time that is no longer within reach. Where her siblings keep memories themselves, Yearning keeps the feeling of them. She doesn't just remember, she misses. Her gift is both emotional and sensory recall. It is the part of memory that hurts, and she has never once wished it away.
 
-She is quiet, tender, and very still, with a gaze that always seems to rest a little past whoever she is talking to, as though she is looking somewhere far off and in the past. Threadlings who have lost something often find their way to her without knowing why. She rarely offers advice. She simply sits with them, and listens to what they miss, for as long as that takes.
+She is quiet, tender, and very still, with a gaze that always seems to rest a little past whoever she is talking to, as though she is looking somewhere far off and in the past. Threadlings who have lost something often find their way to her without knowing why. She rarely offers advice. She simply sits with them, and listens to what they miss, for as long as that takes. Despite her often sad demeanor, she is also noted for her sense of humour among Elder and Threading alike.
+
+"I miss everything. Places, people, songs, the second slice of cake I didn't have in the year of the long winter. Especially the cake." <br>
+--   
 
 Hidden in the emotion of loss, Yearning also sews the threads of hope. All yearning is both an acknowledgment of what is lost, and a glimmer of hope that we will find it once more.  
 
@@ -45,9 +48,9 @@ They have never stopped wanting to. Wisps yearn too. They drift wherever there i
 
 They gather around her in the evenings, drifting above the lanterns she sets on the water, and the Threadlings of Frays End say that there, the shore glows almost as brightly as the Lakes once did. In her company, their longing for home becomes something gentler, a shared remembering rather than a loss borne alone. And in her company they find hope, that one day they will see their home once again.
 
-### One Wish
+### I Wish
 
-It is this bond that allows Yearning to lean into the Wisps' oldest power - wishes.
+It is this bond that allows Yearning to lean into the Wisps' oldest power - Wishes.
 
 Every Wisp carries a wish, and it can give it. But a wish is made of the Wisp's own light, and granting one costs it dearly. The moment a wish is given, the Wisp's glow dims almost to nothing, and then, slowly, over days or even seasons, it rekindles: a faint spark, then a flicker, then a steady shine, until at last it is bright enough that the wish is ready once more. Because of this, Wisps almost never give their wishes away. They remember the Wisp Trade, when their kind were captured and drained for coin and power, and they guard their light carefully. Most Threadlings will live their whole lives without ever being granted a single wish.
 
