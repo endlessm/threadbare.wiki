@@ -61,8 +61,6 @@ For contributors, Whim is a voice for play, spontaneity and experiment, and a na
 
 ---
 
----
-
 ## Connections
 
 - [[If]] - the FirstSpun of Imagination, the Spinner
