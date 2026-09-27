@@ -38,3 +38,14 @@ And so, with these words, with this story, I resist.
 Until my dying light is dimmed,
 
 -- Frith FrayWalker
+
+---
+
+## Connections
+
+- [[The Void]] - the existential threat to Threadbare
+- [[Frith FrayWalker]] - Elder lost to the Void
+- [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
+- [[Frays End]] - the last bastion of hope against the Void
+- [[The Ink Well]] - where written language was born
+- [[StoryWeaver]] - the player, woven when the Weave has need
