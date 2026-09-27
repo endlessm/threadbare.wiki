@@ -15,35 +15,43 @@
 
 ## Identity
 
-Echo is a child of Once, and one of the three LoomWardens: the Elders set apart to keep the Eternal Loom at Frays End. She keeps the Loom's memory: the warp of every story it has ever mended, held long and taut so that nothing rewoven slips loose again.
+"The Void does not destroy a story. It waits for the last person to stop repeating it. So I never stop."
 
-Echo's gift is the oldest form of memory there is. She can hear any story once and repeat it perfectly, word for word and breath for breath, for ever after. She is quiet, attentive, and utterly still when she listens, and Threadlings say there is no greater compliment in Frays End than to have told Echo a story and watched her close her eyes to keep it.
+Echo is a child of Once, and one of the three LoomWardens - the Elders committed to the care of the Eternal Loom in Frays End. She keeps the Loom's memory.
 
-## The Name
+Echo's gift is the oldest form of memory there is. She can hear any story once and repeat it perfectly, word for word, for ever after. She is quiet, attentive, and utterly still when she listens, and Threadlings say there is no greater compliment in Frays End than to have told Echo a story and watched her close her eyes to keep it.
 
-Of all the Elders' Threadling-given names, OnceHeard is the only one that carries the name of its bearer's parent, and Threadlings will tell you that was deliberate. Echo needs to hear a thing only once. In the oldest villages, before the Void came, children would ask their elders whether a story was true, and be told: *"Ask Echo. She heard it once."*
+Echo is bowed like all Elders, most often depicted with her head tilted, listening. She had large ears, by Threadling standards and imagery of Echo can often have such exaggerated ears that she might fly away on them. She wears a black robe, and a long, black scarf knitted from threads gifted to her by returning StoryWeavers through the ages. Her book is almost empty, for she has never needed to write anything down, and carries it only so that others can see where the stories are kept. That said, she has spent many a long night with Page, retelling the stories of the world for archival in the Everlasting Library.
+
+> "People think an echo is just a sound repeated. It isn't though, it's so much more. The true nature of an echo is the world saying 'I heard you'." <br>
+-- Echo
+
+## The Power of Echo...Echo...Echo
+
+> "A voice is spun from nothing, like the first thread. The listener holds it, long and taut, like the warp. And when it comes back to you, carried across the silence, that is the weft. An echo is the whole Great Weaving, in a single breath." <br>
+-- Echo
+
+An echo is not only a memory. It is a copy. Every time Echo repeats a story, it exists multiple times in the world where before there was only one - the teller's and her own. In Threadbare, where everything is made of thread, two or three is always stronger than one.
+
+Any spinner in Frays End will explain it. A single strand of freshly spun yarn is fragile. Tug it hard and it snaps, and leave it alone long enough and it untwists back into fluff. So spinners ply their yarn - they take two strands and twist them together, each against the other's grain. The plied yarn is not merely twice as strong, it is stronger because each strand holds the other's twist in place, and neither can come loose without the other letting go. Ply another and it becomes a string. Ply enough strands together and you have rope, and rope can hold a ship at anchor through a storm. This is the power of Imagination, Memory, and Spirit, and Echo knows this only too well.
+
+A story told once is a single strand, and it is only as strong as the memory of whoever heard it. But a story told and retold is plied. Every retelling twists another strand around it, and each strand holds the others in place. This is why the oldest stories in Threadbare are also the strongest. They have been echoed so many times, by so many voices, that they have become rope. And so Echo makes rope of old stories, strong enough to anchor their origin, their meaning, and their impact for eternity. When she repeats a story back to its teller, or to a different audience altogether, she isn't showing off her memory, she is plying it. And she never tells a story only once, because a story only she remembers is still a single strand, and the Void has always found single strands the easiest to pull.
+
+## Echo and the Void
+
+
 
 ## The Loss of the Warp Stones
 
-For ages the LoomWardens kept the three tools of the First Loom. Echo's charge was Once's Warp Stones, the loom weights that held Once's warp long and taut at the Great Weaving. She remembers the moment they were taken more clearly than anyone, and cannot stop remembering it. In the StoryWeaver's journey, Echo guides the recovery of the Warp Stones, and the confrontation with Null's second denial: *None*.
-
-## Depictions
-
-Echo is bowed like all Elders, most often pictured with her head tilted, listening. She wears the deep reds and purples of the order, and a long scarf knitted from threads given to her by storytellers, one for every story she has been told. Her book is almost empty. She has never needed to write anything down, and carries it only so that others can see where the stories are kept.
+For ages unnumbered the LoomWardens kept the three tools of the First Loom. Echo's charge was Once's Warp Stones, the loom weights that held Once's warp long and taut at the Great Weaving. She remembers the moment they were taken more clearly than anyone, and can never forget a single detail about it. The betrayal burns and her desire to retrieve the stones is her single focus. 
 
 ## Narrative Function
 
 Echo is one of the StoryWeaver's three guides from Frays End, and the ally of Memory. She is the LoomWarden most associated with listening, oral tradition, and the faithful retelling of stories. Her arc in the main story is the recovery of Once's Warp Stones.
 
+In the StoryWeaver's journey, Echo guides the recovery of the Warp Stones, and the confrontation with Null's second denial: *None*.
+
 For contributors, Echo is the right voice for oral histories, songs, spoken traditions, and any quest where remembering exactly is what matters.
 
 ---
 
-## Connections
-
-- [[Once]] - her parent, the Weaver of Memory
-- [[The Elders]] - her order
-- [[The Eternal Loom]] - which she keeps as a LoomWarden
-- [[Whim]] and [[Vigil LongWatch]] - her fellow LoomWardens
-- [[Threadbare Plot]] - and the recovery of Once's Warp Stones
-- [[Null]] - who stole the Warp Stones, and whose second denial is *None*
