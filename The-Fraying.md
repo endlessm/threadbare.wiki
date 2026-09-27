@@ -61,3 +61,18 @@ The Fraying is the clearest measure of what *Threadbare* has forgotten, but it i
 - **Palette:** desaturate progressively toward the edge; the Void beyond uses the established starfield aesthetic.
 - **Gameplay fit:** natural home for Void Runner sequences and StoryQuests about recovering a single endangered story before it drifts away.
 - **Tone:** eerie and quiet, never hopeless. Per the Narrative Style Guide, the world responds to danger with creativity and care.
+
+---
+
+## Connections
+
+- [[The Fray]] - the creatures born of the Fraying
+- [[The Void]] - the existential threat to Threadbare
+- [[Frays End]] - the last bastion of hope against the Void
+- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[Hushrooms]] - watchful fungi that warn of danger
+- [[Core Threads]] - Memory, Imagination and Spirit
+- [[InkDrinkers]] - Void creatures that drain ink
+- [[Storyvores]] - Void creatures that devour stories
+- [[Frith FrayWalker]] - Elder lost to the Void
+- [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
