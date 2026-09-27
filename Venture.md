@@ -64,3 +64,14 @@ Note on breaking the fourth wall - Venture is the Elder who invites learners fro
 
 ---
 
+---
+
+## Connections
+
+- [[If]] - the FirstSpun of Imagination, the Spinner
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
+- [[Rune]] - Carver of Memory, child of Once
+- [[The Fraying]] - the ever-encroaching borderland of the Void
+- [[The WeaveWatch Wale]] - the mountains that crown the world, Once's oldest threads
+- [[Muse]] - Keeper of the StoryQuests, child of If
