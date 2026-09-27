@@ -1,5 +1,4 @@
 **Name:** Halcyon <br>
-**Threadling-given name:** TBC <br>
 **Title / Role:** Elder of the Eternal Loom, Keeper of the Halcyon Days, Patron of Celebrations <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
