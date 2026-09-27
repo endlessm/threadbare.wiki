@@ -45,11 +45,11 @@ They have never stopped wanting to. Wisps yearn too. They drift wherever there i
 
 They gather around her in the evenings, drifting above the lanterns she sets on the water, and the Threadlings of Frays End say that there, the shore glows almost as brightly as the Lakes once did. In her company, their longing for home becomes something gentler, a shared remembering rather than a loss borne alone. And in her company they find hope, that one day they will see their home once again.
 
-### Once More
+### One Wish
 
 It is this bond that allows Yearning to lean into the Wisps' oldest power - wishes.
 
-A Wisp carries a single, potent wish, and to bestow it is to lay down its whole light in service of another, so Yearning never asks a Wisp for its wish. What she asks for is only a little of its glow. When a Threadling comes to her longing for a story from their past, a day, a song, a person, a place, Yearning holds that longing in her hands, and the Wisps lend their light to it. Together, her yearning and their glow illuminate the memory so brightly that, for a little while, the Threadling can step back into it and live that story from their past once more.
+Wisps carry a single, potent wish, and to bestow it is to lay down its whole light in service of another, so Yearning never asks a Wisp for its wish. What she asks for is only a little of its glow. When a Threadling comes to her longing for a story from their past, a day, a song, a person, a place, Yearning holds that longing in her hands, and the Wisps lend their light to it. Together, her yearning and their glow illuminate the memory so brightly that, for a little while, the Threadling can step back into it and live that story from their past once more.
 
 It is not a way of changing what happened, and it cannot bring back what the Void has taken. But it lets a Threadling feel, fully and truly, what it was like, and carry that feeling home again. The Elders say it is one of the gentlest gifts in *Threadbare*, and one of the most powerful. A memory relived is a memory the Void finds very much harder to take.
 
