@@ -39,7 +39,7 @@ Reverie is bowed like all Elders, but she is almost never pictured standing: she
 
 ## Narrative Function
 
-Reverie is the Elder of the Drowsy Downs, and of dreams, rest, and daydreaming. She is a gentle, surreal presence, and a natural guide into the stranger, more dreamlike corners of *Threadbare*. The Grey Nights make her a quiet witness to Null's first denial, *Not*.
+Reverie is the Elder of the Drowsy Downs, and of dreams, rest, and daydreaming. She is a gentle, surreal presence, and a natural guide into the stranger, more dreamlike corners of *Threadbare*. The Dreamfrost makes her a quiet witness to Null's first denial, *Not*.
 
 For contributors, Reverie belongs in stories about dreams and dreamlike places, and in any quest where the answer comes not from effort, but from stopping, resting, and letting the mind wander. Her dreams are always about rest and renewal, never about death (see the note for contributors on [[The Drowsy Downs]]).
 
