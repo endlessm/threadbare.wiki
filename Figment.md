@@ -37,5 +37,4 @@ Figment is the Elder of ideas and possibilities within the Everlasting Library. 
 
 For contributors, Figment belongs to anyone who has ever abandoned an idea. He is the patron of drafts, concepts, prototypes and second attempts.
 
-> "Don't go that way, never go that way! Whichever way you had planned to go, always go the other way."
--- Whim, to the StoryWeaver
+---
