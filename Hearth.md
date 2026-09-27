@@ -93,7 +93,7 @@ For contributors, Hearth is the right voice for tradition, ceremony, and celebra
 - [[The Legacy of Bobbin Blench]] - the last keeper named in her book
 - [[Kindle KinStitch]] - her sister of Ever
 - [[Refrain RoundSong]] - her brother of Ever, who sang at the first LoomLight
-- [[Vigil LongWatch]] - her brother of Ever, with whom she waits
+- [[Vigil]] - her brother of Ever, with whom she waits
 - [[Frith FrayWalker]] - her sister of Ever
 - [[Rook RagRavel]] - who opens every show with the words of the Hand Binding
 - [[Threadbare Plot]] - and the festival at Frays End
