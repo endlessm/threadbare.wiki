@@ -28,6 +28,10 @@ Venture is bowed like all Elders, though less by the weight of her book than by 
 
 In the earliest days, when the Elders were first woven, most of them took their station at the Eternal Loom, and there they remained. Venture turned immediately towards the horizon. She was the first Elder to walk to the edges of the known world and come back with more than she left with - not treasure, but understanding. And the first thing she did with each discovery was to find someone and teach it to.
 
+## Venture and Rune
+
+Her closest kin among the Elders is Rune, a child of Once and the carver of memory into stone. Rune's ancient carvings along the ridges of the WeaveWatch Wale were the waymarks Venture followed on her earliest journeys North, long before the two ever met. When they finally did, they found they were doing the same work in different materials. Rune carves what must never be forgotten into stone so that it lasts. Venture stitches what must be learned into the Isles so that it too is not lost. Rune still leaves a mark on every ridge he knows she will one day cross.
+
 ## The Imagine Isles
 
 Long ago, Venture successfully navigated the tattered hem beyond the Fraying, where no Threadling had gone and come back, and found, though some say formed, the Imagine Isles adrift in the deep currents of the Void - thin, gossamer cloth, loose on the loom, where anything imagined carefully enough begins to take shape.
