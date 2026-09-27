@@ -31,6 +31,9 @@ Figment does not keep them to hoard them. He keeps them to give away. When a Thr
 
 Since the Void came, Figment's work has become urgent. Forgotten things are what the Void feeds on, and an idea no one remembers is the easiest thing in the world to lose. His archive is one of the last places in *Threadbare* where the unfinished is still safe.
 
+> "The Void takes what no one remembers. So I remember. All of it. Every tiny, lovely, unfinished thing. That's my fight."
+-- Figment
+
 ## Narrative Function
 
 Figment is the Elder of ideas and possibilities within the Everlasting Library. He is a natural source of hints, lost designs, and forgotten plans, and a quiet ally against Null's first denial, *Not*: every idea he keeps is proof that the world could still be otherwise.
