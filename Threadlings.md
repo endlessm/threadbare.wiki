@@ -101,6 +101,21 @@ The Elders of the Eternal Loom are Weavelings, as are any other elderly figures 
 
 ---
 
+## Connections
+
+- [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
+- [[The Void]] - the existential threat to Threadbare
+- [[Frays End]] - the last bastion of hope against the Void
+- [[Milly MinuteMender]] - Horologist of the Observatory of the Unseen
+- [[The Observatory of the Unseen]] - the University's observatory, before Null took it
+- [[The Memoir Mines]] - the deep tunnels of memory
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
+- [[The Song Sanctuaries]] - the land where everything sings
+- [[The Ink Well]] - where written language was born
+
+---
+
 ## Resources
 
 ### Images
