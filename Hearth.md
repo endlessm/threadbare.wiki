@@ -19,7 +19,7 @@ Hearth is a child of Ever, and the Elder of festival and tradition. Long ago, in
 
 Hearth is warm, dignified, and carries a quiet sorrow she rarely shows. She was not at LoomLit when Bobbin Blench tore the knot from his wrist, and the Void drew its first breath. She has lived in Frays End ever since, keeping the memory of the festival alive, and waiting.
 
-She is the most patient of Ever's children, and the most exact. Where her sister [[Kindle KinStitch|Kindle]] will throw a feast for anyone at any hour, Hearth believes that some things should happen at their proper time, in their proper way, in front of everyone. A ceremony, she says, is only a promise that the whole town keeps together.
+She is the most patient of Ever's children, and the most exact. Where her sister [[Kindle|Kindle KinStitch]] will throw a feast for anyone at any hour, Hearth believes that some things should happen at their proper time, in their proper way, in front of everyone. A ceremony, she says, is only a promise that the whole town keeps together.
 
 ## The Name
 
@@ -60,9 +60,9 @@ On the night that the LoomLight Festival would have been held, many households i
 
 ## Hearth and Her Kin
 
-Hearth and [[Kindle KinStitch|Kindle]] are the closest of sisters, and the most different: one who kept a light in one place for generations, and one who carries hers everywhere. Hearth suspects Kindle's lantern holds one of the last LoomLight flames, and has given up asking. [[Refrain RoundSong|Refrain]] sang beside her at the first LoomLight, and has not sung at a festival since.
+Hearth and [[Kindle|Kindle KinStitch]] are the closest of sisters, and the most different: one who kept a light in one place for generations, and one who carries hers everywhere. Hearth suspects Kindle's lantern holds one of the last LoomLight flames, and has given up asking. [[Refrain|Refrain RoundSong]] sang beside her at the first LoomLight, and has not sung at a festival since.
 
-With [[Vigil LongWatch|Vigil]] she shares the long habit of waiting, and the two of them are often found together at the Eternal Loom late in the evening, saying very little. Of [[Frith FrayWalker|Frith]] she says only that Frith was the one sister who never needed a string to keep going.
+With [[Vigil LongWatch|Vigil]] she shares the long habit of waiting, and the two of them are often found together at the Eternal Loom late in the evening, saying very little. Of [[Frith|Frith FrayWalker]] she says only that Frith was the one sister who never needed a string to keep going.
 
 ## Hearth and Null
 
