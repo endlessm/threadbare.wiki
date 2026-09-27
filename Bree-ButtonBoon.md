@@ -104,6 +104,21 @@ Dr. Hester HookenEye, researcher at the [Observatory of the Unseen](https://gith
 
 ---
 
+## Connections
+
+- [[Threadlings]] - the people of Threadbare
+- [[The Observatory of the Unseen]] - the University's observatory, before Null took it
+- [[Frays End]] - the last bastion of hope against the Void
+- [[The Void]] - the existential threat to Threadbare
+- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[LoomLit]] - the lost island village of Lake Lucid
+- [[Willomena WanderWeave]] - Chief Cartographer of the University of the Unseen
+- [[The Mythical Meadows]] - home of the myths and folklore of other worlds
+- [[The Lucent Lakes]] - the lost lakes where the Void was born
+- [[The Memoir Mines]] - the deep tunnels of memory
+
+---
+
 ## Resources
 
 ### Images
