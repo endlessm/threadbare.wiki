@@ -32,7 +32,7 @@ Some say LoomLit was where the first threads of the world trailed from: threads 
 
 The villagers of LoomLit and the Wisps lived together in harmony, one society caring for the other. The Wisps gave their light, and in return the villagers protected them from the **Wisp Trade**: a brutish practice of capturing and draining Wisps through twisted instruments, wasting their precious wishes on coin and power. The most famous of the Lakes' defenders was **Benevola Blench**, who single-handedly held off the Wisp Traders at **ClothWall**, and is revered by villagers and Wisps alike in songs still sung in the Song Sanctuaries.
 
-Once a year, the people and creatures of every region crossed the Lakes by boat, lanterns swinging from their prows, for the **[[LoomLight Festival]]**: three nights of light, story, and song, in which nothing was bought or sold that could not be traded for a song, a story, a joke, or a smile. The Blench family kept the festival for generations, and the great **LightLoom** of LoomLit wove its light through every street.
+Once a year, the people and creatures of every region crossed the Lakes by boat, lanterns swinging from their prows, for the **[[The LoomLight Festival]]**: three nights of light, story, and song, in which nothing was bought or sold that could not be traded for a song, a story, a joke, or a smile. The Blench family kept the festival for generations, and the great **LightLoom** of LoomLit wove its light through every street.
 
 ## The Fall of the Lakes
 
