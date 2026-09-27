@@ -53,13 +53,13 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 ## Key Characters
 
 - **The StoryWeaver** - the player; woven in an old sewing machine
-- **The LoomWardens** - [[Echo OnceHeard]] (Once), [[Whim]] (If), and [[Vigil LongWatch]] (Ever), the Keepers of the Eternal Loom, who lost the tools
+- **The LoomWardens** - [[Echo]] (Once), [[Whim]] (If), and [[Vigil LongWatch]] (Ever), the Keepers of the Eternal Loom, who lost the tools
 - **[[Null]]** - the Eighth Elder and enduring antagonist
 - **[[The Obscurists]]** - Null's followers
 - **[[Frith FrayWalker]]** - Elder lost to the Void, met through her letter
 - **The Observist** - a scientist of the University of the Unseen, trapped in the Observatory of the Obscure (name in development)
 - **[[Bree ButtonBoon]]** - the Button Collector, met throughout the journey
-- **[[Page ProseStitch]]** and **[[Muse]]** - keepers of the LoreQuests and StoryQuests
+- **[[Page]]** and **[[Muse]]** - keepers of the LoreQuests and StoryQuests
 - **[[Hearth HandBinder]]** - founder of the LoomLight Festival, who leads its return at Frays End
 
 ## Key Places
