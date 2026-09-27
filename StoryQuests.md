@@ -3,3 +3,13 @@ StoryQuests are self-contained stories that exist alongside the main narrative o
 We welcome all submissions! Help us rebuild a world unravelling at the seams by recovering knowledge, crafting stories, and designing characters, quests, and cultures drawn from your own life.
 
 - [[StoryQuest submission]]
+
+---
+
+## Connections
+
+- [[Muse]] - Keeper of the StoryQuests, child of If
+- [[If]] - the FirstSpun of Imagination, the Spinner
+- [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
+- [[LoreQuests]] - the main narrative, dominion of Once
+- [[StoryWeaver]] - the player, woven when the Weave has need
