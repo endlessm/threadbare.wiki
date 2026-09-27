@@ -78,3 +78,16 @@ The Wisps do not follow just anyone, and they give their wishes to even fewer. I
 When the last Wisp is home, one of them chooses to travel with the StoryWeaver as a companion. And because Yearning has vouched for them, it offers the StoryWeaver the same gift it offers her: its wishes, freely given, whenever they are needed, each one followed by the slow rekindling of its light. More Wisps can be deployed with more passive or active powers per wish. 
 
 ---
+
+---
+
+## Connections
+
+- [[Once]] - the FirstSpun of Memory, the Weaver
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[Frays End]] - the last bastion of hope against the Void
+- [[The Lucent Lakes]] - the lost lakes where the Void was born
+- [[LoomLit]] - the lost island village of Lake Lucid
+- [[Wish Wisps]] - lights of hope, born of the Lucent Lakes
+- [[Halcyon]] - Keeper of the Halcyon Days, child of Once
+- [[Null]] - the Dark Elder and enduring antagonist
