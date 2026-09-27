@@ -1,6 +1,6 @@
 **Name:** Muse <br>
 **Threadling-given name:** TBC <br>
-**Title / Role:** Elder of the Eternal Loom, Keeper of the StoryQuests, Walker Among Makers <br>
+**Title / Role:** Elder of the Eternal Loom, Keeper of the StoryQuests, Patron of Makers <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[If]] <br>
 **Core Thread:** Imagination <br>
@@ -35,8 +35,8 @@ The girl looked at her hands. She looked at the clay. And for the first time, sh
 
 She pressed the clay into the shape of her cupped palms, left it to dry in the sun, and that evening carried water home in it without spilling a drop. This was the first bowl in Threadbare, and she became its first potter. She made water bowls for the rest of her village, and created many new things like pots and plates, and went on to teach generations of Potters.
 
-When the girl had grown very old, she told the tale of that afternoon to a small crowd enjoying the sunshine on the very same river bank. That story became the very first a Threadling had ever made from their own life. Little did she know that Muse was also once again on that bank and among the crowd. Muse listened quietly, smiling. She kept that story, passing it to her fellow Elder, Page, and has kept every story like it since. 
-And so began the great library of StoryQuests, a collection of stories told by anyone and everyone in the world.  
+When the girl had grown very old, she told the tale of that afternoon to a small crowd enjoying the sunshine on the very same river bank. That story became the very first a Threadling had ever made from their own life. Little did she know that Muse was also once again on that bank and among the crowd. Muse listened quietly, smiling. She kept that story, and has kept every story like it since. 
+And so began the great library of StoryQuests, a collection of stories told by anyone and everyone across every world.  
 
 Muse is humble, and never takes credit for the gift she gives, or the results.
 > "Oh I have never made anything significant in my life. I have only ever happen to be there at the moment someone else does."
@@ -49,12 +49,3 @@ Muse is the StoryQuest Elder. In the StoryQuest Kit, she waits in the Everlastin
 For contributors, Muse is the face of every StoryQuest submission, and a patron figure for everyone who creates for *Threadbare*: artists, writers, composers and developers alike.
 
 ---
-
-## Connections
-
-- [[If]] - his parent, and patron of every StoryQuest
-- [[The Elders]] - his order
-- [[StoryQuests]] - which he keeps
-- [[The Imagine Isles]] - where he waits on the Selvedge Strand
-- [[Page ProseStitch]] - his counterpart, keeper of the LoreQuests
-- [[Figment]] - his brother of If, who keeps the ideas that were never finished
