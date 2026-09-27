@@ -46,8 +46,6 @@ For contributors, Figment belongs to anyone who has ever abandoned an idea. He i
 
 ---
 
----
-
 ## Connections
 
 - [[If]] - the FirstSpun of Imagination, the Spinner
