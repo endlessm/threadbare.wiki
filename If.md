@@ -68,8 +68,6 @@ For contributors, If is the patron of every StoryQuest. Each new story brought i
 
 ---
 
----
-
 ## Connections
 
 - [[Whim]] - LoomWarden of Imagination, child of If
