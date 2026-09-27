@@ -17,9 +17,9 @@ InkDrinkers are spindly, mosquito-like creatures that swarm out from the Void in
 
 ## Appearance
 
-An InkDrinker is no ordinary insect. Most are the size of a songbird, and the oldest and hungriest grow as long as a [[Threadlings|Threadling]]'s forearm. Their bodies are long and jointed, grey as Void Creep, with glassy, rattling wings and legs that dangle beneath them like loose threads. At the front of the head is the needle: a long, hollow mouth, sharp as a nib, that it drives into the page to drink.
+An InkDrinker is no ordinary insect. Most are the size of a songbird, and the oldest and hungriest grow as long as a [[Threadling|Threadlings]]'s forearm. Their bodies are long and jointed, grey as Void Creep, with glassy, rattling wings and legs that dangle beneath them like loose threads. At the front of the head is the needle: a long, hollow mouth, sharp as a nib, that it drives into the page to drink.
 
-A hungry InkDrinker is lean and pale. Once it has fed, it changes. Its body swells until it hangs heavy and glistening, and it takes on the colour of whatever it last drank: blue-black from the Well, red from a KnitWitch dye-house, gold from a Library binding, rose from a [[LinenVille|Linenville]] ledger. No two swarms look quite alike, and a swarm that has fed in many places crosses the dusk sky like a scatter of coloured beads.
+A hungry InkDrinker is lean and pale. Once it has fed, it changes. Its body swells until it hangs heavy and glistening, and it takes on the colour of whatever it last drank: blue-black from the Well, red from a KnitWitch dye-house, gold from a Library binding, rose from a [[Linenville|LinenVille]] ledger. No two swarms look quite alike, and a swarm that has fed in many places crosses the dusk sky like a scatter of coloured beads.
 
 Then there is the sound. Every InkDrinker whines, high and thin and constant, and those who know them say it is exactly the sound of a pen scratching across a page with no ink left in it. A whole swarm, heard across open water, is enough to set an InkKeeper's teeth on edge.
 
