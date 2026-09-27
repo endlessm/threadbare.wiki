@@ -1,12 +1,12 @@
 **Name:** Yearning <br>
 **Threadling-given name:** TBC <br>
-**Title / Role:** Elder of the Eternal Loom, Keeper of What Is Missed <br>
+**Title / Role:** Elder of the Eternal Loom, Keeper of What Is Missed, Mother of Wisps <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
 **Core Thread:** Memory <br>
-**Home:** The water's edge at Frays End, facing south towards the lost Lucent Lakes <br>
+**Home:** Frays End - Found near the water's edge in Frays End, facing south towards the lost Lucent Lakes <br>
 **Status:** Active <br>
-**Themes:** Longing, Loss, Love, Hope, Return <br>
+**Themes:** Longing, Loss, Love, Hope, Wishes <br>
 
 ---
 
