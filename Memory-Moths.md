@@ -40,6 +40,21 @@ Among the half-remembered stories told in Frays End is one about a settlement wh
 
 ---
 
+## Connections
+
+- [[The Memoir Mines]] - the deep tunnels of memory
+- [[The Void]] - the existential threat to Threadbare
+- [[The Allegory Abyss]] - the canyon of poetry and prose
+- [[Frays End]] - the last bastion of hope against the Void
+- [[The Observatory of the Unseen]] - the University's observatory, before Null took it
+- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[Moss MothBane]] - Sister of the Order of the Humming Hem
+- [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
+- [[The Remnant Realms]] - the country of broken kingdoms
+
+---
+
 ## Resources
 
 ### Images
