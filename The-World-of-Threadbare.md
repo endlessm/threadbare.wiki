@@ -70,7 +70,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Echo]] - LoomWarden of Memory, who hears a story once and keeps it forever. Keeper of Once's Warp Stones until they were stolen.
 - [[Page]] - Keeper of the LoreQuests, at the Everlasting Library.
 - [[Rune]] - Carver of memory into stone, of the Memoir Mines and the WeaveWatch Wale.
-- [[Yearning]] - Keeper of What Is Missed, who lights a lantern each evening on the Lucent Lakes for LoomLit, and teaches that longing is proof that gone is not nothing.
+- [[Yearning]] - Keeper of What Is Missed, who sets a lantern on the water at Frays End each evening for the lost Lucent Lakes, and teaches that longing is proof that gone is not nothing.
 - [[Halcyon]] - Keeper of the Halcyon Days, who remembers every peaceful and joyful day Threadbare has known, as the pattern to weave back towards.
 
 **Children of Ever (Spirit)**
@@ -94,14 +94,14 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[The SunSpun Sands]] - A seemingly endless desert region of Threadbare, cast in eternal sunshine, within which can be found the fabled Performance Playa, the Diwan Dunes, the SunBleached Bookshop, and the Ballad Barrens.
 - [[The Forgotten Forests]] - Dark woodland regions on the fringes of Void influence.
 - [[The Parable Pass]] - A crossing point referenced in accounts of Void events.
-- [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now largely consumed by The Void.
+- [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now wholly consumed by The Void, and beyond reach.
 - [[The Remnant Realms]] A land of crumbling citadels, lost empires, and relics buried in dust. Ancient roads still lead through ruins, where odd remnants of old stories are scattered. Some say these are the stories that were never finished.
 - [[The Allegory Abyss]] A deep gouge in the landscape, filled with poetry and prose. Once home of the great Bards of Threadbare, this land is said to be riddled now with Dream Hunters.
 - [[The Memoir Mines]] A vast system of forgotten tunnels, each the result of memory mining. Each tunnel now echoes with the lost fragments of a life story - personal histories and biographical tales. Watched over by Memory Moths, floating on wings made of books, on drafts of whispering voices.
 
 ### Towns and Cities
 - [[Frays End]] - The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
-- [[LoomLit]] - A small settlement in the Lucent Lakes region of Threadbare and the origin of the Void itself.
+- [[LoomLit]] - The lost island village of Lake Lucid, in the Lucent Lakes, and the origin of the Void itself. Consumed, and beyond reach.
 - [[LinenVille]] - A quiet, sun-bleached town of spinners and bleachers, where every history is folded neatly on the shelves of the Press, kept with great care and almost never told.
 
 ### Key Locations
