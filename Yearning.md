@@ -52,7 +52,7 @@ They have never stopped wanting to. Wisps yearn too. They drift wherever there i
 They gather around her in the evenings, drifting above the lanterns she sets on the water, and the Threadlings of Frays End say that there, the shore glows almost as brightly as the Lakes once did. In her company, their longing for home becomes something gentler, a shared remembering rather than a loss borne alone. And in her company they find hope, that one day they will see their home once again.
 
 > "There, there. Have a lie down. You'll be back to your usual dazzling self in a season or two."
--- 
+-- Yearning to a WishWisp
 
 ### I Wish
 
