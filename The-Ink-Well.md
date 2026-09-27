@@ -72,3 +72,18 @@ Living within the ink itself are the [[Inkling]]s: tiny, microbial creatures of 
 - Elspeth EbonDrop - Keepmistress of the Ferry Keep
 
 The Void does not attack the Ink Well. It has no hunger and no aim. It simply spreads, the way forgetting spreads, and where it reaches the swamp, the ink begins to thin. The black water fades to grey, then to a pale and watery
+
+---
+
+## Connections
+
+- [[Inkling]] - tiny creatures of the Ink Well
+- [[InkKeepers]] - keepers and traders of ink
+- [[InkDrinkers]] - Void creatures that drain ink
+- [[Frith FrayWalker]] - Elder lost to the Void
+- [[Frith FrayWalker's Letter]] - the letter sent back from the Void
+- [[The Void]] - the existential threat to Threadbare
+- [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
+- [[Core Threads]] - Memory, Imagination and Spirit
+- [[The Song Sanctuaries]] - the land where everything sings
+- [[The University of the Unseen]] - the scientific and academic heart of Threadbare
