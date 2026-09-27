@@ -23,6 +23,9 @@ Reverie is bowed like all Elders, but he is almost never encountered standing an
 
 He wears the colours of the dreamer, Soft and fading blues with whites, with a patchwork shawl made from the dreams too small to stitch into the fields. His book floats idly beside him and is written in handwriting that changes from page to page, because she only ever writes in it while half asleep, and no page has ever been finished, instead trailing off with a tail of ink.
 
+> "Lie down for a moment. No, I'm serious. The answer is so much easier to find when you're not looking for it." <br>
+-- Reverie
+
 ## Keeper of Dreams
 
 Every night, the Threadlings of *Threadbare* dream, and every morning, most of those dreams are lost. The Elders say this is natural, and mostly harmless: a dream forgotten on waking returns to If, and is spun again another night. But some dreams are too good to lose, and some are not finished when the dreamer wakes.
