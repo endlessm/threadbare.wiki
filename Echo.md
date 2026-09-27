@@ -1,5 +1,5 @@
 **Name:** Echo <br>
-**Threadling-given name:** OnceHeard <br>
+**Threadling-given name:** TBC <br>
 **Title / Role:** LoomWarden of Memory, Keeper of the Eternal Loom <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
