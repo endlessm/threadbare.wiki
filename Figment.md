@@ -1,5 +1,4 @@
 **Name:** Figment <br>
-**Threadling-given name:** TBC <br>
 **Title / Role:** Elder of the Eternal Loom, Archivist of Ideas <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[If]] <br>
