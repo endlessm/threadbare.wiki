@@ -45,8 +45,6 @@ For contributors, Page is the face of the LoreQuests: the stories crafted by the
 
 ---
 
----
-
 ## Connections
 
 - [[Once]] - the FirstSpun of Memory, the Weaver
