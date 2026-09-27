@@ -11,3 +11,15 @@ Every Wisp carries a wish, and can give it. But a wish is made of the Wisp's own
 ## Wisps and the StoryWeaver
 
 In the StoryWeaver's journey, it is by helping Yearning, gathering the Wisps the Void has scattered and guiding them home to her shore, that a Wisp first chooses to travel with the StoryWeaver as a companion. Because Yearning has vouched for them, the Wisp offers the StoryWeaver the same gift it offers her: its wishes, freely given, each followed by the slow rekindling of its light (see [[Threadbare Plot]]).
+
+---
+
+## Connections
+
+- [[The Lucent Lakes]] - the lost lakes where the Void was born
+- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[The Void]] - the existential threat to Threadbare
+- [[Yearning]] - Keeper of What Is Missed, child of Once
+- [[Frays End]] - the last bastion of hope against the Void
+- [[Threadlings]] - the people of Threadbare
+- [[Threadbare Plot]] - the main story of the game
