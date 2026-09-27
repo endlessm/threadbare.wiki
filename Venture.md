@@ -32,6 +32,9 @@ In the earliest days, when the Elders were first woven, most of them took their 
 
 Long ago, Venture successfully navigated the tattered hem beyond the Fraying, where no Threadling had gone and come back, and found, though some say formed, the Imagine Isles adrift in the deep currents of the Void - thin, gossamer cloth, loose on the loom, where anything imagined carefully enough begins to take shape.
 
+> "A map is just someone else's adventure, folded up small. Here, have one of mine."
+-- Venture
+
 Venture saw at once what the Isles could be. Here, she could do more than tell learners what she had discovered. She could build it for them, with them, then have them build more on that. She could make a place where anyone could try, fail, reflect, and refine, with nothing lost but a little time.
 
 So she began to create. Each charted isle holding a lesson from one of her adventures.
