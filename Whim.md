@@ -38,6 +38,17 @@ If named her Whim, for she had been woven on one. Once, frowned and then laughed
 
 As the ages wheeled and passed, the LoomWardens kept the three tools of the First Loom - Gifts of the FirstSpun. Whim's charge was If's Spindle, the spindle with which If spun the first thread from nothing, all things thereafter, and the very thread from where Whim herself had came from. When Null stole the tools, it was the Spindle's loss that Whim felt most.
 
+## Whim and the Void
+
+The Void has always found the unplanned the easiest thing to take. Where it spreads, days begin to look alike. Threadlings take the same road, tell the same story, eat the same supper, and stop wondering what else there might be. Nothing is surprising any more, because nothing new is let in. It is, the Elders say, the quietest way a place can stop imagining.
+
+This is Null's first denial, *Not*, made into a way of life: *nothing could be otherwise*. And it strikes at the very heart of Whim, who was never planned at all. In places the Void has touched, her gift grows faint. Her small surprises in the weft go unnoticed, her questions go unanswered, and the flowers she slips into the cloth fade before anyone sees them.
+
+Whim does not answer the Void with grand gestures. She answers it with small, stubborn, delightful ones: a door painted a colour no one expected, a tune no one has heard before, a question asked at exactly the wrong moment. Every one of them is proof that things can be otherwise.
+
+> *"Null says nothing could ever be otherwise. I say: watch this."* <br>
+-- Whim
+
 ## Narrative Function
 
 Whim is one of the StoryWeaver's three guides from Frays End, and the ally of Imagination. She is the most approachable of the LoomWardens, and the one most likely to encourage the StoryWeaver to try something no one has tried before. Her arc in the main story is the recovery of If's Spindle.
