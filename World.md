@@ -42,9 +42,10 @@ Wish Wisps
 <img width=40% src="https://github.com/user-attachments/assets/7a065ab5-aee2-410f-9e28-fb89af1b56cb" alt="Concept art of an anthropomorphic glowing orb">
 <img width=40% src="https://github.com/user-attachments/assets/df816f9d-92a7-46b9-9544-2ce709d9fde8" alt="Concept art of a glowing octopus-like orb">
 
-These can be used as a light in dark places, as well as granting the
-Storyweavers a single wish. The choice of wishes depends on the story they are
-currently a part of.
+These can be used as a light in dark places. Wisps rarely grant wishes, because
+each wish dims their light until it slowly rekindles, but a Wisp companion will
+gift its wishes to a StoryWeaver the Elder Yearning has vouched for. The choice
+of wishes depends on the story they are currently a part of. See [[Wish Wisps]].
 
 See [[The-Legacy-of-Bobbin-Blench]].
 
