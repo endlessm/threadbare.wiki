@@ -1,5 +1,5 @@
 **Name:** Figment <br>
-**Threadling-given name:** To come <br>
+**Threadling-given name:** TBC <br>
 **Title / Role:** Elder of the Eternal Loom, Archivist of Ideas <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[If]] <br>
@@ -17,6 +17,8 @@
 
 Figment is a child of If, and the archivist of ideas at the Everlasting Library. Where Page keeps the stories that were told and Muse keeps the stories that were made, Figment keeps everything that came before them: the notions, sketches, half-thoughts and what-ifs that were imagined once and never carried any further.
 
+Figment is bowed like all Elders, and more stooped than most, from years spent peering at small labels on high shelves. He wears the colours of the order, with a pair of spectacles pushed up onto his forehead and forgotten there. His book is a catalogue, thousands of entries long, and every entry begins with the same two words: *what if*.
+
 He is quiet, fussy, and deeply sentimental, with a magpie's eye for anything unfinished. He has been known to follow a Threadling for an entire afternoon because they muttered *"I had an idea once..."* and then stopped.
 
 ## The Archive of the Unfinished
@@ -29,22 +31,11 @@ Figment does not keep them to hoard them. He keeps them to give away. When a Thr
 
 Since the Void came, Figment's work has become urgent. Forgotten things are what the Void feeds on, and an idea no one remembers is the easiest thing in the world to lose. His archive is one of the last places in *Threadbare* where the unfinished is still safe.
 
-## Depictions
-
-Figment is bowed like all Elders, and more stooped than most, from years spent peering at small labels on high shelves. He wears the colours of the order, with a pair of spectacles pushed up onto his forehead and forgotten there. His book is a catalogue, thousands of entries long, and every entry begins with the same two words: *what if*.
-
 ## Narrative Function
 
 Figment is the Elder of ideas and possibilities within the Everlasting Library. He is a natural source of hints, lost designs, and forgotten plans, and a quiet ally against Null's first denial, *Not*: every idea he keeps is proof that the world could still be otherwise.
 
 For contributors, Figment belongs to anyone who has ever abandoned an idea. He is the patron of drafts, concepts, prototypes and second attempts.
 
----
-
-## Connections
-
-- [[If]] - his parent
-- [[The Elders]] - his order
-- [[The Everlasting Library]] - his home, and his archive
-- [[Muse]] - his brother of If, who helps makers finish what they start
-- [[Null]] - whose denial *Not* his archive quietly refutes
+> "Don't go that way, never go that way! Whichever way you had planned to go, always go the other way"
+-- Whim, to the StoryWeaver
