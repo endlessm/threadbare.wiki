@@ -15,6 +15,20 @@ Each Elder carries a book - worn, irreplaceable - that holds the surviving fragm
 
 ---
 
+## Connections
+
+- [[If]] - the FirstSpun of Imagination, the Spinner
+- [[Once]] - the FirstSpun of Memory, the Weaver
+- [[Ever]] - the FirstSpun of Spirit, the Binder
+- [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
+- [[Null]] - the Dark Elder and enduring antagonist
+- [[Frith FrayWalker]] - Elder lost to the Void
+- [[Frays End]] - the last bastion of hope against the Void
+- [[Threadlings]] - the people of Threadbare
+- [[Threadbare Plot]] - the main story of the game
+
+---
+
 ## Resources
 
 ### Images
