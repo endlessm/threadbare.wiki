@@ -6,26 +6,31 @@
 **Core Thread:** Imagination <br>
 **Home:** The Imagine Isles, when she is home at all <br>
 **Status:** Active <br>
-**Themes:** Adventure, Teaching, Devotion, Courage, Discovery <br>
+**Themes:** Adventure, Courage, Discovery, Teaching <br>
 
 ---
 
-> *"I go out into the world so that you never have to go out unprepared. And one day, I hope, I'll stand on this shore and watch you go further than I ever did."* <br>
--- Venture, to every new StoryWeaver on the Selvedge Strand
+> *"I've been lost in more places than you'll ever see. That's how I know every way home."* <br>
+-- Venture
 
 ## Identity
 
-Venture is a child of If, and the Elder of the Imagine Isles. She is two things at once, and has never been able to choose between them: an adventurer who cannot stay still, and a teacher who cannot bear to keep what she learns to herself. Every journey she takes, she takes for the learners waiting at home. Every lesson she teaches, she learned the hard way, somewhere out in the wide and fraying world.
+Venture is a child of If, and the Elder of the Imagine Isles. She is two things at once, and has never been able to choose between them - an adventurer who cannot stay still, and a teacher who cannot bear to be away from her learners too long. Every journey she makes, she takes for the learners waiting at home. Every lesson she teaches, she learned out in the wide and fraying world.
 
-She is bold, warm, and tirelessly generous, with scuffed boots, a sunburnt face, and a laugh that carries across the water. She is impatient with caution but endlessly patient with beginners. And though she is gone more often than she is home, not one learner on the Isles has ever felt forgotten by her.
+She is bold, warm, and tirelessly generous, with scuffed boots, a sunburnt face, and a laugh that some say can be heard regions away. She is impatient with caution but endlessly patient with beginners. And though she is gone more often than she is home, not one learner on the Isles is forgotten by her.
 
-## The Teacher Who Travels
+Venture believes that the art of learning is the greatest adventure, opening the world of Threadbare to those who might otherwise have stayed right where they were woven. While Venture is a child of If, this love of learning draws her close to the work of Once. Once's gift to the world was Memory, and among its oldest truths is that memory is education - the wisdom that lets each generation stand on the last, rather than paying the same price for the same lessons. Every lesson Venture brings back from her adventures is an act of that gift. She turns what she has lived through into something others can remember and build on, so that no learner has to be lost where she was once lost.
+The Elders say this makes Venture the rare child of If who looks both ways. With If's restlessness she runs towards what might be, and with a quiet devotion to Once she makes sure what she finds is never forgotten.
 
-In the earliest days, when the Elders were first woven, most of them turned towards the Eternal Loom. Venture turned towards the horizon. She was the first Elder to walk to the edges of the known world, and the first to come back with more than she left with: not treasure, but understanding. How to cross a gap too wide to jump. How to turn aside a thing thrown at you. How to read the ways of a creature before it reads yours.
+## The Travelling Teacher
+
+In the earliest days, when the Elders were first woven, most of them took their station at the Eternal Loom, and there they remained. Venture turned immediately towards the horizon. She was the first Elder to walk to the edges of the known world and come back with more than she left with - not treasure, but understanding.
 
 And the first thing she did with each discovery was to find someone and teach it to them.
 
-It is said that Venture has never once returned from a journey without a lesson in her pack. The other Elders tease her that she only goes adventuring so she has something new to teach. Venture says they have it the wrong way round. She teaches so that her adventures mean something. A thing learned and kept to yourself, she says, is only a souvenir.
+Venture is bowed like all Elders, though less by the weight of her book than by the pack on her back, which is always full. She wears the colours of the order beneath a salt-stiff, weather-worn travelling cloak, its hem ragged and short from all the threads she has given, and pinned all over with small practice swatches and keepsakes from every place she has been. A sheep is usually somewhere nearby. Her book is half journal and half lesson plan: every adventure on the left-hand page, and on the right, how to teach it.
+
+It is said that Venture has never once returned from a journey without an idea for a new lesson in her book. The other Elders tease her that she only goes adventuring so she has something new to teach. Venture says they have it the wrong way round. She teaches so that her adventures mean something. A thing learned and kept to yourself, she says, is only a souvenir.
 
 ## How the Isles Were Made
 
@@ -51,10 +56,6 @@ Every quest on the Imagine Isles is tied to the Selvedge Strand by a single guid
 She has been doing it for a very long time. Her cloak, once long enough to sweep the ground, now barely reaches her knees, and it grows shorter with every learner who passes through her charge. The Island Keepers have begged her to use ordinary thread. Venture always refuses. A learner setting out into the unknown, she says, should be held by something that has been there before them.
 
 This is the heart of Venture. She gives her all, a thread at a time, and she has never once counted the cost.
-
-## Depictions
-
-Venture is bowed like all Elders, though less by the weight of her book than by the pack on her back, which is always full. She wears the colours of the order beneath a salt-stiff, weather-worn travelling cloak, its hem ragged and short from all the threads she has given, and pinned all over with small practice swatches and keepsakes from every place she has been. A sheep is usually somewhere nearby. Her book is half journal and half lesson plan: every adventure on the left-hand page, and on the right, how to teach it.
 
 ## Narrative Function
 
