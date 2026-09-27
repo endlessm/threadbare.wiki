@@ -52,7 +52,7 @@ The charted isles are not a complete list, and are not meant to be. When a new t
 
 ## Nature
 
-The Isles answer imagination the way the rest of Threadbare answers memory. Where a Threadling in Loomlit might remember a lantern back into light, a Threadling on the Isles can imagine a bridge where there was only cliff, or a meadow where there was only sand, and watch the cloth obey.
+The Isles answer imagination the way the rest of Threadbare answers memory. Where a Threadling of Frays End might remember a lantern back into light, a Threadling on the Isles can imagine a bridge where there was only cliff, or a meadow where there was only sand, and watch the cloth obey.
 
 This makes the Isles joyful, and it makes them forgiving. Venture ties every quest on the Isles to the Selvedge Strand with a single guiding thread, so that no one is ever truly lost there. A StoryWeaver who finds themselves tangled in a practice that has gone wrong may simply abandon it, and the thread will draw them gently back to the Strand to begin again. On the Isles, abandoning an attempt is not failure. It is how the work is done.
 
