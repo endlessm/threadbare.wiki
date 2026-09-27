@@ -32,7 +32,9 @@ The StoryWeaver is woven when the Weave has need of one, in an old sewing machin
 
 The StoryWeaver finds their way to **Frays End**, the last bastion of hope against the ever-encroaching Void, protected by the presence of the Elders and the Eternal Loom. In the **Everlasting Library** they meet the LoomWardens, **Echo**, **Whim**, and **Vigil**, and learn what has been lost: the three tools of the First Loom, stolen by one of the Elders' own.
 
-The StoryWeaver's first deep encounter with what the Void is, and what it is not, comes through **Frith FrayWalker's Letter**, the final words of the Elder who walked into the Void. Across the single bridge from Frays End lie the **Imagine Isles**, where the StoryWeaver can learn, practise, and play at any time.
+The StoryWeaver's first deep encounter with what the Void is, and what it is not, comes through **Frith FrayWalker's Letter**, the final words of the Elder who walked into the Void. Before the StoryWeaver sets out, they find the Elder **Yearning** at the water's edge in Frays End, where she sets a lantern on the water each evening for the lost Lucent Lakes. The Wish Wisps, born of those Lakes and unable to go home, have always gathered around her. But since the Void began its spread, many have been scattered: lost and dimming in the Void-touched places beyond Frays End, too frightened or too faint to find their way back. In **Gather the Scattered Wisps**, the StoryWeaver seeks them out, one by one, and guides each home to Yearning's shore. When the last is gathered, the Wisps trust the StoryWeaver as they trust Yearning, and from then on they travel with them as companions, lending their glow and their gifts to the journey ahead.
+
+Across the single bridge from Frays End lie the **Imagine Isles**, where the StoryWeaver can learn, practise, and play at any time.
 
 ### Act Two: The Three Recoveries
 
@@ -53,7 +55,7 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 ## Key Characters
 
 - **The StoryWeaver** - the player; woven in an old sewing machine
-- **The LoomWardens** - [[Echo]] (Once), [[Whim]] (If), and [[Vigil LongWatch]] (Ever), the Keepers of the Eternal Loom, who lost the tools
+- **The LoomWardens** - [[Echo]] (Once), [[Whim]] (If), and [[Vigil]] (Ever), the Keepers of the Eternal Loom, who lost the tools
 - **[[Null]]** - the Eighth Elder and enduring antagonist
 - **[[The Obscurists]]** - Null's followers
 - **[[Frith FrayWalker]]** - Elder lost to the Void, met through her letter
@@ -61,6 +63,8 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 - **[[Bree ButtonBoon]]** - the Button Collector, met throughout the journey
 - **[[Page]]** and **[[Muse]]** - keepers of the LoreQuests and StoryQuests
 - **[[Hearth HandBinder]]** - founder of the LoomLight Festival, who leads its return at Frays End
+- **[[Yearning]]** - Keeper of What Is Missed, whose trust brings the Wisps to the StoryWeaver
+- **[[Wish Wisps]]** - scattered by the Void, gathered home, and the StoryWeaver's companions from Act One onwards
 
 ## Key Places
 
