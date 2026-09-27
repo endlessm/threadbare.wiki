@@ -62,7 +62,7 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 - **The Observist** - a scientist of the University of the Unseen, trapped in the Observatory of the Obscure (name in development)
 - **[[Bree ButtonBoon]]** - the Button Collector, met throughout the journey
 - **[[Page]]** and **[[Muse]]** - keepers of the LoreQuests and StoryQuests
-- **[[Hearth HandBinder]]** - founder of the LoomLight Festival, who leads its return at Frays End
+- **[[Hearth]]** - founder of the LoomLight Festival, who leads its return at Frays End
 - **[[Yearning]]** - Keeper of What Is Missed, whose trust brings the Wisps to the StoryWeaver
 - **[[Wish Wisps]]** - scattered by the Void and gathered home; one becomes the StoryWeaver's companion, and gifts them its wishes
 
