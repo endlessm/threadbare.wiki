@@ -1,5 +1,4 @@
 **Name:** Kindle <br>
-**Threadling-given name:** KinStitch <br>
 **Title / Role:** Elder of the Eternal Loom, Joiner of Kin <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Ever]] <br>
@@ -11,7 +10,7 @@
 ---
 
 > *"A fire is only wood until someone sits down beside it. A people is only strangers until someone sits down beside them."* <br>
--- Kindle KinStitch
+-- Kindle
 
 ## Identity
 
@@ -19,9 +18,9 @@ Kindle is a child of Ever, and the Elder of community. She lights the first fire
 
 Kindle is bright, busy, loud of laugh and quick of hand, and utterly impossible to refuse. She has little patience for grand speeches and a great deal for small kindnesses.
 
-## The Name
+## Stitching Strangers into Kin
 
-Threadlings called her KinStitch because she stitches strangers into kin. The name began in the scattered settlements at the edges of the Fraying, where families driven from their homes by the Void arrived with nothing and no one. Kindle met them on the road, walked them into the nearest village, and did not leave until each had been given a place and a neighbour.
+Kindle is known across *Threadbare* for stitching strangers into kin. It began in the scattered settlements at the edges of the Fraying, where families driven from their homes by the Void arrived with nothing and no one. Kindle met them on the road, walked them into the nearest village, and did not leave until each had been given a place and a neighbour.
 
 ## Depictions
 
@@ -39,5 +38,5 @@ For contributors, Kindle is a patron for the *Threadbare* community itself: shar
 
 - [[Ever]] - her parent
 - [[The Elders]] - her order
-- [[The Fraying]] - where she earned her Threadling name
-- [[Hearth HandBinder]] - her sister of Ever, keeper of the Hand Binding
+- [[The Fraying]] - where she first stitched strangers into kin
+- [[Hearth]] - her sister of Ever, keeper of the Hand Binding
