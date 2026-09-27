@@ -49,9 +49,20 @@ They gather around her in the evenings, drifting above the lanterns she sets on 
 
 It is this bond that allows Yearning to lean into the Wisps' oldest power - wishes.
 
-Wisps carry a single, potent wish, and to bestow it is to lay down its whole light in service of another, so Yearning never asks a Wisp for its wish. What she asks for is only a little of its glow. When a Threadling comes to her longing for a story from their past, a day, a song, a person, a place, Yearning holds that longing in her hands, and the Wisps lend their light to it. Together, her yearning and their glow illuminate the memory so brightly that, for a little while, the Threadling can step back into it and live that story from their past once more.
+Every Wisp carries a wish, and it can give it. But a wish is made of the Wisp's own light, and granting one costs it dearly. The moment a wish is given, the Wisp's glow dims almost to nothing, and then, slowly, over days or even seasons, it rekindles: a faint spark, then a flicker, then a steady shine, until at last it is bright enough that the wish is ready once more. Because of this, Wisps almost never give their wishes away. They remember the Wisp Trade, when their kind were captured and drained for coin and power, and they guard their light carefully. Most Threadlings will live their whole lives without ever being granted a single wish.
+
+Yearning is the exception. The Wisps trust her as they trust no one else, because she longs for their lost home as deeply as they do, and they gift her their wishes freely, whenever she asks. No other Elder in *Threadbare* holds such a power. Yet Yearning uses it for one thing only. When a Threadling comes to her longing for a story from their past, a day, a song, a person, a place, she holds that longing in her hands and asks a Wisp for its wish. The wish lights the memory so brightly that, for a little while, the Threadling can step back into it and live that story once more. Then the Wisp drifts to her shoulder, dim and tired, and she keeps it close while its light slowly rekindles.
 
 It is not a way of changing what happened, and it cannot bring back what the Void has taken. But it lets a Threadling feel, fully and truly, what it was like, and carry that feeling home again. The Elders say it is one of the gentlest gifts in *Threadbare*, and one of the most powerful. A memory relived is a memory the Void finds very much harder to take.
+
+### The StoryWeaver and the Wisps
+
+The Wisps do not follow just anyone, and they give their wishes to even fewer. In the StoryWeaver's journey, Yearning must first be found, and the StoryWeaver must help her with a task of great importance to her and to the Wisps. Since the Void began its spread, many Wisps have been scattered, lost and dimming in Void-touched places beyond Frays End. In **Gather the Scattered Wisps**, the StoryWeaver seeks them out and guides each one home to Yearning's shore (see [[Threadbare Plot]]).
+
+When the last Wisp is home, one of them chooses to travel with the StoryWeaver as a companion. And because Yearning has vouched for them, it offers the StoryWeaver the same gift it offers her: its wishes, freely given, whenever they are needed, each one followed by the slow rekindling of its light.
+
+> *"They miss home, just as I do. We keep each other company while we wait for the world to remember where it was."* <br>
+-- Yearning
 
 ## Narrative Function
 
