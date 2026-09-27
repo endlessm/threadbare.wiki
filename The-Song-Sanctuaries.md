@@ -104,3 +104,18 @@ The most solemn moment of a hem monk's life is the one they train their whole li
 **The Order Among the Attuned**
 
 Monks of the Humming Hem are Attuned like all their kin, and move through the same generational stages as any Threadling - many are Yarnlings when they first walk to the edge, and the Order's Weavelings are among the most revered figures of the Sanctuaries, keepers of hums so old that the tunes predate the temples. What sets the Order apart is not their nature but their vow: where a SongSmith builds and a SeedSinger grows, the Humming Hem simply keeps - keeps humming, keeps moving, keeps the edge of the world in sound for as long as there is breath to spend on it.
+
+---
+
+## Connections
+
+- [[The Attuned]] - the Threadlings of the Song Sanctuaries
+- [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
+- [[SongSmiths]] - WeftBorn architects of music
+- [[SeedSingers]] - WeftBorn cultivators who sing the living world
+- [[Hushrooms]] - watchful fungi that warn of danger
+- [[The Musician]] - the wandering player of the Song Sanctuaries
+- [[The Void]] - the existential threat to Threadbare
+- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[Threadlings]] - the people of Threadbare
+- [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
