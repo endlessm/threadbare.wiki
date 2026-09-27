@@ -32,10 +32,14 @@ She may surface elsewhere as a felt absence: a page from her satchel found in a 
 ---
 
 ## Connections
-The Elders of the Eternal Loom - Frith's order <br>
-The Everlasting Library, Frays End - where her transcribed work is held <br>
-The Tangled Temple - An ancient temple found deep in the Ink Well
-The Ink Well - The region of Threadbare where Frith's final letter was found <br>
-Last of Nine (Last for short) - Frith's loyal Wisp, lost in The Void with her <br>
-The Eternal Loom - Frith's origin and home of her order, the Elders of the Eternal Loom 
+- [[The Elders]] - the Elders of the Eternal Loom, Frith's order
+- [[Ever]] - the FirstSpun of Spirit, of whom Frith is a child
+- [[The Everlasting Library]] - at Frays End, where her transcribed work is held
+- The Tangled Temple - an ancient temple found deep in the Ink Well
+- [[The Ink Well]] - the region of *Threadbare* where Frith's final letter was found
+- [[Frith FrayWalker's Letter]] - her final words, written from within the Void
+- Last of Nine (Last for short) - Frith's loyal Wisp, lost in the Void with her
+- [[The Eternal Loom]] - Frith's origin and the home of her order
+- [[The Fraying]] - the frontier she walked
+- [[The Void]] - which took her
 
