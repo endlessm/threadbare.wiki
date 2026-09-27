@@ -4,7 +4,7 @@
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
 **Core Thread:** Memory <br>
-**Home:** The shores of the Lucent Lakes, within sight of LoomLit <br>
+**Home:** The water's edge at Frays End, facing south towards the lost Lucent Lakes <br>
 **Status:** Active <br>
 **Themes:** Longing, Loss, Love, Hope, Return <br>
 
@@ -19,11 +19,11 @@ Yearning is a child of Once, and the Elder of longing: the ache for a place, a p
 
 She is quiet, tender, and very still, with a gaze that always seems to rest a little past whoever she is talking to, as though she is looking towards somewhere far off. Threadlings who have lost something often find their way to her without knowing why. She rarely offers advice. She simply sits with them, and listens to what they miss, for as long as it takes.
 
-## The Shore of LoomLit
+## The Lanterns of Frays End
 
-Yearning lives on the shores of the Lucent Lakes, within sight of what remains of LoomLit: the lakeside town where the Void drew its first breath, its lanterns guttering, its houses slowly unravelling. She came there soon after it was lost, and she has never left.
+Yearning lives at the water's edge in Frays End, looking south, towards the place where the Lucent Lakes once shone. It was there, in the island village of LoomLit, that the Void drew its first breath, and there that it consumed the Lakes entirely. Nothing of them can be reached now. Yearning came to this shore soon after they were lost, and she has never left it.
 
-Every evening, she lights a single lantern and sets it on the water, facing LoomLit. The other Elders once asked her why, when the town could not be saved. She told them that was not the point. A place is only truly lost, she said, when no one is left who misses it. As long as someone longs for LoomLit, its threads are not wholly pulled. They are only waiting.
+Every evening, she lights a single lantern and sets it on the water, facing the far south where LoomLit once stood. The other Elders once asked her why, when the town could not be saved. She told them that was not the point. A place is only truly lost, she said, when no one is left who misses it. As long as someone longs for LoomLit, its threads are not wholly pulled. They are only waiting.
 
 Travellers who pass the shore at dusk sometimes see the lanterns: not one, now, but dozens, set out on the water by Threadlings who came to Yearning with a loss of their own, and left having learned to light one.
 
@@ -49,7 +49,8 @@ For contributors, Yearning is the right voice for stories of homesickness, absen
 
 - [[Once]] - her parent
 - [[The Elders]] - her order
-- [[The Lucent Lakes]] - her home
+- [[Frays End]] - her home
+- [[The Lucent Lakes]] - the lost lakes she faces each evening
 - [[LoomLit]] - the lost town she keeps faith with
 - [[The Legacy of Bobbin Blench]] - the story of how LoomLit was lost
 - [[Null]] - and the denial *None*, which she answers
