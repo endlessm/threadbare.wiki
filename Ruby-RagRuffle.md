@@ -53,8 +53,6 @@ This has not slowed Ruby down in the least. If anything, she seems to find a sil
 
 ---
 
----
-
 ## Connections
 
 - [[Frays End]] - the last bastion of hope against the Void
