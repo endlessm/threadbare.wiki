@@ -60,3 +60,15 @@ For contributors, Whim is a voice for play, spontaneity and experiment, and a na
 -- Whim, to the StoryWeaver
 
 ---
+
+---
+
+## Connections
+
+- [[If]] - the FirstSpun of Imagination, the Spinner
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
+- [[Echo]] - LoomWarden of Memory, child of Once
+- [[Vigil]] - LoomWarden of Spirit, child of Ever
+- [[Threadbare Plot]] - the main story of the game
+- [[Null]] - the Dark Elder and enduring antagonist
