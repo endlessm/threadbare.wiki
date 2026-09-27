@@ -29,3 +29,17 @@ Beyond their homeland, the Attuned are recognised at once. They are the ones who
 
 > "A tune half-remembered is not a tune half-lost. It is a tune half-kept. Sing the part you have." <br >
 -- Old saying among the Attuned
+
+---
+
+## Connections
+
+- [[Threadlings]] - the people of Threadbare
+- [[The Song Sanctuaries]] - the land where everything sings
+- [[SongSmiths]] - WeftBorn architects of music
+- [[SeedSingers]] - WeftBorn cultivators who sing the living world
+- [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
+- [[Hushrooms]] - watchful fungi that warn of danger
+- [[Wish Wisps]] - lights of hope, born of the Lucent Lakes
+- [[The Musician]] - the wandering player of the Song Sanctuaries
+- [[The Void]] - the existential threat to Threadbare
