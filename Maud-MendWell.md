@@ -12,3 +12,14 @@ Knock twice on the door and leave a single, shiny button of indigo or azure. By 
 Maud is counted among the solitary KnitWitches - those bound to no circle. The Clothborn Coven neither claims nor disowns its wanderers; the High KnitWitch, Noria NeedleNest, is said only to believe that "_some threads are meant to run loose_."
 
 <img width="512" height="512" alt="pixel-art-2x-1784291082938" src="https://github.com/user-attachments/assets/52978430-81a2-43cb-b1b4-d2c8b67e1f38" />
+
+---
+
+## Connections
+
+- [[Threadlings]] - the people of Threadbare
+- [[Frays End]] - the last bastion of hope against the Void
+- [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[ClothBorn Coven]] - the house of the High KnitWitches
+- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven
