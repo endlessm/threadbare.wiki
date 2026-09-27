@@ -6,8 +6,8 @@
 **Location:** The SunSpun Sands <br>
 **Core Thread:** Spirit, with Imagination in every tent <br>
 **Patrons:** Ever and If <br>
-**Impresario:** [[Rook RagRavel]], His Tattered Majesty, the Rag King <br>
-**Notable Inhabitants:** Rook RagRavel and his crew, troupes from every time and place, [[Muse]] (often in the audience) <br>
+**Impresario:** [[Rook RagRavel]], His Tattered Majesty, the Rag King of the Performance Playa and the Canopy of Curiosity <br>
+**Notable Inhabitants:** Rook RagRavel and the Tattered Troupe, troupes from every time and place, [[Muse]] (often in the audience) <br>
 **Themes:** Performance, Wonder, Community, Celebration, Every Voice <br>
 
 ---
@@ -33,13 +33,13 @@ Up close, the Playa is almost entirely made of things the rest of the world thre
 
 The velvet is old theatre curtains, turned inside out. The gold is button thread, painstakingly re-wound. The chandeliers are lost buttons, spoons and broken spectacles, strung on fishing line and lit from behind. The grand arches are scaffolding wrapped in the outgrown coats of half of Frays End.
 
-None of it should work. All of it does, because of [[Rook RagRavel]], His Tattered Majesty, the Rag King of the Performance Playa, and his ragtag crew of castoffs. Nobody decides what the Playa will be each night. The Playa decides for itself, in If's honour. What Rook decides is that it will be ready. Whatever the Playa dreams up, however impossible, his crew rigs it, lights it, and holds it together until the last bow, and not a single member of the audience ever sees the seams.
+None of it should work. All of it does, because of [[Rook RagRavel]], His Tattered Majesty, the Rag King of the Performance Playa, and his ragtag company of castoffs, the Tattered Troupe, who wear that name as a badge of honour. Nobody decides what the Playa will be each night. The Playa decides for itself, in If's honour. What Rook decides is that it will be ready. Whatever the Playa dreams up, however impossible, the Troupe rigs it, lights it, and holds it together until the last bow, and not a single member of the audience ever sees the seams.
 
 ## The Venues
 
 Most of the Playa's tents appear for a single night and are gone by morning. But some venues return again and again, in a different place and a slightly different shape each time, and the Playa's regulars know them by name.
 
-- **The Carnival of Curiosity** - The Playa's great big top, and its fixed heart. The one tent on the Playa that never changes shape, where stories from every culture of every world are performed. See [[The Carnival of Curiosity]].
+- **The Canopy of Curiosity** - The Playa's great big top, and its fixed heart. The one tent on the Playa that never changes shape, where stories from every culture of every world are performed. See [[The Canopy of Curiosity]].
 - **The Velvet Proscenium** - The grandest theatre on the Playa, all gilt balconies and crimson velvet, where plays and operas from every age are staged. Its curtain is said to be the largest single piece of cloth in *Threadbare* after the Great Weave itself. It is, in fact, four hundred old curtains, very carefully stitched.
 - **The Shadow Loom** - A hall of lit screens of stretched linen, where shadow plays and silhouette tales are performed. Audiences sit on cushions in the dark, and the stories are told entirely in light and outline.
 - **The Marionette Mile** - A winding lane of puppet stages, from tabletop shows to marionettes taller than a house. Every performer here works a thread, and the Threadlings of the Playa consider it the most honest art of all.
@@ -48,7 +48,7 @@ Most of the Playa's tents appear for a single night and are gone by morning. But
 - **The Tale Hearths** - Rings of cushions around low fires on the quieter edge of the Playa, where storytellers tell the old tales in the old way: no stage, no costume, only a voice. Anyone may sit, and anyone may tell.
 - **The Sunfold Amphitheatre** - A great open-air bowl cut into a dune, used for the Playa's largest spectacles: pageants, epics, and the grand processions that open its festival nights.
 - **The Motley Mile** - The Playa's main avenue, crowded day and night with street performers, stilt-walkers, ribbon-dancers, living statues and musicians. Every other venue on the Playa can be reached from it, and every visitor walks it first.
-- **The Rag Yards** - Behind the scenes, and never on any map, the sprawling workshops where Rook's crew build every set, costume and chandelier on the Playa from salvaged scraps.
+- **The Rag Yards** - Behind the scenes, and never on any map, the sprawling workshops where the Tattered Troupe build every set, costume and chandelier on the Playa from salvaged scraps.
 
 ## The Playa and its Neighbours
 
@@ -57,7 +57,7 @@ The Playa is the loudest of the SunSpun Sands' gathering places, but not the onl
 ## Narrative Function
 
 - **A place to be found.** The Playa is where a StoryWeaver who has lost their way can always find the story they need. It is a natural place for encounters, side quests and allies.
-- **The Carnival and the StoryQuests.** The Playa itself is not a home for the StoryQuests, and its other venues do not host them. Only [[The Carnival of Curiosity]], at the Playa's heart, holds StoryQuests, as a second home alongside [[The Everlasting Library]] in Frays End.
+- **The Canopy and the StoryQuests.** The Playa itself is not a home for the StoryQuests, and its other venues do not host them. Only [[The Canopy of Curiosity]], at the Playa's heart, holds StoryQuests, as a second home alongside [[The Everlasting Library]] in Frays End.
 - **A candidate region for the Spirit arc.** The Playa is one of the candidate regions for the recovery of Ever's Shuttle in Act Two of the [[Threadbare Plot]].
 
 ## Notes for Contributors
@@ -69,7 +69,7 @@ The Playa is the loudest of the SunSpun Sands' gathering places, but not the onl
 ## Connections
 
 - [[Rook RagRavel]] - Rag King and impresario of the Playa
-- [[The Carnival of Curiosity]] - the Playa's fixed heart
+- [[The Canopy of Curiosity]] - the Playa's fixed heart
 - [[The SunSpun Sands]] - the region around the Playa
 - [[If]] - in whose honour the tents change shape each night
 - [[Ever]] - "Ever Onward"
