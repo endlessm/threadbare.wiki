@@ -79,8 +79,6 @@ When the last Wisp is home, one of them chooses to travel with the StoryWeaver a
 
 ---
 
----
-
 ## Connections
 
 - [[Once]] - the FirstSpun of Memory, the Weaver
