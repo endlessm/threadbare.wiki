@@ -1,55 +1,62 @@
 **Name:** Halcyon <br>
 **Threadling-given name:** TBC <br>
-**Title / Role:** Elder of the Eternal Loom, Keeper of the Halcyon Days <br>
+**Title / Role:** Elder of the Eternal Loom, Keeper of the Halcyon Days, Patron of Celebrations <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
 **Core Thread:** Memory <br>
-**Home:** Frays End <br>
+**Home:** Frays End, and wherever there is a celebration <br>
 **Status:** Active <br>
-**Themes:** Peace, Joy, Calm, Golden Memories, Restoration <br>
+**Themes:** Celebration, Joy, Nostalgia, Special Occasions, Hope <br>
 
 ---
 
-> *"Remember the good days. Not because they are gone, but because they are the pattern we are weaving back towards."* <br>
+> *"Of course it was wonderful. It was the best day there ever was. Well, until the next one."* <br>
 -- Halcyon
 
 ## Identity
 
-Halcyon is a child of Once, and the Elder of peaceful and happy memory: the long summer evenings, the full tables, the festivals in their prime, the days when *Threadbare* was bright from edge to edge. Threadlings call such times halcyon days, and the Elder who keeps them has carried their name for as long as anyone can remember.
+Halcyon is a child of Once, and the Elder of happy memory: the golden days, the long summer evenings, the feasts and festivals and birthdays that Threadlings look back on and sigh. She is the patron of celebrations, holidays and special occasions of every kind, from the grandest festival in *Threadbare* to a child's first lost tooth.
 
-He is calm, warm and unhurried, with a deep, easy laugh and a gift for making any room feel settled the moment he steps into it. In a world that is fraying at every edge, Halcyon is the Elder who remembers, clearly and in detail, what it was like when it was whole.
+Halcyon remembers everything, like all of Once's children. But she remembers it through rose-tinted glasses, and she would not have it any other way. In her telling, every summer was sunnier than it really was, every feast was bigger, every song was sung in perfect tune, and nobody ever argued over who got the last slice of ButtonBerry pie. The other Elders roll their eyes. Halcyon simply smiles, and tells it again, a little brighter than before.
+
+She is bright, bubbly and endlessly sentimental, prone to happy tears at weddings, namings, homecomings and, on one memorable occasion, the opening of a new bakery. She has never missed a celebration if she could possibly reach it, and she has never once arrived empty-handed.
 
 ## The Halcyon Days
 
-The oldest tellings of Once's children say that the halcyon was a small, bright-winged bird that nested on the open water in the depths of winter. For as long as it sat on its nest, the winds dropped and the waves lay still, and the sea was calm for seven days. Sailors called them the halcyon days, and came to believe that calm was a gift that could be kept.
+The oldest tellings of Once's children speak of the halcyon: a small, bright-winged bird that nested on the open water in the depths of winter. For as long as it sat on its nest, the winds dropped and the waves lay still, and there were seven days of calm in the middle of the stormiest season. Threadlings came to call any golden, peaceful time *halcyon days*, and the Elder who keeps them has carried the bird's name for as long as anyone can remember.
 
-Halcyon keeps it. He holds, in memory, every peaceful and joyful day that *Threadbare* has known: the LoomLight Festival at LoomLit in its prime, the first market day at Frays End, the long, laughing evenings on the Lucent Lakes. He does not keep them to mourn them. He keeps them as a pattern. When a weaver sets out to mend a torn cloth, they need to know what the whole cloth looked like, and Halcyon's memories are the whole cloth of *Threadbare*.
+Halcyon's gift is to make those days last. She keeps every celebration *Threadbare* has ever known, and keeps it lovelier than it was. Some Elders say this is a kind of forgetting. Halcyon says it is the opposite. Remembering the good days a little brighter than they were, she insists, is not a lie. It is a promise of how bright the next ones could be. A Threadling who remembers joy expects joy, and goes looking for it, and very often finds it.
 
-It is said that wherever Halcyon settles, a little of that calm settles with him. Frays End is the last bastion of hope against the ever-encroaching Void, and many Threadlings believe it is no accident that weather there still passes like a proper, decent thing. Halcyon has lived there for a very long time.
+This is why, wherever there is a celebration, Halcyon is sure to be there, usually in the thick of it. She lights the first lantern, starts the first dance, raises the first toast, and remembers every detail for ever afterwards, only slightly improved.
 
 ## Halcyon and the Void
 
-Where the Void spreads, it takes the good days first. Joy is the easiest thing to forget, the Elders say, because no one thinks to hold on to it until it is gone. Halcyon holds on for everyone. When a Threadling touched by the Void can no longer remember a single happy day, Halcyon sits with them and tells them one of theirs, in every detail, until they remember it for themselves.
+The Void takes joy first. Celebrations are the first thing a community lets go of when it stops caring for itself: a feast that is too much bother, a festival that is too expensive, a birthday that is quietly forgotten. Halcyon knows this better than anyone, because she watched it happen at LoomLit, where the LoomLight Festival dwindled year by year into ticketed squares and closed streets, until there was no festival left at all.
 
-He stands firmly against Null's *None*. Nothing remains, says Null. Halcyon answers that he remembers everything that was good, and that as long as someone does, it remains, and can be woven again.
+The Obscurists have a denial for every one of Halcyon's gifts. Null's *None* teaches that nothing remains, so a happy memory is only something else to lose. Null's *Never* teaches that nothing lasts, so why celebrate anything at all? In the places the Void has touched, Threadlings stop marking the days. Birthdays pass unnoticed, holidays become ordinary, and no one can quite remember the last time there was a party.
+
+Halcyon's answer is to celebrate anyway, and to celebrate everything. When a Threadling touched by the Void can no longer remember a single happy day, she sits beside them and tells them one of theirs, glowing, golden, and very slightly exaggerated, until they begin to smile and remember it for themselves. And then, whatever day it happens to be, she finds a reason to celebrate it.
+
+> *"Nothing lasts, they say. Well, nor does a cake, and I have never once let that stop me."* <br>
+-- Halcyon
 
 ## Depictions
 
-Halcyon is bowed like all Elders, but carries it lightly, and is almost always pictured smiling. He wears the colours of the order, with a small bright-blue feather tucked into his collar, in memory of the bird. His book is a book of good days, each entry written in the present tense, as though it were still happening.
+Halcyon is bowed like all Elders, but carries it lightly, and is almost always pictured mid-laugh. She wears the colours of the order trimmed with ribbons, bunting and a small bright-blue feather in her collar, in memory of the bird, and she is never without her rose-tinted spectacles. Her book is a scrapbook of good days, crammed with pressed flowers, ribbons, invitations and ticket stubs, and every entry is written in the present tense, as though it were still happening.
 
 ## Narrative Function
 
-Halcyon is the Elder of peaceful and joyful memory, and a steadying, hopeful presence at Frays End. He is the natural keeper of what *Threadbare* looked like before the Void, and so of the world the StoryWeaver is working to restore. His memories can serve as the pattern for restoration: glimpses of places as they once were, and as they could be again.
+Halcyon is the Elder of celebration and happy memory, and a joyful, hopeful presence at Frays End. She is the natural lead for festivals, holidays and special occasions in *Threadbare*, and a key figure in the finale of the StoryWeaver's journey, when the LoomLight Festival is recreated at Frays End.
 
-For contributors, Halcyon is the right voice for celebrations, festivals, happy histories and golden-age lore, and for any story that reminds a community what it is fighting for.
+For contributors, Halcyon is the right voice for celebrations of every kind: festivals, feast days, holidays and special occasions drawn from cultures around the world, as well as personal milestones and family traditions. She is a natural fit for seasonal and live events, and for any story that reminds a community what it is fighting for.
 
 ---
 
 ## Connections
 
-- [[Once]] - his parent
-- [[The Elders]] - his order
-- [[Frays End]] - his home, and the calm he is said to keep
-- [[The LoomLight Festival]] - among the happiest days he remembers
-- [[The Lucent Lakes]] - and the long evenings he keeps
-- [[Null]] - and the denial *None*, which he refuses
+- [[Once]] - her parent
+- [[The Elders]] - her order
+- [[Frays End]] - her home
+- [[The LoomLight Festival]] - the greatest celebration she remembers, and the one she most longs to see again
+- [[LoomLit]] - where she watched the joy fade first
+- [[Null]] - and the denials *None* and *Never*, which she answers with a party
