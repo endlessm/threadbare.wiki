@@ -40,16 +40,17 @@ In the wider world, his name has become a word. To do a Bobbin is to leave somet
 
 ## Connections
 
-LoomLit, Lake Lucid, Lucent Lakes - his home; the village his neglect undid
-The LoomLight Festival - the tradition he failed to keep
-The Hand Binding ceremony - the ritual he botched; the string he discarded
-Thread Crumbs Bakery - his daily haunt; source of ThimbleTarts and ButtonBerry pie
-PatchScale Perch - the fish he preferred to his duty
-Benevola Blench - his great-great-grandmother; defender of ClothWall against the Wisp Traders
-Searise SeamWhisper - the first Siren; said to have spoken through Bobbin's mother
-Noria NeedleNest, High KnitWitch of the ClothBorn Coven - his chronicler; without her account, his name might already be lost
-The Wisps of the Lucent Lakes - the companions he failed to consult; among the first to leave
-The Void - the consequence
+- [[LoomLit]], Lake Lucid, [[The Lucent Lakes]] - his home; the village his neglect undid
+- [[The LoomLight Festival]] - the tradition he failed to keep
+- The Hand Binding ceremony - the ritual he botched; the string he discarded
+- Thread Crumbs Bakery - his daily haunt; source of ThimbleTarts and ButtonBerry pie
+- PatchScale Perch - the fish he preferred to his duty
+- Benevola Blench - his great-great-grandmother; defender of ClothWall against the Wisp Traders
+- Searise SeamWhisper - the first Siren; said to have spoken through Bobbin's mother
+- [[Noria NeedleNest]], High KnitWitch of the [[ClothBorn Coven]] - his chronicler; without her account, his name might already be lost
+- [[Wish Wisps]] - the Wisps of the Lucent Lakes, the companions he failed to consult; among the first to leave
+- [[The Legacy of Bobbin Blench]] - the telling of how the Void was born
+- [[The Void]] - the consequence
 
 
 ## Companion artifact
