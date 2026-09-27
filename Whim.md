@@ -45,4 +45,7 @@ In the StoryWeaver's journey, Whim guides the recovery of If's Spindle, and the 
 
 For contributors, Whim is a voice for play, spontaneity and experiment, and a natural presence wherever the StoryWeaver is asked to imagine a way forward.
 
+> "Don't go that way, never go that way! Whichever way you had planned to go, always go the other way."
+-- Whim, to the StoryWeaver
+
 ---
