@@ -31,6 +31,14 @@ These marks are the first runes in *Threadbare*, and the Elder who carved them h
 
 Rune is bowed like all Elders, and his book is not a book at all, but a set of carved stone tablets bound together with thick cord and slung across his back. He wears the colours of the order beneath a mason's leather apron, grey with stone dust, and his hands are never without a chisel.
 
+## Rune and the Void
+
+Stone forgets slowly, but even stone forgets where the Void has been. As the Void creeps across the land, Rune's oldest waymarks are swallowed with it: ridges that once guided travellers home now lead only into the dark. He has spent the long years since walking his old routes, recarving what he can and marking, for the first time, the places no one should go.
+
+The cruellest wound is in the WeaveWatch Wale itself. The peaks there are Once's oldest threads, and it is there, above the Absurdity Abyss, that Null has made a lair in the Observatory of the Obscure. The Void has come to rest in the most brittle memory in the world. This is Null's second denial, *None*, carved into the very landscape: *nothing remains*, not even the oldest threads of all.
+
+Rune does not argue with Null. He carves. And his marks along the Wale, old and new, are the path the StoryWeaver follows North on the final journey to the Observatory: memory, cut into stone, leading straight to the one who denies it.
+
 ## Narrative Function
 
 Rune is the Elder of the deepest, oldest memory, and a natural presence in the WeaveWatch Wale, the Memoir Mines, and any journey North, including the StoryWeaver's journey to the Observatory of the Obscure. His waymarks can serve as environmental storytelling, and as gentle guidance for the player, across the map.
