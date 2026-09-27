@@ -64,7 +64,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Muse]] - Keeper of the StoryQuests - Walker among makers, spreading inspiration and ideation with quiet presence.
 - [[Figment]] - Archivist of ideas - Elder of the Everlasting Library.
 - [[Venture]] - Elder of the Imagine Isles - Overseer of the Dev Archipelago.
-- [[Reverie]] - Keeper of the Counterpane - Elder of the Drowsy Downs, who gathers the dreams Threadlings leave unfinished on waking.
+- [[Reverie]] - Keeper of Dreams - Elder of the Drowsy Downs.
 
 **Children of Once (Memory)**
 - [[Echo]] - LoomWarden of Memory, who hears a story once and keeps it forever. Keeper of Once's Warp Stones until they were stolen.
