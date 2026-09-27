@@ -64,8 +64,6 @@ Note on breaking the fourth wall - Venture is the Elder who invites learners fro
 
 ---
 
----
-
 ## Connections
 
 - [[If]] - the FirstSpun of Imagination, the Spinner
