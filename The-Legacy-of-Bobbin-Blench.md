@@ -56,4 +56,19 @@ All the while, beneath the placid surface of Lake Lucid, a shadow stirred and gr
 
 In the span of just ten years, a collective amnesia had taken hold. No one could put their finger on it, but it was there, in everything. A name held on the tip of a tongue. A fading melody with forgotten lyrics. A ‘not today thanks’ or ‘It’s not my job’ or ‘Someone else can take care of that’. People forgot the names of once famous storytellers. Forgot entire stories they once told themselves. Forgot the rules to common games. Songs faded from memory, their lyrics and melodies reduced to a hum or whistle on the lips of a pilgrim in a far off land. People stopped reading, and then stopped reading to their children. The library closed down, the books left in boxes in storage. But more than this, they forgot the names of their friends and neighbors, and had no time for even small talk. Everything was measured in monetary value. Once a favor was now an opportunity to earn. Once a barter, was now coin only. The village, once beautifully kept, became an eyesore as neglect and carelessness took the streets. Litter, untended gardens, unpainted walls and fences, broken carts. Even Wisps became something of suspicion, and so they left. The town descended into an almost eternal darkness. 
 
-The lake turned black, the earth vanished in places, and the air became unbreathable. So was born The Void. 
+The lake turned black, the earth vanished in places, and the air became unbreathable. So was born The Void.
+
+---
+
+## Connections
+
+- [[The Void]] - the existential threat to Threadbare
+- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven
+- [[The Lost Library]] - the great forgotten archive
+- [[Bobbin Blench]] - the festival's last keeper
+- [[LoomLit]] - the lost island village of Lake Lucid
+- [[The Lucent Lakes]] - the lost lakes where the Void was born
+- [[Frays End]] - the last bastion of hope against the Void
+- [[The Forgotten Forests]] - dark woodland at the Void's borders
+- [[Wish Wisps]] - lights of hope, born of the Lucent Lakes
+- [[The LoomLight Festival]] - Threadbare's lost festival of light
