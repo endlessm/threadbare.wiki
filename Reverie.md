@@ -10,7 +10,7 @@
 
 ---
 
-> *"You call it drifting off. I call it arriving somewhere."* <br>
+> *"You call it drifting off. I call it arriving."* <br>
 -- Reverie
 
 ## Identity
@@ -34,11 +34,17 @@ Those dreams drift loose at the Waking Edge, the border of the Downs where dream
 
 The Drowsy Downs have been growing this way for longer than any Threadling can recall. The Noddlings say that if you sleep at its heart, you will dream a little of everyone who ever dreamed before you, and wake with an idea you could never have had alone. Reverie will neither confirm nor deny it, and usually falls asleep before he can be asked twice.
 
+> "Some of the best ideas in Threadbare were had with eyes closed. I should know. I was there for most of them." <br>
+-- Reverie
+
 ## Reverie and the Whispering Wane
 
 Since the Void came, Reverie's work has grown harder, and darker. Where the Void touches the Downs, a veil settles over the sleepers, and their dreams go still and pale beneath it. The Noddlings call it the Whispering Wane, as it fades and reshapes dreams to a chorus of whispers. It is said that these voices are of those the Void took while sleeping. Fewer dreams drift to the Waking Edge each dawn, and the patches Reverie stitches are thinner and paler than they were.
 
 For the first time in many ages, Reverie has begun to leave the Downs to walk among the wakened world. To push back the Void, and help keep Threadlings safe in their beds. He is certain that as long as someone somewhere is still dreaming, the Downs can be saved. She is less certain how long that will be.
+
+> "Don't wake yet. There's no hurry. And besides, this dream hasn't finished telling you what it came to say." <br>
+-- Reverie
 
 ## Narrative Function
 
