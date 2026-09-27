@@ -53,3 +53,15 @@ Reverie is the Elder of the Drowsy Downs, and of dreams, rest, and daydreaming. 
 For contributors, Reverie belongs in stories about dreams and dreamlike places, and in any quest where the answer comes not from effort, but from stopping, resting, and letting the mind wander. His dreams are always about rest and renewal, never about death (see the note for contributors on [[The Drowsy Downs]]).
 
 ---
+
+---
+
+## Connections
+
+- [[If]] - the FirstSpun of Imagination, the Spinner
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[The Drowsy Downs]] - the region of sleep and dreams
+- [[Noddlings]] - sleepy creatures who live inside sleep
+- [[Hushrooms]] - watchful fungi that warn of danger
+- [[The Void]] - the existential threat to Threadbare
+- [[Null]] - the Dark Elder and enduring antagonist
