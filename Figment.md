@@ -45,3 +45,14 @@ Figment is the Elder of ideas and possibilities within the Everlasting Library. 
 For contributors, Figment belongs to anyone who has ever abandoned an idea. He is the patron of drafts, concepts, prototypes and second attempts.
 
 ---
+
+---
+
+## Connections
+
+- [[If]] - the FirstSpun of Imagination, the Spinner
+- [[The Elders]] - the Elders of the Eternal Loom
+- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[Muse]] - Keeper of the StoryQuests, child of If
+- [[Page]] - Keeper of the LoreQuests, child of Once
+- [[Null]] - the Dark Elder and enduring antagonist
