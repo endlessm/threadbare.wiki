@@ -1,5 +1,4 @@
 **Name:** Page <br>
-**Threadling-given name:** TBC <br>
 **Title / Role:** Elder of the Eternal Loom, Keeper of the LoreQuests <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
