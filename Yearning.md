@@ -55,7 +55,7 @@ It is not a way of changing what happened, and it cannot bring back what the Voi
 
 ### The StoryWeaver and the Wisps
 
-The Wisps do not follow just anyone. They follow those Yearning trusts. In the StoryWeaver's journey, Yearning must first be found, and the StoryWeaver must help her with a task of great importance to her and to the Wisps *(task to be confirmed)*. Only then will the Wisps begin to accompany the StoryWeaver as companions, lending their glow and their passive gifts along the way.
+The Wisps do not follow just anyone. They follow those Yearning trusts. In the StoryWeaver's journey, Yearning must first be found, and the StoryWeaver must help her with a task of great importance to her and to the Wisps. Since the Void began its spread, many Wisps have been scattered, lost and dimming in Void-touched places beyond Frays End. In **Gather the Scattered Wisps**, the StoryWeaver seeks them out and guides each one home to Yearning's shore (see [[Threadbare Plot]]). Only then will the Wisps begin to accompany the StoryWeaver as companions, lending their glow and their passive gifts along the way.
 
 > *"They miss home, just as I do. We keep each other company while we wait for the world to remember where it was."* <br>
 -- Yearning
