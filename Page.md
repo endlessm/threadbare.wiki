@@ -35,7 +35,7 @@ Page is bowed like all Elders, more than most, from the weight of the book he ca
 
 The Void has always been hungriest for the written word. Where it spreads, ink fades from the page, whole books go blank, and the shelves of the Lost Library stand half-empty, paged through by the Void. The InkDrinkers that swarm out of the dark drain whatever writing they can find. For the Elder who wrote the first page, every blank one is a small grief.
 
-This is Null's second denial, *None*: *nothing remains*. Nothing written is ever truly kept, the Obscurists say, and so every page is only a promise that will one day be broken. Page answers the only way he knows how. He writes it again. Every story recovered by a StoryWeaver comes across his desk, and he copies it, and copies it again, and sends the copies out, so that no story in *Threadbare* ever lives on a single page.
+This is Null's second denial, *None* - *nothing remains*. Nothing written is ever truly kept, the Obscurists say, and so every page is only a promise that will one day be broken. Ink fades, paper tears, fabric deteriorates, and even stone wears. Page answers the only way he knows how. He writes it again. Every story recovered by a StoryWeaver comes across his desk, and he copies it, and copies it again, and sends the copies out, so that no story in *Threadbare* ever lives on a single page.
 
 ## Narrative Function
 
@@ -44,13 +44,3 @@ Page is the LoreQuest Elder, and the keeper of *Threadbare*'s canon. He is the n
 For contributors, Page is the face of the LoreQuests: the stories crafted by the core team that form the canonical heart of the world. Any contribution offered for the main lore passes, in the language of the world, across Page's desk.
 
 ---
-
-## Connections
-
-- [[Once]] - his parent, and patron of every LoreQuest
-- [[The Elders]] - his order
-- [[LoreQuests]] - which he keeps
-- [[The Everlasting Library]] - his home
-- [[The Ink Well]] - where he wrote the first page
-- [[Muse]] - his counterpart, keeper of the StoryQuests
-- [[Echo]] - his sister of Once, who keeps memory in the voice
