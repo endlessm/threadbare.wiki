@@ -62,3 +62,19 @@ Ever is not encountered as a character. Ever is felt in every act of community t
 In the main narrative, Ever's presence runs through every region rich in Spirit, most of all the Song Sanctuaries, and the StoryWeaver's allies of Spirit echo Ever's role. The story's end is Ever's in particular: the first LoomLight Festival since LoomLit, held at Frays End, where the Hand Binding string is passed not to a single keeper but hand to hand through every community, and the re-enactment of the Great Weaving casts one ally as the Binder.
 
 For contributors, Ever is the patron of the Threadbare community itself. Every StoryQuest shared, every contribution reviewed, every learner helped by another is a pass of Ever's shuttle.
+
+---
+
+## Connections
+
+- [[Frith FrayWalker]] - Elder lost to the Void
+- [[Vigil]] - LoomWarden of Spirit, child of Ever
+- [[Kindle KinStitch]] - Joiner of Kin, child of Ever
+- [[Refrain RoundSong]] - teacher of songs sung together, child of Ever
+- [[Hearth]] - founder of the LoomLight Festival, child of Ever
+- [[If]] - the FirstSpun of Imagination, the Spinner
+- [[Once]] - the FirstSpun of Memory, the Weaver
+- [[The Great Weaving]] - the founding act of all creation
+- [[The LoomLight Festival]] - Threadbare's lost festival of light
+- [[The Song Sanctuaries]] - the land where everything sings
+- [[Null]] - the Dark Elder and enduring antagonist
