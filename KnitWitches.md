@@ -75,6 +75,18 @@ The KnitWitches and the Eternal Loom are often spoken of as rivals, and they are
 
 ---
 
+## Connections
+
+- [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
+- [[ClothBorn Coven]] - the house of the High KnitWitches
+- [[Threadlings]] - the people of Threadbare
+- [[Once]] - the FirstSpun of Memory, the Weaver
+- [[If]] - the FirstSpun of Imagination, the Spinner
+- [[Ever]] - the FirstSpun of Spirit, the Binder
+- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven
+
+---
+
 ## Resources
 
 ### Images
