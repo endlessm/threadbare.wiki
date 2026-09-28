@@ -32,7 +32,7 @@ The ReedKin came after. Whether they learned carving from Rune's waymarks, follo
 
 ## A People of Many Homes
 
-The ReedKin lived by the reed. Reeds thatched the roofs of their houses and were bound into walls, mats, baskets, cord, and the small canal boats they poled through the waterways. A good swamp could keep them for generations.
+The ReedKin lived by the reed. Reeds thatched the roofs of their houses and were bound into walls, mats, baskets, cord, and the small flat-bottomed boats they poled through the waterways. A good swamp could keep them for generations.
 
 But no swamp lasts forever. In time, every reed bed thinned, then failed, and the ReedKin would gather what they could carry and go in search of the next. They did not wander for its own sake. They were a settled people who simply had to settle more than once.
 
