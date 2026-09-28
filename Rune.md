@@ -24,7 +24,26 @@ The peaks of the WeaveWatch Wale are said to be Once's own warp: the oldest thre
 
 Rune decided long ago that luck was not good enough. He began to carve. Along every ridge and pass of the Wale he cut small, deep marks into the rock: a sign for *water here*, a sign for *the path turns*, a sign for *you came this way to find someone*. Each one was a memory that would not slip, left for those whose own memories might. The oldest are worn almost smooth now. Travellers still trace them with their fingers on the way down, and find, in the shape of a mark, the thing they had forgotten.
 
-These marks are the first runes in *Threadbare*, and the Elder who carved them has carried their name ever since. Among those who have followed his marks North is the Elder Venture, who says she would have been lost a dozen times without them.
+These marks are the first runes in *Threadbare*, and the Elder who carved them has carried their name ever since. Among those who have followed his marks North is the Elder Venture, who says she would have been lost a dozen times without them. She was young then, and very far from home, when she first found a mark cut low on a ridge of the Wale: *you came this way to find someone*. She sat beside it until the fear passed, and then she followed it down. She has never told Rune which mark it was. Rune has never needed her to.
+
+## Rune and the ReedKin
+
+Rune's waymarks are older than any writing in *Threadbare*. The [[ReedKin]], the reed people who once settled from swamp to swamp, came after him, and the InkKeepers have always said they carved in his tradition. Where Rune's marks pointed the way, the ReedKin's notches told what had happened there. On some of the old stones scattered across *Threadbare*, the two still stand side by side: Rune's deep waymark, and the ReedKin's stitch-script running up the edge beside it.
+
+When the ReedKin reached [[The Ink Well]] and found ink, the chisel gave way to the quill. Rune has never begrudged them, or [[Page]], who carried their writing out into the world. He simply keeps carving. Ink is quick, and it travels. Stone lasts. He holds that *Threadbare* needs both.
+
+## Rune and Venture
+
+Rune and Venture could hardly be less alike. She is restless, loud, and forever halfway to somewhere else. He is slow, quiet, and rarely moves at all. Rune keeps knowledge in stone. Venture stitches lessons into the world. Each has always trusted the other to do the half they cannot.
+
+Rune has carved for longer than anyone, but he has always known what he could not carve: a reader. A mark no one can read is a mark made for no one. Across *Threadbare*, his oldest waymarks and the stitch-script of the ReedKin still stand, but fewer Threadlings each year can read what they say. The stories are not going anywhere. It is the readers who are disappearing. For a long time, that was a quiet sorrow he carried alone.
+
+Venture was the one who saw it. Where Rune saw stones going unread, she saw lessons waiting to be taught. Together, they have begun the slow work of bringing stitch-script back: Rune keeping and recarving the old stones, and Venture bringing learners to them, one traveller at a time, until the marks mean something again.
+
+Rune does not say much about it. But those who have seen him watch a Stitchling trace a line of stitch-script for the first time, and read it aloud, say it is the only time they have ever seen him smile.
+
+> *"He'd carve for ten thousand years if no one ever came. I just think someone should come."* <br>
+-- Venture
 
 ## Depictions
 
@@ -37,6 +56,8 @@ Stone forgets slowly, but even stone forgets where the Void has been. As the Voi
 The cruellest wound is in the WeaveWatch Wale itself. The peaks there are Once's oldest threads, and it is there, above the Absurdity Abyss, that Null has made a lair in the Observatory of the Obscure. The Void has come to rest in the most brittle memory in the world. This is Null's second denial, *None*, carved into the very landscape: *nothing remains*, not even the oldest threads of all.
 
 Rune does not argue with Null. He carves. And his marks along the Wale, old and new, are the path the StoryWeaver follows North on the final journey to the Observatory: memory, cut into stone, leading straight to the one who denies it.
+
+Rune knows the Void does not only swallow stone. It swallows the knowing of what stone says, and that often goes first. A mark that no one can read is already halfway gone. This is why he has never carved alone, and why, whenever Venture comes back from her travels with a new pack of learners, he puts down his chisel to meet them.
 
 ## Narrative Function
 
@@ -52,4 +73,6 @@ For contributors, Rune is a patron for ancient history, monuments, ancestral sto
 - [[The Elders]] - his order
 - [[The WeaveWatch Wale]] - where his oldest waymarks are found
 - [[The Memoir Mines]] - one of his homes
-- [[Venture]] - who followed his marks on her earliest journeys
+- [[Venture]] - who followed his marks on her earliest journeys, and now helps him teach others to read them
+- [[ReedKin]] - who carved in Rune's tradition long before they wrote in ink
+- [[The Ink Well]] - where the ReedKin's standing stones hold the oldest stitch-script
