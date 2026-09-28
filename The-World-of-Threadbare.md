@@ -146,6 +146,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[The Obscurists]] - The dark cult of Null. Dedicated to The Unweaving
 - [[The Attuned]] - The term used for Threadlings of the Song Sanctuaries. Born into a world of sound and song as natural to them as the air they breathe.
 - [[The Order of the Humming Hem]] - An ancient and hallowed order of the Attuned, in the Song Sanctuaries. Keepers of sound, music, and song as the pillars of storytelling, and wardens of the Weave's fraying edges as it threatens the very existence of the Song Sanctuaries.
+- [[ReedKin]] - The first writers of Threadbare, who raised the standing stones of the Ink Well and wrote the world's first words upon them. Ancestors of the InkKeepers.
 
 ### WeftBorn - _Threadlings born to a calling - an innate gift, in service of the Great Weave in all its complex, subtly balanced functions._
 - [[SongSmiths]] - Weftborn architects of music, who bind Spirit into lasting Song.
