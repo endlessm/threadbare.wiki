@@ -17,7 +17,7 @@ No one knows how deep the Well goes. [[InkKeepers]] who have lowered their longe
 
 The ink of the Well is blue-black, but the InkKeepers will tell you that is only because it holds every colour at once. *Every colour sleeps in the black,* they say. Out at the swamp's edges, where the ink has seeped for centuries through reed-bed and moss and felted peat, the colours have begun to wake: small, hidden springs that run red, gold, violet, or green, each one guarded as closely as the Well itself.
 
-The ReedKin are remembered only in fragments. The oldest accounts describe them as a patient people who came to the Well to make a sanctuary, not a city: a place where anyone who wished to set down a thought could come, cut a reed, dip it, and be left in peace to write. They took their name from the reeds that grew at the water's edge, which gave them their first pens, and some say their first pipes as well. That is why the Song Sanctuaries still call the Ink Well their quiet sister.
+The ReedKin are remembered only in fragments. The most widely held theory is that they were a reed people, who settled from swamp to swamp for as long as each one's reeds lasted, raising and carving standing stones wherever they lived, and moving on when the reeds ran out. Those older stones still stand, scattered across *Threadbare*, some of them beside the waymarks of [[Rune]]. The Ink Well was the last swamp the ReedKin settled, and the only one they never left, for here was a resource that would never run dry. The oldest accounts describe them as a patient people who came to the Well to make a sanctuary, not a city: a place where anyone who wished to set down a thought could come, cut a reed, dip it, and be left in peace to write. They took their name from the reeds that grew at the water's edge, which gave them their first pens, and some say their first pipes as well. That is why the Song Sanctuaries still call the Ink Well their quiet sister.
 
 ## The First Canvas
 
@@ -26,15 +26,17 @@ The ReedKin are remembered only in fragments. The oldest accounts describe them 
 
 Before there was cloth to write on, there was stone.
 
-Around the Well the ReedKin raised a great ring of standing stones, and it was on these that the first words in *Threadbare* were ever written. The oldest marks are not letters at all. They are rows of small notches cut along the edges of the stones, running up one side and down the other like stitching along a seam. The InkKeepers call it stitch-script, and they say it is where the Weave first learned to read itself.
+Carving is older than writing in *Threadbare*. The first marks ever cut into stone were the waymarks of [[Rune]], Elder of the Eternal Loom, and the ReedKin carved in his tradition from swamp to swamp long before they found the Well. Around the Well they raised a great ring of standing stones, and it was on these that the first words in *Threadbare* were ever written in ink. The oldest marks on them are not letters at all. They are rows of small notches cut along the edges of the stones, running up one side and down the other like stitching along a seam. The InkKeepers call it stitch-script, and they say it is where the Weave first learned to read itself. The ReedKin had always carved stitch-script. What was new here was the ink: they filled the notches with it, so that the script stood out black against the rock.
 
 Later marks cover the faces of the stones: needles and spools, thimbles and shears, crescents and discs, and a long-snouted swamp beast that no one has ever seen alive. Each symbol turns up again and again, in pairs and threes, as if it meant something exact. What that meaning was, no one living can say. Scholars from [[The University of the Unseen]] still come to copy the stones. Few leave with the same understanding they arrived with.
 
-When the stones were full, the ReedKin turned to their own homes. Inside the ring, their low stone houses still stand in part, and their walls are covered floor to ceiling in ink: lists, lullabies, recipes, arguments, names. For the ReedKin, a home was not finished until its walls held a story.
+When the stones were full, the ReedKin turned to their own homes. Inside the ring, their low stone houses still stand in part, roofless now, with moss in the corners and vines across the doorways. Beneath the green, their walls are still covered floor to ceiling in ink: lists, lullabies, recipes, arguments, names. For the ReedKin, a home was not finished until its walls held a story.
 
 Within the ring of stones, no one speaks above a whisper. It is not a rule so much as a feeling: the stones have been listening for so long that it seems rude to interrupt them. Even the InkKeepers, who are loud almost everywhere else, lower their voices and their eyes when they come to draw from the Well.
 
 It is still the custom for young writers to make the journey to the Well before they write anything they mean to keep. They cut a reed, dip it, and add a single line to the walls of the old houses. Most of these lines are small: a name, a wish, a first sentence. Together they are the longest story in the world, and it is still being written.
+
+It was here that [[Page]], Elder of the Eternal Loom, first learned to write, cutting a reed of his own and writing the first story on a pressed leaf, so that writing could at last leave the swamp and travel. Few Threadlings today can read the stitch-script on the stones, and fewer each year. [[Rune]] and [[Venture]] are working to change that.
 
 ## The Unsigned
 
@@ -43,7 +45,7 @@ It is still the custom for young writers to make the journey to the Well before 
 
 For all that the ReedKin wrote, no one knows who wrote first.
 
-The InkKeepers will tell you the name is there on the oldest stone, in the first line of stitch-script, worn too faint to read. Others say the first writer never signed at all, and that this was the whole point: a thought set down so it can outlast its thinker should not need the thinker's name to do it. Some say there was no single first writer, only many hands dipping into the Well at once.
+The InkKeepers will tell you the name is there on the oldest stone of the ring, in the first inked line of stitch-script, worn too faint to read. Others say the first writer never signed at all, and that this was the whole point: a thought set down so it can outlast its thinker should not need the thinker's name to do it. Some say there was no single first writer, only many hands dipping into the Well at once.
 
 Whichever telling is true, the InkKeepers honour it. When a new spring is opened, they raise a cup *"to the Unsigned,"* and the first bottle drawn from it goes out into the world unlabelled.
 
@@ -58,9 +60,9 @@ The Temple is best known now for what was found near it. [[Frith FrayWalker's Le
 
 ## The People of the Ink Well
 
-Few [[Threadlings]] make their homes in the swamp itself, but those who do are among the most patient people in *Threadbare*. They build on stilts, travel by flat-bottomed punt, and measure their days by the tides of the ink, which rise and fall with no moon that anyone has ever seen.
+Few [[Threadlings]] make their homes in the swamp itself, and no one has lived at the heart of the Well since the ReedKin. It is a place of working now, not of living: every day, InkKeepers pole out through the mist to draw from the Well, and carry the ink back to their Keeps. Those who do make their homes in the swamp are among the most patient people in *Threadbare*. They build on stilts, travel by flat-bottomed punt, and measure their days by the tides of the ink, which rise and fall with no moon that anyone has ever seen.
 
-Chief among them are the InkKeepers, the direct descendants of the ReedKin and the ancient custodians of the world's ink supply. They draw ink from the Well and its many springs, refine it, bottle it, and carry it to every corner of *Threadbare*: to the [[Everlasting Library|The Everlasting Library]], to the KnitWitches of the ClothBorn Coven, to schoolrooms and scribes and anyone with a story worth setting down. They are miners, merchants, and hosts all at once. Their Keeps, part workshop, part shop, part inn, are warm, noisy places, always full of [[Yarnlings|Threadlings]] with half-finished stories and an InkKeeper willing to listen to every one. You can always tell an InkKeeper by their fingers, stained blue-black to the second knuckle, just as the ReedKin's were.
+Chief among them are the InkKeepers, the direct descendants of the ReedKin and the ancient custodians of the world's ink supply. They draw ink from the Well and its many springs, refine it, bottle it, and carry it to every corner of *Threadbare*: to the [[Everlasting Library|The Everlasting Library]], to the KnitWitches of the ClothBorn Coven, to schoolrooms and scribes and anyone with a story worth setting down. They are miners, merchants, and hosts all at once. Their Keeps, part workshop, part shop, part inn, are warm, noisy places, always full of Yarnlings with half-finished stories and an InkKeeper willing to listen to every one. You can always tell an InkKeeper by their fingers, stained blue-black to the second knuckle, just as the ReedKin's were.
 
 The InkKeepers have a saying: *the Well is for writing, and the Keep is for telling.* Whatever cannot be said beside the stones gets said at the Keep instead, and usually twice as loud.
 
@@ -71,12 +73,100 @@ Living within the ink itself are the [[Inkling]]s: tiny, microbial creatures of 
 > "A Drinker can empty a page in a night. It cannae empty a room full of folk who remember what the page said." <br>
 - Elspeth EbonDrop - Keepmistress of the Ferry Keep
 
-The Void does not attack the Ink Well. It has no hunger and no aim. It simply spreads, the way forgetting spreads, and where it reaches the swamp, the ink begins to thin. The black water fades to grey, then to a pale and watery
+The Void does not attack the Ink Well. It has no hunger and no aim. It simply spreads, the way forgetting spreads, and where it reaches the swamp, the ink begins to thin. The black water fades to grey, then to a pale and watery blue, and finally, most terribly of all, it runs clear. A clear pool in the Ink Well is not a clean one. It is a pool with nothing left to remember.
+
+The Void does not come alone. Swarms of [[InkDrinkers]] rise from its edges in long, whining clouds, drawn to the Well and to anything written. Where they feed, the springs run low and the words on the old stone walls begin to fade, line by line, from the most recent backwards. Where a swarm has been roused, the swamp is left splattered with colour: bright blotches of hollow ink on the reeds, the stilts, and the black water. Across the blue-black of the open swamp, they are the brightest colours you will see, and the surest sign InkDrinkers have passed.
+
+The InkKeepers are no fighters. They keep the Well the way a beekeeper keeps a hive, with patience, routine, and care. Every InkKeeper carries a Blotter, the broad felt-faced paddle used to stir the springs, and when a swarm rises and the blobs begin to fly, they stand their ground and turn them aside. But no InkKeeper would call that fighting. It is only housekeeping, done quickly. The rest of the work is quieter:
+
+- **Ward-herbs** grow in pots along every stilt and railing, and InkKeepers rub the pungent leaves on corks and page edges to hide the scent of ink.
+- **Gall-smoke lanterns**, burning the bark of the gall-oak, hang along the punt routes. The InkDrinkers cannot abide the smell.
+- **Veil-cloth**, a fine gauze traded from the KnitWitches, is draped over drying lines, writing desks, and the oldest of the house walls. It stops a blob as well as a swarm.
+- **Reed-chimes** hang from every Keep, so the swamp air never goes still, and the InkDrinkers struggle to settle.
+- **Stoppered springs** keep the swarms from gathering. Every bottle is corked, and every spring not being drawn is covered, because open, still ink is where the InkDrinkers settle to feed.
+
+At dusk comes the Evening Stopper. The InkKeepers make their quiet rounds of the springs, corking and covering each one, lighting the gall-smoke lanterns as they go. Then the swamp falls silent, and the Keeps get loud.
+
+Every night, the Keeps fill with stories told aloud: tall tales, old ballads, half-finished Yarnling adventures, and arguments about all three. It is not only for fun, though the InkKeepers would never admit otherwise. A spoken story has no ink to drink, and a Keep full of stories is the one place in the swamp the InkDrinkers never trouble.
+
+### The Stopper Song
+
+*Sung in every Keep in the Ink Well at the close of the Evening Stopper, usually badly, always loudly. The chorus is shouted, and the last line is stamped.*
+
+> O the gloamin's creepin' ower the moss, <br>
+> The mist is lyin' low, <br>
+> There's ink tae draw an' springs tae stop <br>
+> Afore the lanterns glow. <br>
+> So hush ye by the listenin' stanes, <br>
+> An' dip yer reed but slow, <br>
+> Then hame ye come tae the Keep, my loves, <br>
+> Whaur the stories flow!
+>
+> *Cork it tight! Cork it tight!* <br>
+> *Let the Drinkers whine all night!* <br>
+> *They'll no' get a single drap frae me,* <br>
+> *For a tale told loud is a tale they cannae see!* <br>
+> *Cork it tight!*
+>
+> My granny's hands were black as peat, <br>
+> Her granny's blacker still, <br>
+> Ye'll ken a Keeper by her thumbs <br>
+> An' by the tales she'll spill. <br>
+> Aye, back an' back tae the ReedKin's reeds, <br>
+> Tae the stanes that listen still, <br>
+> An' there's no' a hand in the whole wide Weave <br>
+> That's stained wi' half the skill!
+>
+> *Cork it tight! Cork it tight!...*
+>
+> So raise yer cup tae the Unsigned, <br>
+> Wha scratched the first wee line, <br>
+> We dinnae ken the name ye bore, <br>
+> But we ken the words were fine. <br>
+> An' the first bottle oot o' every spring <br>
+> Goes nameless doon the line, <br>
+> For the ink was never ours tae sign, <br>
+> An' the tellin's never mine!
+>
+> *Cork it tight! Cork it tight!...*
+>
+> An' if ye rouse a hungry swarm <br>
+> Then mind yer bonnie heid, <br>
+> They'll squirt ye blobs o' every hue, <br>
+> O' blue an' gold an' red! <br>
+> So lift yer Blotter, turn them back, <br>
+> An' keep yer pages hid, <br>
+> For a page that's splattered hollow-bright <br>
+> Is a page that cannae be read!
+>
+> *Cork it tight! Cork it tight!...*
+>
+> Noo the Well's for writin', still an' deep, <br>
+> An' the Keep's for tellin' loud, <br>
+> So whisper by the water's edge <br>
+> An' roar amang the crowd! <br>
+> An' if the Void comes creepin' in <br>
+> Beneath its grey auld shroud, <br>
+> We'll sing it back across the moss <br>
+> Till the Weave itself is proud!
+>
+> *Cork it tight! Cork it tight!* <br>
+> *Let the Drinkers whine all night!* <br>
+> *They'll no' get a single drap frae me,* <br>
+> *For a tale told loud is a tale they cannae see!* <br>
+> *CORK IT TIGHT!*
+
+What the InkDrinkers do take, the InkKeepers write again. On copy-nights the Keeps fill with Yarnlings, fresh quills in hand, recopying the fading walls onto new cloth by lantern light, so that no line of the ReedKin is ever lost for good. Still, every season there are fewer springs to guard.
+
+The [[StoryWeaver]] who comes to the Ink Well must look carefully: every word still dark upon the stone is a memory holding on, and every word written anew is a memory the Void will have to work that much harder to take.
 
 ---
 
 ## Connections
 
+- [[ReedKin]] - the ancient reed people who first wrote with the Well's ink
+- [[Rune]] - Carver of Memory, whose waymarks came before the ReedKin's stones
+- [[Page]] - Elder of the Eternal Loom, who first learned to write at the Ink Well
 - [[Inkling]] - tiny creatures of the Ink Well
 - [[InkKeepers]] - keepers and traders of ink
 - [[InkDrinkers]] - Void creatures that drain ink
@@ -87,3 +177,5 @@ The Void does not attack the Ink Well. It has no hunger and no aim. It simply sp
 - [[Core Threads]] - Memory, Imagination and Spirit
 - [[The Song Sanctuaries]] - the land where everything sings
 - [[The University of the Unseen]] - the scientific and academic heart of Threadbare
+
+← [[The World of Threadbare]] | Region
