@@ -54,7 +54,9 @@ The Ink Well was the last swamp the ReedKin settled, and the only one they never
 
 At first it must have looked like any other: thick with tall, hollow reeds, and good for a long stay. But the water of the Ink Well was not water. It was ink, black and blue and every colour at once, rising from a Well whose bottom no one has ever found. For a people who had always moved on when a swamp ran dry, here at last was a resource that never would.
 
-So the ReedKin stayed. They built low stone houses thatched with reed, and around the Well they raised the greatest ring of standing stones they had ever made.
+So the ReedKin stayed. Some say they were drawn deeper into the swamp by the Tangled Temple, which was already old when they arrived. Either way, they came to make a sanctuary, not a city: a place where anyone who wished to set down a thought could come, cut a reed, dip it, and be left in peace. They built low stone houses thatched with reed, and around the Well they raised the greatest ring of standing stones they had ever made.
+
+The reeds of the Ink Well gave the ReedKin their first pens, and some say their first pipes as well. That is why the Song Sanctuaries still call the Ink Well their quiet sister.
 
 ---
 
@@ -76,7 +78,7 @@ The oldest [[Inkling|Inklings]] of all are said to live in the stitch-script of 
 
 Every InkKeeper knows the toast: *"To the Unsigned, who wrote it first, and left the rest of the page for us."*
 
-No one knows who the Unsigned was. No name was carved or written beside the first line, and none has survived in any telling. It is widely presumed that the Unsigned was one of the ReedKin.
+No one knows who the Unsigned was. The InkKeepers say the name is there on the oldest stone of the ring, in the first inked line of stitch-script, worn too faint to read. Others say the first writer never signed at all, or that there was no single first writer, only many hands dipping into the Well at once. Whichever telling is true, it is widely presumed that the Unsigned was one of the ReedKin.
 
 ---
 
@@ -113,33 +115,18 @@ But the Well itself has never stopped working. It is still the source of all ink
 
 ## The Last Readers
 
-The stories carved by the ReedKin are still there. The trouble is that almost no one can read them.
+The stories carved by the ReedKin are still there. The trouble is that almost no one can read them. Stitch-script is not taught in schools, where teachers say there is barely time to teach the script everyone already uses, and each generation, fewer can read the stones than the one before. The stories have not gone anywhere. It is the readers who are disappearing.
 
-Stitch-script is not taught in schools, where teachers say there is barely time to teach the script everyone already uses. Most Threadlings have never seen it up close, and those who have tend to take it for decoration. Each generation, fewer can read the stones than the one before. The stories have not gone anywhere. It is the readers who are disappearing.
-
-This matters more than it might seem. The Void feeds on forgetting, and a story no one can read is already halfway forgotten. The Observists of the University of the Unseen have long noted that what a community stops tending, the Void finds first. A stone that no one can read is a stone that no one visits, and a stone that no one visits is a stone the Void will one day reach.
-
----
-
-## Rune, Venture, and the Revival of Stitch-Script
-
-There are some who would let stitch-script rest, since the stories on the stones have long been copied into ink. And there are those who are working, slowly and mostly by hand, to bring it back. Chief among them are two Elders: Rune and [[Venture]].
-
-Rune does not argue against ink. The ReedKin's discovery of it was, he would say, one of the finest things ever to happen in *Threadbare*, and he has never begrudged Page for carrying it out into the world. What Rune asks is that the old way is not forgotten because of the new. Ink is quick, and it travels, and it can hold a whole life. But ink fades, and it can be drunk, and stone remembers far longer. The ReedKin knew how to do both, and Rune holds that *Threadbare* still needs both: ink for everything worth writing, and stone for everything that must last.
+A few still try. Scholars from the University of the Unseen come to copy the stones, among them the Observist Tamsin TallyStitch, who has copied them for forty years. And two Elders, [[Rune]] and [[Venture]], have begun the slow work of bringing stitch-script back: Rune keeping the old stones, and Venture teaching new readers to find their way to them.
 
 > "Paper forgets in a hundred years. Stone forgets in ten thousand. I prefer to give the world time to catch up." <br>
 - Rune - Elder of the Eternal Loom
-
-But Rune knows that a stone kept is not the same as a stone read. That is where Venture comes in. Venture, Elder of the Imagine Isles and a teacher above all things, followed Rune's marks on her own early journeys, and would have been lost a dozen times without them. The two have long done complementary work: Rune keeps knowledge in stone, and Venture stitches lessons into the world. Together, they hope to raise a new generation of readers, turning stitch-script from a lost art into a lesson worth learning, and bringing learners back to the stones so that the ReedKin's stories are not only kept, but known.
-
-> "I've been lost in more places than you'll ever see. That's how I know every way home." <br>
-- Venture - Elder of the Eternal Loom
 
 ---
 
 ## The ReedKin and the Void
 
-Nothing in *Threadbare* is beyond the Void's reach, and stone is no exception. But stone lasts. Where paper thins and fabric frays in a season, a carved stone can hold out for an age. It is why Rune has always chosen to carve, and why he still walks the land recarving the waymarks and stones the Void has begun to wear away.
+Nothing in *Threadbare* is beyond the Void's reach, and stone is no exception. But stone lasts. Where paper thins and fabric frays in a season, a carved stone can hold out for an age. It is why Rune has always chosen to carve, and why he still walks the land recarving the waymarks and stones the Void has begun to wear away. And because the Void feeds on forgetting, a stone no one can read is a stone the Void will one day reach.
 
 At the Ink Well, the [[InkDrinkers]] take lines from the old ReedKin walls, and the Keeps fill with Yarnlings, fresh quills in hand, recopying what is fading onto new cloth. The InkDrinkers drink the ink from the stitch-script too, leaving the notches pale. But the notches themselves hold on, long after the ink is gone, waiting for someone who can still read them.
 
@@ -150,8 +137,8 @@ At the Ink Well, the [[InkDrinkers]] take lines from the old ReedKin walls, and 
 Much of what the InkKeepers do, they do because the ReedKin did it first.
 
 - **The stained hand.** InkKeepers' fingers are stained blue-black to the second knuckle, just as the ReedKin's were, and they never scrub it off.
-- **The first reed.** Every apprentice begins at the Well, in silence, cutting their first reed and adding one line to the walls of the old ReedKin houses.
-- **The first line.** Young writers across *Threadbare* still travel to the Ink Well to add a single line to the stone houses before beginning any serious work.
+- **The first reed.** Every apprentice begins at the Well, in silence, cutting their first reed from the same beds the ReedKin once cut.
+- **The first line.** Young writers across *Threadbare* still travel to the Ink Well before beginning any serious work. The walls of the old houses have long been full, so they do as Page once did, and write a single line on a pressed leaf or a scrap of cloth to carry home.
 - **The quiet at the stones.** No one raises their voice at the Well or among the stones.
 - **The unlabelled bottle.** The first bottle drawn from every new spring goes out unlabelled, in honour of the Unsigned.
 - **The punt routes.** The small reed boats that carry InkKeepers to and from the Well are the descendants of the ReedKin's canal boats.
@@ -170,10 +157,10 @@ For the [[StoryWeaver]], the ReedKin are the deep history of the Ink Well, and t
 - [[InkKeepers]] - their descendants, who carried the ink out into the world
 - [[Rune]] - whose waymarks came before the ReedKin's stones, and who keeps the old way alive
 - [[Venture]] - Rune's partner in teaching stitch-script to a new generation
+- [[The Observists]] - scholars who still come to copy the stones
 - [[Page]] - Elder of the Ink Well, who learned to write there and helped carry writing into the world
 - [[Inkling]] - the oldest live in the inked stitch-script of the standing stones
 - [[InkDrinkers]] - the Void swarms that take ink from the old walls and stones
-- [[The Observists]] - who note that what a community stops tending, the Void finds first
 - [[Threadlings]] - the ReedKin were among the earliest
 
 ← [[The World of Threadbare]] | Peoples
