@@ -16,15 +16,17 @@ See also: [[The Ink Well]] · [[ReedKin]] · [[Inkling]] · [[InkDrinkers]] · [
 
 *Threadbare's* scattered purveyors of the finest quality inks and dyes for story weaving, binding… and the odd trinket too.
 
-The InkKeepers are the ancient custodians of the world's ink supply, and the direct descendants of the [[ReedKin]], the patient people who first wrote upon the standing stones of [[The Ink Well]]. Where the ReedKin wrote, the InkKeepers keep. They draw ink from the Well and its many springs, refine it, bottle it, and carry it to every corner of *Threadbare*, so that anyone with a story worth setting down has something to set it down with.
+<img width="1000" height="566" alt="image" src="https://github.com/user-attachments/assets/3785e966-9258-4259-a86d-894b1af44e67" />
 
-They are miners, merchants, and hosts all at once. Most live in the Ink Well itself, but wherever there is a library, a schoolroom, or a scribe, there is usually an InkKeeper not far off, with a satchel of clinking bottles and blue-black fingers to prove it.
+The InkKeepers are the ancient custodians of the world's ink supply, and the direct descendants of the [[ReedKin]], the patient people who first wrote in ink upon the standing stones of [[The Ink Well]]. Where the ReedKin wrote, the InkKeepers keep. They draw ink from the Well and its many springs, refine it, bottle it, and carry it to every corner of *Threadbare*, so that anyone with a story worth setting down has something to set it down with.
+
+They are miners, merchants, and hosts all at once. Many still live in the Ink Well, in Keeps strung out along its waterways, though no one has made a home at the heart of the Well since the ReedKin. Wherever there is a library, a schoolroom, or a scribe, there is usually an InkKeeper not far off, with a satchel of clinking bottles and blue-black fingers to prove it.
 
 ---
 
 ## From Reed to Bottle
 
-The InkKeepers tell it simply. The ReedKin filled the stones, then the walls of their houses, and then there was nowhere left to write. So their children did the next best thing. They took the ink out into the world, so that everyone else could write too.
+The InkKeepers tell it simply. The ReedKin filled the stones, then the walls of their houses, and then there was nowhere left to write. So their children did the next best thing. They took the ink out into the world, so that everyone else could write too. [[Page]], Elder of the Eternal Loom, who had learned to write at the Well, encouraged them. As the ink travelled further, the old ReedKin ways were practised less and less, until in time there was no one left who called themselves ReedKin at all. The InkKeepers are what remained.
 
 That choice is still at the heart of the trade. An InkKeeper may write as well as anyone, but the ink itself, they say, was never theirs to sign. It belongs to whoever needs it next. This is why the first bottle drawn from every new spring goes out unlabelled, in honour of the Unsigned, the first writer of all, whose name no one remembers.
 
@@ -36,7 +38,7 @@ An InkKeeper's Keep is part workshop, part shop, and part inn, and it is never, 
 
 Each Keep has its own character and its own springs. The **Lower Keep**, kept by Ossian OakGall, sits closest to the Well and draws the deepest, oldest black. The **Ferry Keep**, kept by Elspeth EbonDrop, stands where the punt routes meet, and is said to have heard more stories than any library. Smaller Keeps and outposts are scattered well beyond the swamp, wherever the ink is needed.
 
-The InkKeepers have a saying: *the Well is for writing, and the Keep is for telling.* By the stones, they whisper. At the Keep, they roar.
+The heart of the Ink Well is a place of work now, not of living. Every day, InkKeepers pole out through the mist to draw from the Well, past the ruins of the old ReedKin houses, and they work there quietly, in honour of the people who came before them. The InkKeepers have a saying: *the Well is for writing, and the Keep is for telling.* By the stones, they whisper. At the Keep, they roar.
 
 ---
 
@@ -55,7 +57,7 @@ An InkKeeper will always ask what the ink is for. It is not nosiness, or not onl
 ## Customs
 
 - **The stained hand.** You can always tell an InkKeeper by their fingers, stained blue-black to the second knuckle, just as the ReedKin's were. They soften it with ink-balm, but they never scrub it off. A clean-handed InkKeeper, they say, is one who has stopped working.
-- **The first reed.** An apprentice's training begins at the Well, in silence, cutting their first reed and adding one line to the walls of the old ReedKin houses.
+- **The first reed.** An apprentice's training begins at the Well, in silence, cutting their first reed from the same beds the ReedKin once cut. The walls of the old ReedKin houses have long been full, so, as Page once did, they write a single line on a pressed leaf and carry it home.
 - **The Climb.** Apprentices are taught it on their first night in a Keep. Watching the colours rise out of the black, the InkKeepers say, is how you learn that nothing is ever only one thing.
 - **The toast to the Unsigned.** Spoken whenever a new spring is opened: *"To the Unsigned, who wrote it first, and left the rest of the page for us."*
 - **The Evening Stopper.** At dusk, every spring is corked, every bottle sealed, and every lantern lit. Then the Keeps fill with stories told aloud, and *The Stopper Song* is sung, usually badly, always loudly.
@@ -91,7 +93,8 @@ For the [[StoryWeaver]], the InkKeepers are allies of Memory: suppliers, hosts, 
 ## Connections
 
 - [[The Ink Well]] - their home, and the source of all ink
-- [[ReedKin]] - their ancestors, the first writers
+- [[ReedKin]] - their ancestors, the first to write in ink
+- [[Page]] - Elder of the Eternal Loom, who learned to write at the Ink Well and encouraged the ink out into the world
 - [[Inkling]] - the tiny creatures of magic that live in every drop they bottle
 - [[InkDrinkers]] - the Void swarms they keep at bay
 - [[KnitWitches]] - of the ClothBorn Coven; old customers for dye and veil-cloth
