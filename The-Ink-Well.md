@@ -77,7 +77,7 @@ The Void does not attack the Ink Well. It has no hunger and no aim. It simply sp
 
 The Void does not come alone. Swarms of [[InkDrinkers]] rise from its edges in long, whining clouds, drawn to the Well and to anything written. Where they feed, the springs run low and the words on the old stone walls begin to fade, line by line, from the most recent backwards. Where a swarm has been roused, the swamp is left splattered with colour: bright blotches of hollow ink on the reeds, the stilts, and the black water. Across the blue-black of the open swamp, they are the brightest colours you will see, and the surest sign InkDrinkers have passed.
 
-The InkKeepers are no fighters. They keep the Well the way a beekeeper keeps a hive, with patience, routine, and care. Every InkKeeper carries a Blotter, the broad felt-faced paddle used to stir the springs, and when a swarm rises and the blobs begin to fly, they stand their ground and turn them aside. But no InkKeeper would call that fighting. It is only housekeeping, done quickly. The rest of the work is quieter:
+The InkKeepers are no fighters. A swarm is always bigger than it looks, and there are always more behind it, so those who know the Ink Well never go near a feeding swarm if they can help it, and every open page is covered long before dusk. They keep the Well the way a beekeeper keeps a hive, with patience, routine, and care:
 
 - **Ward-herbs** grow in pots along every stilt and railing, and InkKeepers rub the pungent leaves on corks and page edges to hide the scent of ink.
 - **Gall-smoke lanterns**, burning the bark of the gall-oak, hang along the punt routes. The InkDrinkers cannot abide the smell.
@@ -134,7 +134,7 @@ Every night, the Keeps fill with stories told aloud: tall tales, old ballads, ha
 > Then mind yer bonnie heid, <br>
 > They'll squirt ye blobs o' every hue, <br>
 > O' blue an' gold an' red! <br>
-> So lift yer Blotter, turn them back, <br>
+> So cork yer ink an' close yer book, <br>
 > An' keep yer pages hid, <br>
 > For a page that's splattered hollow-bright <br>
 > Is a page that cannae be read!
