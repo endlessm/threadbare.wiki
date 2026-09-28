@@ -24,7 +24,7 @@ The ReedKin took their name from the hollow, quill-like reeds that grow thick ac
 
 ## The Standing Stones
 
-At the heart of the Ink Well stands a ring of ancient stones, raised by the ReedKin and covered in the world's first writing. Near them stand the old ReedKin houses, their stone walls written on from floor to lintel.
+Around the Well stands a great ring of standing stones, raised by the ReedKin, and it was on these that the first words in *Threadbare* were ever written. Inside the ring, their low stone houses still stand in part, and their walls are covered floor to ceiling in ink: lists, lullabies, recipes, arguments, names. For the ReedKin, a home was not finished until its walls held a story.
 
 The InkKeepers tell the story simply. The ReedKin filled the stones, then the walls of their houses, and then there was nowhere left to write. Each stone took generations. The ReedKin wrote slowly, and only what they meant to keep, so that a single Threadling might add only a handful of lines in a whole life.
 
@@ -34,9 +34,11 @@ The stones are still a place of quiet. By old custom, no one speaks above a whis
 
 ## Stitch-Script
 
-The ReedKin wrote in **stitch-script**, the oldest written language in *Threadbare*. Its marks are notched into the stone in short, even runs, like stitches along a seam, and read by eye and by fingertip alike. Alongside the stitch-script are symbolic glyphs, whose meanings have long been lost.
+The oldest marks on the standing stones are not letters at all. They are rows of small notches cut along the edges of the stones, running up one side and down the other like stitching along a seam. The InkKeepers call it **stitch-script**, the oldest written language in *Threadbare*, and they say it is where the Weave first learned to read itself.
 
-The oldest [[Inkling|Inklings]] of all are said to live in the stitch-script of the standing stones, in the very first line anyone ever wrote. Many InkKeepers believe every Inkling in every bottle is descended from those first few.
+Stitch-script is cut, not inked. The ink came later, on the walls of the ReedKin houses. Later still, other marks were carved across the faces of the stones: needles and spools, thimbles and shears, crescents and discs, and a long-snouted swamp beast that no one has ever seen alive. The meanings of these glyphs have long been lost.
+
+The oldest [[Inkling|Inklings]] of all are said to live in the stitch-script of the standing stones, in the very first line anyone ever wrote. How creatures of ink came to live in a line that was never inked is a question the InkKeepers never tire of arguing about. Some say the first ideas were there before the first ink, and the Inklings simply followed them in.
 
 Very few Threadlings can read stitch-script today. It is not taught in schools, where teachers say there is barely time to teach the script everyone already uses, let alone one that is only found on stones in a swamp.
 
