@@ -34,7 +34,7 @@ When the stones were full, the ReedKin turned to their own homes. Inside the rin
 
 Within the ring of stones, no one speaks above a whisper. It is not a rule so much as a feeling: the stones have been listening for so long that it seems rude to interrupt them. Even the InkKeepers, who are loud almost everywhere else, lower their voices and their eyes when they come to draw from the Well.
 
-It is still the custom for young writers to make the journey to the Well before they write anything they mean to keep. They cut a reed, dip it, and add a single line to the walls of the old houses. Most of these lines are small: a name, a wish, a first sentence. Together they are the longest story in the world, and it is still being written.
+It is still the custom for young writers to make the journey to the Well before they write anything they mean to keep. The walls of the old houses have been full for longer than anyone can remember, so they do as Page once did. They cut a reed, dip it, and write a single line on a pressed leaf or a scrap of cloth, and carry it home. Most of these lines are small: a name, a wish, a first sentence. Scattered across *Threadbare*, they are the longest story in the world, and it is still being written.
 
 It was here that [[Page]], Elder of the Eternal Loom, first learned to write, cutting a reed of his own and writing the first story on a pressed leaf, so that writing could at last leave the swamp and travel. Few Threadlings today can read the stitch-script on the stones, and fewer each year. [[Rune]] and [[Venture]] are working to change that.
 
