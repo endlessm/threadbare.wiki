@@ -26,7 +26,7 @@ They are miners, merchants, and hosts all at once. Many still live in the Ink We
 
 ## From Reed to Bottle
 
-The InkKeepers tell it simply. The ReedKin filled the stones, then the walls of their houses, and then there was nowhere left to write. So their children did the next best thing. They took the ink out into the world, so that everyone else could write too. [[Page]], Elder of the Eternal Loom, who had learned to write at the Well, encouraged them. As the ink travelled further, the old ReedKin ways were practised less and less, until in time there was no one left who called themselves ReedKin at all. The InkKeepers are what remained.
+The InkKeepers tell it simply. The ReedKin filled the stones, then the walls of their houses, and then there was nowhere left to write. So their children did the next best thing. They took the ink out into the world, so that everyone else could write too. [[Rune]], Elder of the Eternal Loom, who had learned to write at the Well, encouraged them. As the ink travelled further, the old ReedKin ways were practised less and less, until in time there was no one left who called themselves ReedKin at all. The InkKeepers are what remained.
 
 That choice is still at the heart of the trade. An InkKeeper may write as well as anyone, but the ink itself, they say, was never theirs to sign. It belongs to whoever needs it next. This is why the first bottle drawn from every new spring goes out unlabelled, in honour of the Unsigned, the first writer of all, whose name no one remembers.
 
@@ -57,7 +57,7 @@ An InkKeeper will always ask what the ink is for. It is not nosiness, or not onl
 ## Customs
 
 - **The stained hand.** You can always tell an InkKeeper by their fingers, stained blue-black to the second knuckle, just as the ReedKin's were. They soften it with ink-balm, but they never scrub it off. A clean-handed InkKeeper, they say, is one who has stopped working.
-- **The first reed.** An apprentice's training begins at the Well, in silence, cutting their first reed from the same beds the ReedKin once cut. The walls of the old ReedKin houses have long been full, so, as Page once did, they write a single line on a pressed leaf and carry it home.
+- **The first reed.** An apprentice's training begins at the Well, in silence, cutting their first reed from the same beds the ReedKin once cut. The walls of the old ReedKin houses have long been full, so, as Rune once did, they write a single line on a pressed leaf and carry it home.
 - **The Climb.** Apprentices are taught it on their first night in a Keep. Watching the colours rise out of the black, the InkKeepers say, is how you learn that nothing is ever only one thing.
 - **The toast to the Unsigned.** Spoken whenever a new spring is opened: *"To the Unsigned, who wrote it first, and left the rest of the page for us."*
 - **The Evening Stopper.** At dusk, every spring is corked, every bottle sealed, and every lantern lit. Then the Keeps fill with stories told aloud, and *The Stopper Song* is sung, usually badly, always loudly.
@@ -94,7 +94,7 @@ For the [[StoryWeaver]], the InkKeepers are allies of Memory: suppliers, hosts, 
 
 - [[The Ink Well]] - their home, and the source of all ink
 - [[ReedKin]] - their ancestors, the first to write in ink
-- [[Page]] - Elder of the Eternal Loom, who learned to write at the Ink Well and encouraged the ink out into the world
+- [[Rune]] - Elder of the Eternal Loom, who learned to write at the Ink Well and encouraged the ink out into the world
 - [[Inkling]] - the tiny creatures of magic that live in every drop they bottle
 - [[InkDrinkers]] - the Void swarms they keep at bay
 - [[KnitWitches]] - of the ClothBorn Coven; old customers for dye and veil-cloth
