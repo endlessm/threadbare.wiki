@@ -62,23 +62,17 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 **Children of If (Imagination)**
 - [[Whim]] - LoomWarden, Elder of the Eternal Loom, Guardian of If's Spindle.
 - [[Muse]] - Keeper of the StoryQuests, Patron of Makers, Elder of the InkWell
-- [[Figment]] - Archivist of ideas, Elder of the Everlasting Library.
 - [[Venture]] - Elder of the Imagine Isles, Overseer of the Dev Archipelago.
-- [[Reverie]] - Keeper of Dreams, Elder of the Drowsy Downs.
 
 **Children of Once (Memory)**
 - [[Echo]] - LoomWarden, Elder of the Eternal Loom, Guardian of Once's Warp Stones.
 - [[Page]] - Keeper of the LoreQuests, Elder of The Everlasting Library.
-- [[Rune]] - Carver of Memory into stone, Elder of the Memoir Mines.
-- [[Yearning]] - Keeper of What Is Missed, Elder of the Lucent Lakes, Mother of Wisps
-- [[Halcyon]] - Keeper of the Happier Times, Patron of Celebrations, Elder of the SunSpun Sands
+- [[Yearn]] - Keeper of What Is Missed, Elder of the Lucent Lakes, Mother of Wisps
 
 **Children of Ever (Spirit)**
 - [[Vigil]] - LoomWarden of Spirit, who has never once left the Loom untended. Keeper of Ever's Shuttle until it was stolen.
 - [[Frith FrayWalker]] - Elder of the Fraying, Lost to the Void.
 - [[Kindle]] - Joiner of kin, who stitches strangers into communities.
-- [[Refrain]] - Teacher of songs sung together, of the Song Sanctuaries.
-- [[Hearth]] - Founder of the LoomLight Festival and first keeper of the Hand Binding.
 
 ## Geography of Threadbare
 
@@ -87,7 +81,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[The Ink Well]] - A damp, dark region of Threadbare. At the centre of this glistening, oily swampland is the Ink Well, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
 - [[The Song Sanctuaries]] - Beautiful and fertile land where almost everything communicates in song. Plants, animals, and of course, people. Their earliest tribal stories told through rhyme and lyric.
 - [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Frays End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.
-- [[The Drowsy Downs]] - A land of soft, rolling hills rumpled like a duvet, where dusk lingers longest and dreams go when they are dreamed. Home of the Noddlings, the Counting Sheep, and the Elder Reverie, who stitches unfinished dreams into the great patchwork of the Quiet Quilt.
+- [[The Drowsy Downs]] - A land of soft, rolling hills rumpled like a duvet, where dusk lingers longest and dreams go when they are dreamed. Home of the Noddlings, the Counting Sheep, and Reverie FeatherStitch, Keeper of the Quiet Quilt, who stitches unfinished dreams into the great patchwork of the Quiet Quilt.
 - [[The Imagine Isles]] - A remote and mysterious archipelago far off the Western coast, where they say you can will to life anything you can imagine. Also known as the Dev Islands. 
 - [[The WeaveWatch Wale]] - A vast mountain range crowning the top of the Great Weave. Home to the Absurdity Abyss and the Observatory of the Obscure, home to Null.
 - [[The Absurdity Abyss]] - An all consuming Void pit in the WeaveWatch Mountains. Where the ruined Observatory of the Obscure perches - lair of Null and the Obscurists.
@@ -168,6 +162,12 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.
 - [[Milly MinuteMender]] - Horologist of the Observatory of the Unseen. Professor of KnitWitch studies.
 - [[Rook RagRavel]] - His Tattered Majesty, the Rag King of the Performance Playa and the Carnival of Curiosity. The silver-tongued, sharp-eyed ringleader who gathers every castoff, stray and forgotten act the world has thrown away and stitches them into the greatest show in Threadbare, and one that never ends.
+- [[Figment LooseEnd]] - Curator of the Archive of the Unfinished at the Everlasting Library, who keeps every idea no one ever finished and gives them away again.
+- [[Reverie FeatherStitch]] - Keeper of the Quiet Quilt in the Drowsy Downs, who stitches unfinished dreams into its patchwork, usually while fast asleep.
+- [[Rune RidgeScribe]] - Last of the Waymakers, who keeps and recarves the waymarks of the WeaveWatch Wale, the oldest marks ever cut into stone in *Threadbare*.
+- [[Halcyon BuntingBright]] - Mistress of Revels of Frays End, born in the SunSpun Sands. There is no celebration she has not attended, or improved in the retelling.
+- [[Refrain RoundSong]] - Cantor of the Order of the Humming Hem, who teaches the Song Sanctuaries to sing in rounds, and began a round that has never ended.
+- [[Hearth WickWeaver]] - Lamplighter of Frays End, last of the WickWeavers of LoomLit, and keeper of the Book of Keepers of the Hand Binding.
 
 ---
 
