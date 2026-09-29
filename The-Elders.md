@@ -4,11 +4,11 @@ The Elders of the Eternal Loom, sometimes called the Eternal Elders, are the fir
 
 Three Elders are set apart to tend the Loom itself: the **LoomWardens**, Keepers of the Eternal Loom. There is one for each Core Thread: Whim, a child of If, for Imagination; Echo, a child of Once, for Memory; and Vigil, a child of Ever, for Spirit. For ages the LoomWardens also kept the three tools of the First Loom, If's Spindle, Once's Warp Stones, and Ever's Shuttle, until Null stole them (see [[Threadbare Plot]]).
 
-Each Elder carries a book - worn, irreplaceable - that holds the surviving fragments of a strand of the world's memory. Each is known as a man or a woman, save Null, of whom no telling agrees. No one now knows how large the circle of Elders once was, only that it was far larger than the handful who remain; Null, who turned from the Loom, is remembered as the Eighth Elder. They speak slowly, listen carefully, and forget nothing they have promised to remember. As their numbers dwindle, the Elders look ever more often to the StoryWeaver: the hands that still wander, the heart that still hears.
+Each Elder carries a book - worn, irreplaceable - that holds the surviving fragments of a strand of the world's memory. Each is known as a man or a woman, save Null, who is neither. No one now knows how large the circle of Elders once was, only that it was far larger than the handful who remain; Null, who turned from the Loom, was the first of them all: woven alone as Knot, before any other Elder, to hold the world together. They speak slowly, listen carefully, and forget nothing they have promised to remember. As their numbers dwindle, the Elders look ever more often to the StoryWeaver: the hands that still wander, the heart that still hears.
 
 ## The Known Elders
 
-- **Woven by all three FirstSpun:** [[Null]], the Eighth Elder
+- **Woven by all three FirstSpun:** [[Null]], the First Elder, woven as Knot
 - **Children of If:** [[Whim]], [[Muse]], [[Venture]]
 - **Children of Once:** [[Echo]], [[Rune]], [[Yearn]]
 - **Children of Ever:** [[Vigil]], [[Frith FrayWalker]], [[Kindle]]
