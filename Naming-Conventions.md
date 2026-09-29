@@ -28,4 +28,4 @@ Creature names combine a craft or story word with a familiar creature root, usua
 
 ## Objects and Artifacts
 
-Artifacts and key objects tend toward reverent, capitalized epithets rather than compounds: The Eternal Loom, The Great Weave, The Everlasting Library, The Living Library. These names should sound like they belong in scripture - grand, simple, and built to be spoken aloud.
+Artifacts and key objects tend toward reverent, capitalized epithets rather than compounds: The Eternal Loom, The Great Weave, The EverLasting Library, The Living Library. These names should sound like they belong in scripture - grand, simple, and built to be spoken aloud.
