@@ -5,7 +5,7 @@ Frays End is the last bastion of hope against the ever-encroaching Void - the fi
 ## Connections
 
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
-- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
 - [[Pippa PatchWork]] - Architect of Frays End
