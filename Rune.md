@@ -3,7 +3,7 @@
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
 **Core Thread:** Memory <br>
-**Home:** The Everlasting Library, Frays End, and the ridges of the WeaveWatch Wale <br>
+**Home:** The EverLasting Library, Frays End, and the ridges of the WeaveWatch Wale <br>
 **Status:** Active <br>
 **Themes:** The Written Word, Stone, Permanence, Record, Canon, Wayfinding <br>
 
@@ -18,7 +18,7 @@ Rune is a child of Once, and the Elder who keeps the LoreQuests: the canonical s
 
 He is slow, deliberate, and practically immovable once he has decided on something, which is rarely. He speaks in short sentences, as though each word costs him a chisel stroke. He is also careful, precise, and deeply kind, and he checks every recovered story twice before he will let it be stitched back into the Weave.
 
-Rune divides his long life between two places. At the Everlasting Library in Frays End he keeps a desk of solid stone, where the LoreQuests are kept and every recovered story comes to be read. On the ridges of the WeaveWatch Wale, where the first threads ever spun rise into the sky, he keeps his waymarks. He never comes back from the Wale without a stone, and he never goes out to it without a pen.
+Rune divides his long life between two places. At the EverLasting Library in Frays End he keeps a desk of solid stone, where the LoreQuests are kept and every recovered story comes to be read. On the ridges of the WeaveWatch Wale, where the first threads ever spun rise into the sky, he keeps his waymarks. He never comes back from the Wale without a stone, and he never goes out to it without a pen.
 
 ## The Waymarks of the Wale
 
@@ -43,9 +43,9 @@ It was a small thing, and it changed everything. A stone could not leave the swa
 
 ## Keeper of the LoreQuests
 
-Every story recovered by a StoryWeaver comes, in the end, across Rune's stone desk in the Everlasting Library. He reads it, checks it twice, and copies it, and copies it again, and sends the copies out, so that no story in *Threadbare* ever lives on a single page. The stories that belong to the canon of the world, he carves as well: a single line for each, cut into the stone tablets he carries, so that even if every page were lost, the shape of the story would remain.
+Every story recovered by a StoryWeaver comes, in the end, across Rune's stone desk in the EverLasting Library. He reads it, checks it twice, and copies it, and copies it again, and sends the copies out, so that no story in *Threadbare* ever lives on a single page. The stories that belong to the canon of the world, he carves as well: a single line for each, cut into the stone tablets he carries, so that even if every page were lost, the shape of the story would remain.
 
-He works beside the Chief Librarian of the Everlasting Library, [[Page SpineStitch]], and beside the long line of SpineStitch librarians who came before her. The SpineStitches like to say that their family's habit of naming its children for the parts of a book began with the first page Rune ever wrote. Rune has never confirmed it. He has never denied it either, and he keeps a small, careful record of every SpineStitch who has ever held the post.
+He works beside the Chief Librarian of the EverLasting Library, [[Page SpineStitch]], and beside the long line of SpineStitch librarians who came before her. The SpineStitches like to say that their family's habit of naming its children for the parts of a book began with the first page Rune ever wrote. Rune has never confirmed it. He has never denied it either, and he keeps a small, careful record of every SpineStitch who has ever held the post.
 
 ## Rune and Venture
 
@@ -76,7 +76,7 @@ Rune knows the Void does not only swallow stone and ink. It swallows the knowing
 
 ## Narrative Function
 
-Rune is the LoreQuest Elder, and the keeper of *Threadbare*'s canon. He is the natural source of the main narrative's history and lore within the Everlasting Library, and a natural presence in the WeaveWatch Wale, the Memoir Mines, and the StoryWeaver's journey North to the Observatory of the Obscure. His waymarks can serve as environmental storytelling, and as gentle guidance for the player, across the map.
+Rune is the LoreQuest Elder, and the keeper of *Threadbare*'s canon. He is the natural source of the main narrative's history and lore within the EverLasting Library, and a natural presence in the WeaveWatch Wale, the Memoir Mines, and the StoryWeaver's journey North to the Observatory of the Obscure. His waymarks can serve as environmental storytelling, and as gentle guidance for the player, across the map.
 
 For contributors, Rune is the face of the LoreQuests: the stories crafted by the core team that form the canonical heart of the world. Any contribution offered for the main lore passes, in the language of the world, across Rune's desk. He is also a patron for ancient history, monuments, ancestral stories, and any lore meant to feel old and permanent.
 
@@ -87,8 +87,8 @@ For contributors, Rune is the face of the LoreQuests: the stories crafted by the
 - [[Once]] - the FirstSpun of Memory, the Weaver, and his parent
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[LoreQuests]] - the main narrative, dominion of Once
-- [[The Everlasting Library]] - where he keeps his stone desk
-- [[Page SpineStitch]] - Chief Librarian of the Everlasting Library
+- [[The EverLasting Library]] - where he keeps his stone desk
+- [[Page SpineStitch]] - Chief Librarian of the EverLasting Library
 - [[The Ink Well]] - where he wrote the first page
 - [[ReedKin]] - who carved in his tradition, and taught him to write
 - [[The WeaveWatch Wale]] - where his oldest waymarks are found
