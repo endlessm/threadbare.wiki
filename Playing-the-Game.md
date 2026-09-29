@@ -42,7 +42,7 @@ Adventure Packs are major content expansions that introduce new areas, new mecha
 
 **Current packs:**
 - **[[The Void Pack]]** - The first Adventure Pack. Introduces The Void Runner and the Grappling Hook mechanics.
-- **[[Library Pack]]** - Currently in development. Introduces the Everlasting Library, building interiors, artifacts, and StoryQuest storage.
+- **[[Library Pack]]** - Currently in development. Introduces the EverLasting Library, building interiors, artifacts, and StoryQuest storage.
 
 ---
 
