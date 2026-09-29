@@ -1,6 +1,6 @@
 # The ReedKin
 
-See also: [[The Ink Well]] · [[InkKeepers]] · [[Rune]] · [[Venture]] · [[Page]] · [[Inkling]] · [[InkDrinkers]]
+See also: [[The Ink Well]] · [[InkKeepers]] · [[Rune RidgeScribe]] · [[Venture]] · [[Page]] · [[Inkling]] · [[InkDrinkers]]
 
 > "Every swamp they ever called home, they left a stone in. The Ink Well's the only one they never left." <br>
 - Ossian OakGall - InkKeeper of the Lower Keep
@@ -10,7 +10,7 @@ See also: [[The Ink Well]] · [[InkKeepers]] · [[Rune]] · [[Venture]] · [[Pag
 **Home:** The Ink Well, and before it, many swamps across *Threadbare* <br>
 **Known for:** The standing stones, stitch-script, and the first writing in ink <br>
 **Core Thread:** Memory <br>
-**Associated with:** The InkKeepers, Rune, Venture, Page, the Inklings, the Unsigned <br>
+**Associated with:** The InkKeepers, the Waymakers, Rune RidgeScribe, Venture, Page, the Inklings, the Unsigned <br>
 
 ---
 
@@ -22,11 +22,11 @@ The theory most widely held, and the one the InkKeepers tell as their own, is th
 
 ---
 
-## Before the ReedKin: Rune
+## Before the ReedKin: the Waymarks
 
-The ReedKin were not the first to carve a meaning into stone. Long before most of *Threadbare* learned to write, [[Rune]], Elder of the Eternal Loom and Carver of Memory, was cutting marks into rock. His waymarks, the first runes, speak through shape rather than words: *water here*, *the path turns*, *you came this way to find someone*. Rune chose stone because it lasts. Paper and cloth fray and fade within a lifetime or two. Stone holds on far longer.
+The ReedKin were not the first to carve a meaning into stone. Long before most of *Threadbare* learned to write, someone was cutting marks into the rock of the WeaveWatch Wale. No telling records who carved the first of them. These waymarks, the first runes, speak through shape rather than words: *water here*, *the path turns*, *you came this way to find someone*. They were cut in stone because stone lasts. Paper and cloth fray and fade within a lifetime or two. Stone holds on far longer.
 
-The ReedKin came after. Whether they learned carving from Rune's waymarks, followed them from swamp to swamp, or were taught by Rune himself, no one can say for certain. But the InkKeepers have always said that the ReedKin carved in Rune's tradition, and the oldest ReedKin stones bear it out. Where Rune's marks pointed the way, the ReedKin's began to tell what had happened there. The waymark had become a story.
+The ReedKin came after. Whether they learned carving from the waymarks, followed them from swamp to swamp, or were taught by the Waymakers who kept them, no one can say for certain. But the InkKeepers have always said that the ReedKin carved in the Waymakers' tradition, and the oldest ReedKin stones bear it out. Where the waymarks pointed the way, the ReedKin's began to tell what had happened there. The waymark had become a story.
 
 ---
 
@@ -44,7 +44,7 @@ In every swamp the ReedKin called home, they raised standing stones, and on thos
 
 When the reeds ran out and the ReedKin moved on, their stones stayed behind. Many of those swamps have long since dried, or silted over, or been forgotten, and the stones now stand alone, dotted seemingly at random across *Threadbare*: in fields and forests, on hillsides and in hollows, far from any water at all. Most Threadlings pass them without a second look. Those who know what to look for can read in them the long, slow journey of the ReedKin, one home at a time.
 
-Some of the scattered stones carry older marks than the ReedKin's own. Rune's waymarks were there first. It seems the ReedKin often chose to settle where Rune's marks already stood, perhaps because a waymark meant *water here*, and water meant reeds. On these stones, the ReedKin's notches run up the edges beside Rune's deeper, older cuts: the waymark and the story, side by side.
+Some of the scattered stones carry older marks than the ReedKin's own. The waymarks were there first. It seems the ReedKin often chose to settle where waymarks already stood, perhaps because a waymark meant *water here*, and water meant reeds. On these stones, the ReedKin's notches run up the edges beside the waymarks' deeper, older cuts: the waymark and the story, side by side.
 
 ---
 
@@ -117,16 +117,16 @@ But the Well itself has never stopped working. It is still the source of all ink
 
 The stories carved by the ReedKin are still there. The trouble is that almost no one can read them. Stitch-script is not taught in schools, where teachers say there is barely time to teach the script everyone already uses, and each generation, fewer can read the stones than the one before. The stories have not gone anywhere. It is the readers who are disappearing.
 
-A few still try. Scholars from the University of the Unseen come to copy the stones, among them the Observist Tamsin TallyStitch, who has copied them for forty years. And two Elders, [[Rune]] and [[Venture]], have begun the slow work of bringing stitch-script back: Rune keeping the old stones, and Venture teaching new readers to find their way to them.
+A few still try. Scholars from the University of the Unseen come to copy the stones, among them the Observist Tamsin TallyStitch, who has copied them for forty years. And the Elder [[Venture]] and [[Rune RidgeScribe]], the last of the Waymakers, have begun the slow work of bringing stitch-script back: Rune keeping the old stones, and Venture teaching new readers to find their way to them.
 
 > "Paper forgets in a hundred years. Stone forgets in ten thousand. I prefer to give the world time to catch up." <br>
-- Rune - Elder of the Eternal Loom
+- Rune RidgeScribe - last of the Waymakers
 
 ---
 
 ## The ReedKin and the Void
 
-Nothing in *Threadbare* is beyond the Void's reach, and stone is no exception. But stone lasts. Where paper thins and fabric frays in a season, a carved stone can hold out for an age. It is why Rune has always chosen to carve, and why he still walks the land recarving the waymarks and stones the Void has begun to wear away. And because the Void feeds on forgetting, a stone no one can read is a stone the Void will one day reach.
+Nothing in *Threadbare* is beyond the Void's reach, and stone is no exception. But stone lasts. Where paper thins and fabric frays in a season, a carved stone can hold out for an age. It is why the Waymakers have always chosen to carve, and why Rune RidgeScribe still walks the land recarving the waymarks and stones the Void has begun to wear away. And because the Void feeds on forgetting, a stone no one can read is a stone the Void will one day reach.
 
 At the Ink Well, the [[InkDrinkers]] take lines from the old ReedKin walls, and the Keeps fill with Yarnlings, fresh quills in hand, recopying what is fading onto new cloth. The InkDrinkers drink the ink from the stitch-script too, leaving the notches pale. But the notches themselves hold on, long after the ink is gone, waiting for someone who can still read them.
 
@@ -155,7 +155,7 @@ For the [[StoryWeaver]], the ReedKin are the deep history of the Ink Well, and t
 
 - [[The Ink Well]] - where the ReedKin settled for the last time, and the site of the great ring of standing stones
 - [[InkKeepers]] - their descendants, who carried the ink out into the world
-- [[Rune]] - whose waymarks came before the ReedKin's stones, and who keeps the old way alive
+- [[Rune RidgeScribe]] - last of the Waymakers, whose marks came before the ReedKin's stones, and who keeps the old way alive
 - [[Venture]] - Rune's partner in teaching stitch-script to a new generation
 - [[The Observists]] - scholars who still come to copy the stones
 - [[Page]] - Elder of the Ink Well, who learned to write there and helped carry writing into the world
