@@ -19,7 +19,7 @@ This is Once's work, and Once's nature. Every place, creature, culture, and stor
 Where If is never still in the tellings, Once is never hurried. Once is pictured as a vast, yet crooked and aged figure in a series of poses that reflect their memorial being - in portrait only depictions, usually carved in stone, Once's eyes are traditionally closed, not in sleep, but in remembrance. When seen standing, Once tends to have their back to the viewer, facing away, the distant horizon generally considered the past. This image is sometimes created to show their right hand resting on a loom, with their left hand attached to the ground with long threads running from the ends of each finger, down into the fabric of the world below. Or standing side-on and at a complex loom, head turned all the way around, facing behind. In this last depiction, Once's eyes have beams of light cast straight back, and can sometimes have tears shown beneath. Many depictions show Once holding, or standing among, the Warp Stones: the loom weights of the First Loom, on which the Great Weave was made, that held Once's warp long and taut. The Warp Stones were kept for ages at Frays End by the LoomWardens, until Null stole them (see [[Threadbare Plot]]). 
 Once speaks slowly, in the tellings that give them a voice at all, and always speaks in the past tense. Was, were, once. 
 
-The bowed back is no accident. The Elders of the Eternal Loom are bowed too, from the weight of the books they carry, and they are said to be Once's closest heirs: the keepers who forget nothing they have promised to remember. Every Elder was woven on the Eternal Loom, and each is a child of one of the FirstSpun in particular. Once's children among the Elders, [[Page]], [[Echo]], and [[Rune]] among them, carry memory more deeply than any others. Null was woven by all three of the FirstSpun equally, Once included, which makes Null's stance of worshipping the absence of the world a deeper cut in the memory of Once. 
+The bowed back is no accident. The Elders of the Eternal Loom are bowed too, from the weight of the books they carry, and they are said to be Once's closest heirs: the keepers who forget nothing they have promised to remember. Every Elder was woven on the Eternal Loom, and each is a child of one of the FirstSpun in particular. Once's three children among the Elders, [[Echo]], [[Page]] and [[Yearn]], carry memory more deeply than any others. Null was woven by all three of the FirstSpun equally, Once included, which makes Null's stance of worshipping the absence of the world a deeper cut in the memory of Once. 
 
 ## Once Upon a Time
 
@@ -66,9 +66,7 @@ For contributors, Once is the patron of every LoreQuest, the main narrative of T
 
 - [[Echo]] - LoomWarden of Memory, child of Once
 - [[Page]] - Keeper of the LoreQuests, child of Once
-- [[Rune]] - Carver of Memory, child of Once
-- [[Yearning]] - Keeper of What Is Missed, child of Once
-- [[Halcyon]] - Keeper of the Halcyon Days, child of Once
+- [[Yearn]] - Keeper of What Is Missed, child of Once
 - [[If]] - the FirstSpun of Imagination, the Spinner
 - [[Ever]] - the FirstSpun of Spirit, the Binder
 - [[The Great Weaving]] - the founding act of all creation
