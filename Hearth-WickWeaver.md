@@ -84,6 +84,6 @@ For contributors, Hearth is the right voice for tradition, ceremony, and celebra
 - [[Frays End]] - the city whose lanterns she lights
 - [[Kindle]] - her dearest friend in Frays End
 - [[Vigil]] - LoomWarden of Spirit, with whom she waits
-- [[Halcyon BuntingBright]] - with whom she will light the LoomLight again
+- [[Halcyon HeyDay]] - Professor of History, who remembers the LoomLight at its brightest, and will help light it again
 - [[Rook RagRavel]] - who opens every show with the words of the Hand Binding
 - [[Threadbare Plot]] - and the festival at Frays End
