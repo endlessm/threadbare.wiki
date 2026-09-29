@@ -8,6 +8,7 @@ The Observatory of the Unseen is the scientific heart of Threadbare - a tall, le
 - [[The Observists]] - the scientists of the University of the Unseen
 - [[Alfeus AllPatch]] - High Rector of the University of the Unseen
 - [[Milly MinuteMender]] - Horologist of the Observatory of the Unseen
+- [[Halcyon HeyDay]] - Professor of History, who built the Looking-Back Glass here
 - [[Willomena WanderWeave]] - Chief Cartographer of the University of the Unseen
 - [[The Observatory of the Obscure]] - Null's lair, formerly the Observatory of the Unseen
 - [[Null]] - the Dark Elder and enduring antagonist
