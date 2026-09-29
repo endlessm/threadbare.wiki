@@ -25,7 +25,7 @@ The bowed back is no accident. The Elders of the Eternal Loom are bowed too, fro
 
 The oldest words in any story in Threadbare are once upon a time, and the University of the Unseen's linguists have traced them further back than any other phrase in the Weave. The Elders say the words are so much more than just an opening to a tale. They are the very act of committing that story to the warp thread, so that it will be remembered long after it is told.
 
-The Atrium of First Words, in the Everlasting Library, is said to be built around the very first 'once' ever spoken aloud.
+The Atrium of First Words, in the EverLasting Library, is said to be built around the very first 'once' ever spoken aloud.
 
 ## Once's Gift
 
