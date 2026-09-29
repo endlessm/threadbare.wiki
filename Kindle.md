@@ -39,4 +39,4 @@ For contributors, Kindle is a patron for the *Threadbare* community itself: shar
 - [[Ever]] - her parent
 - [[The Elders]] - her order
 - [[The Fraying]] - where she first stitched strangers into kin
-- [[Hearth]] - her sister of Ever, keeper of the Hand Binding
+- [[Hearth WickWeaver]] - Lamplighter of Frays End, and her dearest friend there
