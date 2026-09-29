@@ -28,7 +28,7 @@ Within the Order, a Hymn of Healing is a humming composed for the purposes of he
 
 ## The Long Work
 
-In recent years Moss has taken a quiet, consuming interest in the history of the Void, poring over any and all writings she can find at the Everlasting Library or the University of the Unseen. It's said she is composing a song meant to do something no single monk has managed before - restore the whole world at once, rather than one fraying edge at a time. She calls this unfinished piece, Hurry Home.
+In recent years Moss has taken a quiet, consuming interest in the history of the Void, poring over any and all writings she can find at the EverLasting Library or the University of the Unseen. It's said she is composing a song meant to do something no single monk has managed before - restore the whole world at once, rather than one fraying edge at a time. She calls this unfinished piece, Hurry Home.
 
 Whether such a song is possible is a subject of much disagreement within the Order. Moss doesn't seem troubled by the debate. She has learned more than any of her brothers and sisters that Hymns of Healing can repel the void even as it creeps along your robes, it's tendrils reaching for your heart, and those hymns come from knowing that waiting for certainty is to welcome your own unravelling. 
 
@@ -45,7 +45,7 @@ Whether such a song is possible is a subject of much disagreement within the Ord
 - [[The Song Sanctuaries]] - the land where everything sings
 - [[Threadlings]] - the people of Threadbare
 - [[Memory Moths]] - creatures of the Void that feed on memory
-- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[The University of the Unseen]] - the scientific and academic heart of Threadbare
 
 ---
