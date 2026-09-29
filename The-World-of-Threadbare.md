@@ -165,7 +165,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Figment LooseEnd]] - Curator of the Archive of the Unfinished at the Everlasting Library, who keeps every idea no one ever finished and gives them away again.
 - [[Reverie RestWell]] - Keeper of the Quiet Quilt in the Drowsy Downs, who stitches unfinished dreams into its patchwork, usually while fast asleep.
 - [[Page SpineStitch]] - Chief Librarian of the Everlasting Library, keeper of every story ever written and every story yet to be written, and the latest of a long line of SpineStitch librarians.
-- [[Halcyon HeyDay]] - Mistress of Revels of Frays End, born in the SunSpun Sands. There is no celebration she has not attended, or improved in the retelling.
+- [[Halcyon HeyDay]] - Professor of History at the University of the Unseen, historian of brighter times, and maker of the Looking-Back Glass, a telescope that sees into the past through faintly rose-tinted lenses.
 - [[Refrain RoundSong]] - Cantor of the Order of the Humming Hem, who teaches the Song Sanctuaries to sing in rounds, and began a round that has never ended.
 - [[Hearth WickWeaver]] - Lamplighter of Frays End, last of the WickWeavers of LoomLit, and keeper of the Book of Keepers of the Hand Binding.
 
