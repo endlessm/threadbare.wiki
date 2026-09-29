@@ -44,7 +44,7 @@ Wish Wisps
 
 These can be used as a light in dark places. Wisps rarely grant wishes, because
 each wish dims their light until it slowly rekindles, but a Wisp companion will
-gift its wishes to a StoryWeaver the Elder Yearning has vouched for. The choice
+gift its wishes to a StoryWeaver the Elder Yearn has vouched for. The choice
 of wishes depends on the story they are currently a part of. See [[Wish Wisps]].
 
 See [[The-Legacy-of-Bobbin-Blench]].
