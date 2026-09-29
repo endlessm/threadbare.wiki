@@ -57,7 +57,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 **The LoomWardens, Keepers of the Eternal Loom:** [[Whim]] (Imagination), [[Echo]] (Memory), and [[Vigil]] (Spirit).
 
 **Woven by all three FirstSpun**
-- [[Null]] - The Dark Elder, woven by all three FirstSpun. Leader of the Obscurists, who uses the Void but does not command it. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale.
+- [[Null]] - The Dark Elder, and the first of all the Elders, woven by all three FirstSpun as Knot, to hold the world together. Leader of the Obscurists, who uses the Void but does not command it. Based in the Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale.
 
 **Children of If (Imagination)**
 - [[Whim]] - LoomWarden, Elder of the Eternal Loom, Guardian of If's Spindle.
