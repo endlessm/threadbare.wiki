@@ -4,8 +4,8 @@ The Lost Library is the great forgotten archive of Threadbare - vast halls of sh
 
 ## Connections
 
-- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[The Void]] - the existential threat to Threadbare
 - [[The Legacy of Bobbin Blench]] - Noria NeedleNest's account of the Void's birth
 - [[The LoomLight Festival]] - Threadbare's lost festival of light
-- [[Perrin PageSpun]] - cataloguer of the Everlasting Library
+- [[Perrin PageSpun]] - cataloguer of the EverLasting Library
