@@ -10,7 +10,7 @@ Each Elder carries a book - worn, irreplaceable - that holds the surviving fragm
 
 - **Woven by all three FirstSpun:** [[Null]], the Eighth Elder
 - **Children of If:** [[Whim]], [[Muse]], [[Venture]]
-- **Children of Once:** [[Echo]], [[Page]], [[Yearn]]
+- **Children of Once:** [[Echo]], [[Rune]], [[Yearn]]
 - **Children of Ever:** [[Vigil]], [[Frith FrayWalker]], [[Kindle]]
 
 ---
