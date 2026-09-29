@@ -54,9 +54,9 @@ If's spinning is felt most strongly in the places where the Weave is still unset
 
 ## If and Null
 
-Null does not deny If. Null does something worse: asks If's question, and refuses to spin an answer.
+Null's first denial was aimed at If. Null was woven as Knot, and blamed If above all the FirstSpun for the chaos of a living world, for every *what if?* makes the world a little bigger, and a little less tidy. As a slight upon If, Knot took the K from their name and became Not, and with it they turned If's question inside out. *What if we plant this seed, and it grows into a giant tree that blooms with magic fruit?* became *what if the sky falls on us?* A question that had always been an open door became a reason to stay inside. That is why the K in *knot* is still silent today.
 
-What if there were nothing? Null has sat with that question for so long, at the edge of the Absurdity Abyss, that it has hardened into an answer. The Obscurists teach that everything imagined is only a pretty cloth thrown over the empty, and that the honest thing is to pull the cloth away. The KnitWitches put it more simply: If asks what might be. Null asks only what isn't.
+Null does not stop asking If's question. Null simply refuses to spin an answer. What if there were nothing? Null has sat with that question for so long, at the edge of the Absurdity Abyss, that it has hardened into an answer. The Obscurists teach that everything imagined is only a pretty cloth thrown over the empty, and that the honest thing is to pull the cloth away. The KnitWitches put it more simply: If asks what might be. Null asks only what isn't.
 
 ## Narrative Function
 
