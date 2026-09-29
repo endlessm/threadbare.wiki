@@ -80,4 +80,4 @@ For contributors, the Lucent Lakes must not be used as a present-day setting for
 - [[The Void]] - which the Lakes gave birth to, and which consumed them
 - [[The Forgotten Forests]] - among which the Lakes once lay
 - [[Yearn]] - who keeps faith with the Lakes from Frays End
-- [[Halcyon BuntingBright]] - who remembers their long, laughing evenings
+- [[Halcyon HeyDay]] - who remembers their long, laughing evenings
