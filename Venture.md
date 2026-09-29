@@ -32,9 +32,9 @@ In the earliest days, when the Elders were first woven, most of them took their 
 
 ## Venture and Rune
 
-Her closest kin among the Elders is Rune, a child of Once and the carver of memory into stone. Rune's ancient carvings along the ridges of the WeaveWatch Wale were the waymarks Venture followed on her earliest journeys North, long before the two ever met. When they finally did, they found they were doing the same work in different materials. Rune carves what must never be forgotten into stone so that it lasts. Venture stitches what must be learned into the Isles so that it too is not lost. Rune still leaves a mark on every ridge he knows she will one day cross.
+Her closest friend outside the Elders is [[Rune RidgeScribe]], the last of the Waymakers, who carves memory into stone. The ancient waymarks along the ridges of the WeaveWatch Wale, which Rune now keeps, were the marks Venture followed on her earliest journeys North, long before the two ever met. When they finally did, they found they were doing the same work in different materials. Rune carves what must never be forgotten into stone so that it lasts. Venture stitches what must be learned into the Isles so that it too is not lost. Rune still leaves a mark on every ridge he knows she will one day cross.
 
-In recent years, the two have taken on a shared cause. Across *Threadbare*, the oldest stones still stand, Rune's waymarks and the stitch-script of the [[ReedKin]], but fewer Threadlings each year can read them. Rune can keep a stone for ten thousand years. What he cannot do is make someone read it. That, Venture decided, was her half of the work. She has begun bringing learners to the old stones, turning stitch-script from a lost art into a lesson worth learning, and some say the first charted isle for it is already taking shape. She does it for the learners, as she does everything. But those who know her best say she also does it for Rune, so that he never has to carve for no one.
+In recent years, the two have taken on a shared cause. Across *Threadbare*, the oldest stones still stand, the Waymakers' marks and the stitch-script of the [[ReedKin]], but fewer Threadlings each year can read them. Rune can keep a stone for ten thousand years. What he cannot do is make someone read it. That, Venture decided, was her half of the work. She has begun bringing learners to the old stones, turning stitch-script from a lost art into a lesson worth learning, and some say the first charted isle for it is already taking shape. She does it for the learners, as she does everything. But those who know her best say she also does it for Rune, so that he never has to carve for no one.
 
 ## The Imagine Isles
 
@@ -70,7 +70,7 @@ Note on breaking the fourth wall - Venture is the Elder who invites learners fro
 - [[If]] - the FirstSpun of Imagination, the Spinner
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
-- [[Rune]] - Carver of Memory, child of Once, her closest kin and partner in reviving stitch-script
+- [[Rune RidgeScribe]] - last of the Waymakers, her closest friend and partner in reviving stitch-script
 - [[ReedKin]] - the ancient carvers of stitch-script
 - [[The Fraying]] - the ever-encroaching borderland of the Void
 - [[The WeaveWatch Wale]] - the mountains that crown the world, Once's oldest threads
