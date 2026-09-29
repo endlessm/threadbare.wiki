@@ -3,7 +3,7 @@
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[If]] <br>
 **Core Thread:** Imagination <br>
-**Home:** The Everlasting Library, though often found wandering the crowded craft markets of Threadbare, or among the audience at the Performance Playa <br>
+**Home:** The EverLasting Library, though often found wandering the crowded craft markets of Threadbare, or among the audience at the Performance Playa <br>
 **Status:** Active <br>
 **Themes:** Inspiration, Creativity, Craft, Courage, New Voices <br>
 
@@ -51,7 +51,7 @@ So Muse walks further and sits longer than they ever have. They know the Void ca
 
 ## Narrative Function
 
-Muse is the StoryQuest Elder. In the StoryQuest Kit, they wait in the Everlasting Library for StoryWeavers to return from quests of their own making, and congratulate each one. In the wider world, they are a wandering Elder, and a natural encounter anywhere the StoryWeaver meets people who make things.
+Muse is the StoryQuest Elder. In the StoryQuest Kit, they wait in the EverLasting Library for StoryWeavers to return from quests of their own making, and congratulate each one. In the wider world, they are a wandering Elder, and a natural encounter anywhere the StoryWeaver meets people who make things.
 
 For contributors, Muse is the face of every StoryQuest submission, and a patron figure for everyone who creates for *Threadbare*: artists, writers, composers and developers alike.
 
@@ -62,7 +62,7 @@ For contributors, Muse is the face of every StoryQuest submission, and a patron 
 - [[If]] - the FirstSpun of Imagination, the Spinner
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[StoryQuests]] - stories from every world, dominion of If
-- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[Rune]] - Keeper of the LoreQuests, child of Once
 - [[Figment LooseEnd]] - Curator of the Archive of the Unfinished
 - [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
