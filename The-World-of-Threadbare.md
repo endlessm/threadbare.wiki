@@ -100,11 +100,11 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 
 ### Key Locations
 - [[The Eternal Loom]] - The Eternal Loom is the beating heart of Threadbare. Considered it's greatest structure and most ancient institution. The living mechanism through which the world's stories are woven into reality itself. It is at once a building, a philosophy, and a force. To stand inside it is to stand inside the world's will to continue existing. Charge of the Elders. 
-- [[The Everlasting Library]] - Eternal repository of ancient knowledge and stories from all times and places.
+- [[The EverLasting Library]] - Eternal repository of ancient knowledge and stories from all times and places.
 - [[The University of the Unseen]] - The scientific and academic heart of Threadbare. Home of theorists, explorers, researchers, and philosophers. 
 - [[The Observatory of the Obscure]] - The dark heart of Threadbare. Set upon the floating peak of the highest of the WeaveWatch mountain range with a view of all of Threadbare. Once the primary campus of the University of the Unseen, now the ruined lair of Null and the Obscurists.
 - [[Performance Playa]] - The stage of all worlds, and the beating heart of the SunSpun Sands. An opulent city of stages that reinvents itself every night, held together with string by Rook RagRavel and the Tattered Troupe, with the Canopy of Curiosity at its heart. 
-- [[The Canopy of Curiosity]] - The circus of the Performance Playa, and the one tent there that never changes shape. Behind each curtain around its ring waits a story from a different culture, and a home for StoryQuests alongside the Everlasting Library. 
+- [[The Canopy of Curiosity]] - The circus of the Performance Playa, and the one tent there that never changes shape. Behind each curtain around its ring waits a story from a different culture, and a home for StoryQuests alongside the EverLasting Library. 
 - [[The Diwan Dunes]] - A StoryQuest region dedicated to stories of Arabic culture from the world of Earth.
 - [[The Dev Archipelago|The Imagine Isles]] - A series of islands within the Imagine Isles, and Threadbare's learning and exploration zone for game development learners. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 
@@ -157,14 +157,14 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Moss MothBane]] - Wandering monk of the Order of the Humming Hem.  
 - [[Willomena WanderWeave]] - Chief Cartographer at the University of the Unseen
 - [[Pippa PatchWork]] - Chief Architect of Frays End, and lecturer at the University of the Unseen.
-- [[Perrin PageSpun]] - Chief Archivist of the everlasting Library. Can find and recover any story from a single surviving fragment of a page.
+- [[Perrin PageSpun]] - Chief Archivist of the EverLasting Library. Can find and recover any story from a single surviving fragment of a page.
 - [[Ruby RagRuffle]] - Journalist at the Daily Rag, Frays End's sensationalist daily newspaper. 
 - [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.
 - [[Milly MinuteMender]] - Horologist of the Observatory of the Unseen. Professor of KnitWitch studies.
 - [[Rook RagRavel]] - His Tattered Majesty, the Rag King of the Performance Playa and the Carnival of Curiosity. The silver-tongued, sharp-eyed ringleader who gathers every castoff, stray and forgotten act the world has thrown away and stitches them into the greatest show in Threadbare, and one that never ends.
-- [[Figment LooseEnd]] - Curator of the Archive of the Unfinished at the Everlasting Library, who keeps every idea no one ever finished and gives them away again.
+- [[Figment LooseEnd]] - Curator of the Archive of the Unfinished at the EverLasting Library, who keeps every idea no one ever finished and gives them away again.
 - [[Reverie RestWell]] - Keeper of the Quiet Quilt in the Drowsy Downs, who stitches unfinished dreams into its patchwork, usually while fast asleep.
-- [[Page SpineStitch]] - Chief Librarian of the Everlasting Library, keeper of every story ever written and every story yet to be written, and the latest of a long line of SpineStitch librarians.
+- [[Page SpineStitch]] - Chief Librarian of the EverLasting Library, keeper of every story ever written and every story yet to be written, and the latest of a long line of SpineStitch librarians.
 - [[Halcyon HeyDay]] - Professor of History at the University of the Unseen, historian of brighter times, and maker of the Looking-Back Glass, a telescope that sees into the past through faintly rose-tinted lenses.
 - [[Refrain RoundSong]] - Cantor of the Order of the Humming Hem, who teaches the Song Sanctuaries to sing in rounds, and began a round that has never ended.
 - [[Hearth WickWeaver]] - Lamplighter of Frays End, last of the WickWeavers of LoomLit, and keeper of the Book of Keepers of the Hand Binding.
