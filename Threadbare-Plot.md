@@ -8,7 +8,7 @@ The Great Weave, the fabric of all existence, was made by the FirstSpun on the F
 
 The Eternal Loom mends the Weave. It turns day and night, and any story recovered in *Threadbare* returns to it to be stitched back into the world. But it cannot make the Weave, and it cannot unmake it. Only the tools of the Great Weaving could do that.
 
-Null, the Eighth Elder, the only Elder woven by all three of the FirstSpun, understood this better than anyone. Null took the three tools from the LoomWardens and hid them across *Threadbare*. Each theft is a statement of Null's Three Denials. With the tools in hand, the Unweaving would no longer need to wait for the world to forget itself one thread at a time. It could unpick the Great Weave entirely.
+Null, the first of the Elders, the only one woven by all three of the FirstSpun, understood this better than anyone. Null took the three tools from the LoomWardens and hid them across *Threadbare*. Each theft is a statement of Null's Three Denials. With the tools in hand, the Unweaving would no longer need to wait for the world to forget itself one thread at a time. It could unpick the Great Weave entirely.
 
 Meanwhile, the Void keeps spreading, as it has since it was born at LoomLit. It does not serve Null. It simply does what it does, and Null uses it: every region it frays is somewhere the Obscurists can work unseen, and somewhere a stolen tool can be hidden.
 
@@ -56,7 +56,7 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 
 - **The StoryWeaver** - the player; woven in an old sewing machine
 - **The LoomWardens** - [[Echo]] (Once), [[Whim]] (If), and [[Vigil]] (Ever), the Keepers of the Eternal Loom, who lost the tools
-- **[[Null]]** - the Eighth Elder and enduring antagonist
+- **[[Null]]** - the First Elder, woven as Knot, and the enduring antagonist
 - **[[The Obscurists]]** - Null's followers
 - **[[Frith FrayWalker]]** - Elder lost to the Void, met through her letter
 - **The Observist** - a scientist of the University of the Unseen, trapped in the Observatory of the Obscure (name in development)
