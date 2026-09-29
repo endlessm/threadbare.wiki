@@ -3,7 +3,7 @@
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Ever]] <br>
 **Core Thread:** Spirit <br>
-**Home:** Wherever people gather. She travels between the settlements that remain <br>
+**Home:** Wherever people gather. He travels between the settlements that remain <br>
 **Status:** Active <br>
 **Themes:** Community, Belonging, Welcome, Warmth, Connection <br>
 
@@ -14,9 +14,9 @@
 
 ## Identity
 
-Kindle is a child of Ever, and the Elder of community. She lights the first fire in a new camp, sets the extra place at the table, and makes sure no one at a gathering is left standing at its edge. Wherever strangers meet in *Threadbare*, Kindle has a way of turning up, and by the time she leaves, the strangers are usually friends.
+Kindle is a child of Ever, and the Elder of community. He lights the first fire in a new camp, sets the extra place at the table, and makes sure no one at a gathering is left standing at its edge. Wherever strangers meet in *Threadbare*, Kindle has a way of turning up, and by the time he leaves, the strangers are usually friends.
 
-Kindle is bright, busy, loud of laugh and quick of hand, and utterly impossible to refuse. She has little patience for grand speeches and a great deal for small kindnesses.
+Kindle is bright, busy, loud of laugh and quick of hand, and utterly impossible to refuse. He has little patience for grand speeches and a great deal for small kindnesses.
 
 ## Stitching Strangers into Kin
 
@@ -24,11 +24,11 @@ Kindle is known across *Threadbare* for stitching strangers into kin. It began i
 
 ## Depictions
 
-Kindle wears the colours of the order under a patchwork shawl, each patch given by a different community she has joined together. She carries a small lantern and a large cooking pot. Her book is a guest book, signed by thousands.
+Kindle wears the colours of the order under a patchwork shawl, each patch given by a different community he has joined together. He carries a small lantern and a large cooking pot. His book is a guest book, signed by thousands.
 
 ## Narrative Function
 
-Kindle is a wandering Elder, and a natural presence at gatherings, feasts, festivals, and any place where Threadlings are coming together, or need to. She embodies Ever's gift in its most everyday form: showing up for one another.
+Kindle is a wandering Elder, and a natural presence at gatherings, feasts, festivals, and any place where Threadlings are coming together, or need to. He embodies Ever's gift in its most everyday form: showing up for one another.
 
 For contributors, Kindle is a patron for the *Threadbare* community itself: shared work, collaboration, and every learner helped by another.
 
@@ -36,7 +36,7 @@ For contributors, Kindle is a patron for the *Threadbare* community itself: shar
 
 ## Connections
 
-- [[Ever]] - her parent
-- [[The Elders]] - her order
-- [[The Fraying]] - where she first stitched strangers into kin
-- [[Hearth WickWeaver]] - Lamplighter of Frays End, and her dearest friend there
+- [[Ever]] - his parent
+- [[The Elders]] - his order
+- [[The Fraying]] - where he first stitched strangers into kin
+- [[Hearth WickWeaver]] - Lamplighter of Frays End, and his dearest friend there
