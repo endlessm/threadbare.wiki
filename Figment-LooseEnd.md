@@ -1,9 +1,9 @@
 **Name:** Figment LooseEnd <br>
 **Title / Role:** Curator of the Archive of the Unfinished <br>
 **Species:** Threadling <br>
-**Affiliation:** [[The Everlasting Library]] <br>
+**Affiliation:** [[The EverLasting Library]] <br>
 **Core Thread:** Imagination <br>
-**Home:** The Everlasting Library, Frays End <br>
+**Home:** The EverLasting Library, Frays End <br>
 **Status:** Active <br>
 **Themes:** Ideas, Possibility, Patience, Second Chances, Hope <br>
 
@@ -14,7 +14,7 @@
 
 ## Identity
 
-Figment LooseEnd is the Curator of the Archive of the Unfinished, the smallest, dustiest and most crowded wing of the Everlasting Library. Where the Elder [[Rune]] keeps the stories that were told, and the Elder [[Muse]] keeps the stories that were made, Figment keeps everything that came before them: the notions, sketches, half-thoughts and what-ifs that were imagined once and never carried any further. The crumpled paper in the wastepaper basket is his domain.
+Figment LooseEnd is the Curator of the Archive of the Unfinished, the smallest, dustiest and most crowded wing of the EverLasting Library. Where the Elder [[Rune]] keeps the stories that were told, and the Elder [[Muse]] keeps the stories that were made, Figment keeps everything that came before them: the notions, sketches, half-thoughts and what-ifs that were imagined once and never carried any further. The crumpled paper in the wastepaper basket is his domain.
 
 Figment is stooped from years spent peering at small scraps on floors and in bins. He wears the browns and greys of dust, mixed with vibrant glitter, and an old hooded patchwork robe, with a pair of dusty spectacles pushed up onto his forehead and forgotten there. He carries a catalogue thousands of entries long, and every entry begins with the same two words: *what if...?*
 
@@ -28,7 +28,7 @@ Threadlings call him LooseEnd because he has never been able to leave one alone.
 
 A figment is something that exists only in the imagination. Most of them fade. A Threadling pictures a better roof, a happier song, a different ending, and then gets distracted, and the picture drifts away.
 
-Figment was a junior clerk at the Everlasting Library, charged with emptying its wastepaper baskets, when he first noticed what was being thrown away. He could not bring himself to burn it. He began to keep the scraps instead, gently, the way one might catch fireflies on a summer evening, or a dandelion seed on a spring breeze. The Chief Archivist, [[Perrin PageSpun]], eventually gave him a spare room, mostly to stop him filling the corridors. That room is now a wing of its own: shelf upon shelf of ideas no one finished, each labelled in his tiny, careful hand, some held in books, others in jars, and some flittering freely around the room.
+Figment was a junior clerk at the EverLasting Library, charged with emptying its wastepaper baskets, when he first noticed what was being thrown away. He could not bring himself to burn it. He began to keep the scraps instead, gently, the way one might catch fireflies on a summer evening, or a dandelion seed on a spring breeze. The Chief Archivist, [[Perrin PageSpun]], eventually gave him a spare room, mostly to stop him filling the corridors. That room is now a wing of its own: shelf upon shelf of ideas no one finished, each labelled in his tiny, careful hand, some held in books, others in jars, and some flittering freely around the room.
 
 Figment does not keep them to hoard them. He keeps them to give away. When a Threadling comes to the Library stuck, uninspired, or certain they have nothing new to offer, Figment takes down an old, unfinished idea, blows the dust off, and asks if they would like to try it. Muse sends more makers to his door than anyone, and he is quietly, enormously proud of it.
 
@@ -43,7 +43,7 @@ Where the Void spreads, the ideas themselves begin to fade. Labels on Figment's 
 
 ## Narrative Function
 
-Figment is the keeper of ideas and possibilities within the Everlasting Library. He is a natural source of hints, lost designs, and forgotten plans, and a quiet ally against Null's first denial, *Not*: every idea he keeps is proof that the world could still be otherwise.
+Figment is the keeper of ideas and possibilities within the EverLasting Library. He is a natural source of hints, lost designs, and forgotten plans, and a quiet ally against Null's first denial, *Not*: every idea he keeps is proof that the world could still be otherwise.
 
 For contributors, Figment belongs to anyone who has ever abandoned an idea. He is the patron of drafts, concepts, prototypes and second attempts.
 
@@ -51,11 +51,11 @@ For contributors, Figment belongs to anyone who has ever abandoned an idea. He i
 
 ## Connections
 
-- [[The Everlasting Library]] - the eternal repository of story at Frays End, and home of his archive
-- [[Perrin PageSpun]] - Chief Archivist of the Everlasting Library, who gave him his first room
+- [[The EverLasting Library]] - the eternal repository of story at Frays End, and home of his archive
+- [[Perrin PageSpun]] - Chief Archivist of the EverLasting Library, who gave him his first room
 - [[Muse]] - Keeper of the StoryQuests, who sends makers to his door
 - [[Rune]] - Keeper of the LoreQuests
-- [[Page SpineStitch]] - Chief Librarian of the Everlasting Library, whose mother's unfinished novel he would dearly love to keep
+- [[Page SpineStitch]] - Chief Librarian of the EverLasting Library, whose mother's unfinished novel he would dearly love to keep
 - [[If]] - the FirstSpun of Imagination, the Spinner of What Might Be
 - [[Threadlings]] - the people of *Threadbare*
 - [[Null]] - the Dark Elder, and the denial *Not*
