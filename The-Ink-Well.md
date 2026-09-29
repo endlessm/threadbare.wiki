@@ -17,7 +17,7 @@ No one knows how deep the Well goes. [[InkKeepers]] who have lowered their longe
 
 The ink of the Well is blue-black, but the InkKeepers will tell you that is only because it holds every colour at once. *Every colour sleeps in the black,* they say. Out at the swamp's edges, where the ink has seeped for centuries through reed-bed and moss and felted peat, the colours have begun to wake: small, hidden springs that run red, gold, violet, or green, each one guarded as closely as the Well itself.
 
-The ReedKin are remembered only in fragments. The most widely held theory is that they were a reed people, who settled from swamp to swamp for as long as each one's reeds lasted, raising and carving standing stones wherever they lived, and moving on when the reeds ran out. Those older stones still stand, scattered across *Threadbare*, some of them beside the waymarks of [[Rune]]. The Ink Well was the last swamp the ReedKin settled, and the only one they never left, for here was a resource that would never run dry. The oldest accounts describe them as a patient people who came to the Well to make a sanctuary, not a city: a place where anyone who wished to set down a thought could come, cut a reed, dip it, and be left in peace to write. They took their name from the reeds that grew at the water's edge, which gave them their first pens, and some say their first pipes as well. That is why the Song Sanctuaries still call the Ink Well their quiet sister.
+The ReedKin are remembered only in fragments. The most widely held theory is that they were a reed people, who settled from swamp to swamp for as long as each one's reeds lasted, raising and carving standing stones wherever they lived, and moving on when the reeds ran out. Those older stones still stand, scattered across *Threadbare*, some of them beside the ancient waymarks now kept by [[Rune RidgeScribe]]. The Ink Well was the last swamp the ReedKin settled, and the only one they never left, for here was a resource that would never run dry. The oldest accounts describe them as a patient people who came to the Well to make a sanctuary, not a city: a place where anyone who wished to set down a thought could come, cut a reed, dip it, and be left in peace to write. They took their name from the reeds that grew at the water's edge, which gave them their first pens, and some say their first pipes as well. That is why the Song Sanctuaries still call the Ink Well their quiet sister.
 
 ## The First Canvas
 
@@ -26,7 +26,7 @@ The ReedKin are remembered only in fragments. The most widely held theory is tha
 
 Before there was cloth to write on, there was stone.
 
-Carving is older than writing in *Threadbare*. The first marks ever cut into stone were the waymarks of [[Rune]], Elder of the Eternal Loom, and the ReedKin carved in his tradition from swamp to swamp long before they found the Well. Around the Well they raised a great ring of standing stones, and it was on these that the first words in *Threadbare* were ever written in ink. The oldest marks on them are not letters at all. They are rows of small notches cut along the edges of the stones, running up one side and down the other like stitching along a seam. The InkKeepers call it stitch-script, and they say it is where the Weave first learned to read itself. The ReedKin had always carved stitch-script. What was new here was the ink: they filled the notches with it, so that the script stood out black against the rock.
+Carving is older than writing in *Threadbare*. The first marks ever cut into stone were the waymarks of the WeaveWatch Wale, kept today by [[Rune RidgeScribe]], the last of the Waymakers, and the ReedKin carved in the Waymakers' tradition from swamp to swamp long before they found the Well. Around the Well they raised a great ring of standing stones, and it was on these that the first words in *Threadbare* were ever written in ink. The oldest marks on them are not letters at all. They are rows of small notches cut along the edges of the stones, running up one side and down the other like stitching along a seam. The InkKeepers call it stitch-script, and they say it is where the Weave first learned to read itself. The ReedKin had always carved stitch-script. What was new here was the ink: they filled the notches with it, so that the script stood out black against the rock.
 
 Later marks cover the faces of the stones: needles and spools, thimbles and shears, crescents and discs, and a long-snouted swamp beast that no one has ever seen alive. Each symbol turns up again and again, in pairs and threes, as if it meant something exact. What that meaning was, no one living can say. Scholars from [[The University of the Unseen]] still come to copy the stones. Few leave with the same understanding they arrived with.
 
@@ -36,7 +36,7 @@ Within the ring of stones, no one speaks above a whisper. It is not a rule so mu
 
 It is still the custom for young writers to make the journey to the Well before they write anything they mean to keep. The walls of the old houses have been full for longer than anyone can remember, so they do as Page once did. They cut a reed, dip it, and write a single line on a pressed leaf or a scrap of cloth, and carry it home. Most of these lines are small: a name, a wish, a first sentence. Scattered across *Threadbare*, they are the longest story in the world, and it is still being written.
 
-It was here that [[Page]], Elder of the Eternal Loom, first learned to write, cutting a reed of his own and writing the first story on a pressed leaf, so that writing could at last leave the swamp and travel. Few Threadlings today can read the stitch-script on the stones, and fewer each year. [[Rune]] and [[Venture]] are working to change that.
+It was here that [[Page]], Elder of the Eternal Loom, first learned to write, cutting a reed of his own and writing the first story on a pressed leaf, so that writing could at last leave the swamp and travel. Few Threadlings today can read the stitch-script on the stones, and fewer each year. [[Rune RidgeScribe]] and the Elder [[Venture]] are working to change that.
 
 ## The Unsigned
 
@@ -165,7 +165,7 @@ The [[StoryWeaver]] who comes to the Ink Well must look carefully: every word st
 ## Connections
 
 - [[ReedKin]] - the ancient reed people who first wrote with the Well's ink
-- [[Rune]] - Carver of Memory, whose waymarks came before the ReedKin's stones
+- [[Rune RidgeScribe]] - last of the Waymakers, whose waymarks came before the ReedKin's stones
 - [[Page]] - Elder of the Eternal Loom, who first learned to write at the Ink Well
 - [[Inkling]] - tiny creatures of the Ink Well
 - [[InkKeepers]] - keepers and traders of ink
