@@ -57,7 +57,7 @@ What remains are fragments, carried away before the end or recovered from its ed
 - **The records.** Accounts of the Lakes and the festival are kept in the Everlasting Library, and on the blanked, half-empty shelves of the Lost Library, among them a child's festival diary whose last pages are blank.
 - **The recovered things.** A lantern lining stitched with the words *"It is not the lantern that floats, child. It is the name within it."*, drawn from the shallows of Lake Lucid. Buttons from lamplighters' coats, a few of which have found their way to Bree ButtonBoon.
 - **The Wisps.** They left the Lakes before the end, and now drift wherever there is still hope to be drifted on, dimmer and fewer than they were.
-- **The remembering.** At Frays End, the Elder Yearning sets a lantern on the water each evening, facing the far south where the Lakes once shone, and teaches that a place is only truly lost when no one is left who misses it.
+- **The remembering.** At Frays End, the Elder Yearn sets a lantern on the water each evening, facing the far south where the Lakes once shone, and teaches that a place is only truly lost when no one is left who misses it.
 
 Some Threadlings say that on the clearest nights, those who stand at the far southern edge of the Fraying and listen very carefully can hear faint music drifting out of the dark: the memory of a festival that refuses to fully fade. No one has ever followed it, and the Elders ask that no one try.
 
@@ -79,5 +79,5 @@ For contributors, the Lucent Lakes must not be used as a present-day setting for
 - [[Void Birth]] - the first frayed edge
 - [[The Void]] - which the Lakes gave birth to, and which consumed them
 - [[The Forgotten Forests]] - among which the Lakes once lay
-- [[Yearning]] - who keeps faith with the Lakes from Frays End
-- [[Halcyon]] - who remembers their long, laughing evenings
+- [[Yearn]] - who keeps faith with the Lakes from Frays End
+- [[Halcyon BuntingBright]] - who remembers their long, laughing evenings
