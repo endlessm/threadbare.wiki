@@ -24,7 +24,7 @@ The halcyon is a small, bright-winged bird of the old songs, that nested on the 
 
 HeyDay she earned. A heyday is a time at its very best, and it is the only kind of time she has ever wanted to study. Her students say the name suits her twice over, because every one of her lectures begins with a cheerful *"Hey!"*, and they end, as often as not, in applause.
 
-## The Looking-Back Glass
+## Through the Looking-Back Glass
 
 Before the arrival of Null and the Obscurists, Halcyon kept her study high in the Observatory of the Unseen, the University's crowning campus in the WeaveWatch Wale. While the Observists around her aimed their telescopes at the soft blank places where stories used to be, Halcyon built one that looked the other way: backwards.
 
