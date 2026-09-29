@@ -26,7 +26,7 @@ The secondary manifestation, Void Blisters, appear as bulbous swellings along ar
 
 Upon rupture, a Blister releases its tar-like contents, which immediately spread new filaments of Void Creep along the surrounding weave. Attempts at containment (see Mend Experiments, Vol. LXIV) proved futile, as the material desiccates rapidly, leaving behind no residue, only the faint scent of scorched paper and rain on stone.
 
-See Appendix IV: Chemical V Analysis by Prof. Spindlewort, Everlasting Library - University of the Unseen
+See Appendix IV: Chemical V Analysis by Prof. Spindlewort, EverLasting Library - University of the Unseen
 
 ### Void Bloom
 The terminal and most catastrophic expression of Void movement is the Void Bloom. Typically preceded by measurable disturbances in ambient light, Bloom events are characterized by rapid, petal-like expansions of darkness emanating from a central rupture. The catalyst is frequently linked to large-scale disruptions of Memory, Imagination, or Spirit, suggesting a psychocultural component to its activation - this warrants further research. Witnesses describe these events as silent, despite the violent unraveling of surrounding matter, with threads of obscure darkness scattering like pollen across invisible currents. Areas subjected to Bloom phenomena are rendered irretrievably voided within minutes.
@@ -52,6 +52,6 @@ _See Field Report 221b: “The Night the Threads Remembered,” An anonymous sub
 - [[The Observatory of the Unseen]] - the University's observatory, before Null took it
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The Lucent Lakes]] - the lost lakes where the Void was born
-- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[The University of the Unseen]] - the scientific and academic heart of Threadbare
 - [[The Parable Pass]] - the crossing of layered stories
