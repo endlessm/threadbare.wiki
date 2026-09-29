@@ -5,6 +5,6 @@ The Memoir Mines burrow deep beneath the bones of Threadbare - a labyrinth of tu
 ## Connections
 
 - [[Memory Moths]] - creatures of the Void that feed on memory
-- [[Rune]] - Carver of Memory, child of Once
+- [[Rune RidgeScribe]] - last of the Waymakers, who carves memory into stone
 - [[Once]] - the FirstSpun of Memory, the Weaver
 - [[The Void]] - the existential threat to Threadbare
