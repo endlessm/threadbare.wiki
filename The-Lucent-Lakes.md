@@ -14,7 +14,7 @@
 
 The Lucent Lakes were once the brightest jewel of *Threadbare*: a chain of mirror-still waters at the bottom of the world, whose surfaces shone with the gathered light of Wisps, festivals, paper lanterns, and the laughter of long, unbroken evenings. They were the ancient home of the Wisps, and the home of the LoomLight Festival, to which all of *Threadbare* came once a year.
 
-They are gone now. The Lucent Lakes were the first place in *Threadbare* to be lost to the Void, for it was here that the Void was born. Nothing of them can be reached, and no one who has gone looking for them has found anything but the dark. What survives of the Lakes survives only in memory: in the records of the Everlasting Library and the blanked shelves of the Lost Library, in the few objects carried away before the end, and in the stories Threadlings still tell of them.
+They are gone now. The Lucent Lakes were the first place in *Threadbare* to be lost to the Void, for it was here that the Void was born. Nothing of them can be reached, and no one who has gone looking for them has found anything but the dark. What survives of the Lakes survives only in memory: in the records of the EverLasting Library and the blanked shelves of the Lost Library, in the few objects carried away before the end, and in the stories Threadlings still tell of them.
 
 ---
 
@@ -54,7 +54,7 @@ Nothing of the Lucent Lakes can be reached. Where they once lay, there is only t
 
 What remains are fragments, carried away before the end or recovered from its edges:
 
-- **The records.** Accounts of the Lakes and the festival are kept in the Everlasting Library, and on the blanked, half-empty shelves of the Lost Library, among them a child's festival diary whose last pages are blank.
+- **The records.** Accounts of the Lakes and the festival are kept in the EverLasting Library, and on the blanked, half-empty shelves of the Lost Library, among them a child's festival diary whose last pages are blank.
 - **The recovered things.** A lantern lining stitched with the words *"It is not the lantern that floats, child. It is the name within it."*, drawn from the shallows of Lake Lucid. Buttons from lamplighters' coats, a few of which have found their way to Bree ButtonBoon.
 - **The Wisps.** They left the Lakes before the end, and now drift wherever there is still hope to be drifted on, dimmer and fewer than they were.
 - **The remembering.** At Frays End, the Elder Yearn sets a lantern on the water each evening, facing the far south where the Lakes once shone, and teaches that a place is only truly lost when no one is left who misses it.
