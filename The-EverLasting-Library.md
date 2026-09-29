@@ -47,7 +47,7 @@ A glittering, uneasy corridor holding tales stolen from dreams - visions plucked
 
 ## History of the Library
 
-The founding of the Everlasting Library is not a single event but a slow accumulation, the way a single loose thread becomes, over centuries, a tapestry. The oldest accounts among the Threadbare hold that the Library was never built at all - that it was woven, thread by thread, the moment the first story was told around the first fire, and that it has simply been growing ever since, gathering every tale told afterward into its expanding halls.
+The founding of the EverLasting Library is not a single event but a slow accumulation, the way a single loose thread becomes, over centuries, a tapestry. The oldest accounts among the Threadbare hold that the Library was never built at all - that it was woven, thread by thread, the moment the first story was told around the first fire, and that it has simply been growing ever since, gathering every tale told afterward into its expanding halls.
 
 In its early age, the Library is remembered as little more than a single room and a single keeper, tending a handful of tales too precious to lose. As more stories were told, half-told, imagined, and dreamed across the world, the Library grew to meet them, and Frays End grew up around its doors to house those drawn to serve it. The first true order of keepers, who named themselves the Threadbare in honor of the fraying threads they were sworn to mend, is remembered as having formed during what archivists call the Long Unraveling - an age when countless tales were on the verge of being lost to war, silence, and forgetting, and a scattered handful of tellers, listeners, and dreamers bound themselves together to save what they could.
 
@@ -77,11 +77,11 @@ Many mysteries remain even to the Threadbare themselves. No archivist has ever f
 
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
-- [[Page SpineStitch]] - Chief Librarian of the Everlasting Library
+- [[Page SpineStitch]] - Chief Librarian of the EverLasting Library
 - [[Rune]] - Keeper of the LoreQuests, child of Once
 - [[Figment LooseEnd]] - Curator of the Archive of the Unfinished
 - [[Muse]] - Keeper of the StoryQuests, child of If
-- [[Perrin PageSpun]] - cataloguer of the Everlasting Library
+- [[Perrin PageSpun]] - cataloguer of the EverLasting Library
 - [[The Lost Library]] - the great forgotten archive
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[The Void]] - the existential threat to Threadbare
