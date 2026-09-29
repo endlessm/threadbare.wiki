@@ -38,15 +38,27 @@ Knot had been made to be perfect, and so Knot looked for perfection everywhere. 
 
 So Knot began to study, not the threads of the Great Weave, but the gaps between them. Those small empty spaces are natural, and they are necessary: no cloth can breathe or bend without them, and in the middle of all the world's noise they are little havens of quiet. Knot found peace there. Then they found more than peace. The study became an obsession, and the obsession became a belief: that it was the untying of knots, and in the end the unravelling of every thread into nothing, that would lead to true perfection. Perfection, Knot decided, could only be found in absence. In calm. In quiet. In nothing at all.
 
+## If Not
+
+Null's first denial was aimed at If, and Knot wrote it into their own name.
+
+Of all the FirstSpun, it was If whom Knot blamed for the chaos of the world. If is the Spinner, the one who asks *what if?*, and every *what if?* spins something new: a new creature, a new custom, a new story, a new way for things to go. Each one made the world a little bigger, and a little less tidy, and each one was another loose thread for Knot to hold.
+
+The KnitWitches say the K was If's part of the name: the small, bright flourish at the front, the kind of thing If adds to everything, that turns a plain *not* into a *knot*, something that holds. So Knot answered If's question with If's own letter taken away. They let the K fall, and what was left sounded exactly as it had before, but it no longer held anything together. Knot, the one who binds, had become **Not**, the one who refuses.
+
+With the K went the wonder in If's question. In Not's mouth, *what if?* stopped being a door and became a warning. *What if we plant this seed, and it grows into a giant tree that blooms with magic fruit?* became *what if the sky falls on us?* Every possibility became a danger, and every danger became a reason to stay still. If asks what might be. Not answers: *nothing could be otherwise*. This is the First Denial, and it is still the first line of the Obscurist Creed.
+
+Not was not yet Null. They were still an Elder, still woven of all three threads, and for a long, long time Not was the only name they answered to.
+
+That is why the K in *knot* is still silent today. The letter is still written, in memory of what the word once meant, but no one has sounded it since.
+
+## None, Never, and Null
+
+Not could never forgive themselves for failing to make and keep a perfect world. In time they made two more denials, one for each of the FirstSpun who remained. Against Once, **None**: *nothing remains*. Against Ever, **Never**: *nothing lasts*. Then they folded all three together into a single declaration, and named themselves by it: **Null**. Having made themselves as null as their name, they slipped away into the nothing that lies beneath the Great Weave, and waited.
+
+Knot, who bound. Not, who refused. Null, who is nothing at all.
+
 ## The Three Denials
-
-Knot's first denial was of their own name. They blamed If above all the FirstSpun for the chaos of life, for If is the one who asks *what if?*, and every *what if?* makes the world a little bigger, and a little less tidy. As a slight upon If, Knot took the K from their name.
-
-With it, they took the wonder out of If's question. *What if we plant this seed, and it grows into a giant tree that blooms with magic fruit?* became *what if the sky falls on us?* A question that had always been an open door became a reason to stay inside. Knot became **Not**: *nothing could be otherwise*. And Not they remained, for a long, long time.
-
-That is why the K in *knot* is still silent today.
-
-Not could never forgive themselves for failing to make and keep a perfect world. In time they made two more denials, one for each of the FirstSpun who remained. Against Once, **None**: *nothing remains*. Against Ever, **Never**: *nothing lasts*. Then they folded all three together into a single declaration, and named themselves by it. Not became **Null**, and slipped away into the nothing that lies beneath the Great Weave. There, having made themselves as null as their name, they waited.
 
 | FirstSpun | Gift | Null's Denial | The Tenet |
 |---|---|---|---|
