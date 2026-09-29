@@ -78,7 +78,7 @@ Many mysteries remain even to the Threadbare themselves. No archivist has ever f
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
 - [[Page]] - Keeper of the LoreQuests, child of Once
-- [[Figment]] - Archivist of Ideas, child of If
+- [[Figment LooseEnd]] - Curator of the Archive of the Unfinished
 - [[Muse]] - Keeper of the StoryQuests, child of If
 - [[Perrin PageSpun]] - cataloguer of the Everlasting Library
 - [[The Lost Library]] - the great forgotten archive
