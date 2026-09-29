@@ -1,9 +1,9 @@
 **Name:** Page SpineStitch <br>
-**Title / Role:** Chief Librarian of the Everlasting Library <br>
+**Title / Role:** Chief Librarian of the EverLasting Library <br>
 **Species:** Threadling <br>
-**Affiliation:** [[The Everlasting Library]], and the Threadbare, its librarians and archivists <br>
+**Affiliation:** [[The EverLasting Library]], and the Threadbare, its librarians and archivists <br>
 **Core Thread:** Memory <br>
-**Home:** The Everlasting Library, Frays End <br>
+**Home:** The EverLasting Library, Frays End <br>
 **Status:** Active <br>
 **Themes:** Wonder, Reading, Stewardship, Family, Stories Yet to Be Told <br>
 
@@ -14,7 +14,7 @@
 
 ## Identity
 
-Page SpineStitch is the Chief Librarian of the Everlasting Library, and the keeper of every story it holds: every tale ever written, every tale half-told and abandoned, and every tale that has not yet been written at all. The Binders, the Menders, the Listeners, the Watchers and the Unbound all answer to her, and so, on a good day, does the Library itself.
+Page SpineStitch is the Chief Librarian of the EverLasting Library, and the keeper of every story it holds: every tale ever written, every tale half-told and abandoned, and every tale that has not yet been written at all. The Binders, the Menders, the Listeners, the Watchers and the Unbound all answer to her, and so, on a good day, does the Library itself.
 
 She is tall, unhurried and gently commanding, with the kind of voice that makes a crowded reading room fall quiet without anyone quite noticing why. She knows the name of every archivist, most of the books, and all of the doors. She has never once been lost in the Library, which the Threadbare consider far stranger than anything on its shelves.
 
@@ -64,7 +64,7 @@ Page is tall and slightly stooped from a lifetime of reading the bottom shelf, w
 
 ## Narrative Function
 
-Page is the heart of the Everlasting Library, and one of the first friendly faces the StoryWeaver meets at Frays End. She is a natural guide to the Library's halls and wonders, a quest-giver for any story that begins with a missing book, a faded page or a line in the Catalogue, and a gentle ally against Null's first denial, *Not*.
+Page is the heart of the EverLasting Library, and one of the first friendly faces the StoryWeaver meets at Frays End. She is a natural guide to the Library's halls and wonders, a quest-giver for any story that begins with a missing book, a faded page or a line in the Catalogue, and a gentle ally against Null's first denial, *Not*.
 
 For contributors, Page is the right voice for stories about reading, libraries, research, and the joy of discovering a story for the first time. The SpineStitch family is an open invitation: any contributor may add a SpineStitch, past or present, named for a part of a book.
 
@@ -72,9 +72,9 @@ For contributors, Page is the right voice for stories about reading, libraries, 
 
 ## Connections
 
-- [[The Everlasting Library]] - the eternal repository of story at Frays End, which she keeps
+- [[The EverLasting Library]] - the eternal repository of story at Frays End, which she keeps
 - [[Rune]] - Keeper of the LoreQuests, who wrote the first page
-- [[Perrin PageSpun]] - cataloguer of the Everlasting Library
+- [[Perrin PageSpun]] - cataloguer of the EverLasting Library
 - [[Figment LooseEnd]] - Curator of the Archive of the Unfinished, who would dearly like her mother's pages
 - [[Muse]] - Keeper of the StoryQuests
 - [[The Lost Library]] - the great forgotten archive
