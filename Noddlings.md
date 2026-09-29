@@ -20,7 +20,7 @@ A Noddling is round and downy, about the size of a folded pillowcase, with long,
 
 Every Noddling carries a patch of cloth, a needle, and a tangle of coloured thread. In every dream they visit, they sit quietly in a corner and stitch a small record of what they find: a colour, a shape, a laugh, the way the light fell, a single bright moment. They never stitch the whole dream. Only the part they liked best.
 
-When a Noddling's patch is full, it carries it out of sleep through the Waking Edge of the Drowsy Downs at dawn, and hands it to the Elder Reverie, Keeper of the Quiet Quilt. She sews each one into the Quilt, the vast patchwork of fields at the heart of the Downs. Over countless ages, the Noddlings' patches have become the land itself. The Drowsy Downs, they like to say, are made entirely of other people's dreams, and they should know, because they stitched them.
+When a Noddling's patch is full, it carries it out of sleep through the Waking Edge of the Drowsy Downs at dawn, and hands it to Reverie FeatherStitch, Keeper of the Quiet Quilt. He sews each one into the Quilt, the vast patchwork of fields at the heart of the Downs. Over countless ages, the Noddlings' patches have become the land itself. The Drowsy Downs, they like to say, are made entirely of other people's dreams, and they should know, because they stitched them.
 
 ## Waking Up
 
@@ -41,7 +41,7 @@ For contributors, Noddlings are a charming, harmless presence for any dream-set 
 ## Connections
 
 - [[The Drowsy Downs]] - their home, and the Quiet Quilt they stitch
-- [[Reverie]] - Keeper of the Quiet Quilt, who sews their patches in
+- [[Reverie FeatherStitch]] - Keeper of the Quiet Quilt, who sews their patches in
 - [[If]] - patron of dreams and imagination
 - [[Hushrooms]] - their watchful neighbours in the Downs
 - [[The Void]] - and the Dreamfrost it brings
