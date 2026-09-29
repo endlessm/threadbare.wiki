@@ -1,8 +1,8 @@
-# The Everlasting Library
+# The EverLasting Library
 
 *"What is remembered lives. What is imagined waits. What is dreamed only sleeps."* - inscription over the Threshold of Unbinding
 
-The Everlasting Library is the eternal repository of story, standing at the heart of **Frays End**, the settlement that exists at the fraying edge of the map where the world runs out of certainty. It is not merely a building that holds books. It is a living archive of every tale that has ever been told, every tale that was half-told and abandoned mid-breath, every tale that has not yet been told, every tale imagined in idle daydream, and every tale ever stolen from someone else's sleep. The Library does not simply store these stories - it keeps them alive, tended and re-woven by the librarians and archivists known collectively as the **Threadbare**.
+The EverLasting Library is the eternal repository of story, standing at the heart of **Frays End**, the settlement that exists at the fraying edge of the map where the world runs out of certainty. It is not merely a building that holds books. It is a living archive of every tale that has ever been told, every tale that was half-told and abandoned mid-breath, every tale that has not yet been told, every tale imagined in idle daydream, and every tale ever stolen from someone else's sleep. The Library does not simply store these stories - it keeps them alive, tended and re-woven by the librarians and archivists known collectively as the **Threadbare**.
 
 ## Overview
 
