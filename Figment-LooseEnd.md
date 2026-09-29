@@ -14,7 +14,7 @@
 
 ## Identity
 
-Figment LooseEnd is the Curator of the Archive of the Unfinished, the smallest, dustiest and most crowded wing of the Everlasting Library. Where the Elder [[Page]] keeps the stories that were told, and the Elder [[Muse]] keeps the stories that were made, Figment keeps everything that came before them: the notions, sketches, half-thoughts and what-ifs that were imagined once and never carried any further. The crumpled paper in the wastepaper basket is his domain.
+Figment LooseEnd is the Curator of the Archive of the Unfinished, the smallest, dustiest and most crowded wing of the Everlasting Library. Where the Elder [[Rune]] keeps the stories that were told, and the Elder [[Muse]] keeps the stories that were made, Figment keeps everything that came before them: the notions, sketches, half-thoughts and what-ifs that were imagined once and never carried any further. The crumpled paper in the wastepaper basket is his domain.
 
 Figment is stooped from years spent peering at small scraps on floors and in bins. He wears the browns and greys of dust, mixed with vibrant glitter, and an old hooded patchwork robe, with a pair of dusty spectacles pushed up onto his forehead and forgotten there. He carries a catalogue thousands of entries long, and every entry begins with the same two words: *what if...?*
 
@@ -54,7 +54,8 @@ For contributors, Figment belongs to anyone who has ever abandoned an idea. He i
 - [[The Everlasting Library]] - the eternal repository of story at Frays End, and home of his archive
 - [[Perrin PageSpun]] - Chief Archivist of the Everlasting Library, who gave him his first room
 - [[Muse]] - Keeper of the StoryQuests, who sends makers to his door
-- [[Page]] - Keeper of the LoreQuests
+- [[Rune]] - Keeper of the LoreQuests
+- [[Page SpineStitch]] - Chief Librarian of the Everlasting Library, whose mother's unfinished novel he would dearly love to keep
 - [[If]] - the FirstSpun of Imagination, the Spinner of What Might Be
 - [[Threadlings]] - the people of *Threadbare*
 - [[Null]] - the Dark Elder, and the denial *Not*
