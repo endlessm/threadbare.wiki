@@ -13,7 +13,7 @@ The Loom is tended by all the Elders, but kept by three: the **LoomWardens**, Ke
 - [[Echo]] - LoomWarden of Memory, child of Once
 - [[Vigil]] - LoomWarden of Spirit, child of Ever
 - [[Frays End]] - the last bastion of hope against the Void
-- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[Threadbare Plot]] - the main story of the game
 - [[Null]] - the Dark Elder and enduring antagonist
 
