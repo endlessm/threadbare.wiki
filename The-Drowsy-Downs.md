@@ -3,14 +3,14 @@
 **Location:** Where dusk lingers longest. Exact placement on the map in development <br>
 **Core Thread:** Imagination, with a strong vein of Memory <br>
 **Patron:** [[If]], the Spinner of What Might Be <br>
-**Elder:** [[Reverie]], Keeper of the Quiet Quilt <br>
+**Keeper:** [[Reverie FeatherStitch]], Keeper of the Quiet Quilt <br>
 **Notable Inhabitants:** The Noddlings, Hushrooms, Counting Sheep <br>
 **Themes:** Rest, Dreams, Imagination, Renewal, Comfort <br>
 
 ---
 
 > *"You call it drifting off. I call it arriving somewhere."* <br>
--- [[Reverie]]
+-- [[Reverie FeatherStitch]]
 
 The Drowsy Downs are a land of soft, rolling hills, rumpled like a duvet that someone has only just climbed out of. Dusk lingers here longer than anywhere else in *Threadbare*, and the air is warm, heavy, and faintly perfumed. Every Threadling who has ever slept has, in a sense, been here. The tellings say the Downs are where dreams go when they are dreamed, and where some of them choose to stay.
 
@@ -21,7 +21,7 @@ The name holds two meanings, and the Noddlings who live here enjoy both. Downs a
 ## Geography
 
 - **The Yawning Yonder** - Springy, feather-soft slopes that give gently underfoot. Travellers who lie down to rest here find it very hard to get up again, and very easy to forget why they wanted to.
-- **The Quiet Quilt** - A vast patchwork of fields, laid out like a quilt across the heart of the Downs. Each patch holds a different dream. Stepping from one patch to the next can change the weather, the colours of the sky, and sometimes the rules of the world itself. The Quiet Quilt is tended by the Elder Reverie, who stitches new patches into it from dreams that would otherwise be lost.
+- **The Quiet Quilt** - A vast patchwork of fields, laid out like a quilt across the heart of the Downs. Each patch holds a different dream. Stepping from one patch to the next can change the weather, the colours of the sky, and sometimes the rules of the world itself. The Quiet Quilt is tended by Reverie FeatherStitch, who stitches new patches into it from dreams that would otherwise be lost.
 - **The Snoring Stones** - A ring of ancient standing stones that rumble softly all night long. No one knows what they are dreaming, and the Noddlings consider it very rude to wake them and ask.
 - **The Waking Edge** - The border of the Downs, where dreams fade as their dreamers wake. It is here that unfinished dreams drift loose, and here that Reverie walks each dawn to gather them.
 - **The Knotted Knolls** - These small hills are said to be hollow and hold the creatures that might haunt the dreamer. Unsettling dreams originate here, but Noddlings are quick to point out that there are valuable messages in bad dreams too. 
@@ -34,7 +34,7 @@ The Downs are gentle, and they are generous. A night's sleep here is said to be 
 
 ## Inhabitants
 
-**[[Reverie]]** - Keeper of the Quiet Quilt, and the Elder of the Downs. See her page.
+**[[Reverie FeatherStitch]]** - Keeper of the Quiet Quilt. See his page.
 
 ## Creatures
 
@@ -52,7 +52,7 @@ A people who no longer dream have stopped imagining that anything could be other
 
 ## Narrative Function
 
-The Drowsy Downs are *Threadbare*'s region of sleep, rest, and dreams. They carry If's temperament gently, and are home to the Elder Reverie.
+The Drowsy Downs are *Threadbare*'s region of sleep, rest, and dreams. They carry If's temperament gently, and are home to Reverie FeatherStitch, Keeper of the Quiet Quilt.
 
 In gameplay, the Downs suit a waking and dreaming mechanic: the same space shifting between a waking layer and a dream layer, with paths, creatures and puzzles that exist in only one. This can build on the existing [[Time and Weather]] systems. The Downs' role in the main narrative is in development.
 
@@ -68,7 +68,7 @@ In gameplay, the Downs suit a waking and dreaming mechanic: the same space shift
 ## Connections
 
 - [[If]] - patron of the Downs
-- [[Reverie]] - Keeper of the Quiet Quilt
+- [[Reverie FeatherStitch]] - Keeper of the Quiet Quilt
 - [[Hushrooms]] - native to the Downs
 - [[The Imagine Isles]] - home of the Counting Sheep's troublesome cousins
 - [[The Mythical Meadows]] - the Downs' waking neighbour in spirit, home to the myths of other worlds
