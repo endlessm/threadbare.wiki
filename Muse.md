@@ -14,7 +14,7 @@
 
 ## Identity
 
-Muse is a child of If, and the Elder who keeps the StoryQuests: stories brought into the world of *Threadbare* from all the other worlds, which live alongside the main tale of the StoryWeaver's journey. Where Page keeps the canon of the world, Muse keeps its endless new arrivals, and welcomes every one of them.
+Muse is a child of If, and the Elder who keeps the StoryQuests: stories brought into the world of *Threadbare* from all the other worlds, which live alongside the main tale of the StoryWeaver's journey. Where Rune keeps the canon of the world, Muse keeps its endless new arrivals, and welcomes every one of them.
 
 Muse wears the colours of earthy reds, like the clay of the first bowl, though they are usually hidden under the borrowed apron of a potter, baker, or glass blower, a painter's smock, or a lab coat, with a tailor's measuring tape draped round her neck. She is also carrying a sketchbook, thick with the first sketches of the creations she sees manifest, on its first page a sketch of a bowl.
 
@@ -63,6 +63,6 @@ For contributors, Muse is the face of every StoryQuest submission, and a patron 
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[StoryQuests]] - stories from every world, dominion of If
 - [[The Everlasting Library]] - the eternal repository of story at Frays End
-- [[Page]] - Keeper of the LoreQuests, child of Once
+- [[Rune]] - Keeper of the LoreQuests, child of Once
 - [[Figment LooseEnd]] - Curator of the Archive of the Unfinished
 - [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
