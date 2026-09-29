@@ -16,7 +16,7 @@
 
 Milly MinuteMender was the Horologist of the Observatory of the Unseen, the Observist whose job was to keep time for every instrument, experiment, and measurement in the tower. The Observists believe the Weave can be measured, and Milly took that further than anyone: she held that time is thread, that every minute has a length, and that anything with a length can be measured, and anything that can be measured can be mended.
 
-She was on duty the night the Observatory fell. The University of the Unseen lists her among the Observists who were lost. And yet new pages of her life's work, *The Book of Ages*, keep appearing on the shelves of the [Everlasting Library](https://github.com/endlessm/threadbare/wiki/The-Everlasting-Library), in her small, exact handwriting, the ink still wet. Every one of them is signed *Horologist of the Observatory of the Unseen*, as if the Observatory were still standing.
+She was on duty the night the Observatory fell. The University of the Unseen lists her among the Observists who were lost. And yet new pages of her life's work, *The Book of Ages*, keep appearing on the shelves of the [EverLasting Library](https://github.com/endlessm/threadbare/wiki/The-EverLasting-Library), in her small, exact handwriting, the ink still wet. Every one of them is signed *Horologist of the Observatory of the Unseen*, as if the Observatory were still standing.
 
 Milly is not lost. She is hiding, one minute behind the rest of the world, and she is keeping something there that she will not let the world forget.
 
@@ -93,8 +93,8 @@ Milly's life's work is a history of *Threadbare* measured in time instead of eve
 
 - **Volume Yesterday.** Belongs to [Once](https://github.com/endlessm/threadbare/wiki/Once). Complete, apart from the Last Row. It is quoted on Once's own page:
   > "The world did not begin with the first thread. It began the moment someone remembered it."
-- **Volume Today.** Belongs to [Ever](https://github.com/endlessm/threadbare/wiki/Ever). Always being written, never finished. Its latest page is always still wet. New pages of it are what appear in the Everlasting Library, and are how the University knows she is still alive.
-- **Volume Tomorrow.** Belongs to [If](https://github.com/endlessm/threadbare/wiki/If). Entirely blank, and shelved in the Not-Yet Wing of the Everlasting Library. Milly insists it is not unwritten, only "not yet due."
+- **Volume Today.** Belongs to [Ever](https://github.com/endlessm/threadbare/wiki/Ever). Always being written, never finished. Its latest page is always still wet. New pages of it are what appear in the EverLasting Library, and are how the University knows she is still alive.
+- **Volume Tomorrow.** Belongs to [If](https://github.com/endlessm/threadbare/wiki/If). Entirely blank, and shelved in the Not-Yet Wing of the EverLasting Library. Milly insists it is not unwritten, only "not yet due."
 
 ## Units of Time
 
@@ -108,7 +108,7 @@ In conversation she also uses homelier measures: a kettle, a yawn, a sigh, a lon
 
 ## Relationships
 
-- **[Bree ButtonBoon](https://github.com/endlessm/threadbare/wiki/Bree-ButtonBoon).** The only person who reliably finds Milly. Bree is late in such a steady, regular way that she often wanders straight into Milly's minute. Bree carries new pages of *Volume Today* to the Everlasting Library and has never told anyone who gave them to her.
+- **[Bree ButtonBoon](https://github.com/endlessm/threadbare/wiki/Bree-ButtonBoon).** The only person who reliably finds Milly. Bree is late in such a steady, regular way that she often wanders straight into Milly's minute. Bree carries new pages of *Volume Today* to the EverLasting Library and has never told anyone who gave them to her.
 - **[Willomena WanderWeave](https://github.com/endlessm/threadbare/wiki/Willomena-WanderWeave).** Chief Cartographer of the University of the Unseen, and before the Fall, Milly's closest colleague. "She mapped *where*. I mapped *when*." Willomena suspects the truth. Her maps keep recording footprints that arrive exactly one minute after her own.
 - **[Alfeus AllPatch](https://github.com/endlessm/threadbare/wiki/Alfeus-AllPatch).** His measurements of Void Creep, Blisters, and Blooms relied on Milly's timings. He still receives corrections to his figures, unsigned, a minute after he publishes.
 - **Dr. Hester HookenEye.** Has walked past Milly more times than either of them could count. Has never once stood still long enough.
@@ -155,7 +155,7 @@ In conversation she also uses homelier measures: a kettle, a yawn, a sigh, a lon
 - [[The Observists]] - the scientists of the University of the Unseen
 - [[Bree ButtonBoon]] - the Button Collector
 - [[Once]] - the FirstSpun of Memory, the Weaver
-- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[The Void]] - the existential threat to Threadbare
 - [[StoryWeaver]] - the player, woven when the Weave has need
 - [[The Obscurists]] - Null's followers
