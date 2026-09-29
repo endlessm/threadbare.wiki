@@ -25,7 +25,7 @@ Hidden in the emotion of loss, Yearn also sews the threads of hope. All yearning
 
 Yearn is bowed like all Elders, and is most often pictured standing at water's edge, a lantern in their hands. Portrait depictions show their head raised to the sky, tears on each cheek. They wear a black shawl adorned with stars that seem all too real, and even slowly move across the fabric as time passes, as though they really are shrouded in the night sky. Their book is more a ribbon-wrapped pile of letters, every one addressed to someone or somewhere lost, and none of them ever sent. They read them aloud to the lake.
 
-> "Halcyon BuntingBright remembers everything as better than it was. I remember everything as further away than it is. Between us, we're impossible at parties." <br>
+> "Halcyon HeyDay remembers everything as better than it was. I remember everything as further away than it is. Between us, we're impossible at parties." <br>
 -- Yearn
 
 ## The Lanterns of Frays End
@@ -86,5 +86,5 @@ When the last Wisp is home, one of them chooses to travel with the StoryWeaver a
 - [[The Lucent Lakes]] - the lost lakes where the Void was born
 - [[LoomLit]] - the lost island village of Lake Lucid
 - [[Wish Wisps]] - lights of hope, born of the Lucent Lakes
-- [[Halcyon BuntingBright]] - Mistress of Revels of Frays End
+- [[Halcyon HeyDay]] - Professor of History at the University of the Unseen
 - [[Null]] - the Dark Elder and enduring antagonist
