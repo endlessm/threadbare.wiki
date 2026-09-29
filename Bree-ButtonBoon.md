@@ -36,7 +36,7 @@ In return, her wares range from the practical (mending potions, stitch-tonics, s
 > "Ah, now this old one is not a very big button, but it was a very big day." <br >
 -- Bree ButtonBoon, when asked about a certain button in her collection.
 
-Bree calls her collection the Archive, though never within earshot of the Everlasting Library. To everyone else it looks like chaos: a thimble-sized pearl button sits beside one carved from river-stone, a button from a child's first coat rests against one prised from a soldier's collar. To Bree, the order is perfectly clear. Buttons are kept beside the buttons whose stories they "get on with."
+Bree calls her collection the Archive, though never within earshot of the EverLasting Library. To everyone else it looks like chaos: a thimble-sized pearl button sits beside one carved from river-stone, a button from a child's first coat rests against one prised from a soldier's collar. To Bree, the order is perfectly clear. Buttons are kept beside the buttons whose stories they "get on with."
 
 Among the Threadlings of Frays End it is widely believed that as long as Bree keeps a button, its story cannot be fully lost to the Void. Whether this is true, or simply a comfort people tell each other, no one has proven. The Observatory of the Unseen has noted, without drawing conclusions, that Void Creep seems reluctant to follow her.
 
@@ -110,7 +110,7 @@ Dr. Hester HookenEye, researcher at the [Observatory of the Unseen](https://gith
 - [[The Observatory of the Unseen]] - the University's observatory, before Null took it
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The Void]] - the existential threat to Threadbare
-- [[The Everlasting Library]] - the eternal repository of story at Frays End
+- [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[LoomLit]] - the lost island village of Lake Lucid
 - [[Willomena WanderWeave]] - Chief Cartographer of the University of the Unseen
 - [[The Mythical Meadows]] - home of the myths and folklore of other worlds
