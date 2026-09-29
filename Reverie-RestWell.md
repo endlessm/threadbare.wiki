@@ -1,4 +1,4 @@
-**Name:** Reverie FeatherStitch <br>
+**Name:** Reverie RestWell <br>
 **Title / Role:** Keeper of the Quiet Quilt <br>
 **Species:** Threadling <br>
 **Core Thread:** Imagination <br>
@@ -9,11 +9,11 @@
 ---
 
 > *"You call it drifting off. I call it arriving."* <br>
--- Reverie FeatherStitch
+-- Reverie RestWell
 
 ## Identity
 
-Reverie FeatherStitch is the Keeper of the Quiet Quilt, and the most famous sleeper in *Threadbare*. His realm is the daydream in an idle afternoon, the heavy eyelids while reading in the evening, the long, wandering thought that goes nowhere useful as you stare out of a window in class. He is soft-spoken, unhurried, and has a disconcerting habit of drifting off mid-sentence and finishing it, perfectly, an hour later.
+Reverie RestWell is the Keeper of the Quiet Quilt, and the most famous sleeper in *Threadbare*. His realm is the daydream in an idle afternoon, the heavy eyelids while reading in the evening, the long, wandering thought that goes nowhere useful as you stare out of a window in class. He is soft-spoken, unhurried, and has a disconcerting habit of drifting off mid-sentence and finishing it, perfectly, an hour later.
 
 Reverie lives in the Drowsy Downs, at the edge of the Quiet Quilt: the vast patchwork of fields at the heart of the Downs, in which every patch holds a different dream. Where you choose to lie down will determine the world you wake up in.
 
@@ -22,11 +22,13 @@ He is almost never encountered standing. Wherever you might meet him, whether in
 He wears the colours of the dreamer, soft and fading blues with whites, and a patchwork shawl made from the dreams too small to stitch into the fields. His notebook floats idly beside him, written in handwriting that changes from page to page, because he only ever writes in it while half asleep. No page has ever been finished. Each trails off in a tail of ink.
 
 > *"Lie down for a moment. No, I'm serious. The answer is so much easier to find when you're not looking for it."* <br>
--- Reverie FeatherStitch
+-- Reverie RestWell
 
 ## The Name
 
-Featherstitch is the stitch quilters use to join one patch to the next: a line of small, branching loops that look like a feather laid along the seam. Reverie's are the finest in the Downs, so light that a sleeper never feels one dream give way to another. Threadlings say the name suits him twice over, because anyone who has ever met him has seen him with his cheek on a pillow.
+Threadlings call him RestWell, because no one in *Threadbare* rests as well as Reverie does, and no one is better at helping others to do the same. A night spent anywhere near him is said to be the best night's sleep of your life, and Threadlings still wish each other goodnight with his name: *rest well*. He takes it as the highest compliment there is, and usually falls asleep before he can say thank you.
+
+His craft is the featherstitch, the stitch quilters use to join one patch to the next: a line of small, branching loops that look like a feather laid along the seam. Reverie's are the finest in the Downs, so light that a sleeper never feels one dream give way to another.
 
 ## Keeper of the Quiet Quilt
 
@@ -37,7 +39,7 @@ Those dreams drift loose at the Waking Edge, the border of the Downs where dream
 The keepership of the Quilt is older than any Threadling can recall. It has always passed to whoever in the Downs sleeps most soundly and dreams most kindly, and no one in living memory has ever done either as well as Reverie. The Noddlings say that if you sleep at the Quilt's heart, you will dream a little of everyone who ever dreamed before you, and wake with an idea you could never have had alone. Reverie will neither confirm nor deny it, and usually falls asleep before he can be asked twice.
 
 > *"Some of the best ideas in Threadbare were had with eyes closed. I should know. I was there for most of them."* <br>
--- Reverie FeatherStitch
+-- Reverie RestWell
 
 ## Reverie and the Whispering Wane
 
@@ -46,7 +48,7 @@ Since the Void came, Reverie's work has grown harder, and darker. Where the Void
 For the first time in his long keepership, Reverie has begun to leave the Downs and walk in the waking world, to push back the Void and help keep Threadlings safe in their beds. He is certain that as long as someone somewhere is still dreaming, the Downs can be saved. He is less certain how long that will be.
 
 > *"Don't wake yet. There's no hurry. And besides, this dream hasn't finished telling you what it came to say."* <br>
--- Reverie FeatherStitch
+-- Reverie RestWell
 
 ## Narrative Function
 
