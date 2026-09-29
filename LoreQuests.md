@@ -4,7 +4,7 @@ LoreQuests are the main narrative of Threadbare. LoreQuests are crafted by the T
 
 ## Connections
 
-- [[Page]] - Keeper of the LoreQuests, child of Once
+- [[Rune]] - Keeper of the LoreQuests, child of Once
 - [[Once]] - the FirstSpun of Memory, the Weaver
 - [[Threadbare Plot]] - the main story of the game
 - [[StoryQuests]] - stories from every world, dominion of If
