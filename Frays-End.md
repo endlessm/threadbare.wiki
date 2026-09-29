@@ -11,7 +11,6 @@ Frays End is the last bastion of hope against the ever-encroaching Void - the fi
 - [[Pippa PatchWork]] - Architect of Frays End
 - [[Maud MendWell]] - solitary KnitWitch
 - [[Yearn]] - Keeper of What Is Missed, child of Once
-- [[Halcyon BuntingBright]] - Mistress of Revels of Frays End
 - [[Hearth WickWeaver]] - Lamplighter of Frays End
 - [[StoryWeaver]] - the player, woven when the Weave has need
 - [[Threadbare Plot]] - the main story of the game
