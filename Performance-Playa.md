@@ -57,7 +57,7 @@ The Playa is the loudest of the SunSpun Sands' gathering places, but not the onl
 ## Narrative Function
 
 - **A place to be found.** The Playa is where a StoryWeaver who has lost their way can always find the story they need. It is a natural place for encounters, side quests and allies.
-- **The Canopy and the StoryQuests.** The Playa itself is not a home for the StoryQuests, and its other venues do not host them. Only [[The Canopy of Curiosity]], at the Playa's heart, holds StoryQuests, as a second home alongside [[The Everlasting Library]] in Frays End.
+- **The Canopy and the StoryQuests.** The Playa itself is not a home for the StoryQuests, and its other venues do not host them. Only [[The Canopy of Curiosity]], at the Playa's heart, holds StoryQuests, as a second home alongside [[The EverLasting Library]] in Frays End.
 - **A candidate region for the Spirit arc.** The Playa is one of the candidate regions for the recovery of Ever's Shuttle in Act Two of the [[Threadbare Plot]].
 
 ## Notes for Contributors
