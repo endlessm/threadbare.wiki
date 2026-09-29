@@ -5,7 +5,7 @@ Most often depicted as a woman in flight over a landscape or globe. <br>
 ## Origins
 
 > "A warp on its own is only a harp of threads. It holds the hope of a new world, and the memory of one that might have been. It is Ever who makes it cloth. Breathes life into it. Promises there will be a tomorrow." <br>
--- From the Opus Originalis - The Everlasting Library
+-- From the Opus Originalis - The EverLasting Library
 
 Ever is the last of the FirstSpun to awaken, the three ultimate beings from whom the Great Weave began. When If had spun the first thread, and Once had set it long and taut as warp, Ever took up the shuttle and began their work. Over one thread, under the next, and back again. Each pass bound thread to thread, until the loose lines of the world held together as fabric, and the fabric held together as a world. Then they kept going, and by every account, Ever is going still.
 
@@ -33,7 +33,7 @@ When the FirstSpun wove the first Elders on the Eternal Loom, it was Ever who pa
 
 The oldest stories in Threadbare end with ever after, and the Elders insist that this is not an ending at all. It is a promise. To end a story with ever is to ask Ever to carry it across, from the one who told it to the one who heard it, so that it will outlast its telling.
 
-The Everlasting Library bears Ever's name for the same reason. Every tale kept there is bound by the Thread of Spirit, which the librarians of the Threadbare describe as the thread that gives a story the will to endure. The shuttles of the Eternal Loom, beyond counting, are said to be descended from Ever's own.
+The EverLasting Library bears Ever's name for the same reason. Every tale kept there is bound by the Thread of Spirit, which the librarians of the Threadbare describe as the thread that gives a story the will to endure. The shuttles of the Eternal Loom, beyond counting, are said to be descended from Ever's own.
 
 ## Ever's Gift
 
