@@ -126,7 +126,7 @@ But loss sits at the very heart of *Threadbare*. The Void is the existential thr
 
 **Suggested themes.** Loss in *Threadbare* works best when it is about what remains:
 
-* **Missing someone**, and the longing that proves they mattered (see [[Yearning]])
+* **Missing someone**, and the longing that proves they mattered (see [[Yearn]])
 * **Remembrance**: keeping a person, place or story alive by telling it again (see [[Echo]])
 * **Courage and sacrifice**: choosing to face the Void for the sake of others (see [[Frith FrayWalker]])
 * **Absence in a community**: the empty chair, the song no one else knows the words to
