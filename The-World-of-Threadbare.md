@@ -66,7 +66,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 
 **Children of Once (Memory)**
 - [[Echo]] - LoomWarden, Elder of the Eternal Loom, Guardian of Once's Warp Stones.
-- [[Page]] - Keeper of the LoreQuests, Elder of The Everlasting Library.
+- [[Rune]] - Keeper of the LoreQuests, Carver of Memory, who cut the first marks in stone and wrote the first page in ink.
 - [[Yearn]] - Keeper of What Is Missed, Elder of the Lucent Lakes, Mother of Wisps
 
 **Children of Ever (Spirit)**
@@ -164,7 +164,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Rook RagRavel]] - His Tattered Majesty, the Rag King of the Performance Playa and the Carnival of Curiosity. The silver-tongued, sharp-eyed ringleader who gathers every castoff, stray and forgotten act the world has thrown away and stitches them into the greatest show in Threadbare, and one that never ends.
 - [[Figment LooseEnd]] - Curator of the Archive of the Unfinished at the Everlasting Library, who keeps every idea no one ever finished and gives them away again.
 - [[Reverie FeatherStitch]] - Keeper of the Quiet Quilt in the Drowsy Downs, who stitches unfinished dreams into its patchwork, usually while fast asleep.
-- [[Rune RidgeScribe]] - Last of the Waymakers, who keeps and recarves the waymarks of the WeaveWatch Wale, the oldest marks ever cut into stone in *Threadbare*.
+- [[Page SpineStitch]] - Chief Librarian of the Everlasting Library, keeper of every story ever written and every story yet to be written, and the latest of a long line of SpineStitch librarians.
 - [[Halcyon BuntingBright]] - Mistress of Revels of Frays End, born in the SunSpun Sands. There is no celebration she has not attended, or improved in the retelling.
 - [[Refrain RoundSong]] - Cantor of the Order of the Humming Hem, who teaches the Song Sanctuaries to sing in rounds, and began a round that has never ended.
 - [[Hearth WickWeaver]] - Lamplighter of Frays End, last of the WickWeavers of LoomLit, and keeper of the Book of Keepers of the Hand Binding.
