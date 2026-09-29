@@ -84,7 +84,7 @@ The Troupe is also the crew that runs the entire Performance Playa. In the Canop
 
 ## Muse in the Front Row
 
-[[Muse]], the Elder who keeps the StoryQuests at the Everlasting Library in Frays End, has always been found among the audience at the Performance Playa, and on many nights she can be found in the front row of the Canopy. When a StoryWeaver steps back through a curtain, it is Muse who is first on her feet to applaud.
+[[Muse]], the Elder who keeps the StoryQuests at the EverLasting Library in Frays End, has always been found among the audience at the Performance Playa, and on many nights she can be found in the front row of the Canopy. When a StoryWeaver steps back through a curtain, it is Muse who is first on her feet to applaud.
 
 Muse helps a story get made. Rook makes sure it gets told. The Canopy is where the two meet.
 
@@ -92,11 +92,11 @@ Muse helps a story get made. Rook makes sure it gets told. The Canopy is where t
 
 ## Narrative Function
 
-The Canopy of Curiosity is a second home for the StoryQuests in the main game of *Threadbare*, alongside the Everlasting Library in Frays End, and the place where *Threadbare* most openly celebrates the cultures of every world.
+The Canopy of Curiosity is a second home for the StoryQuests in the main game of *Threadbare*, alongside the EverLasting Library in Frays End, and the place where *Threadbare* most openly celebrates the cultures of every world.
 
 StoryQuests are stories brought into *Threadbare* from all the other worlds, and they are allowed their own visual and audio style. The Canopy gives that a reason inside the world: each curtain leads into a different people's story, so each StoryQuest can look, sound and play like itself.
 
-- **The Everlasting Library remains the first home of the StoryQuests.** In Frays End, [[Muse]] keeps the StoryQuests at [[The Everlasting Library]], and waits there to welcome StoryWeavers back from them. The Canopy does not replace the Library. It is an additional home, where StoryQuests, and especially stories drawn from the cultures of every world, can also be performed.
+- **The EverLasting Library remains the first home of the StoryQuests.** In Frays End, [[Muse]] keeps the StoryQuests at [[The EverLasting Library]], and waits there to welcome StoryWeavers back from them. The Canopy does not replace the Library. It is an additional home, where StoryQuests, and especially stories drawn from the cultures of every world, can also be performed.
 - **The Imagine Isles are the swatch.** The [[Imagine Isles|The Imagine Isles]] remain *Threadbare*'s practice ground, where StoryWeavers learn how the world is made, and the home scene of the StoryQuest Kit.
 - **From curtain to region.** Some cultures already have a whole region of their own in *Threadbare*, such as the [[Diwan Dunes|The Diwan Dunes]], home to the stories of Arabic culture from the world of Earth. A culture whose stories fill many curtains in the Canopy may, in time, grow into a region of its own.
 - **Frays End remains the hub.** The Canopy is a destination at the Performance Playa, not a replacement for Frays End.
@@ -106,7 +106,7 @@ StoryQuests are stories brought into *Threadbare* from all the other worlds, and
 
 The Canopy is an open invitation to bring the stories of your own culture, community and family into *Threadbare*.
 
-- **Your StoryQuest can be an act.** Every StoryQuest is kept at the Everlasting Library. A StoryQuest may also appear in the Canopy as a new curtain around the ring and a new poster on the Playbill, and stories drawn from a culture are especially at home here.
+- **Your StoryQuest can be an act.** Every StoryQuest is kept at the EverLasting Library. A StoryQuest may also appear in the Canopy as a new curtain around the ring and a new poster on the Playbill, and stories drawn from a culture are especially at home here.
 - **Bring the stories you grew up with.** Folktales, legends, festivals, family histories, the tale a grandparent told, the way your community celebrates: the Canopy is made for exactly these. Stories drawn from your own life and heritage are its heart.
 - **Bring your cloth.** Every curtain is a people's own cloth. When designing your StoryQuest, consider the textiles, patterns and colours of the culture it comes from, and how its curtain and poster might look.
 - **Tell it from within.** Tell a culture's story with respect, and ideally from within, or with help from, that community. Avoid stereotypes and caricature, and don't mock real beliefs or religious practices. See [[Content Guidelines]].
@@ -126,8 +126,8 @@ The Canopy does not travel, and it is not coded as any real-world travelling peo
 - [[Performance Playa]] - the Canopy is its fixed heart
 - [[The SunSpun Sands]] - the region around the Playa
 - [[Muse]] - Keeper of the StoryQuests, front row
-- [[StoryQuests]] - kept at the Everlasting Library, and performed in the Canopy
-- [[The Everlasting Library]] - the first home of the StoryQuests, in Frays End
+- [[StoryQuests]] - kept at the EverLasting Library, and performed in the Canopy
+- [[The EverLasting Library]] - the first home of the StoryQuests, in Frays End
 - [[The Diwan Dunes]] - a culture's region of its own
 - [[The Imagine Isles]] - the practice ground, and home of the StoryQuest Kit
 - [[Ever]] - "Ever Onward"
