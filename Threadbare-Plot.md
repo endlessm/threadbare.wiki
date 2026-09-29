@@ -61,7 +61,8 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 - **[[Frith FrayWalker]]** - Elder lost to the Void, met through her letter
 - **The Observist** - a scientist of the University of the Unseen, trapped in the Observatory of the Obscure (name in development)
 - **[[Bree ButtonBoon]]** - the Button Collector, met throughout the journey
-- **[[Page]]** and **[[Muse]]** - keepers of the LoreQuests and StoryQuests
+- **[[Rune]]** and **[[Muse]]** - keepers of the LoreQuests and StoryQuests
+- **[[Page SpineStitch]]** - Chief Librarian of the Everlasting Library, where the StoryWeaver's journey begins
 - **[[Hearth WickWeaver]]** - Lamplighter of Frays End and keeper of the Book of Keepers, who leads the LoomLight's return
 - **[[Yearn]]** - Keeper of What Is Missed, whose trust brings the Wisps to the StoryWeaver
 - **[[Wish Wisps]]** - scattered by the Void and gathered home; one becomes the StoryWeaver's companion, and gifts them its wishes
