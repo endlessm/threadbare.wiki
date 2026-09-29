@@ -57,7 +57,7 @@ Since then, the Library has never stopped growing, and the Threadbare have never
 
 The Threadbare are not merely librarians in the ordinary sense - they are menders, weavers, and shepherds of story, sworn to keep every tale from unraveling into nothing. Membership is not inherited but called; it is said the Library itself chooses its keepers, drawing those with an unusual devotion to stories toward Frays End until they arrive at its doors, often without quite knowing why they came.
 
-Among their ranks are several recognized orders.
+The Threadbare are led by the Chief Librarian, a post held in every generation by a member of the SpineStitch family, and today by [[Page SpineStitch]]. Among their ranks are several recognized orders.
 
 - **The Binders** tend the Stackwood, patching torn covers and re-inking faded pages so that finished tales do not crumble with age.
 - **The Menders** work the Loom Beneath, spinning loose Memory, Imagination, and Spirit back into whole thread for tales that have begun to fray.
@@ -77,7 +77,8 @@ Many mysteries remain even to the Threadbare themselves. No archivist has ever f
 
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
-- [[Page]] - Keeper of the LoreQuests, child of Once
+- [[Page SpineStitch]] - Chief Librarian of the Everlasting Library
+- [[Rune]] - Keeper of the LoreQuests, child of Once
 - [[Figment LooseEnd]] - Curator of the Archive of the Unfinished
 - [[Muse]] - Keeper of the StoryQuests, child of If
 - [[Perrin PageSpun]] - cataloguer of the Everlasting Library
