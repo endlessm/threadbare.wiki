@@ -11,10 +11,10 @@
 
 Long, long ago, so long that no one living remembers it, all of *Threadbare* came to LoomLit once a year.
 
-The LoomLight Festival was *Threadbare*'s great festival of light, a celebration of gratitude, artistry, and every culture woven into the world. Pilgrims crossed the Lucent Lakes by boat, lanterns swinging from their prows, to a village where the sun never rose nor set and the only light came from the Wisps. Nobody paid to enter. Goods were traded for a song, a story, a joke, or just a smile. What survives of it now survives only on paper, in the archives of the Everlasting Library and the blanked shelves of the Lost Library.
+The LoomLight Festival was *Threadbare*'s great festival of light, a celebration of gratitude, artistry, and every culture woven into the world. Pilgrims crossed the Lucent Lakes by boat, lanterns swinging from their prows, to a village where the sun never rose nor set and the only light came from the Wisps. Nobody paid to enter. Goods were traded for a song, a story, a joke, or just a smile. What survives of it now survives only on paper, in the archives of the EverLasting Library and the blanked shelves of the Lost Library.
 
 > "Eleven days we walked to reach the Lakes, and not once were we asked what we had brought to sell. It was enough that each of us brought something of ourselves." <br>
-- Wynn WarpWhistle, pilgrim of the Song Sanctuaries - *A Pilgrim's Reckoning of the Lakes*, the Stackwood, the Everlasting Library
+- Wynn WarpWhistle, pilgrim of the Song Sanctuaries - *A Pilgrim's Reckoning of the Lakes*, the Stackwood, the EverLasting Library
 
 ---
 
@@ -25,7 +25,7 @@ At the bottom of the world, where it was never truly dark, the festival's three 
 **The Night of If** belonged to the children and the dreamers. Sparklers left fizzing tears in the fabric of the air. Shadow puppets told tall tales of giants, wizards, and jesters on the courtyard walls. Comedians wandered the crowds scattering laughter that popped like fireworks on the tongue, and the market stalls sold the frankly unlikely: personal portals, floating foam, and bubbles made only of light that you could hold and throw before they flared and vanished.
 
 > "This night I held a bubble of light so long that it learned my name. Mother says I am to write it down, lest I forget. I shall not forget." <br>
-- Tuppence TwillTuck, aged six - a child's festival diary, the Hall of Half-Told Things, the Everlasting Library. *Archivist's note: the remaining pages are blank.*
+- Tuppence TwillTuck, aged six - a child's festival diary, the Hall of Half-Told Things, the EverLasting Library. *Archivist's note: the remaining pages are blank.*
 
 **The Night of Once** belonged to the storytellers. Campfires burned along every street, each with a storyteller at a handloom, stitching ancient tales in real time from glistening threads of Memory. Every story began with *once upon a time*, asking Once to lend it a warp thread. Before a dawn that never came, each family floated a lantern on the lake carrying the name of someone they wished remembered, and the petals of LanternLace, StarWeave, and ShimmerStitch were laid across the ponds in shifting mosaics of light. Even the visiting Hushrooms took part, their crowns pulsing with borrowed glow.
 
@@ -61,7 +61,7 @@ Bobbin meant no harm, and that is exactly what makes the story so unsettling. Th
 - [The Great Weaving](The-Great-Weaving) - what the three nights re-told
 - [Bobbin Blench](Bobbin-Blench) - the last keeper
 - [The Legacy of Bobbin Blench](The-Legacy-of-Bobbin-Blench) - Noria NeedleNest's account
-- [The Everlasting Library](The-Everlasting-Library) and [The Lost Library](The-Lost-Library) - where the festival's records are kept
+- [The EverLasting Library](The-EverLasting-Library) and [The Lost Library](The-Lost-Library) - where the festival's records are kept
 - [The Song Sanctuaries](The-Song-Sanctuaries) - where the songs were commissioned
 - [Hushrooms](Hushrooms) - visiting guests
 - [The Void](The-Void) - born of the last festival
