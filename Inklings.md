@@ -1,7 +1,7 @@
 See also: [[The Ink Well]] · [[InkKeepers]] · [[ReedKin]] · [[InkDrinkers]] · [[The Void]]
 
 > "Every bottle's full of wee lives, love. Treat the ink kindly and it'll treat your story kindly back." <br>
-- Ossian OakGall - InkKeeper of the Lower Keep
+-- Ossian OakGall - InkKeeper of the Lower Keep
 
 *Classification: Creature of magic. Primary range: the Ink Well, and every written page in Threadbare. Diet: ideas.*
 
