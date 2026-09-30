@@ -129,7 +129,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Storyvores]] - Savage, goblin-like creatures made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
 - [[Memory Moths]] - Tiny flying creatures with pages for wings, carrying the missing parts of unfinished stories to StoryWeavers.
 - [[Noddlings]] - Small, soft, sleepy creatures who live inside sleep itself, stitching the dreams they visit onto patches that are sewn into the Quiet Quilt of the Drowsy Downs.
-- [[Inklings]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
+- [[Inkling]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
 
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers woven on the Eternal Loom by the FirstSpun, bearing books that contain the last remaining stories of Threadbare.
