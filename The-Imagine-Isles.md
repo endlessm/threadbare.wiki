@@ -16,7 +16,7 @@ The Imagine Isles are a scattered archipelago adrift in the Sea of Sagas, far to
 Every region of Threadbare is woven from a fabric of its own. The Memoir Mines are dense with Memory. The Song Sanctuaries hum with Spirit. The Imagine Isles are the thinnest and least settled cloth in the world: gossamer Imagination, still loose on the loom. That makes them unlike anywhere else. Other regions are places to be saved. The Isles are where StoryWeavers learn *how*.
 
 > "This is a place of creativity, play, and experimentation!" <br>
-- The Basics Keeper, greeting a new StoryWeaver on the Selvedge Strand
+-- The Basics Keeper, greeting a new StoryWeaver on the Selvedge Strand
 
 ---
 
