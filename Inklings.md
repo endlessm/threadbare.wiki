@@ -60,7 +60,7 @@ The [[InkDrinkers]] are worse. When they sink their needled mouths into a page a
 What the InkKeepers do know is that copying helps. When Yarnlings on copy-nights recopy a fading line onto new cloth, the fresh Inklings in the new ink take up the old idea and hold it again. A story copied is a story given new lives to carry it.
 
 > "I have looked for them through every lens the University owns. I have never seen one. But I have never once finished a paragraph without them, either." <br>
-- Tamsin TallyStitch - Observist of the University of the Unseen
+-- Tamsin TallyStitch - Observist of the University of the Unseen
 
 ---
 
