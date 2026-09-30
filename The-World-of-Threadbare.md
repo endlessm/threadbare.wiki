@@ -82,10 +82,10 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[The Song Sanctuaries]] - Beautiful and fertile land where almost everything communicates in song. Plants, animals, and of course, people. Their earliest tribal stories told through rhyme and lyric.
 - [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Frays End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.
 - [[The Drowsy Downs]] - A land of soft, rolling hills rumpled like a duvet, where dusk lingers longest and dreams go when they are dreamed. Home of the Noddlings, the Counting Sheep, and Reverie RestWell, Keeper of the Quiet Quilt, who stitches unfinished dreams into the great patchwork of the Quiet Quilt.
-- [[The Imagine Isles]] - A remote and mysterious archipelago far off the Western coast, where they say you can will to life anything you can imagine. Also the location of the Dev Islands. 
+- [[The Imagine Isles]] - A remote and mysterious archipelago adrift in the Sea of Sagas, far to the West of Frays End, where they say you can will to life anything you can imagine. Home to the Dev Archipelago.
 - [[The WeaveWatch Wale]] - A vast mountain range crowning the top of the Great Weave. Home to the Absurdity Abyss and the Observatory of the Obscure, home to Null.
 - [[The Absurdity Abyss]] - An all consuming Void pit in the WeaveWatch Mountains. Where the ruined Observatory of the Obscure perches - lair of Null and the Obscurists.
-- [[The SunSpun Sands]] - A seemingly endless desert region of Threadbare, cast in eternal sunshine, within which can be found the fabled Performance Playa, the Diwan Dunes, the SunBleached Bookshop, and the Ballad Barrens.
+- [[The SunSpun Sands]] - A seemingly endless desert region of Threadbare, cast in eternal sunshine, within which can be found the fabled Performance Playa, the Diwan Dunes, the SunBleached Bookshop, and the Ballad Barrens. Bordered to the East by the Odyssey Ocean.
 - [[The Forgotten Forests]] - Dark woodland regions on the fringes of Void influence.
 - [[The Parable Pass]] - A crossing point referenced in accounts of Void events.
 - [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now wholly consumed by The Void, and beyond reach.
@@ -101,6 +101,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 ### Oceans, Seas, and Rivers
 - [[The Odyssey Ocean]] - A vast ocean to the East, beyond and bordering the SunSpun Sands, stretching past the edge of every map. The Sea of Sagas will tell you a story. The Odyssey Ocean will make you one. It has never kept a traveller, only kept them waiting.
 - [[The Sea of Sagas]] - A vast sea to the West of Frays End. A seemingly endless expanse of water on which every wave is a unique story, carrying boats, and the occasional swimmer. Home to the mysterious Imagine Isles, and the Dev Archipelago within them.
+- [[The Sea of Stolen Dreams]] - A small, quiet sea within the Drowsy Downs, where every dream forgotten on waking rolls downhill to rest, glittering beneath the surface like stars.
 
 ### Key Locations
 - [[The Eternal Loom]] - The Eternal Loom is the beating heart of Threadbare. Considered it's greatest structure and most ancient institution. The living mechanism through which the world's stories are woven into reality itself. It is at once a building, a philosophy, and a force. To stand inside it is to stand inside the world's will to continue existing. Charge of the Elders. 
@@ -110,7 +111,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Performance Playa]] - The stage of all worlds, and the beating heart of the SunSpun Sands. An opulent city of stages that reinvents itself every night, held together with string by Rook RagRavel and the Tattered Troupe, with the Canopy of Curiosity at its heart. 
 - [[The Canopy of Curiosity]] - The circus of the Performance Playa, and the one tent there that never changes shape. Behind each curtain around its ring waits a story from a different culture, and a home for StoryQuests alongside the EverLasting Library. 
 - [[The Diwan Dunes]] - A StoryQuest region dedicated to stories of Arabic culture from the world of Earth.
-- [[The Dev Archipelago|The Imagine Isles]] - A series of islands within the Imagine Isles, and Threadbare's learning and exploration zone for game development learners. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
+- [[The Dev Archipelago|The Imagine Isles]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Joined to Frays End by a single bridge. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 
 ### Key Events
 - [[The LoomLight Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
