@@ -22,17 +22,17 @@ She is bright, bubbly and endlessly sentimental, prone to happy tears at graduat
 
 The halcyon is a small, bright-winged bird of the old songs, that nested on the open water in the depths of winter. For as long as it sat on its nest, the winds dropped and the waves lay still, and there were seven days of calm in the middle of the stormiest season. Threadlings came to call any golden, peaceful time *halcyon days*, and Halcyon was named for the bird.
 
-HeyDay she earned. A heyday is a time at its very best, and it is the only kind of time she has ever wanted to study. Her students say the name suits her twice over, because every one of her lectures begins with a cheerful *"Hey!"*, and they end, as often as not, in applause.
+A heyday is a time at its very best, and it is the only kind of time she has ever wanted to study. Her students say the name suits her twice over, because every one of her lectures begins with a cheerful *"Hey!"*, and they end, as often as not, in applause.
 
 ## Through the Looking-Back Glass
 
-Before the arrival of Null and the Obscurists, Halcyon kept her study high in the Observatory of the Unseen, the University's crowning campus in the WeaveWatch Wale. While the Observists around her aimed their telescopes at the soft blank places where stories used to be, Halcyon built one that looked the other way: backwards.
+Before the arrival of Null and the Obscurists, Halcyon kept her study high in the Observatory of the Unseen, the University's crowning campus in the WeaveWatch Wale. While the Observists around her aimed their telescopes at the soft blank places where stories used to be, Halcyon built one that looked the other way: backwards. Named the 
 
 The Looking-Back Glass was her life's great work, and the most famous instrument ever made at the Observatory. Through its eyepiece, a patient historian could watch the past as it happened: a coronation, a harvest dance, the first lantern of a festival long gone. Scholars travelled from every corner of *Threadbare* to take a turn at it, and came away with tears in their eyes.
 
 Famously, the lenses of the Glass were ground from glass tinted with an ethereal glitter, a very subtle pink that most never noticed at all. Halcyon has never said where the glitter came from. Very few of those who have looked through the Glass have stopped to wonder whether it might be the reason the past always seemed so much brighter through it than it ever was in truth. Halcyon, if she knows, has never said that either.
 
-When Null and the Obscurists came to the Observatory of the Unseen, and it became the Observatory of the Obscure, the Looking-Back Glass was left behind. Halcyon came down from the mountain carrying only one spare lens. She had it set into a pair of spectacles, and she has looked at the world through rose-tinted glasses ever since. Nobody knows what has become of the Glass itself. Halcyon likes to think it is still up there, pointing at a brighter day, and that no Obscurist has ever dared to look through it.
+When Null and the Obscurists came to the Observatory of the Unseen, and it became the Observatory of the Obscure, the Looking-Back Glass was left behind, lenses removed. Halcyon came down from the mountain carrying them. She had them set into a new telescope on the roof of the EverLasting Library, and she has looked at the world through rose-tinted glasses ever since. Nobody knows what has become of the Glass itself. Halcyon likes to think it is still up there, pointing at a brighter day, and that no Obscurist has ever dared to look through it.
 
 ## Halcyon and the KnitWitches
 
@@ -51,7 +51,7 @@ The Obscurists have a denial for every one of her gifts. Null's *None* teaches t
 
 ## Depictions
 
-Halcyon is almost always pictured mid-laugh, at a lectern or with a pair of knitting needles, and never without her rose-tinted spectacles. She wears an academic gown trimmed with ribbons and bunting, and a small bright-blue feather in her collar, in memory of the bird. She carries a scrapbook of history's good days, crammed with pressed flowers, ribbons, invitations and ticket stubs, and every entry is written in the present tense, as though it were still happening.
+Halcyon is almost always pictured in her rose-tinted spectacles, or looking through a telescope with a bulbous punk lens. She wears a white academic gown trimmed with pink ribbons and bunting, adorned with a pattern of pink clocks. She carries a scrapbook of history's good days, crammed with pressed flowers, ribbons, invitations and ticket stubs, and every entry is written in the present tense, as though it were still happening.
 
 ## Narrative Function
 
