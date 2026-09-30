@@ -1,7 +1,7 @@
 **Name:** The Imagine Isles <br>
 **Type:** Region (archipelago) <br>
-**Also Known As:** The Dev Archipelago, a series of islands within the Imagine Isles. Formerly Dev Island (see *A Note on Names*) <br>
-**Location:** Adrift in the deep currents of the Void, beyond the tattered hem of the Fraying. One shore is tethered to Frays End by a single bridge <br>
+**Also Known As:** Occassionally referred to as the Dev Islands, in relation to the small collection of island here dedicated to game de (see *A Note on Names*) <br>
+**Location:** Adrift in the deep currents of the Void, far beyond the tattered hem of the Fraying. <br>
 **Core Thread:** Imagination <br>
 **Patron:** If, the Spinner of What Might Be <br>
 **Notable Inhabitants:** Venture (the Elder of the Isles), the Island Keepers, the Imagine Islander, the String-Stealing Sheep <br>
@@ -9,9 +9,9 @@
 
 ---
 
-Every weaver who has ever made something worth keeping first made something worth throwing away.
+Every weaver who has ever made something worth keeping, first made something worth throwing away.
 
-The Imagine Isles are a scattered archipelago adrift in the deep currents of the Void, far beyond the tattered hem of the Fraying. No two travellers describe them alike. The islands shift to the shape of whatever a wandering mind dares to dream: castles spun from cloud, beasts of impossible feather and scale, oceans that flow uphill. Wishes spoken on their shores have been known to grow legs and walk away.
+The Imagine Isles are a scattered archipelago adrift in the Sea of Sagas. No two travellers describe them alike. The islands shift to the shape of whatever a wandering mind dares to dream: castles spun from cloud, beasts of impossible feather and scale, rivers that flow uphill. Wishes spoken on their banks have been known to grow legs and walk away.
 
 Every region of Threadbare is woven from a fabric of its own. The Memoir Mines are dense with Memory. The Song Sanctuaries hum with Spirit. The Imagine Isles are the thinnest and least settled cloth in the world: gossamer Imagination, still loose on the loom. That makes them unlike anywhere else. Other regions are places to be saved. The Isles are where StoryWeavers learn *how*.
 
