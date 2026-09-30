@@ -99,7 +99,8 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[LinenVille]] - A quiet, sun-bleached town of spinners and bleachers, where every history is folded neatly on the shelves of the Press, kept with great care and almost never told.
 
 ### Oceans, Seas, and Rivers
-
+- [[The Odyssey Ocean]] - A vast ocean to the East, beyond and bordering the SunSpun Sands, stretching past the edge of every map. The Sea of Sagas will tell you a story. The Odyssey Ocean will make you one. It has never kept a traveller, only kept them waiting.
+- [[The Sea of Sagas]] - A vast sea to the West of Frays End. A seemingly endless expanse of water on which every wave is a unique story, carrying boats, and the occasional swimmer. Home to the mysterious Imagine Isles, and the Dev Archipelago within them.
 
 ### Key Locations
 - [[The Eternal Loom]] - The Eternal Loom is the beating heart of Threadbare. Considered it's greatest structure and most ancient institution. The living mechanism through which the world's stories are woven into reality itself. It is at once a building, a philosophy, and a force. To stand inside it is to stand inside the world's will to continue existing. Charge of the Elders. 
