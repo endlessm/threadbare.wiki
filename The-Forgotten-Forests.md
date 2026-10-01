@@ -8,3 +8,5 @@ The Forgotten Forests stretch dark and tangled along the ragged borders of the V
 - [[LoomLit]] - the lost island village of Lake Lucid
 - [[The Void]] - the existential threat to Threadbare
 - [[The Fraying]] - the ever-encroaching borderland of the Void
+- [[Unread Trees]] - the story-holding trees of the forests
+- [[FableFerns]] - which grow at the forests' edges
