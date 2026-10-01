@@ -20,7 +20,7 @@ Peg PomPocket is the PomPuff Collector of HemHollow, a small town on the frayed 
 
 ## Appearance
 
-Peg is round, rosy and always slightly out of breath, as though she has just been chasing something across a field, which she usually has. She wears a knitted bobble hat with a PomPuff growing on top of it (it took root years ago, and she has never had the heart to move it), and a long striped scarf wound twice around her nose and mouth. The scarf is not for the cold. It is so that she can gather PomPuffs all day without breathing in their StorySpores and wandering off into someone else's adventure.
+Peg is round, rosy and always slightly out of breath, as though she has just been chasing something across a field, which she usually has. She wears a knitted bobble hat with a PomPuff growing on top of it (it took root years ago, and she has never had the heart to move it), a long striped scarf, and, most famously of all, a wooden clothes peg clipped firmly on the end of her nose. The peg is not decoration. It is so that she can gather PomPuffs all day without breathing in their StorySpores and wandering off into someone else's adventure. It gives her voice a cheerful, slightly honking sound that every Patchling in HemHollow can imitate, and plenty of Threadlings will tell you it is how she got her name, though Peg insists she was called Peg long before she ever needed one.
 
 On her back she carries the PuffSack, an enormous patchwork bag with a drawstring top, and a soft, constant *puff...pom!* follows her wherever she goes as its contents jostle against one another. [[BobbleBleats]] follow her too, in a hopeful line, in case she drops one.
 
@@ -77,12 +77,14 @@ Peg still collects PomPuffs, and still keeps one in her pocket for any Patchling
 
 - **"Feed it a PomPuff."** In HemHollow, this is what you say about any problem that looks too big to fight. Find out what it wants, give it far too much, and wait for it to nod off.
 - **The Snoring Siege** is one of the few Storyvore stories in *Threadbare* in which no story was lost at all, and so Threadlings tell it to Patchlings who are frightened of the dark.
+- **"Peg your nose."** HemHollow's way of telling someone to keep their wits about them and not get carried away.
 - **The PomPuff on Peg's hat** is said to hold the story of the Snoring Siege itself. Peg has never let anyone tap it to find out.
 
 ## Gameplay Notes
 
 - **Quest giver.** Peg is a natural quest giver for Storyvore encounters, teaching the player to lure Storyvores with PomPuffs rather than fight them.
 - **Lure and sleep.** Laying a trail of PomPuffs can lead Storyvores away from a story, and a Storyvore that eats enough of them falls asleep, so the player can slip past.
+- **The nose peg.** A clothes peg, given by Peg, could let the player walk through clouds of StorySpores without being carried off into a story.
 
 ---
 
