@@ -8,4 +8,4 @@ The Memoir Mines burrow deep beneath the bones of Threadbare - a labyrinth of tu
 - [[Rune]] - Keeper of the LoreQuests and Carver of Memory, child of Once
 - [[Once]] - the FirstSpun of Memory, the Weaver
 - [[The Void]] - the existential threat to Threadbare
-- [[Flora and Fauna]] - including the LanternLichen that lights the tunnels
+- [[LanternLichen]] - the glowing lichen that lights the tunnels
