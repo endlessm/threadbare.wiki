@@ -91,4 +91,4 @@ Not every KnitWitch keeps a circle. Some, like [[Maud MendWell]], are solitary w
 - [[Threadlings]] - the people of Threadbare
 - [[The Void]] - the existential threat to Threadbare
 - [[Hushrooms]] - watchful fungi that warn of danger
-- [[ThimbleToadstools]] - the thimble-shaped toadstools of KnitWitch gardens
+- [[ThimbleStools]] - the thimble-shaped toadstools of KnitWitch gardens
