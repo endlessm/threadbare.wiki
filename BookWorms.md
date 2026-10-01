@@ -22,6 +22,7 @@ TBC
 
 - [[The EverLasting Library]] - the eternal repository of stories
 - [[The World of Threadbare]] - the lore, landscape and denizens of Threadbare
+- [[BookBrackets]] - the shelf-like fungi BookWorms rest on
 
 ---
 
