@@ -79,13 +79,13 @@ The Void does not come alone. Swarms of [[InkDrinkers]] rise from its edges in l
 
 The InkKeepers are no fighters. A swarm is always bigger than it looks, and there are always more behind it, so those who know the Ink Well never go near a feeding swarm if they can help it, and every open page is covered long before dusk. They keep the Well the way a beekeeper keeps a hive, with patience, routine, and care:
 
-- **Ward-herbs** grow in pots along every stilt and railing, and InkKeepers rub the pungent leaves on corks and page edges to hide the scent of ink.
-- **Gall-smoke lanterns**, burning the bark of the gall-oak, hang along the punt routes. The InkDrinkers cannot abide the smell.
+- **WardWort** grows in pots along every stilt and railing, and InkKeepers rub the pungent leaves on corks and page edges to hide the scent of ink.
+- **Maple-smoke lanterns**, burning the bark of the MordantMaple, hang along the punt routes. The InkDrinkers cannot abide the smell.
 - **Veil-cloth**, a fine gauze traded from the KnitWitches, is draped over drying lines, writing desks, and the oldest of the house walls. It stops a blob as well as a swarm.
 - **Reed-chimes** hang from every Keep, so the swamp air never goes still, and the InkDrinkers struggle to settle.
 - **Stoppered springs** keep the swarms from gathering. Every bottle is corked, and every spring not being drawn is covered, because open, still ink is where the InkDrinkers settle to feed.
 
-At dusk comes the Evening Stopper. The InkKeepers make their quiet rounds of the springs, corking and covering each one, lighting the gall-smoke lanterns as they go. Then the swamp falls silent, and the Keeps get loud.
+At dusk comes the Evening Stopper. The InkKeepers make their quiet rounds of the springs, corking and covering each one, lighting the maple-smoke lanterns as they go. Then the swamp falls silent, and the Keeps get loud.
 
 Every night, the Keeps fill with stories told aloud: tall tales, old ballads, half-finished Yarnling adventures, and arguments about all three. It is not only for fun, though the InkKeepers would never admit otherwise. A spoken story has no ink to drink, and a Keep full of stories is the one place in the swamp the InkDrinkers never trouble.
 
@@ -176,6 +176,6 @@ The [[StoryWeaver]] who comes to the Ink Well must look carefully: every word st
 - [[Core Threads]] - Memory, Imagination and Spirit
 - [[The Song Sanctuaries]] - the land where everything sings
 - [[The University of the Unseen]] - the scientific and academic heart of Threadbare
-- [[Ink Well Reeds]], [[Gall-Oak]] and [[Ward-Herbs]] - the plants of the Ink Well
+- [[Ink Well Reeds]], [[MordantMaples]] and [[WardWort]] - the plants of the Ink Well
 
 ← [[The World of Threadbare]] | Region
