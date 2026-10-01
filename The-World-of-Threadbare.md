@@ -201,6 +201,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Halcyon HeyDay]] - Professor of History at the University of the Unseen, historian of brighter times, and maker of the Looking-Back Glass, a telescope that sees into the past through faintly rose-tinted lenses.
 - [[Refrain RoundSong]] - Cantor of the Order of the Humming Hem, who teaches the Song Sanctuaries to sing in rounds, and began a round that has never ended.
 - [[Hearth WickWeaver]] - Lamplighter of Frays End, last of the WickWeavers of LoomLit, and keeper of the Book of Keepers of the Hand Binding.
+- [[Peg PomPocket]] - The PomPuff Collector of HemHollow, who lured a pack of Storyvores into a cage with PomPuffs and lowered them back into the Void, saving the town and its library in the Snoring Siege.
 
 ---
 
