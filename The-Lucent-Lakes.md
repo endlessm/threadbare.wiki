@@ -81,4 +81,4 @@ For contributors, the Lucent Lakes must not be used as a present-day setting for
 - [[The Forgotten Forests]] - among which the Lakes once lay
 - [[Yearn]] - who keeps faith with the Lakes from Frays End
 - [[Halcyon HeyDay]] - who remembers their long, laughing evenings
-- [[Flora and Fauna]] - including LanternLace, StarWeave and ShimmerStitch
+- [[LanternLace]], [[StarWeave]] and [[ShimmerStitch]] - the luminescent flowers of the Lakes
