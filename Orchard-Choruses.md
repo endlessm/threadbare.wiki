@@ -26,7 +26,7 @@ When the Void comes close, the orchards are among the first to falter. An orchar
 
 - [[The Song Sanctuaries]] - the land where everything sings
 - [[SeedSingers]] - who sing the living world into being
-- [[Medicine-Groves]] - their healing cousins
+- [[SalveSallows]] - their healing cousins
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 
 ---
