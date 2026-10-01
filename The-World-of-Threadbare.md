@@ -141,6 +141,9 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[BookWorms]] - Worms that live in the fabric of the world and feed on narrative. The holes they leave behind are portals.  
 - [[CapyCorn]] - Capybaras with a single unicorn horn. Calm, gentle, and friends to every creature in Threadbare.  
 
+### Flora and Fauna
+- [[Flora and Fauna]] - The plants and creatures of Threadbare, all in one place: WonderBlooms, HummingBells, FableFerns, LanternLichen, PinCushion Prickles, the lost flowers of the Lucent Lakes, and an index of every creature in the world.
+
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers woven on the Eternal Loom by the FirstSpun, bearing books that contain the last remaining stories of Threadbare.
 - [[The Fray]] - The collective name for the creatures born from The Fraying. Enemies of the StoryWeaver. Mischievous denizens of the Void. 
