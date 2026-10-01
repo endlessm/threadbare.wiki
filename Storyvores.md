@@ -11,7 +11,8 @@ Storyvores are savage, goblin-like creatures who hunt the frayed roads of Thread
 - [[InkDrinkers]] - Void creatures that drain ink
 - [[The Void]] - the existential threat to Threadbare
 - [[StoryWeaver]] - the player, woven when the Weave has need
-- [[Peg PomPocket]] - who lured a pack of Storyvores into a cage with PomPuffs, in the Snoring Siege of HemHollow
+- [[Peg PomPocket]] - who lured a pack of Storyvores into a cage of PomPuffs in the Battle of HemsHollow
+- [[The Battle of HemsHollow]] - the night a whole town outwitted the Storyvores
 
 ---
 
