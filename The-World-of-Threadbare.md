@@ -160,7 +160,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[WardWort]] - A pungent herb grown by the InkKeepers to hide the scent of ink from InkDrinkers.
 - [[ButtonBerries]] - Small, round fruits of LoomLit, baked into the ButtonBerry pies of Thread Crumbs.
 - [[FoldFlax]] - The blue-flowering flax of LinenVille, which folds itself down each evening and is spun into its famous white linen.
-- [[ThimbleToadstools]] - Tiny thimble-shaped toadstools of KnitWitch gardens, which catch raindrops for small creatures to drink.
+- [[ThimbleStools]] - Tiny thimble-shaped toadstools of KnitWitch gardens, holes and dents and all, which catch raindrops for small creatures to drink.
 - [[PomPuffs]] - Woolly pompom fungi of the Imagine Isles that puff out giggle-making clouds of coloured fluff. The sheep's favourite football.
 - [[CrochetCaps]] - Lacy white mushrooms of the Forgotten Forests, whose crochet patterns are never repeated.
 
