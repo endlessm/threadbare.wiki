@@ -4,7 +4,7 @@
 **Location:** West of Frays End, stretching to the Tattered Hem, where the sea frays into the deep currents of the Void <br>
 **Core Thread:** Imagination, with Memory in its depths <br>
 **Patron:** If, the Spinner of What Might Be, though Once is said to keep the seabed <br>
-**Notable Inhabitants:** The Tidetellers, the Serial Serpent, the Tomewhales, Plotopuses, ThimbleCrabs, Blurbfish <br>
+**Notable Inhabitants:** The Tidetellers, the Tomewhales, ThimbleCrabs, Blurbfish <br>
 **Notable Places:** The Last Lighthouse, the Hem Harbour, the Riddle Reef, the Cliffhangers, the Undercloth, the Tattered Hem, the Imagine Isles <br>
 **Themes:** Adventure, Epic, Voyage, Retelling, Wonder <br>
 
@@ -103,17 +103,11 @@ The most famous of them is **Captain Maren CableKnit**, harbourmaster of the Hem
 
 The Sea of Sagas is full of life, and much of it is full of stories. Its creatures are cared for fiercely by the Tidetellers, and nothing in the sea is ever hunted, netted, or harmed. Sailors say you do not catch anything in the Sea of Sagas. You only meet it.
 
-**The Serial Serpent** - A sea serpent so enormous that no one has ever seen the whole of it at once. Each sighting shows only one part - a coil here, a fin there, a great curious eye rising out of the fog - and so sailors number their sightings like episodes. The Tidetellers are currently arguing about whether they are up to episode four hundred or four hundred and one. The Serpent is gentle, shy, and endlessly curious. It follows boats for miles in the hope that someone on deck will tell it what happens next.
-
 **The Tomewhales** - Vast, slow, ancient whales whose hides are covered in barnacles shaped like letters. A Tomewhale's song is a single saga that takes a whole year to sing, and pods sing to one another across the sea, passing the oldest stories in *Threadbare* from one end of the water to the other. They are the only creatures who dive all the way to the Undercloth, and when they surface, they bring the old stories up with them.
-
-**Plotopuses** - Clever, mischievous octopuses with eight arms, each of which is always busy with a different storyline. They love nothing more than sneaking aboard a boat at night and swapping the endings of the stories in the captain's logbook. A Tideteller who wakes to find their adventure now ends with a wedding, a dragon, and a surprise pie knows exactly who has been visiting.
 
 **ThimbleCrabs** - Tiny hermit crabs who make their homes in lost thimbles, washed-up buttons, and the occasional abandoned inkwell. They are fussy about their houses and will trade up whenever something better washes ashore. [[Bree ButtonBoon]] is known to visit the beaches of the Hem Harbour, and is thought to be the only trader in *Threadbare* who has ever done business with a ThimbleCrab and come out even.
 
 **Blurbfish** - Small, round fish that puff themselves up when startled and, while puffed, recite the most exciting parts of whatever story they swam through last, with none of the boring bits. Fishermen say you should never trust a Blurbfish's review.
-
-**Footnotes** - Shoals of tiny silver fish that dart along in the wake of bigger waves. They are not important, exactly, but the sea would not be the same without them.
 
 ---
 
@@ -142,7 +136,7 @@ The Sea of Sagas is a playful, open setting for StoryQuests and LoreQuests alike
 - **Stories from every shore.** Because the sea carries stories from one land to another, it is a natural home for sea stories and seafaring folklore from every culture of Earth, retold in *Threadbare*'s own voice.
 - **Creatures of the deep are gentle.** The sea's creatures may be enormous, mysterious, mischievous, or a little bit spooky in the fog, but they are never cruel, and they are never hurt. Nothing is hunted, netted, or harmed. See the [[Content Guidelines]].
 - **No one is ever lost at sea.** Boats may be becalmed in the Slack, spun round by a Riddle, or stranded at the top of a Cliffhanger, but the sea always brings its travellers home. Boats may be taken by the Void, gently and in the world's own language, but never wrecked, sunk, or drowned.
-- **New creatures and new waves are welcome.** New creatures should follow the [[Naming Conventions]], pairing a story or craft word with a familiar sea creature (Blurbfish, Plotopus, ThimbleCrab).
+- **New creatures and new waves are welcome.** New creatures should follow the [[Naming Conventions]], pairing a story or craft word with a familiar sea creature (Blurbfish, Tomewhale, ThimbleCrab).
 
 ---
 
@@ -161,3 +155,4 @@ The Sea of Sagas is a playful, open setting for StoryQuests and LoreQuests alike
 - [[The Sea of Stolen Dreams]] - the small, quiet sea of the Drowsy Downs
 - [[The Odyssey Ocean]] - the vast ocean to the East, beyond the SunSpun Sands
 - [[Content Guidelines]] - including the rules on animals, loss, and the Void
+- [[Flora and Fauna]] - the plants and creatures of Threadbare
