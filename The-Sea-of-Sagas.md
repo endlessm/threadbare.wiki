@@ -155,4 +155,3 @@ The Sea of Sagas is a playful, open setting for StoryQuests and LoreQuests alike
 - [[The Sea of Stolen Dreams]] - the small, quiet sea of the Drowsy Downs
 - [[The Odyssey Ocean]] - the vast ocean to the East, beyond the SunSpun Sands
 - [[Content Guidelines]] - including the rules on animals, loss, and the Void
-- [[Flora and Fauna]] - the plants and creatures of Threadbare
