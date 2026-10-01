@@ -44,6 +44,7 @@ While PomPuffs and other fungi have not been observed in the Void, those found o
 - [[BobbleBleats]] - the sheep who use them as footballs
 - [[Hushrooms]] - the sentient fungi of *Threadbare*, who are creatures rather than plants
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
+- [[Peg PomPocket]] - the PomPuff Collector of HemHollow, heroine of the Snoring Siege
 
 ---
 
