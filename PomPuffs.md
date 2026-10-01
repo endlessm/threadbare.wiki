@@ -1,7 +1,7 @@
-> "If it's round and woolly and it rolls, the sheep will find it." <br>
--- An Islander saying
+> "Those PomPuffs are a menace, I stood on one today and spend most of the morning just trying to find my way out of a YarnFairytale!" <br>
+-- Full
 
-PomPuffs are round, woolly fungi that look exactly like the pompoms on the top of a knitted hat. They grow in bright clusters across [[The Imagine Isles]], and they are the favourite toy of every [[BobbleBleats|BobbleBleat]] on the islands.
+PomPuffs are round, woolly fungi that look exactly like the pompoms on the top of a knitted hat. They grow in bright clusters across Threadbare, and they are the favourite food of every [[BobbleBleats|BobbleBleat]].
 
 ---
 
@@ -10,26 +10,26 @@ PomPuffs are round, woolly fungi that look exactly like the pompoms on the top o
 | | |
 |---|---|
 | **Core Thread** | Imagination |
-| **Found** | [[The Imagine Isles]], most of all in the grassy fields where the sheep play |
-| **Known for** | Puffing out clouds of soft, giggle-making fluff |
+| **Found** | All over Threadbare, most of all in the grassy fields where the sheep play |
+| **Known for** | Puffing out clouds of stories |
 
 ---
 
 ## Appearance
 
-PomPuffs come in every colour a knitter could want: cherry red, mustard yellow, sky blue, and stripes when the island is feeling generous. Each one is perfectly round and as soft as wool, and no two clusters are ever quite the same colour.
+PomPuffs come in every colour a knitter could imagine: cherry red, mustard yellow, sky blue, and covered in spots and stripes all manner of other patterns. No two clusters are ever quite the same colour.
 
-## Puff!
+## StorySpores!
 
-Tap a PomPuff, or roll it, or sit on it by accident, and it gives a soft *puff!* and sends up a little cloud of coloured fluff. The fluff drifts away on the breeze like dandelion seeds, and wherever it lands, a new PomPuff will grow. It is entirely harmless, but it tickles, and anyone caught in a cloud of it tends to start giggling and find it very hard to stop.
+Tap a PomPuff, with your foot, or sit on it by accident, and it gives a soft *puff...pom!* and sends up a little cloud of bright and varied colour. These StorySpores drift away on the breeze like dandelion seeds, and wherever they land, a new PomPuff cluster will eventually grow. Get caught in that cloud, and you will find yourself transported to an entirely different world - inside a story. While you might feel like you've been in there for hours or even days, on some grand adventure solving puzzles, battling InkDrinkers, sneaking past Storyvores, or flying on a Woevern, Time back in Threadbare has barely moved at all. To passers by you will merely appear stand still a moment before coughing and moving on, when in fact, you will believe you've lived a heroes life and saved an entire world before breakfast. It is not uncommon for Patchlings on their way to school to purposefully kick a cluster or two.
 
-## The Sheep's Favourite Toy
+## PomPuffs and Storyvores
 
-The sheep of the Imagine Isles, who already play tug-of-war and keep a volleyball match going that nobody can remember starting, adore PomPuffs. They nose them along the shoals and across the fields like footballs, puffing clouds of colour as they go, and the Islanders can tell where the game has been from the trail of new pompoms springing up behind it.
+Storyvores, always on the hunt for a story to devour, whether in a book, or on the lips of a storyteller, have an isatiable hunger for PomPuffs. Hunting the out and eating them is how most Storvores spend their time in Threadbare. Eat too many, and the Storyvores slip into a slumber that can last for days, reducing their threat to passing Threadlings, and even making them vulnerable.    
 
 ## PomPuffs and the Void
 
-An island no one imagines any more begins to fade at the edges, and so do its PomPuffs. Their colours thin, and they stop puffing. A good game, played on the spot, is usually enough to make them puff again.
+While PomPuffs and other fungi have not been observed in the Void, those found on the fraying edges of the world seem unaffected by the proximity. When the are finally taken however, their stories are released and have been observed floating far into the Void and even rumoured to reach lands on the other side. One study at the University of the Unseen suggests that these floating fables can be captured in a jar and will remain active for thousands of years after their  
 
 ## Gameplay Notes
 
