@@ -34,7 +34,7 @@ That choice is still at the heart of the trade. An InkKeeper may write as well a
 
 ## The Keeps
 
-An InkKeeper's Keep is part workshop, part shop, and part inn, and it is never, ever quiet. Keeps stand on stilts above the black water, strung with reed-chimes and lit with gall-smoke lanterns, their decks crowded with drying racks, bottle crates, and [[Yarnlings|Threadlings]] with half-finished stories looking for someone to hear them.
+An InkKeeper's Keep is part workshop, part shop, and part inn, and it is never, ever quiet. Keeps stand on stilts above the black water, strung with reed-chimes and lit with maple-smoke lanterns, their decks crowded with drying racks, bottle crates, and [[Yarnlings|Threadlings]] with half-finished stories looking for someone to hear them.
 
 Each Keep has its own character and its own springs. The **Lower Keep**, kept by Ossian OakGall, sits closest to the Well and draws the deepest, oldest black. The **Ferry Keep**, kept by Elspeth EbonDrop, stands where the punt routes meet, and is said to have heard more stories than any library. Smaller Keeps and outposts are scattered well beyond the swamp, wherever the ink is needed.
 
@@ -47,7 +47,7 @@ The heart of the Ink Well is a place of work now, not of living. Every day, InkK
 InkKeepers deal in three things.
 
 - **Inks.** Well-black is the deepest and rarest, drawn only from the Well itself, every colour held together and undivided. Spring inks come from the swamp's edges, each one a colour the ground has slowly woken, with its own shade and temperament.
-- **Dyes.** Most colour, though, comes from the Climb. In every Keep, long strips of felt hang from the rafters with their ends in pans of well-black, and overnight the colours climb the cloth and settle into bands. These are cut, steeped, and bottled one by one. On its own, a woken colour runs. Steeped with gall-oak bark, it holds fast to thread for good, which is why the [[KnitWitches]] of the ClothBorn Coven, and every dyer in *Threadbare*, buy their colours from the InkKeepers. [[The EverLasting Library]] is their largest customer of all.
+- **Dyes.** Most colour, though, comes from the Climb. In every Keep, long strips of felt hang from the rafters with their ends in pans of well-black, and overnight the colours climb the cloth and settle into bands. These are cut, steeped, and bottled one by one. On its own, a woken colour runs. Steeped with MordantMaple bark, it holds fast to thread for good, which is why the [[KnitWitches]] of the ClothBorn Coven, and every dyer in *Threadbare*, buy their colours from the InkKeepers. [[The EverLasting Library]] is their largest customer of all.
 - **The odd trinket.** Reed pens, stoppers, seals, blotting cloths, and the occasional thing no one can explain. Every InkKeeper has a drawer of oddments, and every one of them swears it came with the Keep.
 
 An InkKeeper will always ask what the ink is for. It is not nosiness, or not only. They like to match the ink to the story, and they have been known to refuse well-black to anyone who means to write a lie with it.
@@ -68,7 +68,7 @@ An InkKeeper will always ask what the ink is for. It is not nosiness, or not onl
 
 ## Keepers, Not Fighters
 
-The InkKeepers are no fighters. When the [[InkDrinkers]] come whining out of the [[Void|The Void]], the InkKeepers protect the Well the way a beekeeper tends a hive: with ward-herbs on every railing, gall-smoke along the punt routes, veil-cloth over the drying lines, reed-chimes to keep the air moving, and every spring stoppered tight before dark.
+The InkKeepers are no fighters. When the [[InkDrinkers]] come whining out of the [[Void|The Void]], the InkKeepers protect the Well the way a beekeeper tends a hive: with WardWort on every railing, maple-smoke along the punt routes, veil-cloth over the drying lines, reed-chimes to keep the air moving, and every spring stoppered tight before dark.
 
 Their greatest defence, though, is the loudest one. A spoken story has no ink to drink, and a Keep full of stories is the one place the InkDrinkers never trouble.
 
