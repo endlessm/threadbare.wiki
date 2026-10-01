@@ -4,7 +4,7 @@
 **Location:** East of Frays End, beyond and bordering the [[SunSpun Sands|The SunSpun Sands]], and stretching past the edge of every map <br>
 **Core Thread:** Spirit, with Imagination on every horizon <br>
 **Patron:** [[Ever]], the Binder, Patron of Hope and Endurance <br>
-**Notable Inhabitants:** The Wayfarers of FareWell, the Wanderback, KnitWhals, Compass Jellies, Postcard Gulls <br>
+**Notable Inhabitants:** The Wayfarers of FareWell <br>
 **Notable Places:** FareWell, the Glass Coast, the Homeward Current, the Long Way Round, the Far Shore, the Forgetting Fog <br>
 **Themes:** Journeys, Homecoming, Courage, Endurance, Wonder <br>
 
@@ -48,13 +48,7 @@ It does not always take the quickest route. Sometimes it takes years. Sailors wh
 
 The creatures of the Odyssey Ocean are travellers too, and nearly every one of them helps other travellers on their way. The Wayfarers care for them in return, and nothing on the ocean is ever hunted, netted, or harmed.
 
-**The Wanderback** - An enormous, ancient sea turtle, so large that an entire island has grown on her shell, complete with hills, palm trees, a freshwater spring, and a small village of Threadlings who have decided that the best way to see the world is to let someone else do the swimming. The Wanderback has been swimming the Long Way Round for longer than anyone can remember. She is in no hurry. Ships that meet her are always welcome to tie up alongside and stay for supper.
-
-**KnitWhals** - Graceful, speckled whales, each with a long spiral tusk like a knitting needle. KnitWhals swim in pairs, weaving in and out of each other's wake, and the Wayfarers say they are knitting the ocean's currents together so that they never come loose. When a ship is lost, a pair of KnitWhals will often appear at its bow, and lead it patiently back to the Homeward Current.
-
-**Compass Jellies** - Small, round, glowing jellyfish that drift in great shimmering fields across the open ocean. A Compass Jelly always glows brightest on the side that faces home, which makes them the most beloved creatures on the ocean. Every Wayfarer knows the rule: *when in doubt, follow the glow*.
-
-**Postcard Gulls** - Cheerful, noisy seabirds who carry letters between ships at sea and the families waiting at home. A Postcard Gull will fly any distance to deliver a letter, though it does expect a biscuit on arrival, and will stand on your windowsill shouting until it gets one.
+The ocean's creatures are still waiting to be imagined. New creatures for the Odyssey Ocean are welcome, and should be added to [[Flora and Fauna]] as well as here.
 
 ---
 
@@ -62,7 +56,7 @@ The creatures of the Odyssey Ocean are travellers too, and nearly every one of t
 
 The Wayfarers are the sailors, navigators and voyagers of the Odyssey Ocean, and they are nothing like the Tidetellers of the Sea of Sagas. The Tidetellers read stories. The Wayfarers go out and find them.
 
-A Wayfarer navigates by the stars, the swell, the Compass Jellies, and the feeling in their boots. They carry very little: a sea chest, a good coat, and a **Homeward Thread**, a single length of yarn tied to their wrist by someone they love on the day they set sail. The Wayfarers say that a Homeward Thread can never break, however far it stretches, and that the Homeward Current is simply every one of those threads, pulling gently all at once.
+A Wayfarer navigates by the stars, the swell, and the feeling in their boots. They carry very little: a sea chest, a good coat, and a **Homeward Thread**, a single length of yarn tied to their wrist by someone they love on the day they set sail. The Wayfarers say that a Homeward Thread can never break, however far it stretches, and that the Homeward Current is simply every one of those threads, pulling gently all at once.
 
 Many of the acts that end up on the stages of the [[Performance Playa]] first arrived in the SunSpun Sands by sea, washed up on the Glass Coast or carried home in a Wayfarer's sea chest. [[Rook RagRavel]] is a regular visitor to the quays of FareWell, and is known to pay very handsomely for anything strange that comes in on the tide.
 
@@ -92,7 +86,7 @@ In the main narrative, the Odyssey Ocean suits voyages, island-hopping adventure
 - **Every voyage is a story.** A quest on the Odyssey Ocean begins with a departure and ends with a homecoming. What happens in between is the story.
 - **Voyaging stories from every culture.** The ocean is a natural home for seafaring and voyaging traditions from every culture of Earth, from the great wayfinding voyages of the Pacific to the sea tales of the Thousand and One Nights, retold in *Threadbare*'s own voice. As with all cultural material, research carefully and represent it respectfully.
 - **Everyone comes home.** No one is ever lost at sea for good, and no ship is ever wrecked, sunk, or drowned. Travellers may be becalmed, blown off course, or caught in the Forgetting Fog, and ships may be taken by the Void, gently and in the world's own language, but the ocean itself never keeps anyone. See [[Content Guidelines]].
-- **Creatures are helpers.** The ocean's creatures may be vast, mysterious, or a little bit noisy, but they are never cruel and are never harmed. New creatures should follow the [[Naming Conventions]] (Compass Jellies, KnitWhals, Postcard Gulls).
+- **Creatures are helpers.** The ocean's creatures may be vast, mysterious, or a little bit noisy, but they are never cruel and are never harmed. New creatures should follow the [[Naming Conventions]], pairing a craft or story word with a familiar sea creature, and be added to [[Flora and Fauna]].
 - **The Far Shore stays a mystery.** Contributors may tell stories *about* the Far Shore, but no one in *Threadbare* should ever reach it.
 
 ---
@@ -108,3 +102,4 @@ In the main narrative, the Odyssey Ocean suits voyages, island-hopping adventure
 - [[The Sea of Stolen Dreams]] - the small, quiet sea of the Drowsy Downs
 - [[The Void]] - and the Forgetting Fog that rolls across the open ocean
 - [[Content Guidelines]] - including the rules on animals, loss, and the Void
+- [[Flora and Fauna]] - the plants and creatures of Threadbare
