@@ -31,7 +31,7 @@ A grove sung full of life falters first and worst when the Void draws near. To w
 
 - [[The Song Sanctuaries]] - the land where everything sings
 - [[SeedSingers]] - who sing the living world into being
-- [[Orchard-Choruses]] - the singing orchards of the Sanctuaries
+- [[GatherGrass]] - the singing grass of the Sanctuaries
 - [[Lint ReWeaver]] - Frays End's gentlest field-physician
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 
