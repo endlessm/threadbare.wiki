@@ -156,11 +156,17 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Orchard-Choruses]] - The singing orchards of the Song Sanctuaries, sung into being by SeedSingers.
 - [[SalveSallows]] - The healing willows of the Song Sanctuaries, whose catkins hum as they open.
 - [[LoreLarches]] - Trees of the Forgotten Forests, each holding a tale once told beneath its branches.
-- [[ParchmentPines]] - Wandering trees of the Mythical Meadows, never in the same place two days running.
+- [[ParchmentPines]] - Wandering trees of the Mythical Meadows, whose bark peels away in sheets of parchment that Threadlings gather for writing.
 - [[MordantMaples]] - Ink Well tree whose bark fixes dye to thread and whose smoke keeps InkDrinkers away.
 - [[WardWort]] - A pungent herb grown by the InkKeepers to hide the scent of ink from InkDrinkers.
 - [[ButtonBerries]] - Small, round fruits of LoomLit, baked into the ButtonBerry pies of Thread Crumbs.
 - [[FoldFlax]] - The blue-flowering flax of LinenVille, which folds itself down each evening and is spun into its famous white linen.
+- [[ThimbleToadstools]] - Tiny thimble-shaped toadstools of KnitWitch gardens, which catch raindrops for small creatures to drink.
+- [[PompomPuffballs]] - Woolly pompom fungi of the Imagine Isles that puff out giggle-making clouds of coloured fluff. The sheep's favourite football.
+- [[ChorusChanterelles]] - Golden, trumpet-shaped mushrooms of the Song Sanctuaries that sing back whatever is sung to them, in harmony.
+- [[CrochetCaps]] - Lacy white mushrooms of the Forgotten Forests, whose crochet patterns are never repeated.
+- [[MittenMorels]] - Cosy, cable-knit mushrooms of the WeaveWatch Wale that always grow in pairs, a left and a right.
+- [[BookBrackets]] - Bracket fungi that grow on tree trunks like little bookshelves, and are home to BookWorms.
 
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers woven on the Eternal Loom by the FirstSpun, bearing books that contain the last remaining stories of Threadbare.
