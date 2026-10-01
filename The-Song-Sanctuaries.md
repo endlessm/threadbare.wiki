@@ -120,4 +120,3 @@ Monks of the Humming Hem are Attuned like all their kin, and move through the sa
 - [[Threadlings]] - the people of Threadbare
 - [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
 - [[HummingBells]], [[GatherGrass]], [[Orchard-Choruses]] and [[SalveSallows]] - the singing plants of the Sanctuaries
-- [[ChorusChanterelles]] - the golden mushrooms that sing back
