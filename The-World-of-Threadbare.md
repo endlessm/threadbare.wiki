@@ -151,7 +151,8 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[StarWeave]] - Star-shaped, silver-blue flower of the Lucent Lakes, woven like a basket. Lost to the Void.
 - [[ShimmerStitch]] - Small, iridescent flower of the Lucent Lakes that shifted colour as you moved. Lost to the Void.
 - [[Ink Well Reeds]] - Straight, hollow reeds of the Ink Well that gave the ReedKin, and the world, their first pens.
-- [[Trilling Grasses]] - Grasses of the Song Sanctuaries that trill at the touch of a footstep.
+- [[GatherGrass]] - Ruffled, singing grass of the Song Sanctuaries that trills at every footstep and gathers many footsteps into one song.
+- [[GinghamGrass]] - Soft, silent grass of the Drowsy Downs, grown in checks of light and dark green like a picnic blanket.
 - [[Orchard-Choruses]] - The singing orchards of the Song Sanctuaries, sung into being by SeedSingers.
 - [[SalveSallows]] - The healing willows of the Song Sanctuaries, whose catkins hum as they open.
 - [[LoreLarches]] - Trees of the Forgotten Forests, each holding a tale once told beneath its branches.
