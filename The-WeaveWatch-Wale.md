@@ -13,3 +13,4 @@ It is here, at the range's summit, that the Great Weave frays worst of all. The 
 - [[The Observatory of the Obscure]] - Null's lair, formerly the Observatory of the Unseen
 - [[The University of the Unseen]] - the scientific and academic heart of Threadbare
 - [[The Obscurists]] - Null's followers
+- [[MittenMorels]] - the cosy mushrooms that always grow in pairs
