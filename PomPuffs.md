@@ -25,11 +25,11 @@ Tap a PomPuff, with your foot, or sit on it by accident, and it gives a soft *pu
 
 ## PomPuffs and Storyvores
 
-Storyvores, always on the hunt for a story to devour, whether in a book, or on the lips of a storyteller, have an insatiable hunger for PomPuffs. Hunting them out and eating them is how most Storvores spend their time in Threadbare. Eat too many, and the Storyvores slip into a slumber that can last for days, reducing their threat to passing Threadlings, and even making them vulnerable.    
+Storyvores, always on the hunt for a story to devour, whether in a book, or on the lips of a storyteller, have an insatiable hunger for PomPuffs. Hunting them out and eating them is how most Storvores spend their time in Threadbare. Eat too many, and the Storyvores slip into a slumber that can last for days, reducing their threat to passing Threadlings, and even making them vulnerable. Most famously, Threadling of [[HemsHollow|HemsHollow]], [[Peg PomPocket|Peg PomPocket]] stopped a Storyvore raid on the town library by tempting them into a cage filled with PomPuffs, the lowering them into the Void forever.
 
 ## PomPuffs and the Void
 
-While PomPuffs and other fungi have not been observed in the Void, those found on the fraying edges of the world seem unaffected by the proximity. When the are finally taken however, their stories are released and have been observed floating far into the Void and even rumoured to reach lands on the other side. One study at the University of the Unseen suggests that these floating fables can be captured in a jar and will remain active for thousands of years.
+While PomPuffs and other fungi have not been observed in the Void, those found on the fraying edges of the world seem unaffected by its proximity. When the are finally taken however, their spores are released in a last act of rebellion and have been observed floating far into the Void and even rumoured to reach lands on the other side. One study at the University of the Unseen suggests that these floating fables can be captured in a jar and will remain active for thousands of years.
 
 ## Gameplay Notes
 
