@@ -153,7 +153,6 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[RiffleReeds]] - Straight, hollow reeds of the Ink Well that riffle like turning pages in the wind, and gave the ReedKin, and the world, their first pens.
 - [[GatherGrass]] - Ruffled, singing grass of the Song Sanctuaries that trills at every footstep and gathers many footsteps into one song.
 - [[GinghamGrass]] - Soft, silent grass of the Drowsy Downs, grown in checks of light and dark green like a picnic blanket.
-- [[Orchard-Choruses]] - The singing orchards of the Song Sanctuaries, sung into being by SeedSingers.
 - [[SalveSallows]] - The healing willows of the Song Sanctuaries, whose catkins hum as they open.
 - [[LoreLarches]] - Trees of the Forgotten Forests, each holding a tale once told beneath its branches.
 - [[ParchmentPines]] - Wandering trees of the Mythical Meadows, whose bark peels away in sheets of parchment that Threadlings gather for writing.
