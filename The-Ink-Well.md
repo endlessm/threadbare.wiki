@@ -5,7 +5,7 @@ See also: [[ReedKin]] · [[Inkling]] · [[InkKeepers]] · [[InkDrinkers]] · [[F
 
 ## A Land of Memory
 
-The Ink Well is a damp, dark, and glistening region of *Threadbare*, a vast swampland where the water runs black and slow and the mist hangs low enough to write your name in. The reeds grow straight and hollow as quills, the mangrove roots knot themselves into tangles no [[KnitWitch|KnitWitches]] could unpick, and the mud shines with an oily, blue-black sheen, as though the whole land has been dipped and left to dry. Travellers say the air tastes faintly of iron and old paper. Everything here leaves a mark: on your boots, on your hands, on your memory.
+The Ink Well is a damp, dark, and glistening region of *Threadbare*, a vast swampland where the water runs black and slow and the mist hangs low enough to write your name in. The RiffleReeds grow straight and hollow as quills, the mangrove roots knot themselves into tangles no [[KnitWitch|KnitWitches]] could unpick, and the mud shines with an oily, blue-black sheen, as though the whole land has been dipped and left to dry. Travellers say the air tastes faintly of iron and old paper. Everything here leaves a mark: on your boots, on your hands, on your memory.
 
 At the centre of this swamp lies the Well itself, a deep, still pool of the purest ink in all of *Threadbare*, and the place where it is said written language was born. Long before the first book, before the first letter, a quiet people called the [[ReedKin]] came to the edge of the Well and dipped their reeds in. What they drew out was not just ink. It was a way to make a thought outlast the one who thought it.
 
@@ -176,6 +176,6 @@ The [[StoryWeaver]] who comes to the Ink Well must look carefully: every word st
 - [[Core Threads]] - Memory, Imagination and Spirit
 - [[The Song Sanctuaries]] - the land where everything sings
 - [[The University of the Unseen]] - the scientific and academic heart of Threadbare
-- [[Ink Well Reeds]], [[MordantMaples]] and [[WardWort]] - the plants of the Ink Well
+- [[RiffleReeds]], [[MordantMaples]] and [[WardWort]] - the plants of the Ink Well
 
 ← [[The World of Threadbare]] | Region
