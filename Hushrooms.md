@@ -10,7 +10,7 @@ Hushrooms are sentient, soft-capped fungi that grow in clusters at the edges of 
 - [[The Fraying]] - the ever-encroaching borderland of the Void
 - [[The LoomLight Festival]] - Threadbare's lost festival of light
 - [[StoryWeaver]] - the player, woven when the Weave has need
-- [[ThimbleToadstools]], [[PomPuffs]] and [[CrochetCaps]] - the other fungi of Threadbare, which are plants rather than creatures
+- [[ThimbleStools]], [[PomPuffs]] and [[CrochetCaps]] - the other fungi of Threadbare, which are plants rather than creatures
 
 ---
 
