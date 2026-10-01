@@ -183,3 +183,4 @@ Older lore has also used *the Imagined Isles* and *the Isles of Imagination*. Th
 - [[The Observatory of the Unseen]] - and Professor Alfeus AllPatch's theory of the drift
 - [[LoreQuests]] and [[StoryQuests]] - both welcome across the wider Isles
 - [[Creating a StoryQuest]] - where every StoryWeaver's own island begins
+- [[PompomPuffballs]] - the woolly fungi the sheep use as footballs
