@@ -119,4 +119,4 @@ Monks of the Humming Hem are Attuned like all their kin, and move through the sa
 - [[StoryWeaver]] - the player, woven when the Weave has need
 - [[Threadlings]] - the people of Threadbare
 - [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
-- [[Flora and Fauna]] - including the HummingBells of the Sanctuaries
+- [[HummingBells]], [[Trilling Grasses]], [[Orchard-Choruses]] and [[Medicine-Groves]] - the singing plants of the Sanctuaries
