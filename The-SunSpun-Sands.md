@@ -12,4 +12,4 @@ To the East, the Sands run down to the Glass Coast, where the sun spins the sand
 - [[The Diwan Dunes]] - a StoryQuest region of the SunSpun Sands
 - [[The Odyssey Ocean]] - the vast ocean that borders the Sands to the East
 - [[The Void]] - the existential threat to Threadbare
-- [[Flora and Fauna]] - including the PinCushion Prickles of the Sands
+- [[PinCushion Prickles]] - the velvet cacti of the Sands
