@@ -21,7 +21,7 @@ Seen from the top of a hill, GinghamGrass makes the Downs look as though someone
 
 ## A Soft Landing
 
-GinghamGrass is the softest grass in *Threadbare*, and it is very hard to stay standing in it for long. When a sleeper wakes suddenly and a [[Noddlings|Noddling]] tumbles out of their dream, it lands, blinking and bewildered, in the GinghamGrass, which is why no Noddling has ever been hurt by a fall.
+GinghamGrass is the softest grass in *Threadbare*, and it is very hard to stay standing in it for long. When a sleeper wakes suddenly and a [[Noddling|Noddlings]] tumbles out of their dream, it lands, blinking and bewildered, in the GinghamGrass, which is why no Noddling has ever been hurt by a fall.
 
 Unlike [[GatherGrass]], GinghamGrass makes no sound at all. The Noddlings say it is listening, and it would be rude to wake anyone.
 
