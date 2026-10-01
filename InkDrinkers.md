@@ -50,7 +50,7 @@
 <li><strong>Fresh quills.</strong> What is drained can be written again. Copying a fading page onto new cloth gives its words new ink and new Inklings to carry them.</li>
 <li><strong>Stories worth shouting aloud.</strong> A spoken story has no ink to drink. A room full of people telling stories is the one place an InkDrinker will never settle.</li>
 </ul>
-<p>The InkKeepers of the Ink Well have turned this into a whole way of life, with ward-herbs, gall-smoke lanterns, reed-chimes, stoppered springs, and Keeps so loud with stories that the swarms never come near.</p>
+<p>The InkKeepers of the Ink Well have turned this into a whole way of life, with WardWort, maple-smoke lanterns, reed-chimes, stoppered springs, and Keeps so loud with stories that the swarms never come near.</p>
 <blockquote>
 <p>"They're not clever, and they're not cruel. They're only hungry. That's what makes them so hard to stop." &lt;br&gt;</p>
 </blockquote>
@@ -211,7 +211,7 @@ An InkDrinker can be driven off, but a swarm is always bigger than it looks, and
 - **Fresh quills.** What is drained can be written again. Copying a fading page onto new cloth gives its words new ink and new Inklings to carry them.
 - **Stories worth shouting aloud.** A spoken story has no ink to drink. A room full of people telling stories is the one place an InkDrinker will never settle.
 
-The InkKeepers of the Ink Well have turned this into a whole way of life, with ward-herbs, gall-smoke lanterns, reed-chimes, stoppered springs, and Keeps so loud with stories that the swarms never come near.
+The InkKeepers of the Ink Well have turned this into a whole way of life, with WardWort, maple-smoke lanterns, reed-chimes, stoppered springs, and Keeps so loud with stories that the swarms never come near.
 
 > "They're not clever, and they're not cruel. They're only hungry. That's what makes them so hard to stop." <br>
 - Ossian OakGall - InkKeeper of the Lower Keep
