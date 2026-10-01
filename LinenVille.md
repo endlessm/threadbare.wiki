@@ -109,3 +109,4 @@ LinenVille is a Memory settlement with a Spirit problem. Where [LoomLit](LoomLit
 - [Ever](Ever) - lasting is passing on
 - [LoomLit](LoomLit) - the other settlement that stopped passing things on
 - [Naming Conventions](Naming-Conventions) - LinenVille as a settlement name
+- [[LinenVille Flax]] - the blue-flowering flax of the fields
