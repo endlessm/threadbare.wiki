@@ -1,7 +1,7 @@
 > "Those PomPuffs are a menace, I stood on one today and spend most of the morning just trying to find my way out of a YarnFairytale!" <br>
--- Full
+-- Foll FeltFellow
 
-PomPuffs are round, woolly fungi that look exactly like the pompoms on the top of a knitted hat. They grow in bright clusters across Threadbare, and they are the favourite food of every [[BobbleBleat|BobbleBleats]].
+PomPuffs are round, woolly fungi that look exactly like the pompoms on the top of a knitted hat. They grow in bright clusters across Threadbare, and they are the favourite food of every [[Storyvore|Storyvores]].
 
 ---
 
