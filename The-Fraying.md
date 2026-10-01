@@ -76,3 +76,4 @@ The Fraying is the clearest measure of what *Threadbare* has forgotten, but it i
 - [[Storyvores]] - Void creatures that devour stories
 - [[Frith FrayWalker]] - Elder lost to the Void
 - [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
+- [[HemsHollow]] - the shabby border town whose East Wall faces the Void
