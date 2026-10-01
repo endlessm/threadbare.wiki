@@ -123,7 +123,7 @@ The [[KnitWitches]] say a WonderWing can't be kept for the same reason imaginati
 - [[Bree ButtonBoon]] - who trades with them on Wing Day
 - [[The LoomLight Festival]] - Threadbare's lost festival of light
 - [[The World of Threadbare]] - the lore, landscape and denizens of Threadbare
-- [[Flora and Fauna]] - including WonderBlooms
+- [[WonderBlooms]] - the flowers they leave wherever they land
 
 ---
 
