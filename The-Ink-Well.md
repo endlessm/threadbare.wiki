@@ -176,5 +176,6 @@ The [[StoryWeaver]] who comes to the Ink Well must look carefully: every word st
 - [[Core Threads]] - Memory, Imagination and Spirit
 - [[The Song Sanctuaries]] - the land where everything sings
 - [[The University of the Unseen]] - the scientific and academic heart of Threadbare
+- [[Ink Well Reeds]], [[Gall-Oak]] and [[Ward-Herbs]] - the plants of the Ink Well
 
 ← [[The World of Threadbare]] | Region
