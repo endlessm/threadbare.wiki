@@ -63,7 +63,7 @@ Because the outcome lives in the Spirit sung into it, no two SeedSingers grow qu
 
 ## The Living Sanctuaries
 
-Much of what makes the Song Sanctuaries so improbably alive is SeedSinger work: the trilling grasses, the orchard-choruses, the SalveSallows whose catkins are said to hum as they open. Where the wild [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms) bloom only in answer to music they happen to hear, a SeedSinger's crops are sung deliberately into being from the first, cultivated resonance rather than chance.
+Much of what makes the Song Sanctuaries so improbably alive is SeedSinger work: the GatherGrass, the orchard-choruses, the SalveSallows whose catkins are said to hum as they open. Where the wild [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms) bloom only in answer to music they happen to hear, a SeedSinger's crops are sung deliberately into being from the first, cultivated resonance rather than chance.
 
 A SeedSinger depends on the [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths) for the strength of the melodies they carry, and their harvest falters first and worst when the Void draws near: a grove sung full of life is, after all, a grove with everything to lose to the silence. To watch a SeedSinger stand in a garden that has stopped answering their voice is to understand, in a single image, what the Sanctuaries stand to lose.
 
@@ -119,4 +119,4 @@ Monks of the Humming Hem are Attuned like all their kin, and move through the sa
 - [[StoryWeaver]] - the player, woven when the Weave has need
 - [[Threadlings]] - the people of Threadbare
 - [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
-- [[HummingBells]], [[Trilling Grasses]], [[Orchard-Choruses]] and [[SalveSallows]] - the singing plants of the Sanctuaries
+- [[HummingBells]], [[GatherGrass]], [[Orchard-Choruses]] and [[SalveSallows]] - the singing plants of the Sanctuaries
