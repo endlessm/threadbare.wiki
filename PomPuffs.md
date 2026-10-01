@@ -43,7 +43,8 @@ While PomPuffs and other fungi have not been observed in the Void, those found o
 
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 - [[Storyvores]] - the story-stealing creatures that eat PomPuffs
-- [[Peg PomPocket]] - the PomPuff Collector of HemHollow, heroine of the Snoring Siege
+- [[Peg PomPocket]] - the PomPuff Collector of HemsHollow, heroine of the Battle of HemsHollow
+- [[The Battle of HemsHollow]] - the night PomPuffs saved a town
 
 ---
 
