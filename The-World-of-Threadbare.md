@@ -153,13 +153,13 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[Ink Well Reeds]] - Straight, hollow reeds of the Ink Well that gave the ReedKin, and the world, their first pens.
 - [[Trilling Grasses]] - Grasses of the Song Sanctuaries that trill at the touch of a footstep.
 - [[Orchard-Choruses]] - The singing orchards of the Song Sanctuaries, sung into being by SeedSingers.
-- [[Medicine-Groves]] - The healing groves of the Song Sanctuaries, whose blossoms hum as they open.
-- [[Unread Trees]] - Trees of the Forgotten Forests, each holding a tale once told beneath its branches.
-- [[Paper Birches]] - Wandering trees of the Mythical Meadows, never in the same place two days running.
-- [[Gall-Oak]] - Ink Well tree whose bark fixes dye to thread and whose smoke keeps InkDrinkers away.
-- [[Ward-Herbs]] - Pungent herbs grown by the InkKeepers to hide the scent of ink from InkDrinkers.
+- [[SalveSallows]] - The healing willows of the Song Sanctuaries, whose catkins hum as they open.
+- [[LoreLarches]] - Trees of the Forgotten Forests, each holding a tale once told beneath its branches.
+- [[ParchmentPines]] - Wandering trees of the Mythical Meadows, never in the same place two days running.
+- [[MordantMaples]] - Ink Well tree whose bark fixes dye to thread and whose smoke keeps InkDrinkers away.
+- [[WardWort]] - A pungent herb grown by the InkKeepers to hide the scent of ink from InkDrinkers.
 - [[ButtonBerries]] - Small, round fruits of LoomLit, baked into the ButtonBerry pies of Thread Crumbs.
-- [[LinenVille Flax]] - The blue-flowering flax of LinenVille, spun into its famous white linen.
+- [[FoldFlax]] - The blue-flowering flax of LinenVille, which folds itself down each evening and is spun into its famous white linen.
 
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers woven on the Eternal Loom by the FirstSpun, bearing books that contain the last remaining stories of Threadbare.
