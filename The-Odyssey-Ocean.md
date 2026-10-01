@@ -48,7 +48,7 @@ It does not always take the quickest route. Sometimes it takes years. Sailors wh
 
 The creatures of the Odyssey Ocean are travellers too, and nearly every one of them helps other travellers on their way. The Wayfarers care for them in return, and nothing on the ocean is ever hunted, netted, or harmed.
 
-The ocean's creatures are still waiting to be imagined. New creatures for the Odyssey Ocean are welcome, and should be added to [[Flora and Fauna]] as well as here.
+The ocean's creatures are still waiting to be imagined. New creatures for the Odyssey Ocean are welcome, and should be added to the Species list on [[The World of Threadbare]] as well as here.
 
 ---
 
@@ -86,7 +86,7 @@ In the main narrative, the Odyssey Ocean suits voyages, island-hopping adventure
 - **Every voyage is a story.** A quest on the Odyssey Ocean begins with a departure and ends with a homecoming. What happens in between is the story.
 - **Voyaging stories from every culture.** The ocean is a natural home for seafaring and voyaging traditions from every culture of Earth, from the great wayfinding voyages of the Pacific to the sea tales of the Thousand and One Nights, retold in *Threadbare*'s own voice. As with all cultural material, research carefully and represent it respectfully.
 - **Everyone comes home.** No one is ever lost at sea for good, and no ship is ever wrecked, sunk, or drowned. Travellers may be becalmed, blown off course, or caught in the Forgetting Fog, and ships may be taken by the Void, gently and in the world's own language, but the ocean itself never keeps anyone. See [[Content Guidelines]].
-- **Creatures are helpers.** The ocean's creatures may be vast, mysterious, or a little bit noisy, but they are never cruel and are never harmed. New creatures should follow the [[Naming Conventions]], pairing a craft or story word with a familiar sea creature, and be added to [[Flora and Fauna]].
+- **Creatures are helpers.** The ocean's creatures may be vast, mysterious, or a little bit noisy, but they are never cruel and are never harmed. New creatures should follow the [[Naming Conventions]], pairing a craft or story word with a familiar sea creature, and be added to the Species list on [[The World of Threadbare]].
 - **The Far Shore stays a mystery.** Contributors may tell stories *about* the Far Shore, but no one in *Threadbare* should ever reach it.
 
 ---
@@ -102,4 +102,3 @@ In the main narrative, the Odyssey Ocean suits voyages, island-hopping adventure
 - [[The Sea of Stolen Dreams]] - the small, quiet sea of the Drowsy Downs
 - [[The Void]] - and the Forgetting Fog that rolls across the open ocean
 - [[Content Guidelines]] - including the rules on animals, loss, and the Void
-- [[Flora and Fauna]] - the plants and creatures of Threadbare
