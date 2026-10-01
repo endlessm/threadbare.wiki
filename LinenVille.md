@@ -24,7 +24,7 @@ You smell LinenVille before you see it: hot cotton, clean water, and lavender, c
 
 The town is laid out like a well-kept linen cupboard. Streets run straight, corners are square, and every house faces the same way, towards the sun. Washing-lines are strung between the rooftops in long, orderly rows, and on a bright day the whole town seems to breathe as the sheets lift and settle together.
 
-Beyond the last houses lie the Bleaching Greens, wide pressed-flat fields where freshly woven linen is laid out on the grass to whiten in the sun. From a distance the Greens look like a patchwork with every patch the same colour. Further out still, the flax fields ripple blue in flower season, the only real colour for miles, and the Linenvillians rather wish they didn't.
+Beyond the last houses lie the Bleaching Greens, wide pressed-flat fields where freshly woven linen is laid out on the grass to whiten in the sun. From a distance the Greens look like a patchwork with every patch the same colour. Further out still, the FoldFlax fields ripple blue in flower season, the only real colour for miles, and the Linenvillians rather wish they didn't.
 
 ---
 
@@ -109,4 +109,4 @@ LinenVille is a Memory settlement with a Spirit problem. Where [LoomLit](LoomLit
 - [Ever](Ever) - lasting is passing on
 - [LoomLit](LoomLit) - the other settlement that stopped passing things on
 - [Naming Conventions](Naming-Conventions) - LinenVille as a settlement name
-- [[LinenVille Flax]] - the blue-flowering flax of the fields
+- [[FoldFlax]] - the blue-flowering flax of the fields
