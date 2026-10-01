@@ -142,7 +142,24 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[CapyCorn]] - Capybaras with a single unicorn horn. Calm, gentle, and friends to every creature in Threadbare.  
 
 ### Flora and Fauna
-- [[Flora and Fauna]] - The plants and creatures of Threadbare, all in one place: WonderBlooms, HummingBells, FableFerns, LanternLichen, PinCushion Prickles, the lost flowers of the Lucent Lakes, and an index of every creature in the world.
+- [[WonderBlooms]] - Tiny embroidered flowers that stitch themselves into the world wherever a WonderWing lands, lasting as long as someone remembers seeing them.
+- [[HummingBells]] - Felted bell-flowers of the Song Sanctuaries, each holding a single note. The first flowers to fall out of tune when the Void draws near.
+- [[FableFerns]] - Ferns of the Mythical Meadows that unfurl a new fable every day, with the moral opening at the tip at sunset.
+- [[LanternLichen]] - Glowing lichen of the Memoir Mines that shines only where a memory is still whole.
+- [[PinCushion Prickles]] - Velvet cacti of the SunSpun Sands, with glass-headed pins for spines and the only shade for miles.
+- [[LanternLace]] - Lacy, lantern-gold flower of the Lucent Lakes, whose petals lit the LoomLight Festival. Lost to the Void.
+- [[StarWeave]] - Star-shaped, silver-blue flower of the Lucent Lakes, woven like a basket. Lost to the Void.
+- [[ShimmerStitch]] - Small, iridescent flower of the Lucent Lakes that shifted colour as you moved. Lost to the Void.
+- [[Ink Well Reeds]] - Straight, hollow reeds of the Ink Well that gave the ReedKin, and the world, their first pens.
+- [[Trilling Grasses]] - Grasses of the Song Sanctuaries that trill at the touch of a footstep.
+- [[Orchard-Choruses]] - The singing orchards of the Song Sanctuaries, sung into being by SeedSingers.
+- [[Medicine-Groves]] - The healing groves of the Song Sanctuaries, whose blossoms hum as they open.
+- [[Unread Trees]] - Trees of the Forgotten Forests, each holding a tale once told beneath its branches.
+- [[Paper Birches]] - Wandering trees of the Mythical Meadows, never in the same place two days running.
+- [[Gall-Oak]] - Ink Well tree whose bark fixes dye to thread and whose smoke keeps InkDrinkers away.
+- [[Ward-Herbs]] - Pungent herbs grown by the InkKeepers to hide the scent of ink from InkDrinkers.
+- [[ButtonBerries]] - Small, round fruits of LoomLit, baked into the ButtonBerry pies of Thread Crumbs.
+- [[LinenVille Flax]] - The blue-flowering flax of LinenVille, spun into its famous white linen.
 
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers woven on the Eternal Loom by the FirstSpun, bearing books that contain the last remaining stories of Threadbare.
