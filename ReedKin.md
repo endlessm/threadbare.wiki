@@ -70,7 +70,7 @@ Then they turned to their homes. Ink was quick, where carving was slow, and with
 
 The chisel never disappeared, but the quill took its place in everyday life. The ReedKin had become a people of ink.
 
-The oldest [[Inklings|Inkling]] of all are said to live in the stitch-script of the standing stones at the Ink Well, in the ink the ReedKin first laid into the notches of the very first line anyone ever wrote.
+The oldest [[Inkling|Inklings]] of all are said to live in the stitch-script of the standing stones at the Ink Well, in the ink the ReedKin first laid into the notches of the very first line anyone ever wrote.
 
 ---
 
