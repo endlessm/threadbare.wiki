@@ -10,4 +10,4 @@ The Forgotten Forests stretch dark and tangled along the ragged borders of the V
 - [[The Fraying]] - the ever-encroaching borderland of the Void
 - [[LoreLarches]] - the story-holding trees of the forests
 - [[FableFerns]] - which grow at the forests' edges
-- [[CrochetCaps]] and [[BookBrackets]] - the fungi of the forest floor and trunks
+- [[CrochetCaps]] - the lacy fungi of the forest floor
