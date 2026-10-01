@@ -162,11 +162,8 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[ButtonBerries]] - Small, round fruits of LoomLit, baked into the ButtonBerry pies of Thread Crumbs.
 - [[FoldFlax]] - The blue-flowering flax of LinenVille, which folds itself down each evening and is spun into its famous white linen.
 - [[ThimbleToadstools]] - Tiny thimble-shaped toadstools of KnitWitch gardens, which catch raindrops for small creatures to drink.
-- [[PompomPuffballs]] - Woolly pompom fungi of the Imagine Isles that puff out giggle-making clouds of coloured fluff. The sheep's favourite football.
-- [[ChorusChanterelles]] - Golden, trumpet-shaped mushrooms of the Song Sanctuaries that sing back whatever is sung to them, in harmony.
+- [[PomPuffs]] - Woolly pompom fungi of the Imagine Isles that puff out giggle-making clouds of coloured fluff. The sheep's favourite football.
 - [[CrochetCaps]] - Lacy white mushrooms of the Forgotten Forests, whose crochet patterns are never repeated.
-- [[MittenMorels]] - Cosy, cable-knit mushrooms of the WeaveWatch Wale that always grow in pairs, a left and a right.
-- [[BookBrackets]] - Bracket fungi that grow on tree trunks like little bookshelves, and are home to BookWorms.
 
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers woven on the Eternal Loom by the FirstSpun, bearing books that contain the last remaining stories of Threadbare.
