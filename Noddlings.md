@@ -24,7 +24,7 @@ When a Noddling's patch is full, it carries it out of sleep through the Waking E
 
 ## Waking Up
 
-Noddlings are rarely in any danger, but they are sometimes caught out. When a sleeper wakes suddenly, the Noddling inside their dream tumbles straight out of it, and lands, blinking and bewildered, in the grass of the Downs, where it must wait until the next dusk to find its way back into sleep. Travellers in the Downs sometimes find one at dawn, dozing in a hedgerow with a half-finished patch, and it is considered very good luck to let it sleep undisturbed.
+Noddlings are rarely in any danger, but they are sometimes caught out. When a sleeper wakes suddenly, the Noddling inside their dream tumbles straight out of it, and lands, blinking and bewildered, in the GinghamGrass of the Downs, where it must wait until the next dusk to find its way back into sleep. Travellers in the Downs sometimes find one at dawn, dozing in a hedgerow with a half-finished patch, and it is considered very good luck to let it sleep undisturbed.
 
 ## Noddlings and the Void
 
