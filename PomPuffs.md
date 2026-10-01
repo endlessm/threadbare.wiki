@@ -25,25 +25,24 @@ Tap a PomPuff, with your foot, or sit on it by accident, and it gives a soft *pu
 
 ## PomPuffs and Storyvores
 
-Storyvores, always on the hunt for a story to devour, whether in a book, or on the lips of a storyteller, have an isatiable hunger for PomPuffs. Hunting the out and eating them is how most Storvores spend their time in Threadbare. Eat too many, and the Storyvores slip into a slumber that can last for days, reducing their threat to passing Threadlings, and even making them vulnerable.    
+Storyvores, always on the hunt for a story to devour, whether in a book, or on the lips of a storyteller, have an insatiable hunger for PomPuffs. Hunting them out and eating them is how most Storvores spend their time in Threadbare. Eat too many, and the Storyvores slip into a slumber that can last for days, reducing their threat to passing Threadlings, and even making them vulnerable.    
 
 ## PomPuffs and the Void
 
-While PomPuffs and other fungi have not been observed in the Void, those found on the fraying edges of the world seem unaffected by the proximity. When the are finally taken however, their stories are released and have been observed floating far into the Void and even rumoured to reach lands on the other side. One study at the University of the Unseen suggests that these floating fables can be captured in a jar and will remain active for thousands of years after their  
+While PomPuffs and other fungi have not been observed in the Void, those found on the fraying edges of the world seem unaffected by the proximity. When the are finally taken however, their stories are released and have been observed floating far into the Void and even rumoured to reach lands on the other side. One study at the University of the Unseen suggests that these floating fables can be captured in a jar and will remain active for thousands of years.
 
 ## Gameplay Notes
 
 - **Bouncy fun.** PomPuffs can be bounced, rolled and puffed, leaving trails of colour across the map.
-- **Planting.** Puffed fluff grows new pompoms, so players can spread colour as they explore.
+- **Planting.** PomPuffs can be planted and farmed.
+- **LoreQuests** PomPuffs, when engaged in game will load the player in a short, unrelated SideQuest. Player remain in this quest until complete. 
 
 ---
 
 ## Connections
 
-- [[The Imagine Isles]] - the drifting archipelago where they grow
-- [[BobbleBleats]] - the sheep who use them as footballs
-- [[Hushrooms]] - the sentient fungi of *Threadbare*, who are creatures rather than plants
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
+- [[Storyvores]] - the story-stealing creatures that eat PomPuffs
 - [[Peg PomPocket]] - the PomPuff Collector of HemHollow, heroine of the Snoring Siege
 
 ---
