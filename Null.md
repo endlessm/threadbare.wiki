@@ -14,7 +14,7 @@
 > *None, for nothing remains.* <br>
 > *Never, for nothing lasts.* <br>
 > *And so, Null."* <br>
--- The Obscurist Creed
+-- The Tenets of Null
 
 ## Identity
 
