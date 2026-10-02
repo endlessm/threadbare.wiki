@@ -1,10 +1,10 @@
 ## Adventure Packs
 See also: <br>
-[The Void Pack](https://github.com/wiki/The-Void-Pack) <br>
-[The Library Pack](https://github.com/wiki/The-Library-Pack) <br>
-[LoreQuests](https://github.com/wiki/LoreQuests) <br>
-[StoryQuests](https://github.com/wiki/StoryQuests) <br>
-[Playing the Game](https://github.com/wiki/Playing-the-Game) <br>
+[The Void Pack](https://github.com/endlessm/threadbare/wiki/The-Void-Pack) <br>
+[The Library Pack](https://github.com/endlessm/threadbare/wiki/Library-Pack) <br>
+[LoreQuests](https://github.com/endlessm/threadbare/wiki/LoreQuests) <br>
+[StoryQuests](https://github.com/endlessm/threadbare/wiki/StoryQuests) <br>
+[Playing the Game](https://github.com/endlessm/threadbare/wiki/Playing-the-Game) <br>
 
 ---
 
@@ -42,20 +42,20 @@ Release Date - 18th June 2026 - Launched officially at the [Serious Play Confere
 The first Adventure Pack and the one that established the template for all that followed. The Void Pack deepened the world's understanding of its central threat, introduced the first major mechanical expansions - the Void Runner and the Grappling Hook - and extended the StoryWeaver's journey into territory that the base game had only gestured toward.
 The Void Pack is where Threadbare first showed what it could become: a world capable of surprising itself, growing in directions that felt both inevitable and unexpected, adding new mechanics not because they were features on a list but because the story demanded them.
 
-→ Full details: [The Void Pack](https://github.com/wiki/The-Void-Pack)
+→ Full details: [The Void Pack](https://github.com/endlessm/threadbare/wiki/The-Void-Pack)
 
 **The Library Pack**
 In development
 Details to follow.
 
-→ Full details: [The Library Pack](https://github.com/wiki/The-Library-Pack)
+→ Full details: [The Library Pack](https://github.com/endlessm/threadbare/wiki/Library-Pack)
 
 ---
 
 ### Adventure Packs and the Community
 
 Threadbare is an open-source project, and Adventure Packs reflect that. While the core narrative content of each Pack is delivered as a LoreQuest - the canonical lore, the new locations, creatures and mechanics, etc - is developed by the Endless Access team, Adventure Packs also create space for community contribution - new StoryQuests set in the Pack's new locations, new characters inhabiting the new regions, harnessing the new art and audio assets, building out its aesthetic.
-An Adventure Pack does not close when its core content is released, but moves to community ownership, becoming a new canvas for the StoryQuests, characters, and stories that the community brings to it. The world the development team introduces to the community makes richer with community imput.
+An Adventure Pack does not close when its core content is released, but moves to community ownership, becoming a new canvas for the StoryQuests, characters, and stories that the community brings to it. The world the development team introduces to the community makes richer with community input.
 If you are a contributor interested in building toward an upcoming Adventure Pack, the best starting point is the [GitHub Discussions](https://github.com/endlessm/threadbare/discussions) board, where the development team shares what each Pack will need and where community contributions will have the most impact.
 
 ---
@@ -75,7 +75,7 @@ When a new Adventure Pack is announced, a dedicated wiki section will be created
 Read the Pack's lore pages thoroughly before beginning
 Check the canonical character and location pages for any fixed details
 Flag any lore questions in [GitHub Discussions](https://github.com/endlessm/threadbare/discussions) before canonising new details in a StoryQuest
-Follow the standard [StoryQuest submission](https://github.com/wiki/StoryQuest-submission) process.
+Follow the standard [StoryQuest submission](https://github.com/endlessm/threadbare/wiki/StoryQuest-submission) process.
 
 - [[The Void Pack]]
 - [[Library Pack]]
