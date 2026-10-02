@@ -15,7 +15,7 @@ The Elders remember every StoryWeaver there has ever been, and keep their storie
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[Frays End]] - the last bastion of hope against the Void
 - [[Threadbare Plot]] - the main story of the game
-- [[Wish Wisps]] - lights of hope, born of the Lucent Lakes
+- [[WishWisps]] - lights of hope, born of the Lucent Lakes
 - [[The Void]] - the existential threat to Threadbare
 - [[Core Threads]] - Memory, Imagination and Spirit
 - [[Threadlings]] - the people of Threadbare
