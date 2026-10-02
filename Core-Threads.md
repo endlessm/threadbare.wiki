@@ -124,7 +124,7 @@ To keep standing when standing serves no purpose but its own is the purest form 
 ## Connections
 
 - [[The Elders]] - the Elders of the Eternal Loom
-- [[Memory Moths]] - creatures of the Void that feed on memory
+- [[Memory Moths]] - Null's creatures that feed on memory
 - [[StoryWeaver]] - the player, woven when the Weave has need
 - [[The Void]] - the existential threat to Threadbare
 - [[StoryQuests]] - stories from every world, dominion of If
