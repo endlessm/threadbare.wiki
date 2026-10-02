@@ -18,7 +18,7 @@
 
 ## Identity
 
-Null is the Dark Elder, the one who gives the Obscurists their name and their purpose. They were the first of all the Elders, woven by all three of the FirstSpun, and they were not always called Null. Their fall is spoken of only carefully, and never in front of the Eternal Loom. The full story is told in [[The Fall of Knot]].
+Null is the Dark Elder, the one who gives the Obscurists their name and their purpose. They were the first of all the Elders, woven by all three of the FirstSpun, and they were not always called Null. Their fall is spoken of only carefully, and never in front of the Eternal Loom. The full story is told in [[The Undoing of Knot]].
 
 Where the other Elders hold that forgetting is a wound to be mended, Null teaches that it is simply the truth of things, and that the Great Weave's insistence on meaning is its own kind of cruelty. Null rarely leaves the Observatory of the Obscure, preferring to send the Obscurists out in service of the Unweaving, and is said to speak, on the rare occasion of a direct encounter, not in anger but in something closer to pity, for anyone still bothering to hold their thread together.
 
@@ -68,7 +68,7 @@ Knot, who bound. Not, who refused. Null, who is nothing at all.
 | [[Once]] | Memory | **None** | *Nothing remains.* Nothing is ever truly kept, and so remembering is only grief that refuses to end. | Echo and the Unbound Book |
 | [[Ever]] | Spirit | **Never** | *Nothing lasts.* To hold anything together is futile, a refusal to let things go slack as they were always going to. | The KnitWitches and the cast-off row |
 
-The KnitWitches point out that each denial is only its gift with a single thread pulled. *Not* is *Knot* with one silent letter taken away. *None* is *one* with a single letter added, and *once* means one time. *Never* is *ever* with the same letter before it. Every denial begins with the first letter of Null's name, and the Obscurists say this is no accident. Together they are the Tenets of Null: Null's own beliefs, and Null's own drive. Each Denial has a scene of its own in [[The Fall of Knot]].
+The KnitWitches point out that each denial is only its gift with a single thread pulled. *Not* is *Knot* with one silent letter taken away. *None* is *one* with a single letter added, and *once* means one time. *Never* is *ever* with the same letter before it. Every denial begins with the first letter of Null's name, and the Obscurists say this is no accident. Together they are the Tenets of Null: Null's own beliefs, and Null's own drive. Each Denial has a scene of its own in [[The Undoing of Knot]].
 
 ## Null and Void
 
@@ -144,7 +144,7 @@ For contributors, Null and the Obscurists are the right source for any enemy, ob
 
 ## Connections
 
-- [[The Fall of Knot]] - the full story of Knot, Not and Null
+- [[The Undoing of Knot]] - the full story of Knot, Not and Null
 - [[The Elders]] - the circle Null was first of, and turned from
 - [[If]], [[Once]], [[Ever]] - the FirstSpun, all three of whom wove Knot
 - [[The Obscurists]] - Null's followers
