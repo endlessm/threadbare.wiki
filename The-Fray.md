@@ -12,6 +12,20 @@ Scholars at the [Observatory of the Unseen](The-Observatory-of-the-Unseen) noted
 
 This is why the Fray are never far behind the Void. Where a community stops tending one of the things that holds it together, the Fray that eats that thing is soon to follow. A town that has stopped reading will hear InkDrinkers whining at the windows. A village that has stopped telling its old tales will hear Storyvores chattering on the road. The Fray do not cause the forgetting, but they finish it.
 
+## Three Gifts, Three Enemies
+
+Of all the Fray, three were woven with a purpose beyond hunger. Null made an enemy for each of the gifts the FirstSpun gave the world, and each carries one of Null's Three Denials:
+
+| FirstSpun | Gift | Null's Denial | Null's Child | What it takes |
+|---|---|---|---|---|
+| [[Once]] | Memory | **None** | [[Memory Moths]] | Memories themselves, so that nothing remains |
+| [[If]] | Imagination | **Not** | [[InkDrinkers]] | The ink, and the Inklings in it, so that no new idea ever reaches the page |
+| [[Ever]] | Spirit | **Never** | [[Storyvores]] | The stories that already exist, so that no one can read them and be inspired to a better life and a better future |
+
+The Void is drawn to absence: wherever Memory, Imagination or Spirit go missing, wherever culture, stories, connection, community and care are no longer passed on. These three were woven to make that absence faster. The rest of the Fray, the Dream Hunters, the Woeverns and their kind, each serve the same end in their own way.
+
+For contributors, this explains why Null made them. It does not change where, why or how they are met in the game.
+
 ## Nature and Behavior
 
 The Fray range from mischievous to savage, and which one a traveler meets depends on how hungry they are and how close to the edge. Near the settled heart of the world they are pests: they snatch, tangle, trip, and tease. Out in the Fraying, where the Void runs thick, they are something far worse.
@@ -24,6 +38,8 @@ They share a few habits:
 
 ## Known Fray
 
+**[Memory Moths](Memory-Moths).** Plush, moth-like creatures with wings of faded handwriting, at home in the Memoir Mines, who eat what a memory is made of and what it means. Quiet custodians alone, a plague in swarms. *Hunger: memory.*
+
 **[InkDrinkers](InkDrinkers).** Spindly, mosquito-like creatures that swarm in from the Fraying in long, whining clouds. They settle on anything written or printed and drain the ink with needled mouths, leaving pages blank and the Spirit of a place withered. *Hunger: writing.*
 
 **[Storyvores](Storyvores).** Savage, goblin-like pack hunters, made almost entirely of mouth and belly, who roam the frayed roads in chattering, hungry packs. They devour stories in any form, spoken, sung, painted, half-remembered, briefly imagined. Dangerous in numbers, cowardly alone. *Hunger: story.*
@@ -34,7 +50,7 @@ They share a few habits:
 
 ## Standing Against the Fray
 
-Nobody in Frays End claims the Fray can be ended for good, not while Null still holds the tools to weave more. They can be driven off, outwitted, outlasted, and starved. Those who travel the frayed roads learn a few things quickly:
+Nobody in Frays End claims the Fray can be ended for good, not while Null still holds the tools to weave more. They are not beyond the Void, though. Nothing is: not Elders, not Threadlings, not plants or buildings or hills, and not the Children of Null. Anything that passes into the Void is unravelled, the Fray included. They can be driven off, outwitted, outlasted, and starved. Those who travel the frayed roads learn a few things quickly:
 
 - **Keep what matters closed and whole.** Those who fight InkDrinkers carry sealed bottles and fresh quills.
 - **Finish your stories.** Storyvores flee from a tale told all the way to its end, and from a StoryWeaver who refuses to be quiet.
@@ -60,6 +76,7 @@ Follow the [Naming Conventions](Naming-Conventions): Fray names should be compou
 - [[StoryWeaver]] - the player, woven when the Weave has need
 - [[The Void]] - the existential threat to Threadbare
 - [[The Observatory of the Unseen]] - the University's observatory, before Null took it
+- [[Memory Moths]] - Null's creatures that eat memory
 - [[InkDrinkers]] - Null's creatures that drain ink
 - [[Storyvores]] - Null's creatures that devour stories
 - [[The Allegory Abyss]] - the canyon of poetry and prose
