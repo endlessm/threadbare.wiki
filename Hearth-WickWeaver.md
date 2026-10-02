@@ -52,7 +52,7 @@ On the night that the LoomLight Festival would have been held, many households i
 
 ## Hearth and the Elders
 
-The Elder [[Kindle]] is her dearest friend in Frays End, and her opposite: Hearth keeps a light in one place, and Kindle carries hers everywhere. Hearth suspects Kindle's lantern holds one of the last LoomLight flames, and has given up asking.
+The Elder [[Kindle]] is her dearest friend in Frays End, and her opposite: Hearth keeps a light in one place, and Kindle carries his everywhere. Hearth suspects Kindle's lantern holds one of the last LoomLight flames, and has given up asking.
 
 With the Elder [[Vigil]] she shares the long habit of waiting. Her last round of the city ends at the Eternal Loom, and the two of them are often found there late in the evening, saying very little.
 
