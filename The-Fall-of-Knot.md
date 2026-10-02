@@ -2,8 +2,8 @@ Scripture - The First Elder - Knot, Not and Null <br>
 **Concerns:** [[Null]], the FirstSpun, the Eternal Loom, the KnitWitches, [[The Interstice]], [[The Unbound Book]] <br>
 **Status:** In development. Confirmed canon, with the Never section in draft for review (see Wiki Notes). <br>
 
-> *"Before the first thread, there was the quiet. Knot remembered it. Of everything in Threadbare, it was the only thing they never had to mend."* <br>
--- A KnitWitch telling
+> "Every thread will eventually fray."
+-- Null
 
 ## Overview
 
@@ -18,6 +18,9 @@ Knot was the first life on the Great Weave. They were woven on the First Loom, t
 Knot was a beloved child. And Knot opened their eyes on a blank canvas. The Great Weave was new and empty: quiet, dark and still. Nothing rippled. Nothing frayed. Nothing needed mending. That first memory was imprinted on Knot more deeply than any other, and it never left them. Many Elders now believe it explains everything that followed: all the light, colour, noise and difference of the life that came after was measured, in Knot's mind, against that first stillness.
 
 ## The Charge
+
+"I was made to make the perfect world."
+-- Null
 
 The FirstSpun sent Knot down to *Threadbare*, and with them the Eternal Loom, on which life would continue to be woven. Knot's charge was to make and manage a perfect world.
 
@@ -65,7 +68,8 @@ Echo has never spoken of that day. The other Elders say it is the root of Echo's
 
 ## The Third Denial: Never
 
-*Draft for review.*
+"We were woven to carry what Knot could not carry alone. But we were woven too late."
+-- Vigil
 
 Not went last to the KnitWitches, the keepers of the continuity of *Threadbare*, whose magic binds moments, memories and living things into the fabric of the world. If anyone knew the shape of the whole Great Weave, it was them. Not came with one question: *when does it end?* Every piece of knitting is finished in the end. The last row is cast off, and the work is bound so that it can be laid flat and looked at, whole and done. Not wanted to know where the cast-off row was. If they could only reach it, the world could be finished, and a finished thing can at last be made perfect.
 
@@ -87,6 +91,9 @@ Null still carries what is left: the empty binding, holding no writing at all. S
 
 ## Into the Interstice
 
+"Knot wanted a world that was still but was given one that dances."
+-- Whim
+
 With no way to undo creation, and no way to finish it, Null retreated into the **Interstice**: the gaps in the fabric of the Weave. Every cloth has them. They are essential to the make-up of the world, for without them no cloth could breathe or bend. Beneath the Interstice lies what Threadlings call the nothing beneath the Great Weave, which is simply its natural extension: the dark, still quiet that lies beneath a blanket. It is not the Void, and has nothing to do with it.
 
 The Interstice is the opposite of the surface, and Null needed that. They hid there in the dark and the quiet, the closest thing to a perfect world that they could find, and they stayed for a long, long time: an exile longer than most of *Threadbare*'s histories. But it was never enough. The gaps in a cloth only exist because there is cloth around them. See [[The Interstice]].
@@ -94,6 +101,12 @@ The Interstice is the opposite of the surface, and Null needed that. They hid th
 ## Those Who Remember
 
 Few now remember Knot. Those who do carry it differently. The Elders remember, and are ashamed: they were woven to carry what Knot could not carry alone, and they could not bring Knot back. Others who remember, the KnitWitches above all, feel betrayed: the world loved Knot, and Knot turned away from it. Most Threadlings know only the folk story of the silent K.
+
+> "Knot and Not and None and Never,
+Gone beneath the Weave for ever.
+Mind your threads and mind your seams,
+Or Knot will come and steal your dreams."
+-- Patchling Rhyme
 
 ## The Permanent Answer
 
