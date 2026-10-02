@@ -1,6 +1,6 @@
 **Type:** The gaps in the fabric of the Weave <br>
 **Location:** Everywhere, between every thread of the Great Weave <br>
-**Associated with:** [[Null]], [[The Fall of Knot]] <br>
+**Associated with:** [[Null]], [[The Undoing of Knot]] <br>
 **Status:** Canon. Details in development <br>
 
 > *"No cloth can breathe without its gaps. Knot forgot that the gaps only exist because of the cloth."* <br>
@@ -20,7 +20,7 @@ Beneath the Interstice lies what Threadlings call the nothing beneath the Great 
 
 Long before the Void was born, Knot began to study the Interstice rather than the threads of the Weave, and found peace there. After the Three Denials, with no way to undo creation and no way to finish it, Null retreated into the Interstice and hid in the dark and the quiet: the closest thing to a perfect world that they could find. They stayed there for a long, long time, an exile longer than most of *Threadbare*'s histories.
 
-It was never enough. The gaps in a cloth only exist because there is cloth around them. It was the LoomLight Festival at LoomLit, and the birth of the Void there, that drew Null back out. See [[The Fall of Knot]].
+It was never enough. The gaps in a cloth only exist because there is cloth around them. It was the LoomLight Festival at LoomLit, and the birth of the Void there, that drew Null back out. See [[The Undoing of Knot]].
 
 ## For Contributors
 
@@ -42,7 +42,7 @@ Still in development:
 ## Connections
 
 - [[Null]] - who hid in the Interstice in exile
-- [[The Fall of Knot]] - the story of Knot, Not and Null
+- [[The Undoing of Knot]] - the story of Knot, Not and Null
 - [[The Void]] - which the Interstice is not
 - [[The Great Weaving]] - the founding act of all creation
 - [[KnitWitches]] - keepers of the continuity of Threadbare
