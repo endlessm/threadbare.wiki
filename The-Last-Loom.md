@@ -36,5 +36,5 @@ Every tool the StoryWeaver recovers loosens Null's hold on the Last Loom (see [[
 - [[The Fray]] - the Children of Null, woven on it
 - [[The Observatory of the Obscure]] - where it stands
 - [[The Eternal Loom]] - the loom that mends the Weave, and its opposite
-- [[The Fall of Knot]] - the story of how Null came to build it
+- [[The Undoing of Knot]] - the story of how Null came to build it
 - [[Threadbare Plot]] - the recovery of the stolen tools
