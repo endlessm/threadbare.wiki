@@ -8,7 +8,7 @@ Every one of them was made for the same purpose: to hasten the Void's otherwise 
 
 ## A Hunger for Each Gift
 
-Scholars at the [Observatory of the Unseen](The-Observatory-of-the-Unseen) once noted that each kind of Fray seemed to favour one thing the world has made. The Elders now know why. Null spins each creature from a want with If's Spindle, fixes it in place with Once's Warp Stones, and binds it with Ever's Shuttle into a body that lasts as long as the hunger does. The InkDrinkers hunger most for Imagination. The Memory Moths hunger most for Memory. The Storyvores hunger most for Spirit. The truth is that all of them will eat all three, but each has a hunger it prefers above all others, and none of them ever has enough.
+Scholars at the [Observatory of the Unseen](The-Observatory-of-the-Unseen) once noted that each kind of Fray seemed to favour one thing the world has made. The Elders now know why. Null spins each creature from a want with If's Spindle, fixes it in place with Once's Warp Stones, and binds it with Ever's Shuttle into a body that lasts as long as the hunger does. The InkDrinkers hunger most for Imagination. The MemoryMoths hunger most for Memory. The Storyvores hunger most for Spirit. The truth is that all of them will eat all three, but each has a hunger it prefers above all others, and none of them ever has enough.
 
 This is why the Fray are never far behind the Void. Where a community stops tending one of the things that holds it together, the Fray that eats that thing is soon to follow. A town that has stopped reading will hear InkDrinkers whining at the windows. A village that has stopped telling its old tales will hear Storyvores chattering on the road. The Fray do not cause the forgetting, but they finish it.
 
@@ -18,7 +18,7 @@ Of all the Fray, three were woven with a purpose beyond hunger. Null made an ene
 
 | FirstSpun | Gift | Null's Denial | Null's Child | What it takes |
 |---|---|---|---|---|
-| [[Once]] | Memory | **None** | [[Memory Moths]] | Memories themselves, so that nothing remains |
+| [[Once]] | Memory | **None** | [[MemoryMoths]] | Memories themselves, so that nothing remains |
 | [[If]] | Imagination | **Not** | [[InkDrinkers]] | The ink, and the Inklings in it, so that no new idea ever reaches the page |
 | [[Ever]] | Spirit | **Never** | [[Storyvores]] | The stories that already exist, so that no one can read them and be inspired to a better life and a better future |
 
@@ -38,7 +38,7 @@ They share a few habits:
 
 ## Known Fray
 
-**[Memory Moths](Memory-Moths).** Plush, moth-like creatures with wings of faded handwriting, at home in the Memoir Mines, who eat what a memory is made of and what it means. Quiet custodians alone, a plague in swarms. *Favourite hunger: Memory.*
+**[MemoryMoths](MemoryMoths).** Plush, moth-like creatures with wings of faded handwriting, at home in the Memoir Mines, who eat what a memory is made of and what it means. Quiet custodians alone, a plague in swarms. *Favourite hunger: Memory.*
 
 **[InkDrinkers](InkDrinkers).** Spindly, mosquito-like creatures that swarm in from the Fraying in long, whining clouds. They settle on anything written or printed and drain the ink with needled mouths, leaving pages blank and the Imagination of a place withered. *Favourite hunger: Imagination.*
 
@@ -77,7 +77,7 @@ Follow the [Naming Conventions](Naming-Conventions): Fray names should be compou
 - [[StoryWeaver]] - the player, woven when the Weave has need
 - [[The Void]] - the existential threat to Threadbare
 - [[The Observatory of the Unseen]] - the University's observatory, before Null took it
-- [[Memory Moths]] - Null's creatures that eat memory
+- [[MemoryMoths]] - Null's creatures that eat memory
 - [[InkDrinkers]] - Null's creatures that drain ink
 - [[Storyvores]] - Null's creatures that devour stories
 - [[Woeverns]] - Null's creatures that breathe woe
