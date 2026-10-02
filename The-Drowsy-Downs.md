@@ -4,7 +4,7 @@
 **Core Thread:** Imagination, with a strong vein of Memory <br>
 **Patron:** [[If]], the Spinner of What Might Be <br>
 **Keeper:** [[Reverie RestWell]], Keeper of the Quiet Quilt <br>
-**Notable Inhabitants:** The Noddlings, Hushrooms, Counting Sheep <br>
+**Notable Inhabitants:** The Noddlings, Hushrooms <br>
 **Themes:** Rest, Dreams, Imagination, Renewal, Comfort <br>
 
 ---
@@ -43,13 +43,11 @@ The Downs are gentle, and they are generous. A night's sleep here is said to be 
 
 **[[Hushrooms]]** grow thickly here: drowsy, faintly perfumed, and watchful. A grove of Hushrooms falling suddenly silent is as sure a warning in the Downs as anywhere.
 
-**Sheep** All night long they leap the low fences of the Quiet Quilt, one after another, to help sleepers drift off.
-
 ## The Downs and the Void
 
-Where the Void touches the Downs, a thin, silver frost settles over the sleepers. It is beautiful, in its way: it glitters in the moonlight, and it makes no sound at all. But under it, dreams stop. Colours fade to the pale of moonlight, Counting Sheep freeze mid-leap and hang in the air like ornaments, and the Noddlings find the dreams they were stitching gone still and cold around them. The sleeper wakes having dreamed nothing, and rested not at all. The Noddlings call it **Dreamfrost**, and it is spreading.
+Where the Void touches the Downs, a thin, silver frost settles over the sleepers. It is beautiful, in its way: it glitters in the moonlight, and it makes no sound at all. But under it, dreams stop. Colours fade to the pale of moonlight, and the Noddlings find the dreams they were stitching gone still and cold around them. The sleeper wakes having dreamed nothing, and rested not at all. The Noddlings call it **Dreamfrost**, and it is spreading.
 
-A people who no longer dream have stopped imagining that anything could be otherwise. It is no surprise that the Obscurists find the Dreamfrost so useful, or that the Downs are where Null's first denial, *Not*, is felt most keenly.
+A people who no longer dream have stopped imagining anything new. It is no surprise that the Obscurists find the Dreamfrost so useful, or that the Downs are where Null's first denial, *Not*, is felt most keenly.
 
 ## Narrative Function
 
@@ -71,7 +69,7 @@ In gameplay, the Downs suit a waking and dreaming mechanic: the same space shift
 - [[If]] - patron of the Downs
 - [[Reverie RestWell]] - Keeper of the Quiet Quilt
 - [[Hushrooms]] - native to the Downs
-- [[The Imagine Isles]] - home of the Counting Sheep's troublesome cousins
+- [[The Imagine Isles]] - the remote archipelago of the Sea of Sagas
 - [[The Mythical Meadows]] - the Downs' waking neighbour in spirit, home to the myths of other worlds
 - [[Noddlings]] - who live inside sleep, and stitch the Quiet Quilt's patches
 - [[The Sea of Stolen Dreams]] - the small sea of forgotten dreams at the heart of the Downs
