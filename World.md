@@ -52,10 +52,10 @@ InkDrinkers
 Mosquito-like creatures, woven by Null, that swarm in from the Fraying to drink the ink from books,
 leaving them blank and empty. Starving the Imagination of the world.
 
-Memory Moths
+MemoryMoths
 ------------
 
 <img width=50% src="https://github.com/user-attachments/assets/a6a5fba7-487e-4721-97c3-a55aaf811c88" alt="Concept art of insect with paper pages for wings">
 
 Children of Null, woven on the Last Loom, with pages for wings. They feed on memory
-above all, and are enemies of the StoryWeaver. See [[Memory Moths]].
+above all, and are enemies of the StoryWeaver. See [[MemoryMoths]].
