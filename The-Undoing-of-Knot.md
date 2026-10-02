@@ -68,7 +68,7 @@ Echo has never spoken of that day. The other Elders say it is the root of Echo's
 
 ## The Third Denial: Never
 
-"We were woven to carry what Knot could not carry alone. But we were woven too late."
+> "We were woven to carry what Knot could not carry alone. But we were woven too late." <br>
 -- Vigil
 
 Not went last to the KnitWitches, the keepers of the continuity of *Threadbare*, whose magic binds moments, memories and living things into the fabric of the world. If anyone knew the shape of the whole Great Weave, it was them. Not came with one question: *when does it end?* Every piece of knitting is finished in the end. The last row is cast off, and the work is bound so that it can be laid flat and looked at, whole and done. Not wanted to know where the cast-off row was. If they could only reach it, the world could be finished, and a finished thing can at last be made perfect.
