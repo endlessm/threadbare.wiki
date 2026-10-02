@@ -91,7 +91,7 @@ Null still carries what is left: the empty binding, holding no writing at all. S
 
 ## Into the Interstice
 
-"Knot wanted a world that was still but was given one that dances."
+> "Knot wanted a world that was still but was given one that dances." <br>
 -- Whim
 
 With no way to undo creation, and no way to finish it, Null retreated into the **Interstice**: the gaps in the fabric of the Weave. Every cloth has them. They are essential to the make-up of the world, for without them no cloth could breathe or bend. Beneath the Interstice lies what Threadlings call the nothing beneath the Great Weave, which is simply its natural extension: the dark, still quiet that lies beneath a blanket. It is not the Void, and has nothing to do with it.
@@ -151,7 +151,6 @@ They understand the Unweaving as a seamstress understands unpicking. When a seam
 
 Still in development:
 
-- **Never** is in draft: confirm the KnitWitch scene and the cast-off row.
 - Which KnitWitches met Not, and whether the ClothBorn Coven remembers it.
 - Where the most important pages of the Unbound Book lie, and how many there are.
 - How long the exile in the Interstice lasted, in the world's own measures.
