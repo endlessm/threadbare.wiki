@@ -2,7 +2,7 @@ A vast, knuckled range of mountains crowning the very top of the Great Weave, wh
 
 Few settlements cling to these slopes. The air thins not just of breath but of story, and travellers report losing small memories on the climb - a name, a tune, the reason they set out - only to find them again, changed, on the way back down.
 
-It is here, at the range's summit, that the Great Weave frays worst of all. The WeaveWatch Wale is home to the Absurdity Abyss, a Void-pit that swallows sense as readily as substance, and to the ruined Observatory of the Obscure perched above it - once the University of the Unseen's proudest campus, now the lair of Null and the Obscurists, who watch the Weave unravel and call it clarity.
+It is here, at the range's summit, that the Great Weave frays worst of all. The WeaveWatch Wale is home to the Absurdity Abyss, the chasm that tore open around the Observatory of the Unseen when Null took it, and that the Void then filled, swallowing the deep valleys and leaving the highest peaks floating above it, crusted with Void Creep. On the highest of them stands the Observatory of the Obscure - once the University of the Unseen's proudest campus, now the lair of Null and the Obscurists, who watch the Weave unravel and call it clarity.
 
 ---
 
