@@ -34,7 +34,7 @@ Swarms are far more dangerous, not because any single Moth grows stronger, but b
 
 ## Wards and Countermeasures
 
-Threadbare's magic runs on the same logic as its threat: what the Void unravels, story, song, and communal memory can reweave. Memory Moths are no exception. The Observatory's research notes that storytelling and communal weaving can produce localized reversals of Void growth, and travellers who work the Memoir Mines swear by the same principle at a smaller scale: told stories, sung names, and shared memory are the only things a Memory Moth reliably avoids.
+Threadbare's magic runs on the same logic as its threat: what the Void unravels, story, song, and communal memory can reweave. Memory Moths are no exception. The Observatory's research notes that storytelling and communal weaving can produce localised reversals of Void growth, and travellers who work the Memoir Mines swear by the same principle at a smaller scale: told stories, sung names, and shared memory are the only things a Memory Moth reliably avoids.
 
 This is very likely the reason behind Moss MothBane's name and her long fascination with the Void. As a wandering monk of the Order of the Humming Hem, her Whole Hum, a song of Void-restoration, would be a natural and fitting ward against exactly this creature: memory made audible and kept alive faster than a Moth can strip it away. Any future page for her should make this connection explicit, since right now it lives only in the shape of her surname.
 
