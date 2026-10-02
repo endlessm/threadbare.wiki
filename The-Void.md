@@ -35,7 +35,9 @@ Scientific study of The Void (see [[Observing the Unseen]]) has identified three
 | **Void Blisters** | Bulbous swellings along Creep lines, filled with ink-black substance; rupture to spread new Creep |
 | **Void Bloom** | Catastrophic petal-like expansions from a central rupture; areas are voided within minutes |
 
-Statistical analysis shows a correlation of 0.93 between cultural abandonment and Void growth velocity. The Void appears to be drawn towards living mass, particularly people and creatures.
+Statistical analysis shows a correlation of 0.93 between cultural abandonment and Void growth velocity. The Void appears to be drawn towards living mass, particularly people and creatures. The Elders put it more simply: the Void is drawn to absence. Wherever Memory, Imagination or Spirit go missing, wherever culture, stories, connection, community and care are no longer passed on, the Void follows. It is this absence that Null's creatures, [[The Fray]], were woven to hasten.
+
+Nothing is beyond the Void's reach. Not Elders, not Threadlings, not plants, buildings or landscapes, and not the Children of Null. Anything that passes into the Void is unravelled.
 
 ---
 
