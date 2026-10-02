@@ -111,7 +111,7 @@ reference. If you're not sure how to do this, the Threadbare maintainers will be
 happy to help.
 
 For significant contributions, add yourself (or the copyright owner of your
-work, if not you) to the [AUTHORS](../AUTHORS) file.
+work, if not you) to the [AUTHORS](https://github.com/endlessm/threadbare/blob/main/AUTHORS) file.
 
 ## No IP infringement
 
