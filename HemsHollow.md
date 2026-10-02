@@ -102,20 +102,3 @@ TBC
 ### Audio and source files
 
 TBC
-
-
-
-### The Troupe
-
-The EverAfters are ten strong:
-
-- Clem CurtainCall
-- Endil EncoresEdge
-- Tolly TellTwice
-- Luve LimeLight
-- Petti PlotPatch
-- Mo MiniMime
-- Fili FullFarce
-- Tillet TumbleTale
-- Craw ChorusCall
-- Winn WellWhisper
