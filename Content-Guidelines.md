@@ -1,4 +1,4 @@
-Threadbare contribution is a process open to all, but our learning programs are aimed at learners aged 13 and older. We hope for it to be experienced, enjoyed, and extended at home, in the classroom, and beyond, and the content of the game reflects this goal. This page is the framework for what kinds of content, style, and themes may be included in Threadbare.
+Threadbare contribution is a process open to all, but our learning programmes are aimed at learners aged 13 and older. We hope for it to be experienced, enjoyed, and extended at home, in the classroom, and beyond, and the content of the game reflects this goal. This page is the framework for what kinds of content, style, and themes may be included in Threadbare.
 
 There are two kinds of quests in the game:
 
@@ -19,10 +19,10 @@ While we have tried to make these guidelines clear, with firm lines drawn where 
 |---|---|---|---|
 | **Peril and fear** | Excitement, suspense, mild scares, being chased | Sustained horror, jump scares, dark StoryQuest themes | Gore, body horror, disturbing or graphic imagery |
 | **Conflict** | Cartoon or fantastical combat (ink blobs, water pistols, cartoon dynamite) | Weapons that look close to real ones, even when stylized | Realistic violence or harm, blood, knives, guns, torture |
-| **Defeat** | Unraveling into thread, a shocked pose, a "try again" | Characters who are permanently lost as part of the story | Realistic injury or death animations |
+| **Defeat** | Unravelling into thread, a shocked pose, a "try again" | Characters who are permanently lost as part of the story | Realistic injury or death animations |
 | **Loss** | Being unwoven, unravelled, or taken by the Void; grief, missing someone, remembrance | Characters permanently lost to the Void as part of the story | Death, dying, killing, dead bodies, and euphemisms for death (including sleep) |
 | **Animals** | Animals and creatures being cared for, rescued, protected, or simply living their lives; Null's creatures (the Fray) being repelled, outwitted or evaded | Animals or creatures lost to the Void as part of the story | Any harm to animals, in visuals, text, or sound |
-| **Language** | Gentle, character-driven humor and wordplay | Invented in-world exclamations that sound like real swearing | Swearing, profanity, slurs, innuendo, insults aimed at groups of people |
+| **Language** | Gentle, character-driven humour and wordplay | Invented in-world exclamations that sound like real swearing | Swearing, profanity, slurs, innuendo, insults aimed at groups of people |
 | **Mature topics** | Loss, grief, fear, loneliness, courage, friendship | Illness, family conflict, difficult real-world history | Drugs, alcohol, smoking, sex, nudity, self-harm |
 | **Real world** | Myths, folktales, and traditions from cultures around the world, told respectfully | Real religions, real public figures, real places | Real-world politics, hate, stereotypes, gambling mechanics |
 
@@ -50,8 +50,8 @@ LoreQuests are the heart of Threadbare. Because they tell the shared story of on
 
 * The tone is **cute, cosy, warm, imaginative, and often whimsical**, with real emotional weight. Think of a story told around a fire: mildly scary in places, never bleak, horror, or terror.
 * Characters speak in a slightly heightened, literary register: thoughtful and considered, but not archaic.
-* Humor is gentle and character-driven, not sarcastic.
-* The weaving metaphor shapes the world: breaking is "unraveling", building is "weaving", the world is the Fabric, and destruction is the Void. Use it naturally; don't force it.
+* Humour is gentle and character-driven, not sarcastic.
+* The weaving metaphor shapes the world: breaking is "unravelling", building is "weaving", the world is the Fabric, and destruction is the Void. Use it naturally; don't force it.
 * Leave room for imagination. Hint and suggest rather than over-explain.
 * Connect lore to the Core Threads of Memory, Imagination, and Spirit wherever possible. See [[Core Threads]].
 * Names draw on textile vocabulary (bobbin, needle, loom, thread, fray, seam, hem). Avoid modern references and anachronisms.
@@ -97,7 +97,7 @@ The main narrative tells the story of a fantasy world that has fallen into ruin 
 
 #### Peril and fear
 
-It's OK for the game to be exciting or mildly scary in places. For instance, in one scene, StoryWeaver must outrun an all-consuming void or be unraveled by it; this is an intentionally challenging sequence and the appearance of the void may startle the player. LoreQuests should not go further than this: no sustained horror, and nothing designed mainly to shock.
+It's OK for the game to be exciting or mildly scary in places. For instance, in one scene, StoryWeaver must outrun an all-consuming void or be unravelled by it; this is an intentionally challenging sequence and the appearance of the void may startle the player. LoreQuests should not go further than this: no sustained horror, and nothing designed mainly to shock.
 
 #### Violence
 
@@ -142,7 +142,7 @@ But loss sits at the very heart of *Threadbare*. The Void is the existential thr
 
 #### Harm to animals
 
-We do not accept, and will not publish, any depiction of harm to animals, whether in visuals, text, or sound. This covers the real animals of our world and the creatures of *Threadbare*, from the Counting Sheep and SpindleHops to the Wisps and the Noddlings. Animals are not to be hurt, hunted, trapped, mistreated, or used as targets, and they are never the object of a joke at their own expense.
+We do not accept, and will not publish, any depiction of harm to animals, whether in visuals, text, or sound. This covers the real animals of our world and the creatures of *Threadbare*, from the BobbleBleats and SpindleHops to the Wisps and the Noddlings. Animals are not to be hurt, hunted, trapped, mistreated, or used as targets, and they are never the object of a joke at their own expense.
 
 This sits alongside our stance on death and loss. Like people, animals and creatures may be taken by the Void, or lost to it, as part of a story, told gently and in the world's own language (see *Death, loss, and the Void*). But direct harm is never acceptable.
 
@@ -150,7 +150,7 @@ The Fray, such as InkDrinkers and Storyvores, are a different matter: they are N
 
 #### Language
 
-Threadbare does not contain strong language, swearing, profanity, or innuendo. Jokes and humor are encouraged, but should not be insulting to particular groups of people. All dialogue in the game should respect our community code of conduct.
+Threadbare does not contain strong language, swearing, profanity, or innuendo. Jokes and humour are encouraged, but should not be insulting to particular groups of people. All dialogue in the game should respect our community code of conduct.
 
 #### Not included
 
@@ -236,7 +236,7 @@ The same rules apply as in LoreQuests (see 1.2). StoryQuests must not depict har
 
 #### Language
 
-The same rules apply as in LoreQuests. No strong language, swearing, profanity, or innuendo. Humor is encouraged, but must not insult particular groups of people. Invented exclamations are fine as long as they don't read as stand-ins for real swear words.
+The same rules apply as in LoreQuests. No strong language, swearing, profanity, or innuendo. Humour is encouraged, but must not insult particular groups of people. Invented exclamations are fine as long as they don't read as stand-ins for real swear words.
 
 #### Not included
 
@@ -276,10 +276,10 @@ These guidelines draw on the practice of other games and creative communities ma
 
 ## To be developed
 
-* [ ] Region-by-region ambience, color, and music notes for LoreQuests
+* [ ] Region-by-region ambience, colour, and music notes for LoreQuests
 * [ ] Sound and music style guidance (mood, instrumentation, references)
 * [ ] Content note labels for StoryQuests
 * [ ] Guidance on real people, places, religions, and history
 * [ ] Guidance on AI-generated content
 * [ ] Worked examples: accepted and rejected ideas, with reasons
-* [ ] Accessibility guidance (flashing effects, text readability, color contrast, audio cues)
+* [ ] Accessibility guidance (flashing effects, text readability, colour contrast, audio cues)
