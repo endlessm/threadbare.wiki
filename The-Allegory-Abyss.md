@@ -4,6 +4,6 @@ The Allegory Abyss is a tremendous gouge in the world, a canyon so deep its wall
 
 ## Connections
 
-- [[The Fray]] - the creatures born of the Fraying
+- [[The Fray]] - the Children of Null, set loose along the Fraying
 - [[The Fraying]] - the ever-encroaching borderland of the Void
 - [[The Void]] - the existential threat to Threadbare
