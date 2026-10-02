@@ -3,10 +3,10 @@
 ##Threadlings
 
 See also: <br>
-[The Great Weave](https://github.com/wiki/The-Great-Weave) <br>
-[The Eternal Loom](https://github.com/wiki/The-Eternal-Loom) <br>
-[The Void](https://github.com/wiki/The-Void) <br>
-[Frays End](https://github.com/wiki/Frays-End) <br>
+[The Great Weave](https://github.com/endlessm/threadbare/wiki/The-Great-Weaving) <br>
+[The Eternal Loom](https://github.com/endlessm/threadbare/wiki/The-Eternal-Loom) <br>
+[The Void](https://github.com/endlessm/threadbare/wiki/The-Void) <br>
+[Frays End](https://github.com/endlessm/threadbare/wiki/Frays-End) <br>
 
 _"We are not born into the world. We are woven into it. There is a difference, and it matters."_ <br>
 Milly MinuteMender - Horologist of the Observatory of the Unseen - The Book of Ages, Volume Yesterday
