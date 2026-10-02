@@ -9,7 +9,7 @@ For the full overview of the game world - including characters, creatures, locat
 ---
 
 ## Characters & Creatures
-- [[World]] - Characters (StoryWeaver, Elders, InkKeepers), Creatures (WishWisps), and Enemies (InkDrinkers, Memory Moths)
+- [[World]] - Characters (StoryWeaver, Elders, InkKeepers), Creatures (WishWisps), and Enemies (InkDrinkers, MemoryMoths)
 
 ## The Core Threads
 - [[Core Threads]] - The three foundational themes: Memory, Imagination, Spirit
