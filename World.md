@@ -58,4 +58,4 @@ InkDrinkers
 <img width=50% src="https://github.com/user-attachments/assets/44dabd13-7325-4217-9464-972f9758bc8c" alt="Concept art of an insect standing upright on its rear 4 legs.">
 
 Mosquito-like creatures, woven by Null, that swarm in from the Fraying to drink the ink from books,
-leaving them blank and empty. Draining the Spirit of the world.
+leaving them blank and empty. Starving the Imagination of the world.
