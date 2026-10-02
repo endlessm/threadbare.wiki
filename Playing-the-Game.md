@@ -11,7 +11,7 @@ This section covers everything you need to know to play and navigate the game.
 
 ## What is Threadbare?
 
-Threadbare is a web-based, open-source RPG with a range of mini-game mechanics that shape each level. You step into the role of a Storyweaver: a keeper of forgotten stories in a world made entirely of fabric that is slowly, irreversibly coming apart. The cause is a dark power called The Void, a collective amnesia borne from distraction and a lack of care, the result of which is a loss of history, culture, and language. Your task is to recover them.
+Threadbare is a web-based, open-source RPG with a range of mini-game mechanics that shape each level. You step into the role of a StoryWeaver: a keeper of forgotten stories in a world made entirely of fabric that is slowly, irreversibly coming apart. The cause is a dark power called The Void, a collective amnesia borne from distraction and a lack of care, the result of which is a loss of history, culture, and language. Your task is to recover them.
 
 You do this through Quests - LoreQuests and StoryQuests - story-driven adventures made up of shifting mini-game mechanics like combat, stealth, puzzle, and more, each woven into a living narrative. 
 Throughout every Quest, you gather the three life threads that hold the world together - Memory, Imagination, and Spirit. Threads that exist in eery story ever told. Return these threads to the Eternal Loom to reweave what has been lost and heal this dying world.
@@ -68,7 +68,7 @@ As you play, you'll travel through a range of locations across Threadbare:
 - **Frays End** - Your starting hub. Time passes here and weather changes as you return between quests.
 - **The Forgotten Forests** - Dark woodland on the fringes of Void influence.
 - **The Song Sanctuaries** - Places of music and story, under threat.
-- **The Lost Library** - Repository of ancient knowledge.
+- **The EverLasting Library** - Repository of ancient knowledge.
 
 For more about the world's lore and characters, see [[The World of Threadbare]].
 
@@ -94,7 +94,7 @@ Combat in Threadbare is fantastical and cartoonish in nature. Enemies like InkDr
 Some LoreQuest sequences involve stealth challenges where the StoryWeaver must avoid detection.
 
 ### The Void Runner
-Introduced in [[The Void Pack]] - a tense sequence where the StoryWeaver must outrun an all-consuming Void. Being caught means being unraveled.
+Introduced in [[The Void Pack]] - a tense sequence where the StoryWeaver must outrun an all-consuming Void. Being caught means being unravelled.
 
 ### The Grappling Hook
 Also introduced in [[The Void Pack]] - a traversal mechanic allowing the StoryWeaver to cross gaps and reach new areas.
