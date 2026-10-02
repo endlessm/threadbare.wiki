@@ -1,5 +1,5 @@
-> "We'll need a cage, and every rope in town, and all the PomPuffs I own." <br>
--- [[Peg PomPocket]], to the townsfolk of HemsHollow, the night before the Battle
+> "We'll need every rope in town...and all the PomPuffs I own." <br>
+-- [[Peg PomPocket]]
 
 The Battle of HemsHollow was the night a pack of [[Storyvores]] came for the small border town of [[HemsHollow]] and its Lending Library, and were lured into a cage with [[PomPuffs]], fed until they fell asleep, and lowered into the [[Void|The Void]] by the whole town together, where cage and Storyvores alike faded away. It is one of the very few Storyvore stories in *Threadbare* in which not a single story was lost.
 
@@ -15,7 +15,6 @@ The Battle of HemsHollow was the night a pack of [[Storyvores]] came for the sma
 | **Defenders** | The townsfolk of HemsHollow, Hattie HardBack of the HemsHollow Lending Library, and [[The EverAfters]] |
 | **Against** | A pack of [[Storyvores]] |
 | **Outcome** | Every Storyvore unravelled in the Void. No story lost |
-| **Remembered by** | Snoring Night, held every year on its anniversary |
 
 ---
 
@@ -55,7 +54,7 @@ Not a single book in the Library had been lost.
 
 HemsHollow hung the tattered rope in the town square, beside the EverAfters' stage, and it still hangs there today, with PomPuffs growing all along its knots. Hattie HardBack gave Peg the first library card ever made of gold thread, and HemsHollow made her its first, and so far only, Keeper of the Rope.
 
-Every year on the anniversary of the Battle, the people of HemsHollow hold **Snoring Night**. They lay a trail of PomPuffs from the Library steps to the East Wall, read stories aloud all the way to their endings, and snore as loudly as they possibly can, all night long, to remind the Storyvores who won. The EverAfters always tell the story of the Battle of HemsHollow last, just before dawn.
+Every year on the anniversary of the Battle, the people of HemsHollow gather around a large fire at the centre of the square and the EverAfters tell the story of the Battle of HemsHollow.
 
 Threadlings across *Threadbare* tell the story to Patchlings who are frightened of the dark, because it is one of the few Storyvore stories in which nothing is lost at all.
 
