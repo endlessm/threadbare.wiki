@@ -11,7 +11,7 @@ See also: [[Null]] · [[The Fray]] · [[The Void]] · [[The Ink Well]] · [[InkK
 
 ## Overview
 
-InkDrinkers are spindly, mosquito-like creatures that swarm in from the edges of the Fraying in long, whining clouds. Drawn to anything written or printed, they alight on open pages and sink their needled mouths into the ink, draining sentences from the inside out. A library of theirs is a library of blank pages - unsigned letters, hollow songbooks, ledgers full of polite silences. Where the InkDrinkers feed, the Spirit of a place withers, and those who keep them at bay learn quickly to carry sealed bottles, fresh quills, and stories worth shouting aloud.
+InkDrinkers are spindly, mosquito-like creatures that swarm in from the edges of the Fraying in long, whining clouds. Drawn to anything written or printed, they alight on open pages and sink their needled mouths into the ink, draining sentences from the inside out. A library of theirs is a library of blank pages - unsigned letters, hollow songbooks, ledgers full of polite silences. Where the InkDrinkers feed, the Imagination of a place withers, and those who keep them at bay learn quickly to carry sealed bottles, fresh quills, and stories worth shouting aloud.
 
 ---
 
@@ -19,7 +19,7 @@ InkDrinkers are spindly, mosquito-like creatures that swarm in from the edges of
 
 The old records of the Observatory of the Unseen called InkDrinkers Void-feeders, and for a long time Threadlings believed they were born of the Void itself. They are not. Nothing comes out of the Void: it makes nothing, and anything that passes into it is unravelled forever.
 
-InkDrinkers are among the Children of [[Null]]. In the ruins of the Observatory of the Obscure, on the Hollow Loom, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using the three tools stolen from the LoomWardens. Each InkDrinker is spun to a single hunger, writing, and fixed so that it can never want anything else. Null made them to drink what holds a people together across distance and time, so that the Void, which spreads by neglect, finds less and less in its way. Null sets them loose along the Fraying, and the swarms find their own way inward from there.
+InkDrinkers are among the Children of [[Null]]. In the ruins of the Observatory of the Obscure, on the Hollow Loom, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using the three tools stolen from the LoomWardens. Each InkDrinker is spun to a single hunger, writing, and fixed so that it can never want anything else. Null wove an enemy for each of the gifts the FirstSpun gave the world, and InkDrinkers are the enemy of If's gift, Imagination. They drink the ink, and the [[Inklings]] living in it, so that no new idea can ever reach the page. They are Null's first denial, *Not*, given a needle: *nothing could be otherwise*. The Void is drawn to absence, and a place that has stopped imagining anything new is the easiest place in *Threadbare* for it to take. Null sets them loose along the Fraying, and the swarms find their own way inward from there.
 
 ---
 
@@ -58,11 +58,11 @@ A blob can be dodged, but a swarm has far more blobs than anyone has room to dod
 
 ---
 
-## Why the Spirit Withers
+## Why Imagination Withers
 
 It might seem that creatures which feed on writing would starve a place of its Memory. The [[Elders|The Elders]] say the harm goes somewhere else first.
 
-A place's letters, songbooks, ledgers, and notices are how its people speak to one another across distance and time: the note left on a neighbour's door, the song everyone knows the words to, the list of who owes whom a favour. When the InkDrinkers drain them, people stop hearing from each other. The shared songs go hollow. The promises go unsigned. The weft between Threadling and Threadling, the work of [[Ever]], starts to loosen. A place can remember everything and still come apart, if its people no longer reach each other.
+Ink is where the [[Inklings]] live, and Inklings are the oldest bargain in *Threadbare*: they feed on ideas, and in return they help ideas come. When the InkDrinkers drink the ink, they drink the Inklings with it. A writer sits down at a drained desk and nothing comes. A story half-imagined never reaches the page, and so it never reaches a reader, and never sparks the next idea in someone else. A place can remember everything it ever wrote, and still stop imagining anything new. Where that happens, the Void is never far behind.
 
 ---
 
@@ -96,7 +96,7 @@ InkDrinkers are often confused with [[Memory Moths]], and the two are sometimes 
 | | Memory Moths | InkDrinkers |
 |---|---|---|
 | **They take** | Memory itself, and what it means | The written record: ink on the page |
-| **What withers first** | Memory | Spirit |
+| **What withers first** | Memory | Imagination |
 | **Nature** | Two natures: custodians in the Mines, a plague in swarms | One nature only: hunger |
 | **What they leave** | Fragments of stories carried on their wings | Blank pages, and bright splatters of hollow ink |
 | **Kept away by** | Song and remembering aloud | Sealed ink, fresh copies, and stories told aloud |
@@ -123,7 +123,7 @@ For contributors, InkDrinkers show one of *Threadbare's* quieter truths: that st
 - [[Inklings]] - drained from the page along with the ink
 - [[ReedKin]] - whose inked stitch-script the InkDrinkers drain
 - [[Memory Moths]] - often confused with them, but different
-- [[Ever]] - whose weft loosens where InkDrinkers feed
+- [[If]] - the FirstSpun of Imagination, whose gift they were woven to starve
 
 ← [[The World of Threadbare]] | Creature
 
