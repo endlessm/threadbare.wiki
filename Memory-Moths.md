@@ -2,13 +2,17 @@
 
 Memory Moths
 
-Classification: Void-feeder. Primary range: the Memoir Mines. Diet: memory.
+*Classification: Child of Null, one of [[The Fray]]. Primary range: the Memoir Mines. Diet: memory.*
 
-Memory Moths are creatures born of the Void, the entropic force that consumes matter, meaning, and memory across Threadbare. Where the Fray haunt the barren edges of the Fraying, and Dream Hunters strip metaphor from the walls of the Allegory Abyss, Memory Moths are the Void's answer to memory itself. They do not eat cloth or flesh. They eat what a memory is made of and what it means, the way a real moth eats the wool from a coat left too long in the dark.
+Memory Moths are among the Children of [[Null]], the creatures Null wove to hasten the Void, the entropic force that consumes matter, meaning, and memory across *Threadbare*. Where the other Fray haunt the barren edges of the Fraying, and Dream Hunters strip metaphor from the walls of the Allegory Abyss, Memory Moths are Null's answer to memory itself. They do not eat cloth or flesh. They eat what a memory is made of and what it means, the way a real moth eats the wool from a coat left too long in the dark.
 
 ## Origin and Nature
 
-No one in Frays End claims to know where the first Memory Moth came from, only that they gather wherever memory has gone thin. The Observatory of the Unseen has logged a strong correlation between cultural neglect and Void growth, and Memory Moths are the clearest expression of that finding: they do not simply appear near forgetting, they seem to be drawn to it, hatching (or arriving, the Observatory's notes are careful not to claim which) in places where a memory has already started to fray at the edges. This is why their heartland is the Memoir Mines, that vast underground country where each shaft was once a life, each chamber a year, each glittering vein a remembered face. The Mines are dim now and largely forgotten, which is precisely why the Moths thrive there.
+For a long time no one in Frays End claimed to know where the first Memory Moth came from, and many believed they were born of the Void. They are not. Nothing comes out of the Void. Memory Moths were woven by Null on the Hollow Loom, in the ruins of the Observatory of the Obscure, using the three tools stolen from the LoomWardens, and spun to a single hunger: memory.
+
+Null wove an enemy for each of the gifts the FirstSpun gave the world, and Memory Moths are the enemy of Once's gift, Memory. They are Null's second denial, *None*, given wings: *nothing remains*. The Void is drawn to absence, and a place that has lost its memories is the easiest place in *Threadbare* for it to take.
+
+Memory Moths gather wherever memory has gone thin. The Observatory of the Unseen has logged a strong correlation between cultural neglect and Void growth, and Memory Moths are the clearest expression of that finding: they do not simply appear near forgetting, they seem to be drawn to it, hatching (or arriving, the Observatory's notes are careful not to claim which) in places where a memory has already started to fray at the edges. This is why their heartland is the Memoir Mines, that vast underground country where each shaft was once a life, each chamber a year, each glittering vein a remembered face. The Mines are dim now and largely forgotten, which is precisely why the Moths thrive there.
 
 ## Appearance
 
@@ -18,7 +22,7 @@ A Memory Moth at rest looks almost soft: a compact, plush-bodied creature in war
 
 Threadbare's Elders describe Memory Moths as keeping two very different natures, and both are true.
 
-In the Mines, they are custodians. Alone or in small colonies, Memory Moths drift through the Memoir Mines feeding on veins that have already frayed past saving, threads of memory too degraded to be woven back by even the most devoted StoryWeaver. In this role they behave almost like caretakers, thinning what cannot be recovered so it does not spread its decay to memories still worth keeping. When a Moth feeds this way, fragments of what it has consumed cling to its wings, a half-remembered word, the outline of a face, a scrap of a story's ending, and it carries these fragments through the dark tunnels like a living index of everything the Mines have lost. This is the gentler, older meaning behind calling them "guardians" of the Memoir Mines: not protectors of memory, but of the line between memory and Void.
+In the Mines, they are custodians. The Elders are divided on why. Some say nothing that feeds on memory can ever quite unlearn Once's patience, not even something Null has woven. Others say it is simply hunger, with nothing better to eat. Alone or in small colonies, Memory Moths drift through the Memoir Mines feeding on veins that have already frayed past saving, threads of memory too degraded to be woven back by even the most devoted StoryWeaver. In this role they behave almost like caretakers, thinning what cannot be recovered so it does not spread its decay to memories still worth keeping. When a Moth feeds this way, fragments of what it has consumed cling to its wings, a half-remembered word, the outline of a face, a scrap of a story's ending, and it carries these fragments through the dark tunnels like a living index of everything the Mines have lost. This is the gentler, older meaning behind calling them "guardians" of the Memoir Mines: not protectors of memory, but of the line between memory and Void.
 
 In the open world, they are a plague. When enough memory goes neglected at once, an abandoned festival, a forgotten name, an entire village nobody visits anymore, Memory Moths stop feeding quietly and start swarming. A swarm does not wait for a memory to fray on its own. It descends and eats, indiscriminately, threads that are still vital along with threads already dying, and the holes it leaves behind widen with time rather than healing. Left unchecked, a swarm moves across a landscape the way locusts move across a field, and it does not stop at any single memory. It keeps eating until a village is forgotten twice over: forgotten by the people who once lived there, and forgotten by everyone else who might have remembered them.
 
@@ -43,7 +47,10 @@ Among the half-remembered stories told in Frays End is one about a settlement wh
 ## Connections
 
 - [[The Memoir Mines]] - the deep tunnels of memory
-- [[The Void]] - the existential threat to Threadbare
+- [[Null]] - who wove them on the Hollow Loom
+- [[The Fray]] - the Children of Null, of whom they are one
+- [[Once]] - the FirstSpun of Memory, whose gift they were woven to devour
+- [[The Void]] - whose work they were woven to hasten
 - [[The Allegory Abyss]] - the canyon of poetry and prose
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The Observatory of the Unseen]] - the University's observatory, before Null took it
