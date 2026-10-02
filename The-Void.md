@@ -78,7 +78,7 @@ These primary sources provide different perspectives on The Void - personal, his
 ## The Void in the Game
 
 - The **Void Runner** (introduced in [[The Void Pack]]) is a tense gameplay sequence in which the StoryWeaver must outrun The Void. Being caught means unraveling.
-- **InkDrinkers** are creatures that swarm from The Void to drain ink from books, spreading its influence.
+- **InkDrinkers** are creatures woven by Null that swarm along the Void's edge to drain ink from books, hastening its spread. Nothing comes out of the Void itself (see [[The Fray]]).
 - The **void_chromakey.tres** TileSet creates The Void's distinctive starfield backdrop in levels (see [[TileMapLayers and TileSets]]).
 
 ---
@@ -91,7 +91,7 @@ These primary sources provide different perspectives on The Void - personal, his
 
 - [[Void Birth]] - the first frayed edge
 - [[The Fraying]] - the ever-encroaching borderland of the Void
-- [[The Fray]] - the creatures born of the Fraying
+- [[The Fray]] - the Children of Null, woven to hasten the Void's work
 - [[Null]] - the Dark Elder and enduring antagonist
 - [[The Unweaving]] - the Obscurists' doctrine of total unmaking
 - [[Frith FrayWalker's Letter]] - the letter sent back from the Void
