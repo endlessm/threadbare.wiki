@@ -1,4 +1,8 @@
-Member of the EverAfters of HemsHollow. Petti PlotPatch mends stories. When a tale falls apart halfway through, when a teller forgets the middle or a Patchling asks a question that tears a hole in the plot, Petti is there with her battered sewing tin of spare twists, lost endings and emergency dragons, stitching it back together before anyone notices the seam. She is the smallest of the EverAfters, and she patches the wagon's canvas too, and the troupe's costumes, and anyone's coat that needs it. She would never call herself a storyteller. Every storyteller in the troupe would tell you there would be no stories without her.
+Member of the EverAfters of HemsHollow. Petti PlotPatch is the troupe's story creator. The other EverAfters tell the old tales. Petti makes new ones, stitching them together out of scraps: a lost glove, an overheard joke, a Patchling's question, a dream someone half remembers. She is the smallest of the EverAfters, and she carries a battered sewing tin full of spare twists, odd endings and emergency dragons, and whenever the troupe needs a story nobody has ever heard before, they turn to her. She would never call herself a storyteller. She says she only patches things together. Every story the EverAfters have ever told for the first time began in Petti's tin.
+
+## Story Magic
+
+**Patchwork Plotting.** Hand Petti any three things, a button, a word and a wish will do, and she will stitch them into a brand new story on the spot, and the seams glow faintly as she sews. Listeners who give her their scraps cannot bear to leave until they find out what she has made of them, and nobody ever has.
 
 ---
 
