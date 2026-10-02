@@ -38,7 +38,7 @@ Over the past hundred years, a marked increase in Void phenomena has been docume
 
 ### Marginalia & Notes
 - **Observation:** Wisp luminosity within a 10-span radius of active Creep is reduced by 47%. (See Candlelight Calibration Trials, LoomLight)
-- **Recommendation:** Reintroduction of cultural rituals like storytelling, song-circles, and communal weaving has shown localized reversals of Creep activity in 6 of 12 documented cases.
+- **Recommendation:** Reintroduction of cultural rituals like storytelling, song-circles, and communal weaving has shown localised reversals of Creep activity in 6 of 12 documented cases.
 - **Unverified Phenomenon:** Reports of “Reverse Bloom” events, in which collective remembrance reignites extinguished light, remain anecdotal but warrant investigation.
 
 _See Field Report 221b: “The Night the Threads Remembered,” An anonymous submission from Parable Pass._
