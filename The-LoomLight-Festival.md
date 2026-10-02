@@ -11,7 +11,7 @@
 
 Long, long ago, so long that no one living remembers it, all of *Threadbare* came to LoomLit once a year.
 
-The LoomLight Festival was *Threadbare*'s great festival of light, a celebration of gratitude, artistry, and every culture woven into the world. Pilgrims crossed the Lucent Lakes by boat, lanterns swinging from their prows, to a village where the sun never rose nor set and the only light came from the Wisps. Nobody paid to enter. Goods were traded for a song, a story, a joke, or just a smile. What survives of it now survives only on paper, in the archives of the EverLasting Library and the blanked shelves of the Lost Library.
+The LoomLight Festival was *Threadbare*'s great festival of light, a celebration of gratitude, artistry, and every culture woven into the world. Pilgrims crossed the Lucent Lakes by boat, lanterns swinging from their prows, to a village where the sun never rose nor set and the only light came from the Wisps. Nobody paid to enter. Goods were traded for a song, a story, a joke, or just a smile. What survives of it now survives only on paper, in the archives of the EverLasting Library, some of them blanked by the Void.
 
 > "Eleven days we walked to reach the Lakes, and not once were we asked what we had brought to sell. It was enough that each of us brought something of ourselves." <br>
 - Wynn WarpWhistle, pilgrim of the Song Sanctuaries - *A Pilgrim's Reckoning of the Lakes*, the Stackwood, the EverLasting Library
@@ -48,7 +48,7 @@ That year there were fewer lanterns, songs left unsung, and stories untold. Nobo
 Bobbin meant no harm, and that is exactly what makes the story so unsettling. The carelessness spread, year on year, from one keeper to a whole village, until the festival shrank into ticketed squares, closed streets, and signs forbidding sparklers, children, and Wisps. The histories count that first neglected year as the last true LoomLight Festival, and the beginning of The Void. The fullest account is kept in Noria NeedleNest's *The Legacy of Bobbin Blench*.
 
 > "Fewer lanterns this year. We tell ourselves it is only lanterns." <br>
-- Hobb HemHollow, ferryman of Lake Lucid - a water-stained ferry log, the Lost Library. The pages after this entry have been blanked by the Void
+- Hobb HemHollow, ferryman of Lake Lucid - a water-stained ferry log, the EverLasting Library. The pages after this entry have been blanked by the Void
 
 ---
 
@@ -56,12 +56,12 @@ Bobbin meant no harm, and that is exactly what makes the story so unsettling. Th
 
 - [LoomLit](LoomLit) - the festival's home
 - [The Lucent Lakes](The-Lucent-Lakes) - where the pilgrim boats crossed
-- [Wish Wisps](Wish-Wisps) - the festival's light
+- [WishWisps](WishWisps) - the festival's light
 - [If](If), [Once](Once), [Ever](Ever) - the three nights
 - [The Great Weaving](The-Great-Weaving) - what the three nights re-told
 - [Bobbin Blench](Bobbin-Blench) - the last keeper
 - [The Legacy of Bobbin Blench](The-Legacy-of-Bobbin-Blench) - Noria NeedleNest's account
-- [The EverLasting Library](The-EverLasting-Library) and [The Lost Library](The-Lost-Library) - where the festival's records are kept
+- [The EverLasting Library](The-EverLasting-Library) - where the festival's records are kept
 - [The Song Sanctuaries](The-Song-Sanctuaries) - where the songs were commissioned
 - [Hushrooms](Hushrooms) - visiting guests
 - [The Void](The-Void) - born of the last festival
