@@ -4,7 +4,7 @@ The Elders of the Eternal Loom, sometimes called the Eternal Elders, are the fir
 
 Three Elders are set apart to tend the Loom itself: the **LoomWardens**, Keepers of the Eternal Loom. There is one for each Core Thread: Whim, a child of If, for Imagination; Echo, a child of Once, for Memory; and Vigil, a child of Ever, for Spirit. For ages the LoomWardens also kept the three tools of the First Loom, If's Spindle, Once's Warp Stones, and Ever's Shuttle, until Null stole them (see [[Threadbare Plot]]).
 
-Each Elder carries a book - worn, irreplaceable - that holds the surviving fragments of a strand of the world's memory. There are nine Elders, three children of each FirstSpun, and before them all there was Null: the first Elder, woven alone as Knot to hold the world together. The other nine were woven shortly after Knot first turned from the world and became Not, so that *Threadbare* would never again rest on a single pair of hands (see [[The Fall of Knot]]). They speak slowly, listen carefully, and forget nothing they have promised to remember. As the Void spreads, and with Frith FrayWalker already lost to it, the Elders look ever more often to the StoryWeaver: the hands that still wander, the heart that still hears.
+Each Elder carries a book - worn, irreplaceable - that holds the surviving fragments of a strand of the world's memory. There are nine Elders, three children of each FirstSpun, and before them all there was Null: the first Elder, woven alone as Knot to hold the world together. The other nine were woven shortly after Knot first turned from the world and became Not, so that *Threadbare* would never again rest on a single pair of hands (see [[The Undoing of Knot]]). They speak slowly, listen carefully, and forget nothing they have promised to remember. As the Void spreads, and with Frith FrayWalker already lost to it, the Elders look ever more often to the StoryWeaver: the hands that still wander, the heart that still hears.
 
 ## The Known Elders
 
@@ -22,7 +22,7 @@ Each Elder carries a book - worn, irreplaceable - that holds the surviving fragm
 - [[Ever]] - the FirstSpun of Spirit, the Binder
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
 - [[Null]] - the Dark Elder and enduring antagonist
-- [[The Fall of Knot]] - how the first Elder fell, and why the nine were woven
+- [[The Undoing of Knot]] - how the first Elder fell, and why the nine were woven
 - [[Frith FrayWalker]] - Elder lost to the Void
 - [[Frays End]] - the last bastion of hope against the Void
 - [[Threadlings]] - the people of Threadbare
