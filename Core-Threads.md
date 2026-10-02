@@ -26,7 +26,7 @@ Every famine, every plague, every war produces knowledge. Collective wisdom. Wit
 
 **In the narrative:** 
 
-The world of Threadbare is literally forgetting itself. The Elders preserve the last books while Null's Memory Moths feed on what the world remembers, and the fragments of unfinished stories lie scattered across the landscape, waiting for someone to piece them together. The StoryWeaver's role is to recover and re-weave what has been lost before it vanishes entirely.
+The world of Threadbare is literally forgetting itself. The Elders preserve the last books while Null's MemoryMoths feed on what the world remembers, and the fragments of unfinished stories lie scattered across the landscape, waiting for someone to piece them together. The StoryWeaver's role is to recover and re-weave what has been lost before it vanishes entirely.
 
 **In gameplay:** 
 
@@ -124,7 +124,7 @@ To keep standing when standing serves no purpose but its own is the purest form 
 ## Connections
 
 - [[The Elders]] - the Elders of the Eternal Loom
-- [[Memory Moths]] - Null's creatures that feed on memory
+- [[MemoryMoths]] - Null's creatures that feed on memory
 - [[StoryWeaver]] - the player, woven when the Weave has need
 - [[The Void]] - the existential threat to Threadbare
 - [[StoryQuests]] - stories from every world, dominion of If
