@@ -3,7 +3,7 @@
 
 ---
 
-Peg PomPocket is the PomPuff Collector of [[HemsHollow]], a small town on the frayed edge of the world, and the Threadling who saved it. Most of *Threadbare* knows her as the heroine of [[The Battle of HemsHollow]], the night she lured an entire pack of [[Storyvores]] into a cage with nothing but a season's worth of [[PomPuffs]], and sent every one of them back into the [[Void|The Void]] without a single story lost.
+Peg PomPocket is the PomPuff Collector of [[HemsHollow]], a small town on the frayed edge of the world, and the Threadling who saved it. Most of *Threadbare* knows her as the heroine of [[The Battle of HemsHollow]], the night she lured an entire pack of [[Storyvores]] into a cage with nothing but a season's worth of [[PomPuffs]], and sent every one of them into the [[Void|The Void]] without a single story lost.
 
 ---
 
