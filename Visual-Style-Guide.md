@@ -79,30 +79,30 @@ Draw things like looking at them from above! The main character can be simplifie
 * Characters are usually drawn in a 192x192 pixels canvas to have enough space.
 * Characters and props have 2 pixels wide outline.
 
-### Color Palette and Cel Shading
+### Colour Palette and Cel Shading
 
-Colors are not taken from a limited palette like in retro games, so feel free to pick any color. But the rendering of objects is usually done with 3 colors: the main fill color, a light variant and a dark variant. This is called cel shading.
+Colours are not taken from a limited palette like in retro games, so feel free to pick any colour. But the rendering of objects is usually done with 3 colours: the main fill colour, a light variant and a dark variant. This is called cel shading.
 
 <img height="656" alt="handbook_celshading" src="https://github.com/user-attachments/assets/d6cef9ae-b6bc-405f-ab8d-838b44cfc68e" />
 
-No soft shading! Use only 3 colors
+No soft shading! Use only 3 colours
 
 <img height="222" alt="no-soft-shading" src="https://github.com/user-attachments/assets/bfbdb542-3d78-47cb-a8d4-42b2450e7828" />
 
 
-No dithering! Dithering is a method for pixel artwork with a limited palette to create blending shades with few colors. Threadbare doesn't use dithering.
+No dithering! Dithering is a method for pixel artwork with a limited palette to create blending shades with few colours. Threadbare doesn't use dithering.
 
 <img height="222" alt="no-dithering-shading" src="https://github.com/user-attachments/assets/2598e411-1f8a-490f-8c60-e612e27e8476" />
 
-Top lighting: When you do the 3-colors cel shading, imagine the sun is lighting the objects from above.
+Top lighting: When you do the 3-colours cel shading, imagine the sun is lighting the objects from above.
 
-#### Reference Colors
+#### Reference Colours
 
-The following are taken from the StoryWeaver source file. Except for the line light color which was sent to us by PixelFrog for the townies randomizer and is part of the `CelShadingRecolor` script. Use the light variant of lines when the fill color is close to black.
+The following are taken from the StoryWeaver source file. Except for the line light colour which was sent to us by PixelFrog for the townies randomizer and is part of the `CelShadingRecolor` script. Use the light variant of lines when the fill colour is close to black.
 
-- Line color: `#161c2eff` - `RGBA(22, 28, 46, 255)`
-- Line color light: `#364356ff` - `RGBA(54, 67, 86, 255)`
-- Shadow color: `#161c2e45` - `RGBA(22, 28, 46, 69)`
+- Line colour: `#161c2eff` - `RGBA(22, 28, 46, 255)`
+- Line colour light: `#364356ff` - `RGBA(54, 67, 86, 255)`
+- Shadow colour: `#161c2e45` - `RGBA(22, 28, 46, 69)`
 
 
 ### Animations
@@ -129,4 +129,3 @@ So Treadbare supports a range of aspect ratios between:
 - Maximum: 2.2 An arbitrary wide ratio, lower than 21:9 ("ultrawide").
 
 At the time of this writing. Check [settings.gd](https://github.com/endlessm/threadbare/blob/main/scenes/globals/settings/settings.gd) for the actual values. And see [[Debugging Threadbare aspect ratio]].
-
