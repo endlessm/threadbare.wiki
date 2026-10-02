@@ -1,10 +1,10 @@
 <p align="center"><img width="800" height="44" alt="elder_idle" src="https://github.com/user-attachments/assets/dda58cb1-6ca0-4990-a45c-bf8516ed26ec" /></p>
 
-The Elders of the Eternal Loom, sometimes called the Eternal Elders, are the first of all Threadlings: ancient and quiet keepers of story, woven on the Eternal Loom at the heart of Frays End by the FirstSpun themselves. Each Elder is a child of one of the FirstSpun in particular: the children of If carry wonder, the children of Once carry memory, and the children of Ever carry spirit. Only Null was woven by all three equally. Whichever thread runs strongest in them, it was Ever who wove each Elder whole and then cut them free. The Elders were woven in the Loom, but they are not bound to it. Most choose to stay at Frays End and tend it. A few have always walked further: to the Fraying, to the Imagine Isles, and in the case of Frith FrayWalker, into the Void itself.
+The Elders of the Eternal Loom, sometimes called the Eternal Elders, are the first of all Threadlings: ancient and quiet keepers of story, woven on the First Loom, the loom of the FirstSpun, by the FirstSpun themselves, and sent down into *Threadbare* to tend it. Each Elder is a child of one of the FirstSpun in particular: the children of If carry wonder, the children of Once carry memory, and the children of Ever carry spirit. Only Null was woven by all three equally. Whichever thread runs strongest in them, it was Ever who wove each Elder whole and then cut them free. The Elders are the guardians of the Eternal Loom, but they are not bound to it. Most choose to stay at Frays End and tend it. A few have always walked further: to the Fraying, to the Imagine Isles, and in the case of Frith FrayWalker, into the Void itself.
 
 Three Elders are set apart to tend the Loom itself: the **LoomWardens**, Keepers of the Eternal Loom. There is one for each Core Thread: Whim, a child of If, for Imagination; Echo, a child of Once, for Memory; and Vigil, a child of Ever, for Spirit. For ages the LoomWardens also kept the three tools of the First Loom, If's Spindle, Once's Warp Stones, and Ever's Shuttle, until Null stole them (see [[Threadbare Plot]]).
 
-Each Elder carries a book - worn, irreplaceable - that holds the surviving fragments of a strand of the world's memory. Each is known as a man or a woman, save Null, who is neither. No one now knows how large the circle of Elders once was, only that it was far larger than the handful who remain; Null, who turned from the Loom, was the first of them all: woven alone as Knot, before any other Elder, to hold the world together. They speak slowly, listen carefully, and forget nothing they have promised to remember. As their numbers dwindle, the Elders look ever more often to the StoryWeaver: the hands that still wander, the heart that still hears.
+Each Elder carries a book - worn, irreplaceable - that holds the surviving fragments of a strand of the world's memory. There are nine Elders, three children of each FirstSpun, and before them all there was Null: the first Elder, woven alone as Knot to hold the world together. The other nine were woven shortly after Knot first turned from the world and became Not, so that *Threadbare* would never again rest on a single pair of hands (see [[The Fall of Knot]]). They speak slowly, listen carefully, and forget nothing they have promised to remember. As the Void spreads, and with Frith FrayWalker already lost to it, the Elders look ever more often to the StoryWeaver: the hands that still wander, the heart that still hears.
 
 ## The Known Elders
 
@@ -22,6 +22,7 @@ Each Elder carries a book - worn, irreplaceable - that holds the surviving fragm
 - [[Ever]] - the FirstSpun of Spirit, the Binder
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
 - [[Null]] - the Dark Elder and enduring antagonist
+- [[The Fall of Knot]] - how the first Elder fell, and why the nine were woven
 - [[Frith FrayWalker]] - Elder lost to the Void
 - [[Frays End]] - the last bastion of hope against the Void
 - [[Threadlings]] - the people of Threadbare
