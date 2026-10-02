@@ -51,7 +51,7 @@ In one small collection of the Imagine Isles, Venture created the Dev Archipelag
 
 ## Venture and the Void
 
-The Imagine Isles drift in the deep currents of the Void itself, and Venture has lived closer to it than almost any other Elder. The Isles survive because they are never abandoned: every learner who practises there, every experiment tried, adds a fresh thread to the drift. But the Void has made her work harder in every other way. The edges she once crossed have been swallowed. Roads she walked are gone. And in the places the Void has touched, fewer Threadlings believe there is anything worth learning, or any world beyond the one they were woven into.
+The Imagine Isles drift on the Sea of Sagas, at the Tattered Hem where the Void's deep currents run beneath the waves, and Venture has lived closer to it than almost any other Elder. The Isles survive because they are never abandoned: every learner who practises there, every experiment tried, adds a fresh thread to the drift. But the Void has made her work harder in every other way. The edges she once crossed have been swallowed. Roads she walked are gone. And in the places the Void has touched, fewer Threadlings believe there is anything worth learning, or any world beyond the one they were woven into.
 
 Venture sees this as Null's second denial, *None*, turned against learning: *nothing remains*, so every lesson is already lost, and there is no point in teaching it. Venture's answer is her whole life's work. A lesson taught is a lesson that remains. Every learner who leaves the Isles carries what she found out there, and passes it on, and so nothing she has learned is ever truly lost.
 
