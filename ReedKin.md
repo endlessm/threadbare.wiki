@@ -1,6 +1,6 @@
 # The ReedKin
 
-See also: [[The Ink Well]] · [[InkKeepers]] · [[Rune]] · [[Venture]] · [[Inkling]] · [[InkDrinkers]]
+See also: [[The Ink Well]] · [[InkKeepers]] · [[Rune]] · [[Venture]] · [[Inklings]] · [[InkDrinkers]]
 
 > "Every swamp they ever called home, they left a stone in. The Ink Well's the only one they never left." <br>
 - Ossian OakGall - InkKeeper of the Lower Keep
@@ -70,7 +70,7 @@ Then they turned to their homes. Ink was quick, where carving was slow, and with
 
 The chisel never disappeared, but the quill took its place in everyday life. The ReedKin had become a people of ink.
 
-The oldest [[Inkling|Inklings]] of all are said to live in the stitch-script of the standing stones at the Ink Well, in the ink the ReedKin first laid into the notches of the very first line anyone ever wrote.
+The oldest [[Inklings]] of all are said to live in the stitch-script of the standing stones at the Ink Well, in the ink the ReedKin first laid into the notches of the very first line anyone ever wrote.
 
 ---
 
@@ -158,7 +158,7 @@ For the [[StoryWeaver]], the ReedKin are the deep history of the Ink Well, and t
 - [[Rune]] - Keeper of the LoreQuests, whose waymarks came before the ReedKin's stones, who learned to write at the Ink Well, and who keeps the old way alive
 - [[Venture]] - Rune's partner in teaching stitch-script to a new generation
 - [[The Observists]] - scholars who still come to copy the stones
-- [[Inkling]] - the oldest live in the inked stitch-script of the standing stones
+- [[Inklings]] - the oldest live in the inked stitch-script of the standing stones
 - [[InkDrinkers]] - the Void swarms that take ink from the old walls and stones
 - [[Threadlings]] - the ReedKin were among the earliest
 
