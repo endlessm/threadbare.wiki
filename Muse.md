@@ -45,7 +45,7 @@ Muse is humble, and never takes credit for the gift they give, or the results.
 
 The Void does not smash what makers create. It does something quieter. Where it spreads, Threadlings stop finishing things. A song is begun and left. A bowl is shaped and never fired. A story is started and set aside for another day that never comes. The courage to carry an idea all the way into the world, which Muse has spent their whole long life inspiring, is the first thing the Void wears away.
 
-This is Null's first denial, *Not*, at work in the hands: *nothing could be otherwise*, so why make anything at all? In the places the Void has touched, Muse finds more half-finished work than ever, and fewer and fewer makers willing to pick it up again. Fewer stories reach them, and the StoryQuests of those places grow thin.
+This is Null's first denial, *Not*, at work in the hands: *nothing new*, so why make anything at all? In the places the Void has touched, Muse finds more half-finished work than ever, and fewer and fewer makers willing to pick it up again. Fewer stories reach them, and the StoryQuests of those places grow thin.
 
 So Muse walks further and sits longer than they ever have. They know the Void cannot take a story that has already been made and shared. And they know that every maker who finishes one thing, however small, has proven Null wrong.
 
