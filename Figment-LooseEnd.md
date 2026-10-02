@@ -39,11 +39,11 @@ Since the Void came, Figment's work has become urgent. Forgotten things are what
 > *"The Void takes what no one remembers. So I remember. All of it. Every tiny, lovely, unfinished thing. That's my fight."* <br>
 -- Figment LooseEnd
 
-Where the Void spreads, the ideas themselves begin to fade. Labels on Figment's shelves have started to blur, jars have been found empty, and some of the oldest books in his archive hold nothing but the words *what if...?* with nothing after them. It is Null's first denial, *Not*, working quietly on the unfinished: if nothing could ever be otherwise, then no idea is worth keeping. Figment disagrees, fussily and absolutely. He has begun giving his ideas away faster than ever, because an idea in someone's hands is far harder for the Void to reach than an idea on a shelf.
+Where the Void spreads, the ideas themselves begin to fade. Labels on Figment's shelves have started to blur, jars have been found empty, and some of the oldest books in his archive hold nothing but the words *what if...?* with nothing after them. It is Null's first denial, *Not*, working quietly on the unfinished: if there should be nothing new, then no idea is worth keeping. Figment disagrees, fussily and absolutely. He has begun giving his ideas away faster than ever, because an idea in someone's hands is far harder for the Void to reach than an idea on a shelf.
 
 ## Narrative Function
 
-Figment is the keeper of ideas and possibilities within the EverLasting Library. He is a natural source of hints, lost designs, and forgotten plans, and a quiet ally against Null's first denial, *Not*: every idea he keeps is proof that the world could still be otherwise.
+Figment is the keeper of ideas and possibilities within the EverLasting Library. He is a natural source of hints, lost designs, and forgotten plans, and a quiet ally against Null's first denial, *Not*: every idea he keeps is proof that there is always something new.
 
 For contributors, Figment belongs to anyone who has ever abandoned an idea. He is the patron of drafts, concepts, prototypes and second attempts.
 
