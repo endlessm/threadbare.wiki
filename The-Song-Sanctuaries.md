@@ -87,7 +87,7 @@ The Order of the Humming Hem is a hallowed order of the Attuned that keeps to th
 
 ## The Hem of the World
 
-The Weave, like any cloth, has an edge - and it is at the edge that a garment first comes apart. The world's frontier peoples have long known this frayed border by its fabric name: the Imagined Isles are said to drift beyond the tattered hem of the Fraying. The Order takes both its name and its purpose from that same seam. They are the ones who tend the hem: who walk to the exact line where the world begins to unravel, and there do the one thing that slows the unravelling - they keep it in sound.
+The Weave, like any cloth, has an edge - and it is at the edge that a garment first comes apart. The world's frontier peoples have long known this frayed border by its fabric name: the Imagine Isles are said to drift on the Tattered Hem, where the Sea of Sagas frays into the Void. The Order takes both its name and its purpose from that same seam. They are the ones who tend the hem: who walk to the exact line where the world begins to unravel, and there do the one thing that slows the unravelling - they keep it in sound.
 
 For a hem monk, silence is not peace. Silence is the shape the world takes just before it is forgotten. So they hum - a low, continuous, deliberate tone, kept unbroken for as long as breath and relief allow - carrying rhythm into places where rhythm is failing, and keeping a fraying edge singing so that it does not fall still and slip away.
 
