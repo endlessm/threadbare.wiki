@@ -44,7 +44,7 @@ Whether such a song is possible is a subject of much disagreement within the Ord
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The Song Sanctuaries]] - the land where everything sings
 - [[Threadlings]] - the people of Threadbare
-- [[Memory Moths]] - creatures of the Void that feed on memory
+- [[Memory Moths]] - Null's creatures that feed on memory
 - [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[The University of the Unseen]] - the scientific and academic heart of Threadbare
 
