@@ -4,7 +4,7 @@ The Memoir Mines burrow deep beneath the bones of Threadbare - a labyrinth of tu
 
 ## Connections
 
-- [[Memory Moths]] - creatures of the Void that feed on memory
+- [[Memory Moths]] - Null's creatures that feed on memory
 - [[Rune]] - Keeper of the LoreQuests and Carver of Memory, child of Once
 - [[Once]] - the FirstSpun of Memory, the Weaver
 - [[The Void]] - the existential threat to Threadbare
