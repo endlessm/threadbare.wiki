@@ -91,7 +91,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the First
 - [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now wholly consumed by The Void, and beyond reach.
 - [[The Remnant Realms]] A land of crumbling citadels, lost empires, and relics buried in dust. Ancient roads still lead through ruins, where odd remnants of old stories are scattered. Some say these are the stories that were never finished.
 - [[The Allegory Abyss]] A deep gouge in the landscape, filled with poetry and prose. Once home of the great Bards of Threadbare, this land is said to be riddled now with Dream Hunters.
-- [[The Memoir Mines]] A vast system of forgotten tunnels, each the result of memory mining. Each tunnel now echoes with the lost fragments of a life story - personal histories and biographical tales. Haunted by Memory Moths, Children of Null, floating on wings made of books, on drafts of whispering voices.
+- [[The Memoir Mines]] A vast system of forgotten tunnels, each the result of memory mining. Each tunnel now echoes with the lost fragments of a life story - personal histories and biographical tales. Haunted by MemoryMoths, Children of Null, floating on wings made of books, on drafts of whispering voices.
 
 ### Towns and Cities
 - [[Frays End]] - The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
@@ -139,7 +139,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the First
 - [[InkDrinkers]] - Mosquito-like creatures, woven by Null, that swarm in from the Fraying to drain the ink from books, leaving them blank and empty - starving the Imagination of the world.
 - [[Storyvores]] - Savage, goblin-like creatures, woven by Null, made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
 - [[Woeverns]] - Long, low, wyvern-like creatures of drooping grey felt, woven by Null, that breathe a grey mist of woe until nothing seems worth the bother.
-- [[Memory Moths]] - Plush, moth-like creatures with pages for wings, woven by Null on the Last Loom, that feed on memory. Enemies of the StoryWeaver.
+- [[MemoryMoths]] - Plush, moth-like creatures with pages for wings, woven by Null on the Last Loom, that feed on memory. Enemies of the StoryWeaver.
 - [[Noddlings]] - Small, soft, sleepy creatures who live inside sleep itself, stitching the dreams they visit onto patches that are sewn into the Quiet Quilt of the Drowsy Downs.
 - [[Inklings]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
 - [[WonderWings]] - The butterflies of Threadbare. Their wings are patchwork, and no two are ever alike. Where WonderWings gather, the Weave is still whole.  
