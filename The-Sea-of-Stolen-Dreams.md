@@ -25,7 +25,7 @@ It is a small sea, as seas go, and a very quiet one. Its water is warm, deep ind
 
 Nobody steals anything, exactly. Dreams simply prefer to run downhill. But every Threadling who has ever lost a good dream feels as though it was taken from them, and the name has stuck.
 
-Over the years, the blame has fallen on almost everyone. The [[Noddlings]] are the most common suspects, and they are very offended by this. Noddlings stitch dreams into the Quiet Quilt, they will tell you, with some dignity. They do not *pinch* them. The Counting Sheep have also been accused, on the grounds that they are always nearby, always leaping, and look slightly guilty. They look like that about everything.
+Over the years, the blame has fallen on almost everyone. The [[Noddlings]] are the most common suspects, and they are very offended by this. Noddlings stitch dreams into the Quiet Quilt, they will tell you, with some dignity. They do not *pinch* them.
 
 ---
 
