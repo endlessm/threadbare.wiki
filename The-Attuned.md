@@ -4,7 +4,7 @@ Born singing, in tune with the rhythms of the world, the Attuned are the proud p
 
 Like all Threadlings, the Attuned move through the five generational stages - Patchling, Stitchling, Yarnling, Threadling, and Weaveling. "Born singing" is a regional grace laid over that universal pattern, not a replacement for it. An Attuned Patchling is a Patchling still; they simply hum in the cradle. An Attuned Weaveling, whose thread has gone deep into the fabric of the Great Weave, is often the keeper of the oldest songs - melodies so ancient that to lose the singer is to lose the tune entire, and to lose the tune is to lose everything the tune remembered.
 
-Other creatures choose to live among the Attuned. [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms), sensitive to the vibrations of the world, thrive here. [Wisps](https://github.com/endlessm/threadbare/wiki/Wish-Wisps) drift between the terraced song-gardens, playing on the invisible melodies as gulls do on thermals. And somewhere in the deep groves, when the light is failing and a melody goes unfinished, a traveller might catch a few bars played by [the Musician](https://github.com/endlessm/threadbare/wiki/The-Musician) though no two accounts of that meeting have ever quite agreed.
+Other creatures choose to live among the Attuned. [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms), sensitive to the vibrations of the world, thrive here. [Wisps](https://github.com/endlessm/threadbare/wiki/WishWisps) drift between the terraced song-gardens, playing on the invisible melodies as gulls do on thermals. And somewhere in the deep groves, when the light is failing and a melody goes unfinished, a traveller might catch a few bars played by [the Musician](https://github.com/endlessm/threadbare/wiki/The-Musician) though no two accounts of that meeting have ever quite agreed.
 
 > "Two voices that disagree still make a harmony." <br >
 -- Old saying among the Attuned
@@ -40,6 +40,6 @@ Beyond their homeland, the Attuned are recognised at once. They are the ones who
 - [[SeedSingers]] - WeftBorn cultivators who sing the living world
 - [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
 - [[Hushrooms]] - watchful fungi that warn of danger
-- [[Wish Wisps]] - lights of hope, born of the Lucent Lakes
+- [[WishWisps]] - lights of hope, born of the Lucent Lakes
 - [[The Musician]] - the wandering player of the Song Sanctuaries
 - [[The Void]] - the existential threat to Threadbare
