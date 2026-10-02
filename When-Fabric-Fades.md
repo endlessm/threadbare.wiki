@@ -25,13 +25,13 @@ Recent Void incursions rising from the southern regions of Threadbare have resul
 - **Patient:** Weaver, male, aged 342.
 - **Location:** Medical Camp - Song Sanctuaries 
 - **Exposure:** Contact with creeping fissure at the edge of the Song Sanctuaries.
-- **Initial Presentation:** Localized discoloration, clothes and skin appeared desaturated, losing all hue within hours. Texture of the affected area shifted from solid to hazy, with visible fading under magnification. Transparency increased with time and exposure.
+- **Initial Presentation:** Localised discoloration, clothes and skin appeared desaturated, losing all hue within hours. Texture of the affected area shifted from solid to hazy, with visible fading under magnification. Transparency increased with time and exposure.
 - **Progression:** Subject reported numbness, followed by “a pulling from within. Fabric samples reveal structural breakdown of connective fibres, replaced by a “dark air” with the tar-like void residue around the edges, spreading - non-organic, non-reactive to heat or light, empty yet not. Observe what look like stars within.
 - **Outcome:** Subject appears to have fully unravelled within 72 hours. 
 
 Note - My team cannot remember who the subject was or what they looked like. Furniture in the room is also gone, and there appears to be blistering on the wall. Containment protocols failed. Medical camp abandoned.
 
-### Case 44B: Aerosolized Exposure (Void Blister Rupture)
+### Case 44B: Aerosolised Exposure (Void Blister Rupture)
 
 - **Patient:** Lantern Lighter, female, aged 229.
 - **Location:** Medical Camp - Parable Pass. 
