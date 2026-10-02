@@ -1,6 +1,8 @@
-The day the University of the Unseen lost its crown jewel. Built at the summit of the WeaveWatch Wale to study the Weave from as near to the sky as any structure had reached, the Observatory stood as proof that Threadbare's scholars could out-think the Void through patient observation alone.
+The day the University of the Unseen lost its crown jewel. Built at the very top of the Great Weave, high in the WeaveWatch Wale, the Observatory of the Unseen had a full view of the whole world, and the University filled it with lenses of every kind to watch and study it. It stood as proof that *Threadbare*'s scholars could out-think the Void through patient observation alone.
 
-Accounts of the Fall differ - some blame an experiment that looked too long and too directly into the Absurdity Abyss below; others say the Observatory was always doomed, built closer to the world's thinning edge than ambition should have allowed. What is certain is that the Observists who once worked there fled or were lost, and the observatory that watched the unseen became, under Null and the Obscurists, the Observatory of the Obscure. The University marks the Fall each year not with mourning alone, but with a renewed vow: to keep looking, however costly the last attempt proved to be.
+The Observatory was not lost to the Void. It was taken. After a final confrontation with the other Elders at Frays End, [[Null]] marched the Obscurists North and took the Observatory from the University, wanting its view of the whole world for their own. The taking tore the mountains open, and around the Observatory the Absurdity Abyss formed. The Void then filled the Abyss, consuming the deep valleys and leaving the mountain tops cut off, floating high above it and covered in Void Creep. The Observists who worked there fled or were lost, and the observatory that watched the unseen became the Observatory of the Obscure, where Null remains.
+
+Accounts of exactly how it happened still differ, and the University marks the Fall each year not with mourning alone, but with a renewed vow: to keep looking, however costly the last attempt proved to be.
 
 ---
 
@@ -11,5 +13,6 @@ Accounts of the Fall differ - some blame an experiment that looked too long and 
 - [[The Void]] - the existential threat to Threadbare
 - [[The Absurdity Abyss]] - the Void-pit beneath the Observatory of the Obscure
 - [[The Observists]] - the scientists of the University of the Unseen
+- [[Null]] - the Dark Elder, who took the Observatory
 - [[The Obscurists]] - Null's followers
 - [[The Observatory of the Obscure]] - Null's lair, formerly the Observatory of the Unseen
