@@ -27,7 +27,7 @@ other people's work helps everybody:
 ## Giving and receiving feedback
 
 This GDC talk is a good reference:
-* [Maximizing Artistic Critique: Improving Communication for Everyone Involved in Critical Feedback](https://www.youtube.com/watch?v=5ZDls8L5ONE)
+* [Maximising Artistic Critique: Improving Communication for Everyone Involved in Critical Feedback](https://www.youtube.com/watch?v=5ZDls8L5ONE)
 
 ## Playtesting
 
