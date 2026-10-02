@@ -1,22 +1,22 @@
 **Contributor:** Stephen Reid, Creative Director of Threadbare
 
-**Summary:** This Threadbare Narrative Exemplar is designed to provide support for narrative creation through the medium of the historical account. The narrative example depicts the slow decay of culture, memory, and community caused by The Void, through the lens of Threadbare character - Noria NeedleNest, High KnitWitch of the Clothborne Coven. Noria delivers a historical account. A story held in just one of the many ancient books in the archives of the Lost Library. Contributors can use this form of narrative delivery as a source of lore creation and story setting when creating game assets and making additional narrative contributions. 
+**Summary:** This Threadbare Narrative Exemplar is designed to provide support for narrative creation through the medium of the historical account. The narrative example depicts the slow decay of culture, memory, and community caused by The Void, through the lens of Threadbare character - Noria NeedleNest, High KnitWitch of the ClothBorn Coven. Noria delivers a historical account. A story held in just one of the many ancient books in the archives of the EverLasting Library. Contributors can use this form of narrative delivery as a source of lore creation and story setting when creating game assets and making additional narrative contributions. 
 
 **Theme(s):** Memory, decay, community collapse, unseen threats
 
 ----
 
-## The Legacy of Bobbin Blench - The Historical Account of Noria NeedleNest, High KnitWitch of the Clothborne Coven
+## The Legacy of Bobbin Blench - The Historical Account of Noria NeedleNest, High KnitWitch of the ClothBorn Coven
 
 - **Type:** Historical
 - **Date/Location:** LoomLit, Lucent Lakes, Threadbare
-- **Source:** ‘The Legacy of Bobbin Blench’ by Noria NeedleNest, High Knitwitch of the Clothborne Coven, Frays End
+- **Source:** ‘The Legacy of Bobbin Blench’ by Noria NeedleNest, High KnitWitch of the ClothBorn Coven, Frays End
 
 It all began with a Festival of Light. Oh, the irony.
  
-In the shadowy depths of Threadbare, nestled among the Forgotten Forests, lie the puddled remains of the Lucent Lakes. Long ago, before the darkness crept across this land, an island rose gently from the waters of Lake Lucid, the largest and most majestic of these bodies of water. Perched atop it was the intrepid village of Loomlit, its resplendent glow shimmering across the ripples of the lake’s surface and into the sky, like the aurora borealis. 
+In the shadowy depths of Threadbare, nestled among the Forgotten Forests, lie the puddled remains of the Lucent Lakes. Long ago, before the darkness crept across this land, an island rose gently from the waters of Lake Lucid, the largest and most majestic of these bodies of water. Perched atop it was the intrepid village of LoomLit, its resplendent glow shimmering across the ripples of the lake’s surface and into the sky, like the aurora borealis. 
 
-Some say Loomlit was where the first threads trailed from. Threads of light that wove the fabric of the world, the people, the creatures, the landscape, the stories. Threads of connection and care. 
+Some say LoomLit was where the first threads trailed from. Threads of light that wove the fabric of the world, the people, the creatures, the landscape, the stories. Threads of connection and care. 
 
 Light was the very essence of life in LoomLit for the sun never rose nor set at the bottom of the world, and villagers relied on the light of [Wisps](https://github.com/endlessm/threadbare/wiki/World#wish-wisps) - mysterious, glowing creatures made of Hope and Possibility. Carrying a potent wish, immortal and present since time immemorial, Wisps move among all beings as companions and guardians. Bestowing their wish is to lay down their light for a time in service of another, a rare and profound gesture, for a Wisp's light rekindles only slowly before its wish is ready again. 
 
@@ -26,7 +26,7 @@ Once a year, the people and creatures of Threadbare journeyed to LoomLit for the
 
 But…where light dwells, shadows linger…
 
-Bobbin Blench came from a long line of Festival organisers. Quite prestigious in fact. A family full of legends and lore. His great, great-grandmother, Benevola single-handedly held off the Wisp Traders at ClothWall, a hero revered by villagers and Wisp alike. His great grandfather still held the record for most lanterns stitched in one night. His mother, a songstress of both lyrical and melodic prowess, long maintained the ancient tradition of the Song Circles. Some say she channeled the very first Siren - Searise SeamWhisper. Throughout time, Bobbin’s ancestors had been charged with the leadership and operational oversight of Threadbare’s most time-honored event, thereby keeping alive a tradition of light and laughter and love. 
+Bobbin Blench came from a long line of Festival organisers. Quite prestigious in fact. A family full of legends and lore. His great, great-grandmother, Benevola single-handedly held off the Wisp Traders at ClothWall, a hero revered by villagers and Wisp alike. His great grandfather still held the record for most lanterns stitched in one night. His mother, a songstress of both lyrical and melodic prowess, long maintained the ancient tradition of the Song Circles. Some say she channelled the very first Siren - Searise SeamWhisper. Throughout time, Bobbin’s ancestors had been charged with the leadership and operational oversight of Threadbare’s most time-honoured event, thereby keeping alive a tradition of light and laughter and love. 
 
 But Bobbin Blench was not his great, great grandmother, nor his great grandfather, and certainly not his mother. Bobbin Blench was no hero. Nor a particularly competent stitcher. He cared not for songs, or stories, or poems, or parables. No, Bobbin was lazy. He had no real sense of, nor care for time. He slept late, missed meetups, and dodged good and honest work. Selfish?...perhaps. Neglectful?…for sure. His name became synonymous with a letdown. He spent his time only on the things he found important, which was, in fact, very little. Sleeping in, a spot of fishing, or gossiping on his way to collect his daily ThimbleTart or ButtonBerry pie from the local bakery, Thread Crumbs. Behind him a string of broken appointments, missed deliveries, and disappointment.   
 
@@ -54,7 +54,7 @@ Signs were put up all over the island, ‘Private Property - Keep Out’, ‘No 
 
 All the while, beneath the placid surface of Lake Lucid, a shadow stirred and grew, creeping from that split so long ago. Up the fishing line, along the rod, coiling around the fingers and arms. Blistering the body. Drawn towards an island now fraught with divisiveness. The Void, silent and unyielding, crept into the lives of the people of LoomLit and nested there, until its tendril began to seep outward into the rest of Threadbare.
 
-In the span of just ten years, a collective amnesia had taken hold. No one could put their finger on it, but it was there, in everything. A name held on the tip of a tongue. A fading melody with forgotten lyrics. A ‘not today thanks’ or ‘It’s not my job’ or ‘Someone else can take care of that’. People forgot the names of once famous storytellers. Forgot entire stories they once told themselves. Forgot the rules to common games. Songs faded from memory, their lyrics and melodies reduced to a hum or whistle on the lips of a pilgrim in a far off land. People stopped reading, and then stopped reading to their children. The library closed down, the books left in boxes in storage. But more than this, they forgot the names of their friends and neighbors, and had no time for even small talk. Everything was measured in monetary value. Once a favor was now an opportunity to earn. Once a barter, was now coin only. The village, once beautifully kept, became an eyesore as neglect and carelessness took the streets. Litter, untended gardens, unpainted walls and fences, broken carts. Even Wisps became something of suspicion, and so they left. The town descended into an almost eternal darkness. 
+In the span of just ten years, a collective amnesia had taken hold. No one could put their finger on it, but it was there, in everything. A name held on the tip of a tongue. A fading melody with forgotten lyrics. A ‘not today thanks’ or ‘It’s not my job’ or ‘Someone else can take care of that’. People forgot the names of once famous storytellers. Forgot entire stories they once told themselves. Forgot the rules to common games. Songs faded from memory, their lyrics and melodies reduced to a hum or whistle on the lips of a pilgrim in a far off land. People stopped reading, and then stopped reading to their children. The library closed down, the books left in boxes in storage. But more than this, they forgot the names of their friends and neighbours, and had no time for even small talk. Everything was measured in monetary value. Once a favour was now an opportunity to earn. Once a barter, was now coin only. The village, once beautifully kept, became an eyesore as neglect and carelessness took the streets. Litter, untended gardens, unpainted walls and fences, broken carts. Even Wisps became something of suspicion, and so they left. The town descended into an almost eternal darkness. 
 
 The lake turned black, the earth vanished in places, and the air became unbreathable. So was born The Void.
 
@@ -64,11 +64,10 @@ The lake turned black, the earth vanished in places, and the air became unbreath
 
 - [[The Void]] - the existential threat to Threadbare
 - [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven
-- [[The Lost Library]] - the great forgotten archive
 - [[Bobbin Blench]] - the festival's last keeper
 - [[LoomLit]] - the lost island village of Lake Lucid
 - [[The Lucent Lakes]] - the lost lakes where the Void was born
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The Forgotten Forests]] - dark woodland at the Void's borders
-- [[Wish Wisps]] - lights of hope, born of the Lucent Lakes
+- [[WishWisps]] - lights of hope, born of the Lucent Lakes
 - [[The LoomLight Festival]] - Threadbare's lost festival of light
