@@ -92,19 +92,31 @@ This is where the StoryWeaver's story begins.
 
 ## The Obscurists
 
-The Obscurists are Null's followers: dark practitioners of a twisted science, dedicated to the Unweaving of existence itself. They recite the Obscurist Creed, and each of its lines is one of the Three Denials. They go out into the world to release the Children of Null, the InkDrinkers, Storyvores and Woeverns among them, and to facilitate the small mischiefs that let those creatures, and the Void behind them, arrive where they otherwise might not.
+The Obscurists are Null's followers: dark practitioners of a twisted science, dedicated to the Unweaving of existence itself. They recite the Obscurist Creed, and each of its lines is one of the Three Denials. They go out into the world to release the Children of Null, the Memory Moths, InkDrinkers, Storyvores and Woeverns among them, and to facilitate the small mischiefs that let those creatures, and the Void behind them, arrive where they otherwise might not.
 
 The Obscurists study the Absurdity Abyss as a kind of scripture, and call it sacred: the truest expression of the Void's honesty.
 
 ## Children of Null
 
-The InkDrinkers, the Storyvores, the Woeverns and the other creatures Threadlings call [[The Fray]] were long believed to be part of the Void itself, bursting out of it to fall upon *Threadbare*. They are not. Nothing comes out of the Void. It is not sentient, it makes nothing, and anything that passes into it is unravelled forever. The Fray are Null's work.
+The Memory Moths, the InkDrinkers, the Storyvores, the Woeverns and the other creatures Threadlings call [[The Fray]] were long believed to be part of the Void itself, bursting out of it to fall upon *Threadbare*. They are not. Nothing comes out of the Void. It is not sentient, it makes nothing, and anything that passes into it is unravelled forever. The Fray are Null's work.
 
 In the ruins of the Observatory of the Obscure, Null has built a loom of their own: the Hollow Loom. On it, with the three tools stolen from the LoomWardens, Null weaves creatures, and every one of them is woven to hasten the Void's otherwise natural work.
 
 Null weaves them from the last loose fibres that drift at the edge of the Fraying, the threads the world has almost let go. With If's Spindle, Null spins each fibre into a single want: not a wonder, only a hunger. With Once's Warp Stones, Null fixes that hunger in place, so that it can never become anything else. With Ever's Shuttle, Null binds it into a body that will keep going for as long as the hunger does. This is why every one of the Fray has one hunger only, and why none of them ever has enough. The gifts that wove the Great Weave are turned, on the Hollow Loom, to the work of unweaving it.
 
 Null sets their creatures loose along the edges of the Fraying, which is why Threadlings once believed they were born there. From the edge they find their way inward along the frayed seams of the world, to wherever a community has stopped tending something. The Void spreads by neglect. Null's creatures make the neglect come faster: they drain the letters no one is reading, eat the stories no one is finishing, and leave less and less for the Void to push against.
+
+### One for Each Gift
+
+Null wove an enemy for each of the gifts the FirstSpun gave the world, and each one carries one of Null's Three Denials.
+
+| FirstSpun | Gift | Null's Denial | Null's Child | What it takes |
+|---|---|---|---|---|
+| [[Once]] | Memory | **None** | [[Memory Moths]] | Memories themselves, so that nothing remains |
+| [[If]] | Imagination | **Not** | [[InkDrinkers]] | The ink, and the Inklings in it, so that no new idea ever reaches the page |
+| [[Ever]] | Spirit | **Never** | [[Storyvores]] | The stories that already exist, so that no one can read them and be inspired to a better life and a better future |
+
+The Void is drawn to absence: wherever Memory, Imagination or Spirit go missing, wherever culture, stories, connection, community and care are no longer passed on. Null's three great children were woven to make that absence, faster than any community could make it alone.
 
 The Obscurists call them the Children of Null. Null has never been heard to call them anything at all.
 
@@ -136,8 +148,9 @@ For contributors, Null and the Obscurists are the right source for any enemy, ob
 - [[The Unweaving]] - the Obscurists' doctrine
 - [[The Void]] - which woke Null, and which Null aids but does not command
 - [[The Fray]] - the Children of Null, woven on the Hollow Loom
-- [[InkDrinkers]] - woven by Null to drain the written word
-- [[Storyvores]] - woven by Null to devour stories
+- [[Memory Moths]] - woven by Null against Memory
+- [[InkDrinkers]] - woven by Null against Imagination
+- [[Storyvores]] - woven by Null against Spirit
 - [[The Legacy of Bobbin Blench]] - the birth of the Void
 - [[The Observatory of the Obscure]] - Null's lair, formerly the Observatory of the Unseen
 - [[The Absurdity Abyss]] - the Obscurists' scripture
