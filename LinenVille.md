@@ -65,7 +65,7 @@ For a long time, LinenVille believed itself safe from the [Void](The-Void). Noth
 
 But any weaver will tell you that linen always wears through first along its folds. A crease pressed in the same place for a hundred years grows thin, then pale, then weak, until one day it simply parts. The Linenvillians have begun to find exactly this on the oldest shelves of the Press: histories that have come apart along their fold lines, and faint grey filaments of Void Creep threading out from the gaps.
 
-Worse, something has been getting into the Press. Small, neat holes have appeared in squares that nobody has aired in years. The lavender no longer seems to help. The [Memory Moths](Memory-Moths) of the [Memoir Mines](The-Memoir-Mines) are drawn to memory that has gone quiet and thin, and a building full of stories kept but never told is, to a Memory Moth, a banquet laid out on white cloth.
+Worse, something has been getting into the Press. Small, neat holes have appeared in squares that nobody has aired in years. The lavender no longer seems to help. The [MemoryMoths](MemoryMoths) of the [Memoir Mines](The-Memoir-Mines) are drawn to memory that has gone quiet and thin, and a building full of stories kept but never told is, to a MemoryMoth, a banquet laid out on white cloth.
 
 The Observists of the [University of the Unseen](The-University-of-the-Unseen) would recognise the pattern at once. The Void is not only born of forgetting. It also grows wherever memory stops being passed on. LinenVille remembers everything. It has simply stopped sharing it.
 
@@ -92,7 +92,7 @@ The Linenvillians are not sure what to make of her. She hums constantly, which t
 
 LinenVille is a Memory settlement with a Spirit problem. Where [LoomLit](LoomLit) shows what happens when a community stops caring, LinenVille shows something quieter: a community that cares enormously, but keeps everything to itself. It is a gentle lesson in the idea at the heart of [Ever](Ever): lasting is not holding still, lasting is passing on.
 
-- **For the StoryWeaver,** LinenVille is a place of trust to be earned rather than a place to be rescued. Its [LoreQuests](LoreQuests) centre on persuading families to unfold and share a single history, repairing squares split along their creases, and helping Moss MothBane drive the Memory Moths from the Press.
+- **For the StoryWeaver,** LinenVille is a place of trust to be earned rather than a place to be rescued. Its [LoreQuests](LoreQuests) centre on persuading families to unfold and share a single history, repairing squares split along their creases, and helping Moss MothBane drive the MemoryMoths from the Press.
 - **Airing Day** is a natural set piece: a once-a-year event where the whole town's history is briefly visible, and where a StoryWeaver who has earned enough trust might convince LinenVille to keep one story out on the line.
 - **For contributors,** a Folded History is an ideal first piece of lore, much like one of Bree's buttons: a single short family story, stitched white on white, small, low-stakes, and immediately canon on the shelves of the Press.
 
@@ -103,7 +103,7 @@ LinenVille is a Memory settlement with a Spirit problem. Where [LoomLit](LoomLit
 - [The World of *Threadbare*](The-World-of-Threadbare) - towns and cities
 - [Moss MothBane](Moss-MothBane) - currently based in LinenVille
 - [Bree ButtonBoon](Bree-ButtonBoon) - keeper of the Starched Button
-- [Memory Moths](Memory-Moths) - the holes in the Press
+- [MemoryMoths](MemoryMoths) - the holes in the Press
 - [The Void](The-Void) - creeping in along the creases
 - [Core Threads](Core-Threads) - Memory
 - [Ever](Ever) - lasting is passing on
