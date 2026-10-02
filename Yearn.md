@@ -16,7 +16,7 @@
 
 Yearn is a child of Once, and the Elder of Longing - the ache for a place, a person, a thing, or a time that is no longer within reach. Where their siblings keep memories themselves, Yearn keeps the feeling of them. They don't just remember, they miss. Their gift is both emotional and sensory recall. It is the part of memory that hurts, and they have never once wished it away.
 
-They are quiet, tender, and very still, with a gaze that always seems to rest a little past whoever they are talking to, as though they are looking somewhere far off and in the past. Threadlings who have lost something often find their way to Yearn without knowing why. They rarely offer advice. They simply sit with them, and listen to what they miss, for as long as that takes. Despite their often sad demeanor, they are also noted for their sense of humour among Elder and Threadling alike.
+They are quiet, tender, and very still, with a gaze that always seems to rest a little past whoever they are talking to, as though they are looking somewhere far off and in the past. Threadlings who have lost something often find their way to Yearn without knowing why. They rarely offer advice. They simply sit with them, and listen to what they miss, for as long as that takes. Despite their often sad demeanour, they are also noted for their sense of humour among Elder and Threadling alike.
 
 > "I miss everything. Places, people, songs, the second slice of cake I didn't have in the year of the long winter. Especially the cake." <br>
 -- Yearn  
