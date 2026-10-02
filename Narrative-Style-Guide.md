@@ -54,7 +54,7 @@ The player character. Silent in most interactions (the player projects themselve
 ### The Elders
 Ancient, dignified, and deeply sad - the weight of all they have seen and lost is evident in how they speak. They are not cold or formal; they are *tired*, but still warm. They care deeply.
 
-### Inkkeepers
+### InkKeepers
 More informal and commercial than the Elders - they are traders and purveyors. Friendly, slightly eccentric, with a merchant's patter. They can be amusing without being clowns.
 
 ### Frith FrayWalker
@@ -73,7 +73,7 @@ When creating new names:
 - Use craft, textile, or sewing vocabulary as a source (warp, weft, bobbin, needle, loom, thread, stitch, fray, seam, hem...)
 - Combine with evocative, slightly poetic English words
 - Avoid modern or anachronistic references
-- Place names often reflect what has been lost or what is threatened (Frays End, Forgotten Forests, Lost Library, Song Sanctuaries)
+- Place names often reflect what has been lost or what is threatened (Frays End, Forgotten Forests, Song Sanctuaries)
 
 ---
 
