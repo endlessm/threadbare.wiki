@@ -132,8 +132,8 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[KnitWitches]] - Keepers of the continuity of Threadbare. Ancient practitioners of Magic, including Mend Magic, Purl Power, WeftWards, and Seam Sight - a discipline devoted to binding moments, memories, and living things into the fabric of the world so that they cannot be forgotten.
 - [[Wish Wisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
 - [[Hushrooms]] - Sentient fungi that warn the StoryWeaver of danger nearby.
-- [[InkDrinkers]] - Mosquito-like creatures that swarm from The Void to drain the ink from books, leaving them blank and empty - draining the Spirit of the world.
-- [[Storyvores]] - Savage, goblin-like creatures made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
+- [[InkDrinkers]] - Mosquito-like creatures, woven by Null, that swarm in from the Fraying to drain the ink from books, leaving them blank and empty - draining the Spirit of the world.
+- [[Storyvores]] - Savage, goblin-like creatures, woven by Null, made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
 - [[Memory Moths]] - Tiny flying creatures with pages for wings, carrying the missing parts of unfinished stories to StoryWeavers.
 - [[Noddlings]] - Small, soft, sleepy creatures who live inside sleep itself, stitching the dreams they visit onto patches that are sewn into the Quiet Quilt of the Drowsy Downs.
 - [[Inklings]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
@@ -168,7 +168,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers woven on the Eternal Loom by the FirstSpun, bearing books that contain the last remaining stories of Threadbare.
-- [[The Fray]] - The collective name for the creatures born from The Fraying. Enemies of the StoryWeaver. Mischievous denizens of the Void. 
+- [[The Fray]] - The Children of Null. Creatures woven by Null on the Hollow Loom, with the three stolen tools, and set loose along the Fraying to hasten the Void's work. Enemies of the StoryWeaver. 
 - [[ClothBorn Coven]] - The ancient and magical house of the High KnitWitches. Sanctuary of all manner of magical creatures. Led by the High KnitWitch Noria NeedleNest.  
 - [[InkKeepers]] - The merchants, miners, and hosts of Threadbare. Ancient custodians of the world's ink supply, and the quiet, indispensable backbone of its creative culture.
 - [[The Observists]] - Threadbare's scientific community. Theorists and thinkers. Researchers and academics. Housed at The University of the Unseen. 
