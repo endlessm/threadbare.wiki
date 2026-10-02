@@ -70,7 +70,7 @@ The KnitWitches still tell of one young Threadling who came to the Isles and ima
 
 ## Creatures
 
-The Isles' creatures are mostly gentle, and mostly mischievous. **Sheep** roam every island. At some point they got hold of the Grapple Keeper's string, and now play tug-of-war with it, chase one another across the shoals, and keep a volleyball match going that nobody can remember starting. How the sheep learned any of this is a question the Elders still argue about. **Bunnies**, **butterflies** and the occasional **Capycorn** wander the fields, and the **wishes** of Wishwalk wander wherever they please.
+The Isles' creatures are mostly gentle, and mostly mischievous. **Sheep** roam every island. At some point they got hold of the Grapple Keeper's string, and now play tug-of-war with it, chase one another across the shoals, and keep a volleyball match going that nobody can remember starting. How the sheep learned any of this is a question the Elders still argue about. **Bunnies**, **butterflies** and the occasional **CapyCorn** wander the fields, and the **wishes** of Wishwalk wander wherever they please.
 
 The Isles are not beyond the Void's reach, and their creatures feel it first. When the Void stirs in the currents around the drift, the animals grow jumpy, and the Islanders go out to wrangle them gently back to safety.
 
@@ -107,9 +107,9 @@ From the Strand, rope bridges and stepping-stone shoals lead out to the islands 
 
 - **Firstknot** - The gentlest of the Archipelago's islands, kept by the Basics Keeper. Here a StoryWeaver learns the first things: how the world is layered so that some things stand in front of others, how light and shadow make a flat place feel deep, and how the Threadways (teleporters) stitch one place to another, or one point of a place to another point of the same place.
 - **Needlepoint** - Kept by the Grapple Keeper, and studded with great hookable needles standing up from the sand. StoryWeavers learn to cast a thread, cross a gap, chain needle to needle, and discover that a thread can catch on far more than needles.
-- **Rebound Reach** - Kept by the Rebound Keeper, where anything thrown can be sent right back. Barrels, balls and ink all get repelled here, and the Ink Drinker arena tests how well a StoryWeaver has learned it. The Rebound Keeper's sheep have been playing volleyball for hours and show no sign of stopping.
+- **Rebound Reach** - Kept by the Rebound Keeper, where anything thrown can be sent right back. Barrels, balls and ink all get repelled here, and the InkDrinker arena tests how well a StoryWeaver has learned it. The Rebound Keeper's sheep have been playing volleyball for hours and show no sign of stopping.
 - **Patchwork Isle** - Kept by the Level Design Keeper and the largest of the Archipelago's islands. This is where StoryWeavers learn to build a place worth adventuring in: growing a forest in a moment, peopling a town with townies of every kind, hanging doors and levers, and turning the sky from noon to night and from sun to storm. A small museum of time and weather stands at its centre.
-- **Wrangler's Shoal** - Kept by the Enemy Interaction Keeper. Here the StoryWeaver learns how *Threadbare*'s creatures move and behave, including the StoryVore, the Ink Drinker and the Mothsache, and how to slip past what cannot be befriended. Creatures from harder regions of *Threadbare* are kept here so that StoryWeavers can learn their ways somewhere safe before meeting them somewhere that isn't.
+- **Wrangler's Shoal** - Kept by the Enemy Interaction Keeper. Here the StoryWeaver learns how *Threadbare*'s creatures move and behave, including the Storyvore, the InkDrinker and the Mothsache, and how to slip past what cannot be befriended. Creatures from harder regions of *Threadbare* are kept here so that StoryWeavers can learn their ways somewhere safe before meeting them somewhere that isn't.
 - **The Tangle** - A small, windswept isle where the lessons of the others are knotted together, and a StoryWeaver learns to grapple and repel at once.
 
 When a new thread of *Threadbare*'s making is discovered, a new island tends to drift in from the Blank Bolts to join the Archipelago.
@@ -163,8 +163,6 @@ The Dev Archipelago is the in-world home of *Threadbare*'s game design templates
 **The Imagine Isles** is the name of the whole region, used across the wider game, its lore, and its LoreQuests. **The Dev Archipelago** is a specific and separate group of islands within the Imagine Isles, dedicated to game development education, and the name used in parts of the project's files (for example `dev_archipelago.tscn`). The Dev Archipelago is sometimes loosely called **the Dev Islands**, but that name should never be used for the Imagine Isles as a whole. The older name **Dev Island** is retired.
 
 A Threadling who lives on the Isles is an **Imagine Islander**. The cheerful local who greets newcomers on the Selvedge Strand is known simply as **the Imaginary Islander**.
-
-Older lore has also used *the Imagined Isles* and *the Isles of Imagination*. These should be read as the same place, and updated to *the Imagine Isles* when those pages are next edited.
 
 ---
 
