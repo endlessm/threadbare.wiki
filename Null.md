@@ -4,7 +4,7 @@
 **Parentage:** Woven by all three of the FirstSpun equally - the only Elder to be so <br>
 **Pronouns:** They / them <br>
 **Faction:** The Obscurists (founder and figurehead) <br>
-**Home:** The Observatory of the Obscure, above the Absurdity Abyss, high in the WeaveWatch Wale (formerly the Observatory of the Unseen) <br>
+**Home:** The Observatory of the Obscure, high in the WeaveWatch Wale, floating above the Absurdity Abyss (formerly the Observatory of the Unseen) <br>
 **Status:** Active. The enduring antagonist of *Threadbare* <br>
 **Themes:** Absence, Perfection, Denial, Silence, Unmaking <br>
 
@@ -18,7 +18,7 @@
 
 ## Identity
 
-Null is the Dark Elder, the one who gives the Obscurists their name and their purpose. They were the first of all the Elders, woven by all three of the FirstSpun, and they were not always called Null. Their fall is spoken of only carefully, and never in front of the Eternal Loom.
+Null is the Dark Elder, the one who gives the Obscurists their name and their purpose. They were the first of all the Elders, woven by all three of the FirstSpun, and they were not always called Null. Their fall is spoken of only carefully, and never in front of the Eternal Loom. The full story is told in [[The Fall of Knot]].
 
 Where the other Elders hold that forgetting is a wound to be mended, Null teaches that it is simply the truth of things, and that the Great Weave's insistence on meaning is its own kind of cruelty. Null rarely leaves the Observatory of the Obscure, preferring to send the Obscurists out in service of the Unweaving, and is said to speak, on the rare occasion of a direct encounter, not in anger but in something closer to pity, for anyone still bothering to hold their thread together.
 
@@ -26,57 +26,55 @@ Null is non-binary, and has never been spoken of as he or she.
 
 ## Knot
 
-Before there were any other Elders, the FirstSpun wove one. If, Once and Ever each gave an equal thread, Imagination, Memory and Spirit, and where the three threads met they tied them fast. They named the child **Knot**, for Knot was meant to bind the three together, and to hold the world together with them.
+Before there were any other Elders, the FirstSpun wove one. On the First Loom, the loom of the FirstSpun, If, Once and Ever each gave an equal thread, Imagination, Memory and Spirit, and where the three threads met they tied them fast. They named the child **Knot**, for Knot was meant to bind the three together, and to hold the world together with them.
 
-The FirstSpun believed that Knot would watch over *Threadbare* as its sole Elder: a guide for all the peoples of the world, so that they might live in harmony, make their stories, and grow their cultures. Knot was woven as the living shape of a perfect world. The oldest tellings say that no one has ever been so complete.
+The FirstSpun sent Knot down to *Threadbare*, and with them the Eternal Loom, on which life would go on being woven from stories. Knot's charge was to make and manage a perfect world: a guide for all the peoples of the world, so that they might live in harmony, make their stories, and grow their cultures. For thousands of years Knot wandered *Threadbare* alone, its first guide and its lone governor. The oldest tellings remember those years as golden ages, and say that no one has ever been so complete.
 
 ## The Weight of the World
 
 It was too much to hold. *Threadbare* was new, and alive, and growing in every direction at once, and nothing that lives holds still. Across the patchwork world, cloth ripped and tore and wore thin. New peoples, new creatures and new stories appeared faster than anyone could count, each different from the last, and each a little messier.
 
-Knot had been made to be perfect, and so Knot looked for perfection everywhere. Every rip, every worn patch, every stray and tangled thread seemed to them a failure, and they believed it was their failure. The messiness of life, and the chaos of all its endless difference, felt like a knot slipping loose in their own hands.
+Knot had been made to be perfect, and so Knot looked for perfection everywhere. Every rip, every worn patch, every stray and tangled thread seemed to them a failure, and they believed it was their failure. In time they came to see anything they had not made themselves as a flaw. The FirstSpun saw them struggling and offered help, and Knot refused it: a perfect thing should not need help.
 
-So Knot began to study, not the threads of the Great Weave, but the gaps between them. Those small empty spaces are natural, and they are necessary: no cloth can breathe or bend without them, and in the middle of all the world's noise they are little havens of quiet. Knot found peace there. Then they found more than peace. The study became an obsession, and the obsession became a belief: that it was the untying of knots, and in the end the unravelling of every thread into nothing, that would lead to true perfection. Perfection, Knot decided, could only be found in absence. In calm. In quiet. In nothing at all.
+So Knot began to study, not the threads of the Great Weave, but the gaps between them: the [[Interstice|The Interstice]]. Those small empty spaces are natural, and they are necessary: no cloth can breathe or bend without them, and in the middle of all the world's noise they are little havens of quiet. Knot found peace there. Then they found more than peace. The study became an obsession, and the obsession became a belief: that it was the untying of knots, and in the end the unravelling of every thread into nothing, that would lead to true perfection. Perfection, Knot decided, could only be found in absence. In calm. In quiet. In nothing at all.
 
 ## If Not
 
 Null's first denial was aimed at If, and Knot wrote it into their own name.
 
-Of all the FirstSpun, it was If whom Knot blamed for the chaos of the world. If is the Spinner, the one who asks *what if?*, and every *what if?* spins something new: a new creature, a new custom, a new story, a new way for things to go. Each one made the world a little bigger, and a little less tidy, and each one was another loose thread for Knot to hold.
+Of all the FirstSpun, it was If whom Knot blamed for the chaos of the world. If is the Spinner, the one who asks *what if?*, and every *what if?* spins something new: a new creature, a new custom, a new story, a new way for things to go. Each one made the world a little bigger, and a little less tidy, and each one was another loose thread for Knot to hold. When the [[Song Sanctuaries|The Song Sanctuaries]] arrived all at once, a whole land that sang, Knot stood at the Eternal Loom and, for the first time, refused to weave the next story.
 
-The KnitWitches say the K was If's part of the name: the small, bright flourish at the front, the kind of thing If adds to everything, that turns a plain *not* into a *knot*, something that holds. So Knot answered If's question with If's own letter taken away. They let the K fall, and what was left sounded exactly as it had before, but it no longer held anything together. Knot, the one who binds, had become **Not**, the one who refuses.
+Threadlings say the K was If's part of the name: the small, bright flourish at the front, the kind of thing If adds to everything, that turns a plain *not* into a *knot*, something that holds. When Knot denied If, the story goes, they let the K fall, and what was left sounded exactly as it had before, but it no longer held anything together. Knot, the one who binds, had become **Not**, the one who refuses. The Elders smile at the telling. True or not, it is how the world remembers.
 
-With the K went the wonder in If's question. In Not's mouth, *what if?* stopped being a door and became a warning. *What if we plant this seed, and it grows into a giant tree that blooms with magic fruit?* became *what if the sky falls on us?* Every possibility became a danger, and every danger became a reason to stay still. If asks what might be. Not answers: *nothing could be otherwise*. This is the First Denial, and it is still the first line of the Obscurist Creed.
+With the K went the wonder in If's question. In Not's mouth, *what if?* stopped being a door and became a warning. *What if we plant this seed, and it grows into a giant tree that blooms with magic fruit?* became *what if the sky falls on us?* Every possibility became a danger, and every danger became a reason to stay still. If asks what might be. Not answers: *nothing new*. This is the First Denial, and it is still the first of the Tenets of Null.
 
-Not was not yet Null. They were still an Elder, still woven of all three threads, and for a long, long time Not was the only name they answered to.
+Not was not yet Null. They were still an Elder, still woven of all three threads, and for a long, long time Not was the only name they answered to. It was in those years that the FirstSpun wove the nine other Elders and sent them into the world, so the Elders knew Not, and remember them. Not abandoned the Eternal Loom, which had been weaving the very chaos they could not bear, and the LoomWardens were set apart to keep it in their place.
 
-That is why the K in *knot* is still silent today. The letter is still written, in memory of what the word once meant, but no one has sounded it since.
+That is why, Threadlings say, the K in *knot* is still silent today. The letter is still written, in memory of what the word once meant, but no one has sounded it since.
 
 ## None, Never, and Null
 
-Not could never forgive themselves for failing to make and keep a perfect world. In time they made two more denials, one for each of the FirstSpun who remained. Against Once, **None**: *nothing remains*. Against Ever, **Never**: *nothing lasts*. Then they folded all three together into a single declaration, and named themselves by it: **Null**. Having made themselves as null as their name, they slipped away into the nothing that lies beneath the Great Weave, and waited.
+Not could never forgive themselves for failing to make and keep a perfect world. In time they made two more denials, one for each of the FirstSpun who remained. Against Once, **None**: *nothing remains*. When [[Echo]] came to ask Not to remember the golden ages, Not tore the pages from their own book and let them scatter across *Threadbare* (see [[The Unbound Book]]). Against Ever, **Never**: *nothing lasts*. When the [[KnitWitches]] told Not that the Great Weave has no cast-off row, and was never designed to end, Not heard Ever's *onward* as *for ever*, and could not bear it.
+
+Then they folded all three together into a single declaration, and named themselves by it: **Null**. With no way to undo creation, and no way to finish it, Null retreated into the Interstice, the gaps in the fabric of the Weave, and stayed there in the dark and the quiet for an exile longer than most of *Threadbare*'s histories.
 
 Knot, who bound. Not, who refused. Null, who is nothing at all.
 
 ## The Three Denials
 
-| FirstSpun | Gift | Null's Denial | The Tenet |
-|---|---|---|---|
-| [[If]] | Imagination | **Not** | *Nothing could be otherwise.* Every "what if" is a fear waiting to come true, or a pretty lie, a cloth thrown over the empty. There is no might be, only what is not. |
-| [[Once]] | Memory | **None** | *Nothing remains.* Nothing is ever truly kept, and so remembering is only grief that refuses to end. |
-| [[Ever]] | Spirit | **Never** | *Nothing lasts.* To hold anything together is futile, a refusal to let things go slack as they were always going to. |
+| FirstSpun | Gift | Null's Denial | The Tenet | Where it was made |
+|---|---|---|---|---|
+| [[If]] | Imagination | **Not** | *Nothing new.* Every "what if" is another loose thread, a fear waiting to come true, or a pretty cloth thrown over the empty. Nothing new should be spun. | The Song Sanctuaries |
+| [[Once]] | Memory | **None** | *Nothing remains.* Nothing is ever truly kept, and so remembering is only grief that refuses to end. | Echo and the Unbound Book |
+| [[Ever]] | Spirit | **Never** | *Nothing lasts.* To hold anything together is futile, a refusal to let things go slack as they were always going to. | The KnitWitches and the cast-off row |
 
-The KnitWitches point out that each denial is only its gift with a single thread pulled. *Not* is *Knot* with one silent letter taken away. *None* is *one* with a single letter added, and *once* means one time. *Never* is *ever* with the same letter before it. Every denial begins with the first letter of Null's name, and the Obscurists say this is no accident. Together they are the tenets of the Obscurist Creed.
-
-## After Knot
-
-The tellings say the FirstSpun never again asked a single thread to hold the whole world. When Knot was gone, they wove the Elders of the Eternal Loom: three children each, so that no Elder would ever have to carry *Threadbare* alone. Null is still remembered as the first of them.
+The KnitWitches point out that each denial is only its gift with a single thread pulled. *Not* is *Knot* with one silent letter taken away. *None* is *one* with a single letter added, and *once* means one time. *Never* is *ever* with the same letter before it. Every denial begins with the first letter of Null's name, and the Obscurists say this is no accident. Together they are the Tenets of Null: Null's own beliefs, and Null's own drive. Each Denial has a scene of its own in [[The Fall of Knot]].
 
 ## Null and Void
 
-Null waited beneath the Weave for longer than any telling can measure. It was the birth of the Void at LoomLit (see [[The Legacy of Bobbin Blench]]) that woke them.
+Null hid in the Interstice for longer than any telling can measure. It was the LoomLight Festival at LoomLit, and the birth of the Void there (see [[The Legacy of Bobbin Blench]]), that drew them back out.
 
-In the Void, Null saw everything they had ever wanted: no rips, no tangles, no noise, only a perfect and patient nothing. They returned to the surface convinced that the darkness the Void brings is not the end of the world, but its salvation. Null began to gather like-minded Threadlings, the Obscurists, and to follow the Void across the land, promoting its spread, and even aiding it.
+Null had no hand in the Void's birth. But in the Void, Null saw everything they had ever wanted: no rips, no tangles, no noise, only a perfect and patient nothing. The Interstice had only ever been a hiding place. The Void offered a permanent answer, and a perfect reset. Null returned to the surface convinced that the darkness the Void brings is not the end of the world, but its salvation, and began to gather like-minded Threadlings, the Obscurists, to follow the Void across the land, promoting its spread, and even aiding it.
 
 Null does not command the Void, and the Void does not answer to Null, work for Null, or respond to Null in any way. The Void is not sentient. It does what it does by its very nature, spreading wherever culture, community, and care are no longer passed on. Null simply sees it for what it is, and helps it along. Where the Void spreads by neglect, one forgotten thread at a time, the Unweaving is neglect made into a creed. It needs no forgetting to succeed. It needs only permission.
 
@@ -86,29 +84,33 @@ In a final confrontation with the other Elders at Frays End, Null implored them 
 
 > *"Gone is not the same as nothing."*
 
-Null left Frays End that day, and has not returned. They marched the Obscurists North into the WeaveWatch Wale, to watch the Void at work, and took the famed Observatory of the Unseen from the University of the Unseen. They renamed it the Observatory of the Obscure: now a ruined, makeshift lair perched on the floating peak above the Absurdity Abyss, from which Null watches the world disappear.
+Null left Frays End that day, and has not returned. They marched the Obscurists North into the WeaveWatch Wale and took the famed Observatory of the Unseen from the University of the Unseen. Null wanted it for one reason above all: it had been built at the very top of the Great Weave, high in the mountains, to have a full view of the whole world, and the University had filled it with lenses of every kind to watch and study it.
+
+The taking tore the mountains open. Around the Observatory, the Absurdity Abyss formed, and the Void poured in to fill it, consuming the deep valleys and leaving the mountain tops cut off, floating high above the Abyss and crusted with Void Creep. Null renamed the Observatory the Observatory of the Obscure. Here Null remains: watching the world disappear, waiting, and weaving the creatures that speed the Void's spread.
 
 This is where the StoryWeaver's story begins.
 
 ## The Obscurists
 
-The Obscurists are Null's followers: dark practitioners of a twisted science, dedicated to the Unweaving of existence itself. They recite the Obscurist Creed, and each of its lines is one of the Three Denials. They go out into the world to release the Children of Null, the Memory Moths, InkDrinkers, Storyvores and Woeverns among them, and to facilitate the small mischiefs that let those creatures, and the Void behind them, arrive where they otherwise might not.
+The Obscurists are Null's followers, and any Threadling can become one. They follow Null because they believe Null knows how to build the perfect world, and they are right that Null is the original Elder sent to build one. They hold to the Tenets of Null, and they believe the Void is part of the solution: a tool Null uses to fix the flawed parts of the Weave.
 
-The Obscurists study the Absurdity Abyss as a kind of scripture, and call it sacred: the truest expression of the Void's honesty.
+They understand the Unweaving as a seamstress understands unpicking. When a seam is badly sewn, you unpick it, so that it can be sewn again properly. The Obscurists believe they are unpicking a flawed world, so that Null can weave it again, perfectly. Only Null knows there will be no second weaving. Null's perfect world is the nothing.
+
+The Obscurists go out into the world to release the Children of Null, the Memory Moths, InkDrinkers, Storyvores and Woeverns among them, and to facilitate the small mischiefs that let those creatures, and the Void behind them, arrive where they otherwise might not. They study the Absurdity Abyss as a kind of scripture, and call it sacred: the truest expression of the Void's honesty.
 
 ## Children of Null
 
 The Memory Moths, the InkDrinkers, the Storyvores, the Woeverns and the other creatures Threadlings call [[The Fray]] were long believed to be part of the Void itself, bursting out of it to fall upon *Threadbare*. They are not. Nothing comes out of the Void. It is not sentient, it makes nothing, and anything that passes into it is unravelled forever. The Fray are Null's work.
 
-In the ruins of the Observatory of the Obscure, Null has built a loom of their own: the Hollow Loom. On it, with the three tools stolen from the LoomWardens, Null weaves creatures, and every one of them is woven to hasten the Void's otherwise natural work.
+In the Observatory of the Obscure, Null has built a loom of their own. Null calls it [[the Last Loom|The Last Loom]], believing it is the last loom that will ever be needed: the one that will end everything, and leave a perfect world in the nothing. The scholars of the University of the Unseen know it as the Loom of the Three Denials. On it, with the three tools stolen from the LoomWardens, Null weaves creatures, and every one of them is woven to hasten the Void's otherwise natural work.
 
-Null weaves them from the last loose fibres that drift at the edge of the Fraying, the threads the world has almost let go. With If's Spindle, Null spins each fibre into a single want: not a wonder, only a hunger. With Once's Warp Stones, Null fixes that hunger in place, so that it can never become anything else. With Ever's Shuttle, Null binds it into a body that will keep going for as long as the hunger does. This is why every one of the Fray has one hunger only, and why none of them ever has enough. The gifts that wove the Great Weave are turned, on the Hollow Loom, to the work of unweaving it.
+Null weaves them from the last loose fibres that drift at the edge of the Fraying, the threads the world has almost let go. With If's Spindle, Null spins each fibre into a want: not a wonder, only a hunger. With Once's Warp Stones, Null fixes that hunger in place. With Ever's Shuttle, Null binds it into a body that will keep going for as long as the hunger does. This is why every one of the Fray has a hunger it favours above all others, and why none of them ever has enough. The gifts that wove the Great Weave are turned, on the Last Loom, to the work of unweaving it.
 
-Null sets their creatures loose along the edges of the Fraying, which is why Threadlings once believed they were born there. From the edge they find their way inward along the frayed seams of the world, to wherever a community has stopped tending something. The Void spreads by neglect. Null's creatures make the neglect come faster: they drain the letters no one is reading, eat the stories no one is finishing, and leave less and less for the Void to push against.
+Null sets their creatures loose along the Fraying, which is why Threadlings once believed they were born there. They gather there still, because the Fraying is where the Void is pushing at the edges of the world, and where they can speed it most. But from the edge they find their way inward along the frayed seams of the world, to wherever there are stories, memories and songs to devour, and wherever a community has stopped tending something. The Void spreads by neglect. Null's creatures make the neglect come faster: they drain the letters no one is reading, eat the stories no one is finishing, and leave less and less for the Void to push against.
 
 ### One for Each Gift
 
-Null wove an enemy for each of the gifts the FirstSpun gave the world, and each one carries one of Null's Three Denials.
+Null wove an enemy for each of the gifts the FirstSpun gave the world, and each one carries one of Null's Three Denials. In truth, all of the Fray will eat any of the three gifts, but each has a hunger it prefers.
 
 | FirstSpun | Gift | Null's Denial | Null's Child | What it takes |
 |---|---|---|---|---|
@@ -124,15 +126,15 @@ The Obscurists call them the Children of Null. Null has never been heard to call
 
 The Great Weave was made on the First Loom with three tools: If's Spindle, Once's Warp Stones, and Ever's Shuttle. For ages the three tools were kept at Frays End by the LoomWardens, the Keepers of the Eternal Loom. Null took all three, and hid them across *Threadbare*.
 
-The Elders know why. The Eternal Loom can mend the Weave, but only the tools that made the Weave could unmake it entirely. With the tools, the Unweaving would no longer need to wait for enough Threadlings to stop passing the shuttle. Until then, Null keeps the tools working on the Hollow Loom (see Children of Null). See [[Threadbare Plot]].
+The Elders know why. The Eternal Loom can mend the Weave, but only the tools that made the Weave could unmake it entirely. With the tools, the Unweaving would no longer need to wait for enough Threadlings to stop passing the shuttle. Until then, Null keeps the tools working on the Last Loom (see Children of Null). See [[Threadbare Plot]].
 
 ## Depictions
 
-Null is bowed like every Elder, and like every Elder carries a book. Its pages are blank. The Obscurists say Null has spent a long life unwriting it, and that when the last page is empty, the work will be done. Around their neck, on a cord, Null wears a single loose thread with a small kink in it, where a knot used to be. Null is most often pictured alone, at the edge of the Observatory of the Obscure, facing out over the Abyss: not a raging figure, but a still and patient one, waiting for the world to go quiet.
+Null is bowed like every Elder, and like every Elder carries a book, or what is left of one: the empty binding of [[the Unbound Book|The Unbound Book]], its pages long since torn out and scattered, holding no writing at all. Around their neck, on a cord, Null wears a single loose thread, still curled where a knot used to be. Null is most often pictured alone, at the edge of the Observatory of the Obscure, facing out over the Abyss: not a raging figure, but a still and patient one, waiting for the world to go quiet.
 
 ## Narrative Function
 
-Null is the enduring antagonist of *Threadbare*: articulate, patient, and certain. Null is not evil for the sake of being evil, and is not driven by rage. Null was made to hold a perfect world together, and could not bear that the world was never going to be perfect. Null has a philosophy, and argues it well. This is what makes Null dangerous.
+Null is the enduring antagonist of *Threadbare*: articulate, patient, and certain. Null is not evil for the sake of being evil, and is not driven by rage. Null was made to build and keep a perfect world, could not bear that the world was never going to be perfect, and believes, still, that they are doing the right thing. Null has a philosophy, and argues it well. This is what makes Null dangerous.
 
 Null is not redeemed, and is not destroyed. Encounters with Null are contests of meaning rather than of blows: each of the Three Denials is answered by the StoryWeaver's journey. *Not* is answered by imagining and creating. *None* is answered by remembering and recovering. *Never* is answered by passing things on together. *Threadbare* contains no outright violence, and Null's defeats are always of this kind.
 
@@ -142,15 +144,20 @@ For contributors, Null and the Obscurists are the right source for any enemy, ob
 
 ## Connections
 
+- [[The Fall of Knot]] - the full story of Knot, Not and Null
 - [[The Elders]] - the circle Null was first of, and turned from
 - [[If]], [[Once]], [[Ever]] - the FirstSpun, all three of whom wove Knot
 - [[The Obscurists]] - Null's followers
 - [[The Unweaving]] - the Obscurists' doctrine
-- [[The Void]] - which woke Null, and which Null aids but does not command
-- [[The Fray]] - the Children of Null, woven on the Hollow Loom
+- [[The Void]] - which drew Null out of exile, and which Null aids but does not command
+- [[The Interstice]] - the gaps in the Weave, where Null hid in exile
+- [[The Unbound Book]] - Knot's book, its pages scattered across Threadbare
+- [[The Last Loom]] - Null's loom, on which the Fray are woven
+- [[The Fray]] - the Children of Null, woven on the Last Loom
 - [[Memory Moths]] - woven by Null against Memory
 - [[InkDrinkers]] - woven by Null against Imagination
 - [[Storyvores]] - woven by Null against Spirit
+- [[Woeverns]] - woven by Null, and named in the tellings of HemsHollow
 - [[The Legacy of Bobbin Blench]] - the birth of the Void
 - [[The Observatory of the Obscure]] - Null's lair, formerly the Observatory of the Unseen
 - [[The Absurdity Abyss]] - the Obscurists' scripture
