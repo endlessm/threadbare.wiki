@@ -77,7 +77,7 @@ For contributors, Inklings are a way of talking about the creative process itsel
 - [[The Ink Well]] - their home, and the source of all ink
 - [[InkKeepers]] - who draw, bottle, and carry them across Threadbare
 - [[ReedKin]] - whose stitch-script holds the oldest Inklings of all
-- [[InkDrinkers]] - the Void swarms that drain them from the page
+- [[InkDrinkers]] - Null's creatures that drain them from the page
 - [[The Void]] - which thins the ink until nothing lives in it
 
 ← [[The World of Threadbare]] | Creature
