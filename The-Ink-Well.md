@@ -168,7 +168,7 @@ The [[StoryWeaver]] who comes to the Ink Well must look carefully: every word st
 - [[Rune]] - Keeper of the LoreQuests, whose waymarks came before the ReedKin's stones, and who first learned to write at the Ink Well
 - [[Inkling]] - tiny creatures of the Ink Well
 - [[InkKeepers]] - keepers and traders of ink
-- [[InkDrinkers]] - Void creatures that drain ink
+- [[InkDrinkers]] - Null's creatures that drain ink
 - [[Frith FrayWalker]] - Elder lost to the Void
 - [[Frith FrayWalker's Letter]] - the letter sent back from the Void
 - [[The Void]] - the existential threat to Threadbare
