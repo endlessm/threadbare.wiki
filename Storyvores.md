@@ -19,7 +19,7 @@ Storyvores are savage, goblin-like creatures who hunt the frayed roads of *Threa
 
 Storyvores were long believed to be creatures of the Void, bursting out of it to raid the edges of the world. They are not. Nothing comes out of the Void: it makes nothing, and anything that passes into it is unravelled forever.
 
-Storyvores are among the Children of [[Null]]. On the Hollow Loom, in the ruins of the Observatory of the Obscure, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using the three tools stolen from the LoomWardens. Each one is spun to a single hunger, story, and fixed so that it can never want anything else. Null made them to eat the tales a community tells about itself, because a people who no longer know their own stories have already begun to let go, and the Void, which spreads by neglect, finds them easy to take. Null sets the packs loose along the Fraying, and they find their own way inward, following the smell of telling.
+Storyvores are among the Children of [[Null]]. On the Hollow Loom, in the ruins of the Observatory of the Obscure, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using the three tools stolen from the LoomWardens. Each one is spun to a single hunger, story, and fixed so that it can never want anything else. Null wove an enemy for each of the gifts the FirstSpun gave the world, and Storyvores are the enemy of Ever's gift, Spirit. They eat the stories that already exist, so that no one can read them and be inspired to live a better, more informed life, or to hope for a better future. They are Null's third denial, *Never*, made all mouth and belly: *nothing lasts*. The Void is drawn to absence, and a people who no longer have their stories to carry them forward are the easiest in *Threadbare* for it to take. Null sets the packs loose along the Fraying, and they find their own way inward, following the smell of telling.
 
 ---
 
@@ -43,17 +43,17 @@ A town that never stops telling stories is a town that holds the Void at bay. It
 
 ## Keeping Them Away
 
-Storyvores cannot be ended for good, not while Null still holds the tools to weave more. But they can be driven off, outwitted, and sent on their way. Those who live near the Fraying rely on a few things:
+Storyvores cannot be ended for good, not while Null still holds the tools to weave more. But they can be driven off and outwitted, and like everything in *Threadbare*, they are not beyond the Void. Those who live near the Fraying rely on a few things:
 
 - **Finish your stories.** A story told all the way to its end is whole, and the Fray have no way into things that are whole.
 - **Tell them loudly.** A Storyvore will not stay where a story is being told at the top of someone's voice, and a StoryWeaver who refuses to be quiet is the thing they fear most.
-- **Fill them up.** Storyvores love [[PomPuffs]] even more than they love stories, and a Storyvore that eats too many falls fast asleep for days. Threadlings call this the PomPocket Plan: fill them up, let them sleep, and send them on their way.
+- **Fill them up.** Storyvores love [[PomPuffs]] even more than they love stories, and a Storyvore that eats too many falls fast asleep for days. Threadlings call this the PomPocket Plan: fill them up, let them sleep, and let the Void do the rest.
 
 ---
 
 ## The Battle of HemsHollow
 
-The most famous Storyvore story in *Threadbare* is [[The Battle of HemsHollow]], the night a pack came for the stories of a small border town and its Lending Library. [[Peg PomPocket]] laid a trail of PomPuffs into a cage built by the whole town, and the Storyvores ate until they fell asleep. It is one of the very few Storyvore stories in which not a single story was lost, and Threadlings still tell it to Patchlings who are frightened of the dark.
+The most famous Storyvore story in *Threadbare* is [[The Battle of HemsHollow]], the night a pack came for the stories of a small border town and its Lending Library. [[Peg PomPocket]] laid a trail of PomPuffs into a cage built by the whole town, and the Storyvores ate until they fell asleep. Then the town lowered the cage into the Void, and all that came back up was the tattered end of the rope. It is one of the very few Storyvore stories in which not a single story was lost, and Threadlings still tell it to Patchlings who are frightened of the dark.
 
 ---
 
@@ -75,7 +75,8 @@ For contributors, Storyvores are the right enemy for any quest about a community
 - [[Peg PomPocket]] - who lured a pack of Storyvores into a cage of PomPuffs in the Battle of HemsHollow
 - [[The Battle of HemsHollow]] - the night a whole town outwitted the Storyvores
 - [[HemsHollow]] - the border town whose stories they hunted
-- [[The Void]] - whose work they were woven to hasten
+- [[Ever]] - the FirstSpun of Spirit, whose gift they were woven to devour
+- [[The Void]] - whose work they were woven to hasten, and which unravels them too
 - [[StoryWeaver]] - the player, woven when the Weave has need
 
 ---
