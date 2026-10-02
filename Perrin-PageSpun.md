@@ -10,4 +10,4 @@ Perrin's desk is famously, chaotically organised, every scrap sorted by a system
 - [[Threadlings]] - the people of Threadbare
 - [[StoryWeaver]] - the player, woven when the Weave has need
 - [[The Elders]] - the Elders of the Eternal Loom
-- [[Memory Moths]] - creatures of the Void that feed on memory
+- [[Memory Moths]] - Null's creatures that feed on memory
