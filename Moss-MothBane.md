@@ -16,7 +16,7 @@ The humming is a time-served art from. The Order teaches that certain old songs,
 
 ## The Name She Was Given
 
-Moss MothBane was not always Moss MothBane. Within the Order, a Hem-name is not chosen, it is given, earned through a deed the Order judges worthy of carrying forward. Hers came after she stood between a swarm of Memory Moths and a small Sanctuary village, holding the moths back from feeding on the villagers' memories through humming alone. What she used that day was not a spell so much as a set of pitches, rare and exact, that the moths are said to find unbearable, though Moss has never fully explained how she found them, or whether "found" is even the right word for it.
+Moss MothBane was not always Moss MothBane. Within the Order, a Hem-name is not chosen, it is given, earned through a deed the Order judges worthy of carrying forward. Hers came after she stood between a swarm of MemoryMoths and a small Sanctuary village, holding the moths back from feeding on the villagers' memories through humming alone. What she used that day was not a spell so much as a set of pitches, rare and exact, that the moths are said to find unbearable, though Moss has never fully explained how she found them, or whether "found" is even the right word for it.
 Moss, when asked, tends to deftly change the subject to something else entirely.
 
 ## Hymns of Healing
@@ -44,7 +44,7 @@ Whether such a song is possible is a subject of much disagreement within the Ord
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The Song Sanctuaries]] - the land where everything sings
 - [[Threadlings]] - the people of Threadbare
-- [[Memory Moths]] - Null's creatures that feed on memory
+- [[MemoryMoths]] - Null's creatures that feed on memory
 - [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[The University of the Unseen]] - the scientific and academic heart of Threadbare
 
