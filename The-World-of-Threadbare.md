@@ -52,7 +52,7 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 ---
 
 ## The Elders
-The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom by the FirstSpun but not bound to it. Each Elder is a child of one FirstSpun in particular, and is known by a single name. Only [[Frith FrayWalker]] carries a second, given by Threadlings for the Fraying she walked. See [[The Elders]].
+The Elders of the Eternal Loom, the first of all Threadlings, woven on the First Loom by the FirstSpun and guardians of the Eternal Loom, but not bound to it. There are nine Elders, three children of each FirstSpun, and before them all, Null. Each Elder is a child of one FirstSpun in particular, and is known by a single name. Only [[Frith FrayWalker]] carries a second, given by Threadlings for the Fraying she walked. See [[The Elders]].
 
 **The LoomWardens, Keepers of the Eternal Loom:** [[Whim]] (Imagination), [[Echo]] (Memory), and [[Vigil]] (Spirit).
 
@@ -61,7 +61,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 
 **Children of If (Imagination)**
 - [[Whim]] - LoomWarden, Elder of the Eternal Loom, Guardian of If's Spindle.
-- [[Muse]] - Keeper of the StoryQuests, Patron of Makers, Elder of the InkWell
+- [[Muse]] - Keeper of the StoryQuests, Patron of Makers, Elder of the Ink Well
 - [[Venture]] - Elder of the Imagine Isles, Overseer of the Dev Archipelago.
 
 **Children of Once (Memory)**
@@ -77,21 +77,21 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 ## Geography of Threadbare
 
 ### Regions
-- [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the void creeps across the landscape this is all that remains. The frayed fabric and fibres of the world drifting into the nothing. The home of creatures that feed on the Void. 
+- [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the void creeps across the landscape this is all that remains. The frayed fabric and fibres of the world drifting into the nothing. Where Null sets loose the Fray, the creatures woven to hasten the Void's spread. 
 - [[The Ink Well]] - A damp, dark region of Threadbare. At the centre of this glistening, oily swampland is the Ink Well, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
 - [[The Song Sanctuaries]] - Beautiful and fertile land where almost everything communicates in song. Plants, animals, and of course, people. Their earliest tribal stories told through rhyme and lyric.
 - [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Frays End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.
-- [[The Drowsy Downs]] - A land of soft, rolling hills rumpled like a duvet, where dusk lingers longest and dreams go when they are dreamed. Home of the Noddlings, the Counting Sheep, and Reverie RestWell, Keeper of the Quiet Quilt, who stitches unfinished dreams into the great patchwork of the Quiet Quilt.
+- [[The Drowsy Downs]] - A land of soft, rolling hills rumpled like a duvet, where dusk lingers longest and dreams go when they are dreamed. Home of the Noddlings and Reverie RestWell, Keeper of the Quiet Quilt, who stitches unfinished dreams into the great patchwork of the Quiet Quilt.
 - [[The Imagine Isles]] - A remote and mysterious archipelago adrift in the Sea of Sagas, far to the West of Frays End, where they say you can will to life anything you can imagine. Home to the Dev Archipelago.
 - [[The WeaveWatch Wale]] - A vast mountain range crowning the top of the Great Weave. Home to the Absurdity Abyss and the Observatory of the Obscure, home to Null.
-- [[The Absurdity Abyss]] - An all consuming Void pit in the WeaveWatch Mountains. Where the ruined Observatory of the Obscure perches - lair of Null and the Obscurists.
+- [[The Absurdity Abyss]] - An all-consuming, Void-filled chasm in the WeaveWatch Wale, torn open when Null took the Observatory of the Unseen. The Observatory of the Obscure stands on a floating peak above it - lair of Null and the Obscurists.
 - [[The SunSpun Sands]] - A seemingly endless desert region of Threadbare, cast in eternal sunshine, within which can be found the fabled Performance Playa, the Diwan Dunes, the SunBleached Bookshop, and the Ballad Barrens. Bordered to the East by the Odyssey Ocean.
 - [[The Forgotten Forests]] - Dark woodland regions on the fringes of Void influence.
 - [[The Parable Pass]] - A crossing point referenced in accounts of Void events.
 - [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now wholly consumed by The Void, and beyond reach.
 - [[The Remnant Realms]] A land of crumbling citadels, lost empires, and relics buried in dust. Ancient roads still lead through ruins, where odd remnants of old stories are scattered. Some say these are the stories that were never finished.
 - [[The Allegory Abyss]] A deep gouge in the landscape, filled with poetry and prose. Once home of the great Bards of Threadbare, this land is said to be riddled now with Dream Hunters.
-- [[The Memoir Mines]] A vast system of forgotten tunnels, each the result of memory mining. Each tunnel now echoes with the lost fragments of a life story - personal histories and biographical tales. Watched over by Memory Moths, floating on wings made of books, on drafts of whispering voices.
+- [[The Memoir Mines]] A vast system of forgotten tunnels, each the result of memory mining. Each tunnel now echoes with the lost fragments of a life story - personal histories and biographical tales. Haunted by Memory Moths, Children of Null, floating on wings made of books, on drafts of whispering voices.
 
 ### Towns and Cities
 - [[Frays End]] - The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
@@ -105,36 +105,41 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[The Sea of Stolen Dreams]] - A small, quiet sea within the Drowsy Downs, where every dream forgotten on waking rolls downhill to rest, glittering beneath the surface like stars.
 
 ### Key Locations
-- [[The Eternal Loom]] - The Eternal Loom is the beating heart of Threadbare. Considered it's greatest structure and most ancient institution. The living mechanism through which the world's stories are woven into reality itself. It is at once a building, a philosophy, and a force. To stand inside it is to stand inside the world's will to continue existing. Charge of the Elders. 
+- [[The Eternal Loom]] - The Eternal Loom is the beating heart of Threadbare. Considered its greatest structure and most ancient institution. The living mechanism through which the world's stories are woven into reality itself. It is at once a building, a philosophy, and a force. To stand inside it is to stand inside the world's will to continue existing. Charge of the Elders. 
 - [[The EverLasting Library]] - Eternal repository of ancient knowledge and stories from all times and places.
 - [[The University of the Unseen]] - The scientific and academic heart of Threadbare. Home of theorists, explorers, researchers, and philosophers. 
 - [[The Observatory of the Obscure]] - The dark heart of Threadbare. Set upon the floating peak of the highest of the WeaveWatch mountain range with a view of all of Threadbare. Once the primary campus of the University of the Unseen, now the ruined lair of Null and the Obscurists.
 - [[Performance Playa]] - The stage of all worlds, and the beating heart of the SunSpun Sands. An opulent city of stages that reinvents itself every night, held together with string by Rook RagRavel and the Tattered Troupe, with the Canopy of Curiosity at its heart. 
 - [[The Canopy of Curiosity]] - The circus of the Performance Playa, and the one tent there that never changes shape. Behind each curtain around its ring waits a story from a different culture, and a home for StoryQuests alongside the EverLasting Library. 
 - [[The Diwan Dunes]] - A StoryQuest region dedicated to stories of Arabic culture from the world of Earth.
+- [[The Interstice]] - The gaps in the fabric of the Weave, where Null hid in exile. Not the Void.
+- [[The Last Loom]] - Null's loom in the Observatory of the Obscure, on which the Fray are woven. Known to scholars as the Loom of the Three Denials.
+- [[The Unbound Book]] - Knot's book, whose torn pages lie scattered across Threadbare.
 - [[The Dev Archipelago|The Imagine Isles]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Joined to Frays End by a single bridge. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 
 ### Key Events
 - [[The LoomLight Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
+- [[The Fall of Knot]] - How Knot, the first Elder, made to bind the world, became Not and then Null, through the Three Denials.
 - [[The Great Weaving]] - The founding act of all things, when Memory, Imagination, and Spirit were first drawn together into the Great Weave.
 - [[Void Birth]] - The first frayed edge. The night the LoomLight Festival went dark and the Void became a presence in the world.
 - [[The Fraying]] - The slow, spreading unravelling of the world's edges as the Void advances.
-- [[The Unweaving]] - The doctrine of Null and the Obscurists. A deliberate, total unpicking of the Great Weave.
+- [[The Unweaving]] - The doctrine of Null and the Obscurists, who believe they are unpicking a flawed world so that Null can weave it again, perfectly.
 - [[The Battle of HemsHollow]] - The night Peg PomPocket and the townsfolk of HemsHollow lured a pack of Storyvores into a cage of PomPuffs and lowered them into the Void, where they faded away, saving the town and its Lending Library without a single story lost.
-- [[The Fall of the Observatory of the Unseen]] - The day the University of the Unseen lost its summit campus to the Absurdity Abyss, and it became the Observatory of the Obscure.
+- [[The Fall of the Observatory of the Unseen]] - The day Null took the University of the Unseen's summit campus, tearing open the Absurdity Abyss around it, and it became the Observatory of the Obscure.
 
 ---
 
 ## Denizens of Threadbare
 
 ### Species
-- [[Threadlings]] - The most populace species in the world of Threadbare. Citizens of the worlds major towns and cities. Storytellers. The StoryWeaver is a Threadling.
+- [[Threadlings]] - The most populous species in the world of Threadbare. Citizens of the worlds major towns and cities. Storytellers. The StoryWeaver is a Threadling.
 - [[KnitWitches]] - Keepers of the continuity of Threadbare. Ancient practitioners of Magic, including Mend Magic, Purl Power, WeftWards, and Seam Sight - a discipline devoted to binding moments, memories, and living things into the fabric of the world so that they cannot be forgotten.
-- [[Wish Wisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
+- [[WishWisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
 - [[Hushrooms]] - Sentient fungi that warn the StoryWeaver of danger nearby.
 - [[InkDrinkers]] - Mosquito-like creatures, woven by Null, that swarm in from the Fraying to drain the ink from books, leaving them blank and empty - starving the Imagination of the world.
 - [[Storyvores]] - Savage, goblin-like creatures, woven by Null, made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
-- [[Memory Moths]] - Tiny flying creatures with pages for wings, carrying the missing parts of unfinished stories to StoryWeavers.
+- [[Woeverns]] - Long, low, wyvern-like creatures of drooping grey felt, woven by Null, that breathe a grey mist of woe until nothing seems worth the bother.
+- [[Memory Moths]] - Plush, moth-like creatures with pages for wings, woven by Null on the Last Loom, that feed on memory. Enemies of the StoryWeaver.
 - [[Noddlings]] - Small, soft, sleepy creatures who live inside sleep itself, stitching the dreams they visit onto patches that are sewn into the Quiet Quilt of the Drowsy Downs.
 - [[Inklings]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
 - [[WonderWings]] - The butterflies of Threadbare. Their wings are patchwork, and no two are ever alike. Where WonderWings gather, the Weave is still whole.  
@@ -167,12 +172,12 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven in the Loom 
 - [[CrochetCaps]] - Lacy white mushrooms of the Forgotten Forests, whose crochet patterns are never repeated.
 
 ### Factions and Houses
-- [[The Elders]] - Ancient story keepers woven on the Eternal Loom by the FirstSpun, bearing books that contain the last remaining stories of Threadbare.
-- [[The Fray]] - The Children of Null. Creatures woven by Null on the Hollow Loom, with the three stolen tools, and set loose along the Fraying to hasten the Void's work. Enemies of the StoryWeaver. 
+- [[The Elders]] - Ancient story keepers woven on the First Loom by the FirstSpun, guardians of the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
+- [[The Fray]] - The Children of Null. Creatures woven by Null on the Last Loom, with the three stolen tools, and set loose along the Fraying to hasten the Void's work. Enemies of the StoryWeaver. 
 - [[ClothBorn Coven]] - The ancient and magical house of the High KnitWitches. Sanctuary of all manner of magical creatures. Led by the High KnitWitch Noria NeedleNest.  
 - [[InkKeepers]] - The merchants, miners, and hosts of Threadbare. Ancient custodians of the world's ink supply, and the quiet, indispensable backbone of its creative culture.
 - [[The Observists]] - Threadbare's scientific community. Theorists and thinkers. Researchers and academics. Housed at The University of the Unseen. 
-- [[The Obscurists]] - The dark cult of Null. Dedicated to The Unweaving
+- [[The Obscurists]] - The dark cult of Null. Followers of the Tenets of Null, dedicated to the Unweaving.
 - [[The Attuned]] - The term used for Threadlings of the Song Sanctuaries. Born into a world of sound and song as natural to them as the air they breathe.
 - [[The Order of the Humming Hem]] - An ancient and hallowed order of the Attuned, in the Song Sanctuaries. Keepers of sound, music, and song as the pillars of storytelling, and wardens of the Weave's fraying edges as it threatens the very existence of the Song Sanctuaries.
 - [[ReedKin]] - The first writers of Threadbare, who raised the standing stones of the Ink Well and wrote the world's first words upon them. Ancestors of the InkKeepers.
