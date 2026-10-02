@@ -60,6 +60,10 @@ The EverAfters are ten strong. See [[The EverAfters]] for the full troupe.
 > "We came to tell one story. Turns out this town needed them all." <br>
 -- [[Tolly TellTwice]] - The EverAfters
 
+## WonderWings in HemsHollow
+
+For a town on the very edge of the Fraying, HemsHollow sees a remarkable number of [[WonderWings]], more than almost anywhere else in *Threadbare*. They gather above the EverAfters' stage whenever a story is being told, and the troupe are rumoured to be able to still them and speak with them, above all [[Winn WellWhisper]], on whose shoulders they have been seen to rest for the length of a whole story. The [[University of the Unseen|The University of the Unseen]] has sent many scholars to find out how, and all have come home with nothing to report. Many say this is where the EverAfters' never-ending supply of fresh stories comes from.
+
 ## The Battle of HemsHollow
 
 A town that never stops telling stories is a town that holds the Void at bay. It is also, to a Storyvore, a feast that never ends. HemsHollow is most famous for the night a pack of [[Storyvores]] came for its stories and its Library, and the PomPuff Collector [[Peg PomPocket]] lured them all into a cage of [[PomPuffs]], waited until they fell asleep, and then dragged and lowered them back into the Void. Not a single story was lost. See [[The Battle of HemsHollow]].
@@ -79,6 +83,7 @@ HemsHollow shows, as clearly as anywhere in *Threadbare*, that stories and the p
 
 - [[The Battle of HemsHollow]] - the night the town outwitted the Storyvores
 - [[The EverAfters]] - the travelling storytellers who hold back the Void
+- [[WonderWings]] - seen in HemsHollow more often than almost anywhere else
 - [[Peg PomPocket]] - the PomPuff Collector of HemsHollow
 - [[PomPuffs]] - the story-filled fungi that saved the town
 - [[Storyvores]] - the story-eating creatures of the Void
