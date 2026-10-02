@@ -22,7 +22,7 @@ The EverAfters are a troupe of ten travelling storytellers who came to the borde
 
 Before HemsHollow, the EverAfters were wanderers. They rolled from town to town along the roads of *Threadbare* in one battered wagon, painted and repainted in every colour the roads had to offer, telling stories in market squares and on village greens for a hot meal and a dry place to sleep. They were never famous, and they never wanted to be. They told stories because stories needed telling, and they moved on when the telling was done.
 
-Each of the ten has their own craft. Some call the crowds, some keep the lamps, some mend the stories when they tear. Some tell in whispers, some in tumbles, some in silence and some in a voice that could knock the frost off a roof. Together, they can tell any story there is, in any way it needs to be told, and they always end it on a happy ever after.
+Each of the ten has their own craft. Some call the crowds, some steal the stage, some stitch brand new stories out of scraps. Some tell in whispers, some in tumbles, some in silence and some in a voice that could knock the frost off a roof. Each of them has a little story magic of their own, a way of drawing a crowd in and keeping it there until the very last word. Together, they can tell any story there is, in any way it needs to be told, and they always end it on a happy ever after.
 
 ## Coming to HemsHollow
 
@@ -57,15 +57,15 @@ Many say this is where the troupe's never-ending supply of fresh stories comes f
 The EverAfters are ten strong:
 
 - [[Craw CrowdCaller]] - The troupe's caller
-- [[Luve LimeLight]] - The keeper of the lamps
-- [[Winn WellWhisper]] - The whisperer at the well
-- [[Petti PlotPatch]] - The mender of stories
-- [[Milla MoonMime]] - The mime of the moonlit hours
-- [[Tolly TellTwice]] - The teller of every tale twice
-- [[Horis HeckleHush]] - The heckler and the hush
-- [[Tillet TumbleTale]] - The tumbler of tales
-- [[Clem CurtainCall]] - The grand finale
-- [[Endil EncoresEdge]] - The one who turned the wagon round
+- [[Luve LimeLight]] - Stealer of the stage
+- [[Winn WellWhisper]] - Works only in whispers
+- [[Petti PlotPatch]] - Story creator
+- [[Milla MoonMime]] - Mime of the moonlit hours
+- [[Tolly TellTwice]] - Teller of every tale...twice
+- [[Horis HeckleHush]] - No nonsense crowd control
+- [[Tillet TumbleTale]] - Acrobatic storyteller
+- [[Clem CurtainCall]] - The last act
+- [[Endil EncoresEdge]] - Stays to summarise and take questions
 
 ## For Contributors
 
