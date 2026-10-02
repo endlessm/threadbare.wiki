@@ -1,7 +1,7 @@
 > "We'll need a cage, and every rope in town, and all the PomPuffs I own." <br>
 -- [[Peg PomPocket]], to the townsfolk of HemsHollow, the night before the Battle
 
-The Battle of HemsHollow was the night a pack of [[Storyvores]] came for the small border town of [[HemsHollow]] and its Lending Library, and were lured into a cage with [[PomPuffs]], fed until they fell asleep, and lowered back into the [[Void|The Void]] by the whole town together. It is one of the very few Storyvore stories in *Threadbare* in which not a single story was lost.
+The Battle of HemsHollow was the night a pack of [[Storyvores]] came for the small border town of [[HemsHollow]] and its Lending Library, and were lured into a cage with [[PomPuffs]], fed until they fell asleep, and lowered into the [[Void|The Void]] by the whole town together, where cage and Storyvores alike faded away. It is one of the very few Storyvore stories in *Threadbare* in which not a single story was lost.
 
 ---
 
@@ -14,7 +14,7 @@ The Battle of HemsHollow was the night a pack of [[Storyvores]] came for the sma
 | **Led by** | [[Peg PomPocket]], the PomPuff Collector |
 | **Defenders** | The townsfolk of HemsHollow, Hattie HardBack of the HemsHollow Lending Library, and [[The EverAfters]] |
 | **Against** | A pack of [[Storyvores]] |
-| **Outcome** | Every Storyvore returned to the Void. No story lost |
+| **Outcome** | Every Storyvore unravelled in the Void. No story lost |
 | **Remembered by** | Snoring Night, held every year on its anniversary |
 
 ---
@@ -47,13 +47,13 @@ By midnight, the Storyvores had eaten so many PomPuffs that they could not keep 
 
 Once the last Storyvore was asleep, the whole of HemsHollow came out through the East Wall, carrying every rope they owned. Washing lines, skipping ropes, bell ropes, kite strings, apron strings and the bunting from the summer fair were all knotted end to end into one enormous line, and tied to the top of the cage.
 
-Then, together, with Peg at the front, the townsfolk gragged and pushed the cage through the town and out to the very edge of the fraying landscape. They lowered it, hand over hand, down into the emptiness of the Void. They lowered it until the ropes ran out and the snoring faded away to nothing. When at last they hauled the ropes back up, the cage came up empty and quiet, swinging in the morning breeze. The Storyvores had gone back to the Void they had come from, and not one has troubled HemsHollow since.
+Then, together, with Peg at the front, the townsfolk gragged and pushed the cage through the town and out to the very edge of the fraying landscape. They lowered it, hand over hand, down into the emptiness of the Void. They lowered it until the ropes ran out and the snoring faded away to nothing. When at last they hauled the ropes back up, there was no cage on the end of them. There was only the rope itself, tattered and grey where it had touched the Void, its last few knots worn to wisps. The cage, and every Storyvore inside it, had faded into the Void, as everything in *Threadbare* does in the end. Nothing is beyond the Void's reach: not Elders, not Threadlings, not trees or towns or hills, and not the Children of Null either. Peg had known it all along, and that was the genius of her plan. Not one Storyvore has troubled HemsHollow since.
 
 Not a single book in the Library had been lost.
 
 ## Remembering the Battle
 
-HemsHollow hung the empty cage in the town square, beside the EverAfters' stage, and it still hangs there today, with a PomPuff growing on every bar. Hattie HardBack gave Peg the first library card ever made of gold thread, and HemsHollow made her its first, and so far only, Keeper of the Cage.
+HemsHollow hung the tattered rope in the town square, beside the EverAfters' stage, and it still hangs there today, with PomPuffs growing all along its knots. Hattie HardBack gave Peg the first library card ever made of gold thread, and HemsHollow made her its first, and so far only, Keeper of the Rope.
 
 Every year on the anniversary of the Battle, the people of HemsHollow hold **Snoring Night**. They lay a trail of PomPuffs from the Library steps to the East Wall, read stories aloud all the way to their endings, and snore as loudly as they possibly can, all night long, to remind the Storyvores who won. The EverAfters always tell the story of the Battle of HemsHollow last, just before dawn.
 
@@ -61,11 +61,11 @@ Threadlings across *Threadbare* tell the story to Patchlings who are frightened 
 
 ## Narrative Function
 
-The Battle of HemsHollow shows that the creatures of the Void can be outwitted rather than fought. The town wins not with weapons but with knowledge, generosity and everyone pulling together: every household gives something to the cage, and every rope in town is needed to lower it. It is a natural model for gentle, clever encounters with Storyvores in the game.
+The Battle of HemsHollow shows that the Children of Null can be outwitted rather than fought. The town wins not with weapons but with knowledge, generosity and everyone pulling together: every household gives something to the cage, and every rope in town is needed to lower it. It is a natural model for gentle, clever encounters with Storyvores in the game.
 
 ## For Contributors
 
-- **Outwit, don't fight.** Storyvores in the Battle are lured, fed, lulled to sleep and returned to the Void. They are never hurt. See [[Content Guidelines]].
+- **Outwit, don't fight.** Storyvores in the Battle are lured, fed and lulled to sleep. No one lifts a hand against them. The Void does the rest, as it does to everything. Keep their fading gentle and in the world's own language: they unravel, fade, or are taken by the Void. See [[Content Guidelines]].
 - **Everyone helps.** The Battle is won by the whole town. Retellings should keep the sense that every Threadling had a part to play.
 
 ---
@@ -78,7 +78,7 @@ The Battle of HemsHollow shows that the creatures of the Void can be outwitted r
 - [[PomPuffs]] - the story-filled fungi that won it
 - [[Storyvores]] - the story-eating Children of Null
 - [[The Fraying]] - the frayed edge of the world where HemsHollow stands
-- [[The Void]] - into which the cage was lowered
+- [[The Void]] - into which the cage was lowered, and from which only the rope returned
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 
 ---
