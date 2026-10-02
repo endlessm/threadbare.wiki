@@ -86,7 +86,7 @@ HemsHollow shows, as clearly as anywhere in *Threadbare*, that stories and the p
 - [[WonderWings]] - seen in HemsHollow more often than almost anywhere else
 - [[Peg PomPocket]] - the PomPuff Collector of HemsHollow
 - [[PomPuffs]] - the story-filled fungi that saved the town
-- [[Storyvores]] - the story-eating creatures of the Void
+- [[Storyvores]] - the story-eating Children of Null
 - [[The Fraying]] - the frayed edge of the world where HemsHollow stands
 - [[The Void]] - which presses against the East Wall
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
