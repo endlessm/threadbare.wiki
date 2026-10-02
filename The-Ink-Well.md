@@ -1,4 +1,4 @@
-See also: [[ReedKin]] · [[Inkling]] · [[InkKeepers]] · [[InkDrinkers]] · [[Frith FrayWalker]] · [[Frith FrayWalker's Letter]] · [[The Void]]
+See also: [[ReedKin]] · [[Inklings]] · [[InkKeepers]] · [[InkDrinkers]] · [[Frith FrayWalker]] · [[Frith FrayWalker's Letter]] · [[The Void]]
 
 > "Ink remembers what the hand forgets, love. That's the whole trade. We just bottle it." <br>
 - Ossian OakGall - InkKeeper of the Lower Keep
@@ -66,7 +66,7 @@ Chief among them are the InkKeepers, the direct descendants of the ReedKin and t
 
 The InkKeepers have a saying: *the Well is for writing, and the Keep is for telling.* Whatever cannot be said beside the stones gets said at the Keep instead, and usually twice as loud.
 
-Living within the ink itself are the [[Inkling]]s: tiny, microbial creatures of magic, invisible to the naked eye, that swim in their billions through the depths of the Well. When ink is drawn, the Inklings come with it, and they stay in the words that ink becomes, living on the page for as long as the page survives. It is the Inklings, the InkKeepers say, that turn a thought into a sentence. A writer gives them an idea, and they give back the spark to finish it.
+Living within the ink itself are the [[Inklings]]: tiny, microbial creatures of magic, invisible to the naked eye, that swim in their billions through the depths of the Well. When ink is drawn, the Inklings come with it, and they stay in the words that ink becomes, living on the page for as long as the page survives. It is the Inklings, the InkKeepers say, that turn a thought into a sentence. A writer gives them an idea, and they give back the spark to finish it.
 
 ## Ink in the Void
 
@@ -166,7 +166,7 @@ The [[StoryWeaver]] who comes to the Ink Well must look carefully: every word st
 
 - [[ReedKin]] - the ancient reed people who first wrote with the Well's ink
 - [[Rune]] - Keeper of the LoreQuests, whose waymarks came before the ReedKin's stones, and who first learned to write at the Ink Well
-- [[Inkling]] - tiny creatures of the Ink Well
+- [[Inklings]] - tiny creatures of the Ink Well
 - [[InkKeepers]] - keepers and traders of ink
 - [[InkDrinkers]] - Null's creatures that drain ink
 - [[Frith FrayWalker]] - Elder lost to the Void
