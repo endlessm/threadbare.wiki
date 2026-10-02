@@ -54,9 +54,9 @@ The Library has no fixed floor plan, and it never shows itself the same way twic
 
 ## Page and the Void
 
-The Void has always been hungriest for the written word. Where it spreads, ink fades, books go blank, and the shelves of the Lost Library, the great forgotten archive of *Threadbare*, stand half-empty. Page has walked the Lost Library once. She has not spoken about it since, except to say that she will not let it happen here.
+The Void has always been hungriest for the written word. Where it spreads, ink fades and books go blank, and even in the EverLasting Library there are far-off stacks where the shelves stand half-empty, paged through by the Void. Page has walked those stacks once. She has not spoken about it since, except to say that she will not let it reach a single shelf more.
 
-She sees the Void's work first in the Catalogue. Now and then, instead of darkening to ink, a pencil line fades: a story that someone, somewhere, has given up on before it began. This is Null's first denial, *Not*: nothing could be otherwise, so why begin? Page does not cross those lines out. She reads each one aloud, every morning, so that at least someone has imagined it, and she leaves the Catalogue open on those pages, in case a visitor would like to take one home and try.
+She sees the Void's work first in the Catalogue. Now and then, instead of darkening to ink, a pencil line fades: a story that someone, somewhere, has given up on before it began. This is Null's first denial, *Not*: nothing new, so why begin? Page does not cross those lines out. She reads each one aloud, every morning, so that at least someone has imagined it, and she leaves the Catalogue open on those pages, in case a visitor would like to take one home and try.
 
 ## Depictions
 
@@ -77,7 +77,6 @@ For contributors, Page is the right voice for stories about reading, libraries, 
 - [[Perrin PageSpun]] - cataloguer of the EverLasting Library
 - [[Figment LooseEnd]] - Curator of the Archive of the Unfinished, who would dearly like her mother's pages
 - [[Muse]] - Keeper of the StoryQuests
-- [[The Lost Library]] - the great forgotten archive
 - [[Frays End]] - the last bastion of hope against the Void
 - [[Threadlings]] - the people of *Threadbare*
 - [[Null]] - the Dark Elder, and the denial *Not*
