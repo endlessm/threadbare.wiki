@@ -5,7 +5,7 @@
 > *"The Void is not the beast at the gate, but the gate left unlocked, the watch unkept, the beacon unlit, the alarm unsung."*
 > - Frith FrayWalker
 
-The Void is the central threat of Threadbare. It is not a monster, a storm, a thief, or a tyrant. It is the **absence of culture, community, and care** - the loss of memory, the fading of imagination, the unraveling of spirit.
+The Void is the central threat of Threadbare. It is not a monster, a storm, a thief, or a tyrant. It is the **absence of culture, community, and care** - the loss of memory, the fading of imagination, the unravelling of spirit.
 
 The Void does not think, feel, or plan. It does not hunt or scheme. It simply fills the spaces left by forgetting, indifference, and disconnection, and once it takes hold, it is nearly impossible to stop.
 
@@ -21,7 +21,7 @@ The Void is the consequence of collective neglect. It grows wherever culture is 
 - A psychocultural consequence of artistic decline and spiritual neglect
 - The absence of Memory, Imagination, and Spirit made physical
 
-See the [[Five Founding Fabrics]] for the game's thematic framework.
+See the [[Five Founding Fabrics|Home]] for the game's thematic framework.
 
 ---
 
@@ -31,7 +31,7 @@ Scientific study of The Void (see [[Observing the Unseen]]) has identified three
 
 | Stage | Description |
 |---|---|
-| **Void Creep** | Thin filaments spreading through the world-fabric, desaturating and unraveling matter |
+| **Void Creep** | Thin filaments spreading through the world-fabric, desaturating and unravelling matter |
 | **Void Blisters** | Bulbous swellings along Creep lines, filled with ink-black substance; rupture to spread new Creep |
 | **Void Bloom** | Catastrophic petal-like expansions from a central rupture; areas are voided within minutes |
 
@@ -46,7 +46,7 @@ Nothing is beyond the Void's reach. Not Elders, not Threadlings, not plants, bui
 Contact with The Void causes progressive unravelling - the physical and metaphysical undoing of a person, erasing their body, their memory, and even others' memories of them.
 
 Cases documented in [[When Fabric Fades]]:
-- **Void Creep contact** - Desaturation, transparency, numbness, unraveling within 72 hours
+- **Void Creep contact** - Desaturation, transparency, numbness, unravelling within 72 hours
 - **Void Blister exposure** - Memory loss, progressive neurological fading
 - **Void Bloom proximity** - Complete severance from Memory, Imagination, and Spirit; total erasure
 
@@ -71,21 +71,21 @@ These primary sources provide different perspectives on The Void - personal, his
 | Document | Narrator | Perspective |
 |---|---|---|
 | [[Frith FrayWalker's Letter]] | Frith FrayWalker, Elder | Personal, first-hand account from inside The Void |
-| [[The Legacy of Bobbin Blench]] | Noria NeedleNest, High KnitWitch | Historical: how neglect invited The Void to Loomlit |
-| [[Observing the Unseen]] | Prof. Alfeus Allpatch | Scientific: the mechanics of Void propagation |
-| [[When Fabric Fades]] | Dr. Lint Reweaver | Medical: effects of Void contact on individuals |
+| [[The Legacy of Bobbin Blench]] | Noria NeedleNest, High KnitWitch | Historical: how neglect invited The Void to LoomLit |
+| [[Observing the Unseen]] | Prof. Alfeus AllPatch | Scientific: the mechanics of Void propagation |
+| [[When Fabric Fades]] | Dr. Lint ReWeaver | Medical: effects of Void contact on individuals |
 
 ---
 
 ## The Void in the Game
 
-- The **Void Runner** (introduced in [[The Void Pack]]) is a tense gameplay sequence in which the StoryWeaver must outrun The Void. Being caught means unraveling.
+- The **Void Runner** (introduced in [[The Void Pack]]) is a tense gameplay sequence in which the StoryWeaver must outrun The Void. Being caught means unravelling.
 - **InkDrinkers** are creatures woven by Null that swarm along the Void's edge to drain ink from books, hastening its spread. Nothing comes out of the Void itself (see [[The Fray]]).
 - The **void_chromakey.tres** TileSet creates The Void's distinctive starfield backdrop in levels (see [[TileMapLayers and TileSets]]).
 
 ---
 
-*Part of [[The Game World]] | See also: [[Core Pillars]], [[The Void Pack]], [[World]]*
+*Part of [[The World of Threadbare]] | See also: [[Core Threads]], [[The Void Pack]], [[World]]*
 
 ---
 
