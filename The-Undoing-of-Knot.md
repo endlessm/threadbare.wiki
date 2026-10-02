@@ -2,7 +2,7 @@ Scripture - The First Elder - Knot, Not and Null <br>
 **Concerns:** [[Null]], the FirstSpun, the Eternal Loom, the KnitWitches, [[The Interstice]], [[The Unbound Book]] <br>
 **Status:** In development. Confirmed canon, with the Never section in draft for review (see Wiki Notes). <br>
 
-> "Every thread will eventually fray."
+> "Every thread will eventually fray." <br>
 -- Null
 
 ## Overview
