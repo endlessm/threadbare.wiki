@@ -13,7 +13,7 @@ important than _anything else_ in this document. **If your contribution uses
 code or assets under an unsuitable license, we cannot accept it**, even if it
 meets the other requirements below.
 
-(By constrast, the maintainers can normally fix suitably-licensed contributions
+(By contrast, the maintainers can normally fix suitably-licensed contributions
 if they don't quite meet the requirements below.)
 
 ## Language
