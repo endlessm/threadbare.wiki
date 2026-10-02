@@ -12,6 +12,8 @@ Null, the first of the Elders, the only one woven by all three of the FirstSpun,
 
 Meanwhile, the Void keeps spreading, as it has since it was born at LoomLit. It does not serve Null. It simply does what it does, and Null uses it: every region it frays is somewhere the Obscurists can work unseen, and somewhere a stolen tool can be hidden.
 
+Null does more than wait. On the Hollow Loom, in the ruins of the Observatory of the Obscure, Null uses the stolen tools to weave creatures: the InkDrinkers, the Storyvores, the Woeverns and the rest of [[The Fray]]. Null sets them loose along the Fraying to hasten the Void's work. Every tool the StoryWeaver recovers loosens Null's hold on the Hollow Loom.
+
 The Weave has need of a StoryWeaver. And so one is woven.
 
 ## The FirstSpun's Tools
