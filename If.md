@@ -25,7 +25,7 @@ Of the three FirstSpun, If is the most playful. The Elders of the Eternal Loom t
 
 ## If's Gift
 
-The first Threadlings of all were the Elders, children of the creators, and they were not born. They were woven on the Eternal Loom itself, and each is a child of one of the FirstSpun in particular. If's three children among the Elders, [[Whim]], [[Muse]] and [[Venture]], carry If's restlessness: however old they grow, they can still be surprised, and they still surprise everyone else. Only Null was woven by all three FirstSpun equally.
+The first Threadlings of all were the Elders, children of the creators, and they were not born. They were woven on the First Loom, the loom of the FirstSpun, and each is a child of one of the FirstSpun in particular. If's three children among the Elders, [[Whim]], [[Muse]] and [[Venture]], carry If's restlessness: however old they grow, they can still be surprised, and they still surprise everyone else. Only Null was woven by all three FirstSpun equally.
 
 When the first Threadlings were woven into the world, each of the FirstSpun gave them a gift. If's gift was the ability to picture a world slightly different from the one in front of them. To create for themselves using the threads of the world around them. Some say If is why they themselves exist. 
 
@@ -50,11 +50,11 @@ And together the wove Threadbare, a long time ago. <br>
 
 If is not worshipped so much as noticed and acknowledged. Threadlings say If leans in whenever a child asks what if?, and that the quiet thrill of a new idea arriving is the brush of If's spindle passing close by.
 
-If's spinning is felt most strongly in the places where the Weave is still unsettled. The Mythical Meadows, alive the way a dream is alive, are said to be where If's spindle never quite stopped turning. The tents of the Performance Playa change shape overnight in If's honour. And the Isles of Imagination, adrift and ever-changing, are called by some sailors If's Scraps: the offcuts of a world If is still deciding on.
+If's spinning is felt most strongly in the places where the Weave is still unsettled. The Mythical Meadows, alive the way a dream is alive, are said to be where If's spindle never quite stopped turning. The tents of the Performance Playa change shape overnight in If's honour. And the Imagine Isles, adrift and ever-changing, are called by some sailors If's Scraps: the offcuts of a world If is still deciding on.
 
 ## If and Null
 
-Null's first denial was aimed at If. Null was woven as Knot, and blamed If above all the FirstSpun for the chaos of a living world, for every *what if?* makes the world a little bigger, and a little less tidy. As a slight upon If, Knot took the K from their name and became Not, and with it they turned If's question inside out. *What if we plant this seed, and it grows into a giant tree that blooms with magic fruit?* became *what if the sky falls on us?* A question that had always been an open door became a reason to stay inside. That is why the K in *knot* is still silent today.
+Null's first denial was aimed at If. Null was woven as Knot, and blamed If above all the FirstSpun for the chaos of a living world, for every *what if?* makes the world a little bigger, and a little less tidy. Threadlings say that, as a slight upon If, Knot let the K fall from their name and became Not, and with it they turned If's question inside out. *What if we plant this seed, and it grows into a giant tree that blooms with magic fruit?* became *what if the sky falls on us?* A question that had always been an open door became a reason to stay inside. Not's answer to every *what if?* was *nothing new*. That, the story goes, is why the K in *knot* is still silent today (see [[The Fall of Knot]]).
 
 Null does not stop asking If's question. Null simply refuses to spin an answer. What if there were nothing? Null has sat with that question for so long, at the edge of the Absurdity Abyss, that it has hardened into an answer. The Obscurists teach that everything imagined is only a pretty cloth thrown over the empty, and that the honest thing is to pull the cloth away. The KnitWitches put it more simply: If asks what might be. Null asks only what isn't.
 
