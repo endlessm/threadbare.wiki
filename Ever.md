@@ -20,14 +20,14 @@ This is Ever's work, and Ever's nature. Spirit is not any single thread. It is w
 
 ## Depictions
 
-Ever is never pictured at rest. While the most popular imagery shows a wowan in flight above a vibrant landscape or at the top of a maps of the Great Weave, Ever is often glimpsed only in motion - a blur, a swoosh, a beam of light, or a flicker between two Threadlings in conversation. The tellings say that Ever exists in the warmth that stays in a room after the last guest leaves, the hum of a crowd after the song has ended, or the changing skyline on every horizon. Others say Ever has no form at all, only a direction, which is always forward, no matter which way you are facing. Where Ever is given hands, they carry Ever's Shuttle: the shuttle of the First Loom, on which the Great Weave was made, that first carried the weft across Once's warp. The shuttles of the Eternal Loom are said to descend from it. It was kept for ages at Frays End by the LoomWardens, until Null stole it (see [[Threadbare Plot]]). 
+Ever is never pictured at rest. While the most popular imagery shows a woman in flight above a vibrant landscape or at the top of a map of the Great Weave, Ever is often glimpsed only in motion - a blur, a swoosh, a beam of light, or a flicker between two Threadlings in conversation. The tellings say that Ever exists in the warmth that stays in a room after the last guest leaves, the hum of a crowd after the song has ended, or the changing skyline on every horizon. Others say Ever has no form at all, only a direction, which is always forward, no matter which way you are facing. Where Ever is given hands, they carry Ever's Shuttle: the shuttle of the First Loom, on which the Great Weave was made, that first carried the weft across Once's warp. The shuttles of the Eternal Loom are said to descend from it. It was kept for ages at Frays End by the LoomWardens, until Null stole it (see [[Threadbare Plot]]). 
 
 >"Ever Onward".
 -- Travellers collective cry before the wagons are spurred to move. The last words of the Rag King before a performance begins. 
 
 ## Ever and the Elders
 
-When the FirstSpun wove the first Elders on the Eternal Loom, it was Ever who passed the final shuttle across each of them and tied them off. Then Ever did something no weaver does with a finished cloth: cut it free of the Loom. The Elders were woven in the Loom, but they were never bound to it. Ever would not make anything that could not walk towards someone else. Ever's three children among the Elders, [[Vigil]], [[Frith|Frith FrayWalker]] and [[Kindle]], carry that direction in them more than most. It was a child of Ever who walked the Fraying further than any Elder before her.
+When the FirstSpun wove the Elders on the First Loom, it was Ever who passed the final shuttle across each of them and tied them off. Then Ever did something no weaver does with a finished cloth: cut it free of the Loom. The Elders are the guardians of the Eternal Loom, but they were never bound to any loom. Ever would not make anything that could not walk towards someone else. Ever's three children among the Elders, [[Vigil]], [[Frith|Frith FrayWalker]] and [[Kindle]], carry that direction in them more than most. It was a child of Ever who walked the Fraying further than any Elder before her.
 
 ## Ever After
 
@@ -45,7 +45,7 @@ Ever and the LoomLight
 
 For generations, the LoomLight Festival of LoomLit opened with the Hand Binding ceremony: an ancient luminous string, unwound from the hands of one keeper of the festival and rewound on the hands of the next. Noria NeedleNest records the tradition in The Legacy of Bobbin Blench. The Elders record something older. The Hand Binding was a remembrance of Ever, the passing of the shuttle from hand to hand, so that no light would ever be left untended.
 
-When Bobbin Blench tore the knot from his wrist and stuffed it in his fishing sack, he did not only fail a festival. Some say he made the first refusal of Ever. The Void was born not from something done, but from something no longer passed on.
+When Bobbin Blench tore the knot from his wrist and stuffed it in his fishing sack, he did not only fail a festival. Threadlings tell it as a kind of legend that he made the first refusal of Ever: the first by any Threadling, though never in the way that Null refused. The Void was born not from something done, but from something no longer passed on.
 
 Ever and Null
 
