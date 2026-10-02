@@ -1,18 +1,82 @@
 <p align="center"><img width="800" height="133" alt="storyvoretorch_attack_orange" src="https://github.com/user-attachments/assets/fea55c11-8ad8-4682-9578-44160ba5dc6c" /></p>
 
-Storyvores are savage, goblin-like creatures who hunt the frayed roads of Threadbare in chattering, hungry packs. Made almost entirely of mouth and belly, they devour stories in any form: spoken, sung, painted, half-remembered, briefly imagined. A Storyvore can chew the memory of a wedding out of a village in an afternoon and leave only a vague sense that something nice once happened there. They are cowardly alone and ferocious in numbers, and they fear two things above all else: a story told loudly, all the way to its ending, and a StoryWeaver who refuses to be quiet.
+See also: [[Null]] · [[The Fray]] · [[The Fraying]] · [[PomPuffs]] · [[The Battle of HemsHollow]]
+
+> *"Never fight a Storyvore on an empty stomach. Theirs, I mean. Fill it first, then see how fierce it is."* <br>
+-- [[Peg PomPocket]], PomPuff Collector of HemsHollow
+
+*Classification: Child of Null, one of [[The Fray]]. Primary range: the frayed roads, and any town that tells stories near the edge of the Fraying. Diet: stories in any form, and PomPuffs above all.*
+
+---
+
+## Overview
+
+Storyvores are savage, goblin-like creatures who hunt the frayed roads of *Threadbare* in chattering, hungry packs. Made almost entirely of mouth and belly, they devour stories in any form: spoken, sung, painted, half-remembered, briefly imagined. A Storyvore can chew the memory of a wedding out of a village in an afternoon and leave only a vague sense that something nice once happened there. They are cowardly alone and ferocious in numbers, and they fear two things above all else: a story told loudly, all the way to its ending, and a StoryWeaver who refuses to be quiet.
+
+---
+
+## Children of Null
+
+Storyvores were long believed to be creatures of the Void, bursting out of it to raid the edges of the world. They are not. Nothing comes out of the Void: it makes nothing, and anything that passes into it is unravelled forever.
+
+Storyvores are among the Children of [[Null]]. On the Hollow Loom, in the ruins of the Observatory of the Obscure, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using the three tools stolen from the LoomWardens. Each one is spun to a single hunger, story, and fixed so that it can never want anything else. Null made them to eat the tales a community tells about itself, because a people who no longer know their own stories have already begun to let go, and the Void, which spreads by neglect, finds them easy to take. Null sets the packs loose along the Fraying, and they find their own way inward, following the smell of telling.
+
+---
+
+## How They Feed
+
+A Storyvore does not need a book. It can smell a story through a keyhole, and it will eat one wherever it finds it: from a page, from a painted wall, from a song on the wind, or straight from the lips of a storyteller mid-sentence.
+
+Storyvores are greedy but lazy, and they always start with the easiest part. They chew the endings off bedtime stories and the punchlines off jokes first, because an unfinished story is the softest thing to bite. Then they work backwards, and what they leave behind is not a blank, but a vague, uneasy feeling that something used to be there. A village that has been visited by Storyvores knows that something nice once happened in its square. It simply cannot remember what.
+
+Some packs carry torches. No one is quite sure why. The Observists of the University of the Unseen think it is to hunt for stories after dark. The EverAfters of HemsHollow think it is because even a Storyvore is a little afraid of the dark, and that this is the best joke in *Threadbare*.
+
+---
+
+## Packs
+
+A lone Storyvore is a coward. It will snatch a story and run, and it will flee from almost anything louder than itself. A pack is something else entirely. Packs roam the frayed roads, travel the seams where whole fabric meets worn, and come out at dusk to circle any town that is still telling stories, testing its walls for a way in.
+
+A town that never stops telling stories is a town that holds the Void at bay. It is also, to a pack of Storyvores, a feast that never ends.
+
+---
+
+## Keeping Them Away
+
+Storyvores cannot be ended for good, not while Null still holds the tools to weave more. But they can be driven off, outwitted, and sent on their way. Those who live near the Fraying rely on a few things:
+
+- **Finish your stories.** A story told all the way to its end is whole, and the Fray have no way into things that are whole.
+- **Tell them loudly.** A Storyvore will not stay where a story is being told at the top of someone's voice, and a StoryWeaver who refuses to be quiet is the thing they fear most.
+- **Fill them up.** Storyvores love [[PomPuffs]] even more than they love stories, and a Storyvore that eats too many falls fast asleep for days. Threadlings call this the PomPocket Plan: fill them up, let them sleep, and send them on their way.
+
+---
+
+## The Battle of HemsHollow
+
+The most famous Storyvore story in *Threadbare* is [[The Battle of HemsHollow]], the night a pack came for the stories of a small border town and its Lending Library. [[Peg PomPocket]] laid a trail of PomPuffs into a cage built by the whole town, and the Storyvores ate until they fell asleep. It is one of the very few Storyvore stories in which not a single story was lost, and Threadlings still tell it to Patchlings who are frightened of the dark.
+
+---
+
+## Narrative Function
+
+Storyvores are a challenge met by cleverness rather than force: luring them away with PomPuffs, slipping past while they sleep, and keeping stories whole by telling them to the end. The StoryWeaver first learns how they move and behave on Wrangler's Shoal in [[The Imagine Isles]].
+
+For contributors, Storyvores are the right enemy for any quest about a community's stories: the tales a town tells about itself, and what happens when it stops. Keep encounters playful and never cruel. Storyvores may be outwitted, lured, repelled or evaded, but never harmed (see [[Content Guidelines]]).
 
 ---
 
 ## Connections
 
-- [[The Fray]] - the creatures born of the Fraying
-- [[The Fraying]] - the ever-encroaching borderland of the Void
-- [[InkDrinkers]] - Void creatures that drain ink
-- [[The Void]] - the existential threat to Threadbare
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[Null]] - who weaves them on the Hollow Loom
+- [[The Fray]] - the Children of Null, of whom they are one
+- [[The Fraying]] - the ever-encroaching borderland of the Void, where Null sets them loose
+- [[InkDrinkers]] - Null's creatures that drain ink
+- [[PomPuffs]] - their favourite food, and their undoing
 - [[Peg PomPocket]] - who lured a pack of Storyvores into a cage of PomPuffs in the Battle of HemsHollow
 - [[The Battle of HemsHollow]] - the night a whole town outwitted the Storyvores
+- [[HemsHollow]] - the border town whose stories they hunted
+- [[The Void]] - whose work they were woven to hasten
+- [[StoryWeaver]] - the player, woven when the Weave has need
 
 ---
 
