@@ -93,7 +93,7 @@ You can checkout a pull request using the `gh` command:
 gh pr checkout gimms11-fix:main
 ```
 
-We maintainers should be able to push directly to a pull request as stated in GitHub with the message "Maintainers are allowed to edit this pull request", if the submitter enabled that in their fork. However,  due to an undocummented limitation it doesn't work with Git LFS unless you pass `--no-verify`:
+We maintainers should be able to push directly to a pull request as stated in GitHub with the message "Maintainers are allowed to edit this pull request", if the submitter enabled that in their fork. However,  due to an undocumented limitation it doesn't work with Git LFS unless you pass `--no-verify`:
 
 ```
 $ git push git@github.com:Gimms11/threadbare.git +origin/gimms11-fix:main
@@ -109,7 +109,7 @@ To github.com:Gimms11/threadbare.git
 
 ## Checking for unneeded files
 
-Learners may commit extra files than the ones actually used in the StoryQuest. Within the Godot Editor you can check for orphans using Project -> Tools -> Orphan Resource Explorer. The problem with that tool is that there might be false positives, for resources not explicitely referenced. For example, for `tscn` files that are referenced through the `next_scene` property of the Cinematic node, which is how we chain scenes. But it should work fine for assets like PNG or WAV files. Except that it is not easy to copy the paths from that popup dialog. We added an editor script `tools/check_orphan_assets.gd`. You should change the `ROOT_FOLDER` in it before running it.
+Learners may commit extra files than the ones actually used in the StoryQuest. Within the Godot Editor you can check for orphans using Project -> Tools -> Orphan Resource Explorer. The problem with that tool is that there might be false positives, for resources not explicitly referenced. For example, for `tscn` files that are referenced through the `next_scene` property of the Cinematic node, which is how we chain scenes. But it should work fine for assets like PNG or WAV files. Except that it is not easy to copy the paths from that popup dialog. We added an editor script `tools/check_orphan_assets.gd`. You should change the `ROOT_FOLDER` in it before running it.
 
 Also is worth checking for duplicated assets. Some dups are OK, and the automation to create StoryQuests ends up with duplicated assets. In Linux, the `fdupes` command line tool is helpful:
 
