@@ -12,7 +12,7 @@ The Battle of HemsHollow was the night a pack of [[Storyvores]] came for the sma
 | **Type** | Key Event |
 | **Location** | [[HemsHollow]], on [[The Fraying]] |
 | **Led by** | [[Peg PomPocket]], the PomPuff Collector |
-| **Defenders** | The townsfolk of HemsHollow, Hattie HardBack of the HemsHollow Lending Library, and the EverAfters |
+| **Defenders** | The townsfolk of HemsHollow, Hattie HardBack of the HemsHollow Lending Library, and [[The EverAfters]] |
 | **Against** | A pack of [[Storyvores]] |
 | **Outcome** | Every Storyvore returned to the Void. No story lost |
 | **Remembered by** | Snoring Night, held every year on its anniversary |
@@ -74,6 +74,7 @@ The Battle of HemsHollow shows that the creatures of the Void can be outwitted r
 
 - [[HemsHollow]] - the border town where the Battle was fought
 - [[Peg PomPocket]] - the PomPuff Collector who led it
+- [[The EverAfters]] - who kept telling stories all night long
 - [[PomPuffs]] - the story-filled fungi that won it
 - [[Storyvores]] - the story-eating creatures of the Void
 - [[The Fraying]] - the frayed edge of the world where HemsHollow stands
