@@ -11,7 +11,7 @@ This Threadbare Narrative Exemplar is designed to provide support for narrative 
 
 - **Type:** Personal
 - **Date/Location:** Found floating near the Tangled Temple, Ink Well 
-- **Source:** Frith FrayWalker’s final letter to the Storyweaver
+- **Source:** Frith FrayWalker’s final letter to the StoryWeaver
 
 StoryWeaver, 
 
@@ -31,7 +31,7 @@ The Void is unthinking and unfeeling. The very absence of culture, community, an
 
 The Void is not an other...The Void is us!
 
-The very act of writing these words is one of defiance, Storyweaver. Do you understand? To care, to connect, to create - these are the tenets of rebellion. Reading, writing, art, and song - the instruments of insurrection. Memory, Imagination and Spirit - the threads of resistance. 
+The very act of writing these words is one of defiance, StoryWeaver. Do you understand? To care, to connect, to create - these are the tenets of rebellion. Reading, writing, art, and song - the instruments of insurrection. Memory, Imagination and Spirit - the threads of resistance. 
 
 And so, with these words, with this story, I resist. 
 
