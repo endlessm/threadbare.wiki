@@ -4,15 +4,15 @@ This page is an index of all lore content in the Threadbare wiki.
 
 For the full overview of the game world - including characters, creatures, locations, The Void, and Adventure Packs - see the main hub:
 
-➡️ **[[The Game World]]** - Core Thread 1
+➡️ **[[The World of Threadbare]]** - Founding Fabric One
 
 ---
 
 ## Characters & Creatures
-- [[World]] - Characters (StoryWeaver, Elders, Inkkeepers), Creatures (Memory Moths, Wish Wisps), and Enemies (InkDrinkers)
+- [[World]] - Characters (StoryWeaver, Elders, InkKeepers), Creatures (WishWisps), and Enemies (InkDrinkers, Memory Moths)
 
-## The Core Pillars
-- [[Core Pillars]] - The three foundational themes: Memory, Imagination, Spirit
+## The Core Threads
+- [[Core Threads]] - The three foundational themes: Memory, Imagination, Spirit
 
 ## The Void
 - [[The Void]] - Hub page for all Void lore
@@ -33,4 +33,4 @@ For the full overview of the game world - including characters, creatures, locat
 
 ---
 
-*Part of [[The Game World]] | [[Home]]*
+*Part of [[The World of Threadbare]] | [[Home]]*
