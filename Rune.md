@@ -66,7 +66,7 @@ Rune is bowed like all Elders, and more than most, for his book is not a book at
 
 ## Rune and the Void
 
-The Void has always been hungriest for the written word. Where it spreads, ink fades from the page, whole books go blank, and the shelves of the Lost Library stand half-empty, paged through by the Void. The InkDrinkers that swarm out of the dark drain whatever writing they can find. Even stone forgets where the Void has been: ridges where Rune's waymarks once guided travellers home now lead only into the dark.
+The Void has always been hungriest for the written word. Where it spreads, ink fades from the page, whole books go blank, and whole shelves of the EverLasting Library's furthest stacks stand half-empty, paged through by the Void. The InkDrinkers that swarm out of the dark drain whatever writing they can find. Even stone forgets where the Void has been: ridges where Rune's waymarks once guided travellers home now lead only into the dark.
 
 This is Null's second denial, *None*: *nothing remains*. Nothing written is ever truly kept, the Obscurists say. Ink fades, paper tears, fabric deteriorates, and even stone wears. The cruellest wound is in the WeaveWatch Wale itself, where Null has made a lair in the Observatory of the Obscure, above the Absurdity Abyss. The Void has come to rest in the most brittle memory in the world.
 
