@@ -23,7 +23,7 @@ The Battle of HemsHollow was the night a pack of [[Storyvores]] came for the sma
 
 HemsHollow is a town that never stops telling stories. Day and night, the EverAfters, the travelling storytellers who settled there, tell tales from their wagon stage in the town square, because their telling is all that holds the Void back from the East Wall. But to a Storyvore, a town that never stops telling stories is a feast that never ends.
 
-Despite its proximity to the Void, HemsHollow had never had an issue with the Nulls creation - StoryWeaver, InkDrinker and Woeverns had never bothered the town before. One autumn, a pack of Storyvores came creeping in from the Fraying, drawn by the smell of all that telling. They began at the edges of town, chewing the endings off bedtime stories and the punchlines off jokes, and every night they crept a little closer to the HemsHollow Lending Library, a crooked little building stacked with every story the town has ever told. Doors were bolted and shutters were drawn, but Storyvores can smell a story through a keyhole.
+Despite its proximity to the Void, HemsHollow had never had an issue with Null's creations - Storyvores, InkDrinkers and Woeverns had never bothered the town before. One autumn, a pack of Storyvores came creeping in from the Fraying, drawn by the smell of all that telling. They began at the edges of town, chewing the endings off bedtime stories and the punchlines off jokes, and every night they crept a little closer to the HemsHollow Lending Library, a crooked little building stacked with every story the town has ever told. Doors were bolted and shutters were drawn, but Storyvores can smell a story through a keyhole.
 
 The EverAfters could not stop to help. If their stories faltered for even a moment, the Void's tendrils would come over the East Wall. So on the third night, when the Storyvores reached the Library steps, the town's librarian, Hattie HardBack, barred the door and spent the whole night inside, plonking pots and pans on their heads if the managed to break a way in.
 
@@ -76,7 +76,7 @@ The Battle of HemsHollow shows that the creatures of the Void can be outwitted r
 - [[Peg PomPocket]] - the PomPuff Collector who led it
 - [[The EverAfters]] - who kept telling stories all night long
 - [[PomPuffs]] - the story-filled fungi that won it
-- [[Storyvores]] - the story-eating creatures of the Void
+- [[Storyvores]] - the story-eating Children of Null
 - [[The Fraying]] - the frayed edge of the world where HemsHollow stands
 - [[The Void]] - into which the cage was lowered
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
