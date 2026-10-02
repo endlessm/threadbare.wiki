@@ -18,7 +18,7 @@ While we have tried to make these guidelines clear, with firm lines drawn where 
 | | ✅ Welcome | ⚠️ Talk to us first | ❌ Not allowed |
 |---|---|---|---|
 | **Peril and fear** | Excitement, suspense, mild scares, being chased | Sustained horror, jump scares, dark StoryQuest themes | Gore, body horror, disturbing or graphic imagery |
-| **Conflict** | Cartoon or fantastical combat (ink blobs, water pistols, cartoon dynamite) | Weapons that look close to real ones, even when stylized | Realistic violence or harm, blood, knives, guns, torture |
+| **Conflict** | Cartoon or fantastical combat (ink blobs, water pistols, cartoon dynamite) | Weapons that look close to real ones, even when stylised | Realistic violence or harm, blood, knives, guns, torture |
 | **Defeat** | Unravelling into thread, a shocked pose, a "try again" | Characters who are permanently lost as part of the story | Realistic injury or death animations |
 | **Loss** | Being unwoven, unravelled, or taken by the Void; grief, missing someone, remembrance | Characters permanently lost to the Void as part of the story | Death, dying, killing, dead bodies, and euphemisms for death (including sleep) |
 | **Animals** | Animals and creatures being cared for, rescued, protected, or simply living their lives; Null's creatures (the Fray) being repelled, outwitted or evaded | Animals or creatures lost to the Void as part of the story | Any harm to animals, in visuals, text, or sound |
