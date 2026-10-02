@@ -42,11 +42,11 @@ HemsHollow looks after them in return. Someone always brings them hot soup and b
 
 To a Storyvore, a town that never stops telling stories is a feast that never ends, and it was the EverAfters' telling that drew a pack of [[Storyvores]] to HemsHollow in the first place. During [[The Battle of HemsHollow]], the troupe could not stop to help, because if their stories faltered for even a moment, the Void would come over the Wall. So they did the only thing they could: they kept telling, all night long, louder than ever, so that the Void would hear them over the Storyvores' snoring.
 
-Every year on Snoring Night, the EverAfters tell the story of the Battle last, just before dawn.
+Every year on the anniversary of the battle, the EverAfters tell the story of the that night, highly embellished, of course. 
 
 ## The EverAfters and the WonderWings
 
-[[WonderWings]] are seen in HemsHollow more often than almost anywhere else in *Threadbare*, which is all the more remarkable for a town on the very edge of the Fraying. They gather above the wagon stage whenever a story is being told, and the EverAfters are rumoured to be able to still them, and to speak with them. WonderWings, which never stay still for anyone, have been seen to land on the troupe's shoulders, hats and hands, fold their wings, and rest there for the length of a whole story. It happens most of all to [[Winn WellWhisper]], who is said to whisper with them at the well.
+[[WonderWings]] are seen in HemsHollow more often than almost anywhere else in *Threadbare*, which is all the more remarkable for a town on the very edge of the Fraying. They gather above the wagon stage whenever a story is being told, and the EverAfters are rumoured to be able to still them, and to speak with them. WonderWings, which never stay still for anyone, have been seen to land on the troupe's shoulders, hats and hands, fold their wings, and rest there for the length of a whole story. It happens most of all to [[Winn WellWhisper]], who is said to whisper with them, often for hours.
 
 Nothing like it has been seen anywhere else. [[The University of the Unseen]] has sent scholar after scholar to HemsHollow to learn how it is done, and every one of them has come home with nothing to report. The EverAfters only smile and say that they are good listeners.
 
