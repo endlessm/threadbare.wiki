@@ -34,6 +34,8 @@ The townsfolk patch the Wall every evening, stone by stone and stitch by stitch,
 
 ## The EverAfters
 
+*Main article: [[The EverAfters]]*
+
 Years ago, a small troupe of travelling storytellers rolled into HemsHollow on a ramshackle wagon that folds open into a stage. They meant to stay a single night. They set up in the square and began to tell, and as they told, the townsfolk noticed something they had never seen before: the grey threads on the East Wall were drawing back. The blisters on the far side were shrinking. For the first time in living memory, a little colour crept back into the houses by the Wall.
 
 In the morning, the storytellers packed up their wagon to leave. Before they had reached the end of the street, the Creep came crawling back over the stones and the blisters swelled up fatter than ever. The storytellers looked at the Wall, and at the town, and at each other. Then they turned the wagon round, unfolded the stage, and began again.
@@ -42,21 +44,21 @@ They have never stopped since. Threadlings call them the EverAfters, because the
 
 ### The Troupe
 
-The EverAfters are ten strong:
+The EverAfters are ten strong. See [[The EverAfters]] for the full troupe.
 
-- Craw CrowdCaller
-- Luve LimeLight
-- Winn WellWhisper
-- Petti PlotPatch
-- Milla MoonMime
-- Tolly TellTwice
-- Horis HeckleHush
-- Tillet TumbleTale
-- Clem CurtainCall
-- Endil EncoresEdge
+- [[Craw CrowdCaller]]
+- [[Luve LimeLight]]
+- [[Winn WellWhisper]]
+- [[Petti PlotPatch]]
+- [[Milla MoonMime]]
+- [[Tolly TellTwice]]
+- [[Horis HeckleHush]]
+- [[Tillet TumbleTale]]
+- [[Clem CurtainCall]]
+- [[Endil EncoresEdge]]
 
 > "We came to tell one story. Turns out this town needed them all." <br>
--- Tolly TwiceTold - The EverAfters
+-- [[Tolly TellTwice]] - The EverAfters
 
 ## The Battle of HemsHollow
 
@@ -76,6 +78,7 @@ HemsHollow shows, as clearly as anywhere in *Threadbare*, that stories and the p
 ## Connections
 
 - [[The Battle of HemsHollow]] - the night the town outwitted the Storyvores
+- [[The EverAfters]] - the travelling storytellers who hold back the Void
 - [[Peg PomPocket]] - the PomPuff Collector of HemsHollow
 - [[PomPuffs]] - the story-filled fungi that saved the town
 - [[Storyvores]] - the story-eating creatures of the Void
