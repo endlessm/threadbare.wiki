@@ -24,7 +24,7 @@ Faction names are usually a single evocative compound or epithet that states the
 
 ## Creatures and Species
 
-Creature names combine a craft or story word with a familiar creature root, usually as a single compound: Threadlings, KnitWitches, WishWisps, Hushrooms, InkDrinkers, Storyvores, Memory Moths, Inkling. The compound should make the creature's relationship to the Core Threads legible at a glance - a Memory Moth eats memory, an InkDrinker drains ink (Imagination).
+Creature names combine a craft or story word with a familiar creature root, usually as a single compound: Threadlings, KnitWitches, WishWisps, Hushrooms, InkDrinkers, Storyvores, MemoryMoths, Inkling. The compound should make the creature's relationship to the Core Threads legible at a glance - a MemoryMoth eats memory, an InkDrinker drains ink (Imagination).
 
 ## Objects and Artifacts
 
