@@ -4,7 +4,7 @@ The Obscurists follow Null because they believe Null knows how to build the perf
 
 They understand the Unweaving as a seamstress understands unpicking. When a seam is badly sewn, you unpick it, so that it can be sewn again properly. The Obscurists believe they are unpicking a flawed world so that Null can weave it again, perfectly. Only Null knows there will be no second weaving. Most Obscurists do not realise that Null is helping the Void to unravel everything, and that Null's perfect world is the nothing.
 
-They carry Null's creatures, the Fray, out into the world and set them loose, and they call them the Children of Null. See [[The Fall of Knot]].
+They carry Null's creatures, the Fray, out into the world and set them loose, and they call them the Children of Null. See [[The Undoing of Knot]].
 
 ---
 
@@ -17,5 +17,5 @@ They carry Null's creatures, the Fray, out into the world and set them loose, an
 - [[The Void]] - the existential threat to Threadbare
 - [[The Unweaving]] - the Obscurists' doctrine of unpicking the world
 - [[Null]] - the Dark Elder, whom they follow
-- [[The Fall of Knot]] - the story of Null, and what the Obscurists believe
+- [[The Undoing of Knot]] - the story of Null, and what the Obscurists believe
 - [[The Fray]] - the Children of Null, which the Obscurists set loose
