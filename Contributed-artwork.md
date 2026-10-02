@@ -27,7 +27,7 @@ By [@Andersonu1290](https://github.com/Andersonu1290) and [@CristhianCastro685](
 By [@DonSeja06](https://github.com/DonSeja06)
 - https://github.com/endlessm/threadbare/issues/1028#issuecomment-3272123383
 
-## Game design for new Ink Drinker levels
+## Game design for new InkDrinker levels
 
 By [@russell-cj](https://github.com/russell-cj) and [@lesy-carolina](https://github.com/lesy-carolina) (work in progress, in Spanish)
 - https://github.com/endlessm/threadbare/issues/1026#issuecomment-3240810220
