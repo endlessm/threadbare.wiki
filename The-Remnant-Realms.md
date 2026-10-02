@@ -4,7 +4,7 @@ The Remnant Realms are a vast country of broken kingdoms and toppled spires, whe
 
 ## Connections
 
-- [[Memory Moths]] - creatures of the Void that feed on memory
+- [[Memory Moths]] - Null's creatures that feed on memory
 - [[The Void]] - the existential threat to Threadbare
 - [[The Fraying]] - the ever-encroaching borderland of the Void
 - [[Threadlings]] - the people of Threadbare
