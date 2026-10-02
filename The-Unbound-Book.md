@@ -1,7 +1,7 @@
 **Type:** Artefact, scripture <br>
 **Owner:** Knot, now [[Null]] <br>
 **Status:** Torn. Its pages are scattered across *Threadbare*; Null carries the empty binding <br>
-**Associated with:** [[The Fall of Knot]], [[Echo]], [[Once]] <br>
+**Associated with:** [[The Undoing of Knot]], [[Echo]], [[Once]] <br>
 
 > *"Every page found is a piece of Knot that Null could not throw away."* <br>
 -- A saying of the EverLasting Library
@@ -14,7 +14,7 @@ Threadlings call it **the Unbound Book**: unbound because its pages were torn fr
 
 ## The Second Denial
 
-When [[Echo]], child of Once, came to ask Not to remember the golden ages and the world that had loved them, Not answered by tearing the pages from the book, one by one, and letting them go. This was the second of the Three Denials, **None**, *for nothing remains*, aimed at Once. The pages scattered across *Threadbare*, and Not did not watch where they fell. See [[The Fall of Knot]].
+When [[Echo]], child of Once, came to ask Not to remember the golden ages and the world that had loved them, Not answered by tearing the pages from the book, one by one, and letting them go. This was the second of the Three Denials, **None**, *for nothing remains*, aimed at Once. The pages scattered across *Threadbare*, and Not did not watch where they fell. See [[The Undoing of Knot]].
 
 ## The Scattered Pages
 
@@ -40,7 +40,7 @@ Still in development:
 ## Connections
 
 - [[Null]] - who tore the pages out, and carries the empty binding
-- [[The Fall of Knot]] - the story of Knot, Not and Null
+- [[The Undoing of Knot]] - the story of Knot, Not and Null
 - [[Echo]] - who asked Not to remember
 - [[Once]] - the FirstSpun of Memory, against whom the second denial was made
 - [[The Elders]] - every Elder carries a book
