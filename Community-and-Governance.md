@@ -97,7 +97,7 @@ All pull requests are merged using **Squash and merge**. The PR title and descri
 - Ensure learners understand their contributions will be public and attributed to their GitHub profile before they begin
 - Guide learners through the PR submission process at each milestone
 - Use [[Reviewing a StoryQuest submission]] to check PRs before escalating to maintainers
-- See [[Making a StoryQuest]] for the full learner journey
+- See [[Making a StoryQuest|Creating a StoryQuest]] for the full learner journey
 
 ---
 
