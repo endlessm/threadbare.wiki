@@ -13,7 +13,7 @@ WardWort grows in pots along every stilt and railing of [[The Ink Well]]. The [[
 
 ## Hiding the Ink
 
-The InkKeepers are no fighters. When the InkDrinkers come whining out of the Void, they protect the Well the way a beekeeper tends a hive, with WardWort on every railing and [[MordantMaples|MordantMaples]] smoke along the punt routes.
+The InkKeepers are no fighters. When the InkDrinkers come whining in from the Fraying, they protect the Well the way a beekeeper tends a hive, with WardWort on every railing and [[MordantMaples|MordantMaples]] smoke along the punt routes.
 
 ---
 
