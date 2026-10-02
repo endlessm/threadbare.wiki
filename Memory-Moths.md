@@ -8,7 +8,7 @@ Memory Moths are among the Children of [[Null]], the creatures Null wove to hast
 
 ## Origin and Nature
 
-For a long time no one in Frays End claimed to know where the first Memory Moth came from, and many believed they were born of the Void. They are not. Nothing comes out of the Void. Memory Moths were woven by Null on the Hollow Loom, in the ruins of the Observatory of the Obscure, using the three tools stolen from the LoomWardens, and spun to a single hunger: memory.
+For a long time no one in Frays End claimed to know where the first Memory Moth came from, and many believed they were born of the Void. They are not. Nothing comes out of the Void. Memory Moths were woven by Null on the Last Loom, in the Observatory of the Obscure, using the three tools stolen from the LoomWardens. Like all the Fray they will take any of the three gifts, but they hunger for memory above all.
 
 Null wove an enemy for each of the gifts the FirstSpun gave the world, and Memory Moths are the enemy of Once's gift, Memory. They are Null's second denial, *None*, given wings: *nothing remains*. The Void is drawn to absence, and a place that has lost its memories is the easiest place in *Threadbare* for it to take.
 
@@ -28,26 +28,26 @@ In the open world, they are a plague. When enough memory goes neglected at once,
 
 ## Attack and Encounter
 
-A lone Memory Moth is a nuisance, quick to flee into the dark once disturbed, but a cornered one, or one defending a feeding site, will strike with a fast clawed swipe aimed at whoever intrudes. The wound is rarely physical in any lasting sense. What it costs a Threadling or StoryWeaver is a sliver of something remembered: a recently formed bond, a detail of a place just visited, a fragment of story not yet fully told. It is this that makes Memory Moths unsettling even to seasoned travelers of Frays End. The damage they do does not always show up where you would expect it, and it does not always show up right away.
+A lone Memory Moth is a nuisance, quick to flee into the dark once disturbed, but a cornered one, or one defending a feeding site, will strike with a fast clawed swipe aimed at whoever intrudes. The wound is rarely physical in any lasting sense. What it costs a Threadling or StoryWeaver is a sliver of something remembered: a recently formed bond, a detail of a place just visited, a fragment of story not yet fully told. It is this that makes Memory Moths unsettling even to seasoned travellers of Frays End. The damage they do does not always show up where you would expect it, and it does not always show up right away.
 
 Swarms are far more dangerous, not because any single Moth grows stronger, but because a hundred small bites add up to the kind of wound no single healer can stitch closed in time.
 
 ## Wards and Countermeasures
 
-Threadbare's magic runs on the same logic as its threat: what the Void unravels, story, song, and communal memory can reweave. Memory Moths are no exception. The Observatory's research notes that storytelling and communal weaving can produce localized reversals of Void growth, and travelers who work the Memoir Mines swear by the same principle at a smaller scale: told stories, sung names, and shared memory are the only things a Memory Moth reliably avoids.
+Threadbare's magic runs on the same logic as its threat: what the Void unravels, story, song, and communal memory can reweave. Memory Moths are no exception. The Observatory's research notes that storytelling and communal weaving can produce localized reversals of Void growth, and travellers who work the Memoir Mines swear by the same principle at a smaller scale: told stories, sung names, and shared memory are the only things a Memory Moth reliably avoids.
 
 This is very likely the reason behind Moss MothBane's name and her long fascination with the Void. As a wandering monk of the Order of the Humming Hem, her Whole Hum, a song of Void-restoration, would be a natural and fitting ward against exactly this creature: memory made audible and kept alive faster than a Moth can strip it away. Any future page for her should make this connection explicit, since right now it lives only in the shape of her surname.
 
 ## A Village Unmade
 
-Among the half-remembered stories told in Frays End is one about a settlement whose name nobody can quite agree on anymore, some say it began as Loomlit's sister town, others say it stood somewhere in the Remnant Realms, which is itself telling. The story goes that its people stopped gathering to tell their own history long before the Void ever reached them, and by the time anyone noticed the Moths circling, there was already too little memory left to defend. Within a season the village was gone from every account of it, its name absent even from the road signs that once pointed travelers there. Whether this happened to one village or is simply the shape every forgotten village takes in hindsight is left deliberately open. It is offered here as a legend the Elders tell, not as settled history, in keeping with how much of Threadbare's geography still carries a TBC.
+Among the half-remembered stories told in Frays End is one about a settlement whose name nobody can quite agree on anymore, some say it began as LoomLit's sister town, others say it stood somewhere in the Remnant Realms, which is itself telling. The story goes that its people stopped gathering to tell their own history long before the Void ever reached them, and by the time anyone noticed the Moths circling, there was already too little memory left to defend. Within a season the village was gone from every account of it, its name absent even from the road signs that once pointed travellers there. Whether this happened to one village or is simply the shape every forgotten village takes in hindsight is left deliberately open. It is offered here as a legend the Elders tell, not as settled history, in keeping with how much of Threadbare's geography still carries a TBC.
 
 ---
 
 ## Connections
 
 - [[The Memoir Mines]] - the deep tunnels of memory
-- [[Null]] - who wove them on the Hollow Loom
+- [[Null]] - who wove them on the Last Loom
 - [[The Fray]] - the Children of Null, of whom they are one
 - [[Once]] - the FirstSpun of Memory, whose gift they were woven to devour
 - [[The Void]] - whose work they were woven to hasten
