@@ -37,15 +37,15 @@ Most of HemsHollow thought it a harmless, slightly puffy hobby. The Patchlings o
 
 When a pack of Storyvores came for HemsHollow and its Lending Library, Peg was the one who knew what to do. Storyvores love PomPuffs even more than they love books, and a Storyvore that eats too many falls fast asleep for days. So Peg had the whole town build her a cage from bedsteads, fireguards and garden gates, heaped it with every PomPuff she owned, and laid a trail of them from the Library steps to the edge of the world.
 
-The Storyvores followed the trail into the cage, ate until they could not keep their eyes open, and snored all night long. At dawn, the townsfolk knotted every rope in HemsHollow together and lowered the snoring cage into the Void. It came back up empty. Not a single book had been lost. The full story is told in [[The Battle of HemsHollow]].
+The Storyvores followed the trail into the cage, ate until they could not keep their eyes open, and snored all night long. At dawn, the townsfolk knotted every rope in HemsHollow together and lowered the snoring cage into the Void. All that came back up was the tattered end of the rope: the cage and every Storyvore in it had faded into the Void. Not a single book had been lost. The full story is told in [[The Battle of HemsHollow]].
 
 ## Peg After the Battle
 
-HemsHollow hung the empty cage in the town square, beside the EverAfters' stage, and it still hangs there today, with a PomPuff growing on every bar. Hattie HardBack gave Peg the first library card ever made of gold thread, and HemsHollow made her its first, and so far only, Keeper of the Cage.
+HemsHollow hung the tattered rope in the town square, beside the EverAfters' stage, and it still hangs there today, with PomPuffs growing all along its knots. Hattie HardBack gave Peg the first library card ever made of gold thread, and HemsHollow made her its first, and so far only, Keeper of the Rope.
 
 Every year on the anniversary of the Battle, the people of HemsHollow hold Snoring Night. They lay a trail of PomPuffs from the Library steps to the East Wall, read stories aloud all the way to their endings, and snore as loudly as they possibly can, all night long, to remind the Storyvores who won.
 
-Peg still collects PomPuffs, and still keeps one in her pocket for any Patchling who needs it. These days she travels, too, to towns on the edge of the Fraying that have Storyvore trouble of their own, carrying the PuffSack and teaching what Threadlings have come to call the PomPocket Plan: fill them up, let them sleep, and send them home.
+Peg still collects PomPuffs, and still keeps one in her pocket for any Patchling who needs it. These days she travels, too, to towns on the edge of the Fraying that have Storyvore trouble of their own, carrying the PuffSack and teaching what Threadlings have come to call the PomPocket Plan: fill them up, let them sleep, and let the Void do the rest.
 
 ## Lore and Sayings
 
@@ -65,12 +65,12 @@ Peg still collects PomPuffs, and still keeps one in her pocket for any Patchling
 ## Connections
 
 - [[PomPuffs]] - the story-filled fungi Peg collects
-- [[Storyvores]] - the story-eating creatures of the Void she sent home
+- [[Storyvores]] - the story-eating Children of Null she outwitted
 - [[BobbleBleats]] - who follow her everywhere, hoping she will drop one
 - [[HemsHollow]] - her home town on the edge of the Fraying
 - [[The Battle of HemsHollow]] - the night she saved it
 - [[The Fraying]] - the frayed edge of the world where HemsHollow stands
-- [[The Void]] - into which the cage was lowered
+- [[The Void]] - into which the cage was lowered, and from which only the rope returned
 - [[Threadlings]] - the people of *Threadbare*
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 
