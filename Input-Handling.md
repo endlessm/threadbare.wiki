@@ -7,7 +7,7 @@ In PC, the game is **passable** with keyboard input only, using the arrow keys f
 
 ## Keyboard + Mouse
 
-In PC the game is **best expedienced** by using keyboard + mouse. Use <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> keys for moving, <kbd>Space</kbd> to interact, mouse to aim, and mouse buttons for the main player abilities.
+In PC the game is **best experienced** by using keyboard + mouse. Use <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> keys for moving, <kbd>Space</kbd> to interact, mouse to aim, and mouse buttons for the main player abilities.
 
 On most laptops, keypresses are ignored while the touchpad is being used, so you cannot play Threadbare with the touchpad on such laptops.
 
