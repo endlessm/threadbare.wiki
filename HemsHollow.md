@@ -43,6 +43,21 @@ They have never stopped since. Threadlings call them the EverAfters, because the
 > "We came to tell one story. Turns out this town needed all of them." <br>
 -- One of the EverAfters, between tales
 
+### The Troupe
+
+The EverAfters are ten strong:
+
+- Clem CurtainCall
+- Endil EncoresEdge
+- Tolly TellTwice
+- Luve LimeLight
+- Petti PlotPatch
+- Mo MiniMime
+- Fili FullFarce
+- Tillet TumbleTale
+- Craw ChorusCall
+- Winn WellWhisper
+
 ## The Battle of HemsHollow
 
 A town that never stops telling stories is a town that holds the Void at bay. It is also, to a Storyvore, a feast that never ends. HemsHollow is most famous for the night a pack of [[Storyvores]] came for its stories and its Library, and the PomPuff Collector [[Peg PomPocket]] lured them all into a cage of [[PomPuffs]], fed them until they fell asleep, and, with the help of the whole town, lowered them back into the Void. Not a single story was lost. See [[The Battle of HemsHollow]].
@@ -61,7 +76,7 @@ HemsHollow shows, as clearly as anywhere in *Threadbare*, that stories and the p
 
 - **The stories never stop.** There is always a story being told in the square. Scenes set in HemsHollow can include the EverAfters telling in the background, day or night.
 - **The Void is always there.** The East Wall is a constant, quiet danger, but the town is never overrun. Its tone is brave and warm, not hopeless.
-- **The EverAfters are still to be named.** Contributors are welcome to propose names and characters for the members of the troupe.
+- **The EverAfters are ten strong.** Each member of the troupe is named, but their stories are still to be told. Contributors are welcome to develop them.
 
 ---
 
