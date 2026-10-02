@@ -1,4 +1,4 @@
-See also: [[The Ink Well]] · [[ReedKin]] · [[Inkling]] · [[InkDrinkers]] · [[KnitWitches]] · [[The EverLasting Library]]
+See also: [[The Ink Well]] · [[ReedKin]] · [[Inklings]] · [[InkDrinkers]] · [[KnitWitches]] · [[The EverLasting Library]]
 
 > "Folk think we sell ink. We don't. We sell the chance that someone, someday, will read what you meant." <br>
 - Ossian OakGall - InkKeeper of the Lower Keep
@@ -95,7 +95,7 @@ For the [[StoryWeaver]], the InkKeepers are allies of Memory: suppliers, hosts, 
 - [[The Ink Well]] - their home, and the source of all ink
 - [[ReedKin]] - their ancestors, the first to write in ink
 - [[Rune]] - Elder of the Eternal Loom, who learned to write at the Ink Well and encouraged the ink out into the world
-- [[Inkling]] - the tiny creatures of magic that live in every drop they bottle
+- [[Inklings]] - the tiny creatures of magic that live in every drop they bottle
 - [[InkDrinkers]] - the Void swarms they keep at bay
 - [[KnitWitches]] - of the ClothBorn Coven; old customers for dye and veil-cloth
 - [[The EverLasting Library]] - their largest customer
