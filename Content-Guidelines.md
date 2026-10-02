@@ -146,7 +146,7 @@ We do not accept, and will not publish, any depiction of harm to animals, whethe
 
 This sits alongside our stance on death and loss. Like people, animals and creatures may be taken by the Void, or lost to it, as part of a story, told gently and in the world's own language (see *Death, loss, and the Void*). But direct harm is never acceptable.
 
-The Fray, such as InkDrinkers and Storyvores, are a different matter: they are Null's creations, woven to hasten the Void, not animals, and may be repelled, evaded, or cartoonishly defeated under the rules for violence. Even then, keep it fantastical and never cruel. Where the world's ordinary animals are in danger, the story should be about helping them: protecting, rescuing, and bringing them home.
+The Fray, such as InkDrinkers and Storyvores, are a different matter: they are Null's creations, woven to hasten the Void, not animals, and may be repelled, evaded, or cartoonishly defeated under the rules for violence. Like everything in *Threadbare*, they can also be unravelled or taken by the Void, told gently and in the world's own language. Even then, keep it fantastical and never cruel. Where the world's ordinary animals are in danger, the story should be about helping them: protecting, rescuing, and bringing them home.
 
 #### Language
 
