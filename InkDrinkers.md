@@ -1,6 +1,6 @@
 <p align="center"><img width="800" height="100" alt="inkdrinker_attack_purple" src="https://github.com/user-attachments/assets/1d761300-445a-408a-b97b-d90fe28ee307" /></p>
 
-See also: [[Null]] · [[The Fray]] · [[The Void]] · [[The Ink Well]] · [[InkKeepers]] · [[Inklings]] · [[Memory Moths]]
+See also: [[Null]] · [[The Fray]] · [[The Void]] · [[The Ink Well]] · [[InkKeepers]] · [[Inklings]] · [[MemoryMoths]]
 
 > "Ye'll hear them afore ye see them. Sounds like a pen scratchin' wi' nothin' left in it." <br>
 - Fergus FenPole - Punter of the Deep Channels
@@ -89,11 +89,11 @@ The InkKeepers of the Ink Well have turned this into a whole way of life, with W
 
 ---
 
-## InkDrinkers and Memory Moths
+## InkDrinkers and MemoryMoths
 
-InkDrinkers are often confused with [[Memory Moths]], and the two are sometimes seen in the same places. The old records of [[The Observatory of the Unseen]] were careful to tell them apart:
+InkDrinkers are often confused with [[MemoryMoths]], and the two are sometimes seen in the same places. The old records of [[The Observatory of the Unseen]] were careful to tell them apart:
 
-| | Memory Moths | InkDrinkers |
+| | MemoryMoths | InkDrinkers |
 |---|---|---|
 | **They take** | Memory itself, and what it means | The written record: ink on the page |
 | **What withers first** | Memory | Imagination |
@@ -101,7 +101,7 @@ InkDrinkers are often confused with [[Memory Moths]], and the two are sometimes 
 | **What they leave** | Fragments of stories carried on their wings | Blank pages, and bright splatters of hollow ink |
 | **Kept away by** | Song and remembering aloud | Sealed ink, fresh copies, and stories told aloud |
 
-A Memory Moth carries what it takes. An InkDrinker empties, and spoils what it cannot empty.
+A MemoryMoth carries what it takes. An InkDrinker empties, and spoils what it cannot empty.
 
 ---
 
@@ -122,7 +122,7 @@ For contributors, InkDrinkers show one of *Threadbare's* quieter truths: that st
 - [[InkKeepers]] - who keep them at bay without fighting
 - [[Inklings]] - drained from the page along with the ink
 - [[ReedKin]] - whose inked stitch-script the InkDrinkers drain
-- [[Memory Moths]] - often confused with them, but different
+- [[MemoryMoths]] - often confused with them, but different
 - [[If]] - the FirstSpun of Imagination, whose gift they were woven to starve
 
 ← [[The World of Threadbare]] | Creature
