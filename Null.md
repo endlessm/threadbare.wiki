@@ -92,15 +92,27 @@ This is where the StoryWeaver's story begins.
 
 ## The Obscurists
 
-The Obscurists are Null's followers: dark practitioners of a twisted science, dedicated to the Unweaving of existence itself. They recite the Obscurist Creed, and each of its lines is one of the Three Denials. They go out into the world to facilitate the small mischiefs that let the Void and its creatures, the InkDrinkers, Storyvores, and Memory Moths among them, arrive where they otherwise might not.
+The Obscurists are Null's followers: dark practitioners of a twisted science, dedicated to the Unweaving of existence itself. They recite the Obscurist Creed, and each of its lines is one of the Three Denials. They go out into the world to release the Children of Null, the InkDrinkers, Storyvores and Woeverns among them, and to facilitate the small mischiefs that let those creatures, and the Void behind them, arrive where they otherwise might not.
 
 The Obscurists study the Absurdity Abyss as a kind of scripture, and call it sacred: the truest expression of the Void's honesty.
+
+## Children of Null
+
+The InkDrinkers, the Storyvores, the Woeverns and the other creatures Threadlings call [[The Fray]] were long believed to be part of the Void itself, bursting out of it to fall upon *Threadbare*. They are not. Nothing comes out of the Void. It is not sentient, it makes nothing, and anything that passes into it is unravelled forever. The Fray are Null's work.
+
+In the ruins of the Observatory of the Obscure, Null has built a loom of their own: the Hollow Loom. On it, with the three tools stolen from the LoomWardens, Null weaves creatures, and every one of them is woven to hasten the Void's otherwise natural work.
+
+Null weaves them from the last loose fibres that drift at the edge of the Fraying, the threads the world has almost let go. With If's Spindle, Null spins each fibre into a single want: not a wonder, only a hunger. With Once's Warp Stones, Null fixes that hunger in place, so that it can never become anything else. With Ever's Shuttle, Null binds it into a body that will keep going for as long as the hunger does. This is why every one of the Fray has one hunger only, and why none of them ever has enough. The gifts that wove the Great Weave are turned, on the Hollow Loom, to the work of unweaving it.
+
+Null sets their creatures loose along the edges of the Fraying, which is why Threadlings once believed they were born there. From the edge they find their way inward along the frayed seams of the world, to wherever a community has stopped tending something. The Void spreads by neglect. Null's creatures make the neglect come faster: they drain the letters no one is reading, eat the stories no one is finishing, and leave less and less for the Void to push against.
+
+The Obscurists call them the Children of Null. Null has never been heard to call them anything at all.
 
 ## The Theft of the FirstSpun's Tools
 
 The Great Weave was made on the First Loom with three tools: If's Spindle, Once's Warp Stones, and Ever's Shuttle. For ages the three tools were kept at Frays End by the LoomWardens, the Keepers of the Eternal Loom. Null took all three, and hid them across *Threadbare*.
 
-The Elders know why. The Eternal Loom can mend the Weave, but only the tools that made the Weave could unmake it entirely. With the tools, the Unweaving would no longer need to wait for enough Threadlings to stop passing the shuttle. See [[Threadbare Plot]].
+The Elders know why. The Eternal Loom can mend the Weave, but only the tools that made the Weave could unmake it entirely. With the tools, the Unweaving would no longer need to wait for enough Threadlings to stop passing the shuttle. Until then, Null keeps the tools working on the Hollow Loom (see Children of Null). See [[Threadbare Plot]].
 
 ## Depictions
 
@@ -112,7 +124,7 @@ Null is the enduring antagonist of *Threadbare*: articulate, patient, and certai
 
 Null is not redeemed, and is not destroyed. Encounters with Null are contests of meaning rather than of blows: each of the Three Denials is answered by the StoryWeaver's journey. *Not* is answered by imagining and creating. *None* is answered by remembering and recovering. *Never* is answered by passing things on together. *Threadbare* contains no outright violence, and Null's defeats are always of this kind.
 
-For contributors, Null and the Obscurists are the right source for any enemy, obstacle, or mischief that is chosen rather than merely neglected. The Void itself never chooses anything.
+For contributors, Null and the Obscurists are the right source for any enemy, obstacle, or mischief that is chosen rather than merely neglected, and Null is the maker of every creature of the Fray. The Void itself never chooses or makes anything. Null's creatures may be outwitted, lured, repelled or evaded, but never cruelly harmed (see [[Content Guidelines]]).
 
 ---
 
@@ -123,6 +135,9 @@ For contributors, Null and the Obscurists are the right source for any enemy, ob
 - [[The Obscurists]] - Null's followers
 - [[The Unweaving]] - the Obscurists' doctrine
 - [[The Void]] - which woke Null, and which Null aids but does not command
+- [[The Fray]] - the Children of Null, woven on the Hollow Loom
+- [[InkDrinkers]] - woven by Null to drain the written word
+- [[Storyvores]] - woven by Null to devour stories
 - [[The Legacy of Bobbin Blench]] - the birth of the Void
 - [[The Observatory of the Obscure]] - Null's lair, formerly the Observatory of the Unseen
 - [[The Absurdity Abyss]] - the Obscurists' scripture
