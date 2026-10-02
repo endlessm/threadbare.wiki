@@ -4,7 +4,7 @@ Most often depicted as an old man, facing backward, or head turned, looking behi
 
 ## Origins
 
-Once is the second of the FirstSpun, the three ultimate beings from whom the Great Weave began. Despite this, Once is often considered the oldest, often despicted as an old, crooked woman. After If spun the first thread out of nothing, Once studied it. Measured it, laid it long and taut across the frame of the world, and then laid another beside it, and another, until there was a warp: the long, strong, patient threads that everything in creation hangs from.
+Once is the second of the FirstSpun, the three ultimate beings from whom the Great Weave began. Despite this, Once is often considered the oldest, often depicted as an old, crooked woman. After If spun the first thread out of nothing, Once studied it. Measured it, laid it long and taut across the frame of the world, and then laid another beside it, and another, until there was a warp: the long, strong, patient threads that everything in creation hangs from.
 
 > "The world did not begin with the first thread. It began the moment someone remembered it." <br>
 -- Milly MinuteMender - Horologist of the Observatory of the Unseen - The Book of Ages, Volume Yesterday
@@ -19,7 +19,7 @@ This is Once's work, and Once's nature. Every place, creature, culture, and stor
 Where If is never still in the tellings, Once is never hurried. Once is pictured as a vast, yet crooked and aged figure in a series of poses that reflect their memorial being - in portrait only depictions, usually carved in stone, Once's eyes are traditionally closed, not in sleep, but in remembrance. When seen standing, Once tends to have their back to the viewer, facing away, the distant horizon generally considered the past. This image is sometimes created to show their right hand resting on a loom, with their left hand attached to the ground with long threads running from the ends of each finger, down into the fabric of the world below. Or standing side-on and at a complex loom, head turned all the way around, facing behind. In this last depiction, usually as an old man, Once's eyes have beams of light cast straight back, and can sometimes have tears shown beneath. Many depictions show Once holding, or standing among the Warp Stones: the loom weights of the First Loom, on which the Great Weave was made, that held Once's warp long and taut. The Warp Stones were kept for ages at Frays End by the LoomWardens, until Null stole them (see [[Threadbare Plot]]). 
 Once speaks slowly, in the tellings that give them a voice at all, and always speaks in the past tense. Was, were, once. 
 
-The bowed back is no accident. The Elders of the Eternal Loom are bowed too, from the weight of the books they carry, and they are said to be Once's closest heirs: the keepers who forget nothing they have promised to remember. Every Elder was woven on the Eternal Loom, and each is a child of one of the FirstSpun in particular. Once's three children among the Elders, [[Echo]], [[Rune]] and [[Yearn]], carry memory more deeply than any others. Null was woven by all three of the FirstSpun equally, Once included, which makes Null's stance of worshipping the absence of the world a deeper cut in the memory of Once. 
+The bowed back is no accident. The Elders of the Eternal Loom are bowed too, from the weight of the books they carry, and they are said to be Once's closest heirs: the keepers who forget nothing they have promised to remember. Every Elder was woven on the First Loom, and each is a child of one of the FirstSpun in particular. Once's three children among the Elders, [[Echo]], [[Rune]] and [[Yearn]], carry memory more deeply than any others. Null was woven by all three of the FirstSpun equally, Once included, which makes Null's stance of worshipping the absence of the world a deeper cut in the memory of Once. 
 
 ## Once Upon a Time
 
@@ -39,7 +39,7 @@ Once's gift to the world is what makes and sustains all cultures as unique and d
 
 ## Once, If, and Ever
 
-While If brings the childish excitement of wonder, and Ever brings the flush of glory, Once is felt in the quiet moment before a story begins, when a room of listeners settles and leans in. Once is felt in the Memoir Mines, where each shaft echoes with the tales of lives once lived, and in the InkWell, where the worlds first stories were given shape.
+While If brings the childish excitement of wonder, and Ever brings the flush of glory, Once is felt in the quiet moment before a story begins, when a room of listeners settles and leans in. Once is felt in the Memoir Mines, where each shaft echoes with the tales of lives once lived, and in the Ink Well, where the worlds first stories were given shape.
 
 Most of all, Once is felt in the Eternal Loom. The Elders say that its warp has never been restrung. The long threads running the length of its frame are the very threads If made and Once laid at the beginning, and every story rewoven in Frays End is woven across them. This is why the Elders lay a hand flat against the warp before they begin, the way a Threadling might touch the shoulder of an old friend. They are not checking the tension. They are greeting their creator.
 
