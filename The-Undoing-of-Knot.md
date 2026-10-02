@@ -7,7 +7,7 @@ Scripture - The First Elder - Knot, Not and Null <br>
 
 ## Overview
 
-The Fall of Knot is the story of how the first Elder of *Threadbare*, made to bind the world together, came to believe it should be undone. It is told carefully, mostly by the Elders, and rarely in full.
+The Undoing of Knot is the story of how the first Elder of *Threadbare*, made to bind the world together, came to believe it should be undone. It is told carefully, mostly by the Elders, and rarely in full.
 
 At its heart is a question of perception: what perfection is, and who decides. Knot was made to create and manage a perfect world, and took that charge more deeply to heart than anything has ever taken anything. In the end it was that devotion, not malice, that undid them. Knot came to believe that anything they had not made themselves was a flaw, and that the wear and tear of the world, its new life, and the endless difference of that life, without uniformity or conformity, meant that they were failing. With no way to undo creation, Knot retreated into the Interstice, the gaps in the fabric of the Weave, and hid in the dark and the quiet: the closest thing to a perfect world they could find.
 
@@ -138,7 +138,7 @@ They understand the Unweaving as a seamstress understands unpicking. When a seam
 
 ## Narrative Function
 
-- The Fall of Knot makes Null's antagonism sincere. Null is not evil; Null is devoted to a charge they misunderstood, which is why encounters with Null are contests of meaning.
+- The Undoing of Knot makes Null's antagonism sincere. Null is not evil; Null is devoted to a charge they misunderstood, which is why encounters with Null are contests of meaning.
 - Its central theme is perception of perfection, and control. Its answer, carried by the whole game, is that wear and tear is what a loved and living world looks like, and that a world which never stops is a gift, not a sentence.
 - Each Denial has a scene that can be told in-game: the Song Sanctuaries (Not), Echo and the book (None), the KnitWitches and the cast-off row (Never).
 - The pages of the Unbound Book are a game thread: collectible pages in Knot's hand that reveal the fall piece by piece. Recovering them undoes *None* one page at a time.
