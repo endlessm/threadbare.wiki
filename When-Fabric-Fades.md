@@ -19,15 +19,15 @@ This Threadbare Narrative Exemplar is designed to provide support for narrative 
 - **Classification:** Restricted – Void Contagion (VCON) 3
 
 ### Abstract
-Recent Void incursions rising from the southern regions of Threadbare have resulted in an alarming rise in contact weaveologies. Subjects exposed to active strains of Void Creep, Blister, or Bloom present with progressive symptoms suggesting not infection in the biological sense, but a kind of ‘unmaking’, a systemic unraveling of corporeal and metaphysical thread.
+Recent Void incursions rising from the southern regions of Threadbare have resulted in an alarming rise in contact weaveologies. Subjects exposed to active strains of Void Creep, Blister, or Bloom present with progressive symptoms suggesting not infection in the biological sense, but a kind of ‘unmaking’, a systemic unravelling of corporeal and metaphysical thread.
 
 ### Case 44A: Direct Dermal Contact (Void Creep)
 - **Patient:** Weaver, male, aged 342.
 - **Location:** Medical Camp - Song Sanctuaries 
 - **Exposure:** Contact with creeping fissure at the edge of the Song Sanctuaries.
 - **Initial Presentation:** Localized discoloration, clothes and skin appeared desaturated, losing all hue within hours. Texture of the affected area shifted from solid to hazy, with visible fading under magnification. Transparency increased with time and exposure.
-- **Progression:** Subject reported numbness, followed by “a pulling from within. Fabric samples reveal structural breakdown of connective fibers, replaced by a “dark air” with the tar-like void residue around the edges, spreading - non-organic, non-reactive to heat or light, empty yet not. Observe what look like stars within.
-- **Outcome:** Subject appears to have fully unraveled within 72 hours. 
+- **Progression:** Subject reported numbness, followed by “a pulling from within. Fabric samples reveal structural breakdown of connective fibres, replaced by a “dark air” with the tar-like void residue around the edges, spreading - non-organic, non-reactive to heat or light, empty yet not. Observe what look like stars within.
+- **Outcome:** Subject appears to have fully unravelled within 72 hours. 
 
 Note - My team cannot remember who the subject was or what they looked like. Furniture in the room is also gone, and there appears to be blistering on the wall. Containment protocols failed. Medical camp abandoned.
 
@@ -35,7 +35,7 @@ Note - My team cannot remember who the subject was or what they looked like. Fur
 
 - **Patient:** Lantern Lighter, female, aged 229.
 - **Location:** Medical Camp - Parable Pass. 
-- **Exposure:** Inhalation of vapor from ruptured Void Blister.
+- **Exposure:** Inhalation of vapour from ruptured Void Blister.
 - **Initial Presentation:** Immediate vertigo and loss of temporal orientation. Subject described “trying to remember something important, but then it was gone”. 
 - **Neurological Findings:** Rhythmic brain activity fading, replaced by irregular blank intervals. Memory recall tests failed progressively until the subject ceased responding to stimuli altogether. Even books, as ward storytelling sessions seemed to be slowing progression of deterioration.
 - **Outcome:** Patient gone when we returned from lunch, along with half the room. Containment protocols enacted and failed. Medical Camp abandoned.
