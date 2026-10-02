@@ -112,8 +112,8 @@ Null wove an enemy for each of the gifts the FirstSpun gave the world, and each 
 
 | FirstSpun | Gift | Null's Denial | Null's Child | What it takes |
 |---|---|---|---|---|
-| [[Once]] | Memory | **None** | [[Memory Moths]] | Memories themselves, so that nothing remains |
 | [[If]] | Imagination | **Not** | [[InkDrinkers]] | The ink, and the Inklings in it, so that no new idea ever reaches the page |
+| [[Once]] | Memory | **None** | [[MemoryMoths]] | Memories themselves, so that nothing remains |
 | [[Ever]] | Spirit | **Never** | [[Storyvores]] | The stories that already exist, so that no one can read them and be inspired to a better life and a better future |
 
 The Void is drawn to absence: wherever Memory, Imagination or Spirit go missing, wherever culture, stories, connection, community and care are no longer passed on. Null's three great children were woven to make that absence, faster than any community could make it alone.
