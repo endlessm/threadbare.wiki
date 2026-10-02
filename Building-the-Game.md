@@ -143,4 +143,4 @@ In brief:
 
 ---
 
-*← [[Making a StoryQuest]] | Next: [[Community and Governance]] →*
+*← [[Making a StoryQuest|Creating a StoryQuest]] | Next: [[Community and Governance]] →*
