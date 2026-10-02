@@ -10,7 +10,8 @@ Cold, barren, and colorless, the Fraying is the ever-encroaching borderland of *
 | **Location** | The outer hem of the world, wherever the edge currently lies |
 | **Climate** | Cold, still, colorless |
 | **Core Threads** | All three present, all worn thin |
-| **Native to** | The Fray (InkDrinkers, Storyvores, Dream Hunters); Hushrooms along its seams |
+| **Haunted by** | The Fray, the Children of Null (InkDrinkers, Storyvores, Dream Hunters, Woeverns), set loose along its edge |
+| **Native to** | Hushrooms along its seams |
 | **Hazards** | Void Creep, Void Blisters, the Fray, drifting |
 | **Associated with** | Frith FrayWalker, the Order of the Humming Hem, the Imagined Isles |
 
@@ -30,11 +31,11 @@ Where the Great Weave is pulled thinnest, the Fraying runs closest. Its worst re
 
 ### The Fray
 
-The Fraying's own children, and the collective name for every creature born here. They feed on the Void itself, which makes them bolder the closer they are to the edge, and they are always, always enemies of the StoryWeaver. Scholars at the Observatory of the Unseen note that each kind of Fray seems to be a single hunger for one thing the world has made: writing, story, language, dream. Where a culture stops tending one of those things, the Fray that eats it arrives soon after. From the Fraying they spread inward along the frayed roads, and are now found far from the edge.
+Long believed to be the Fraying's own children, born of the Void at the edge of the world. They are not. Nothing comes out of the Void. The Fray are the Children of [[Null]], woven on the Hollow Loom from the last loose fibers that drift here, and set loose along the edge to hasten the Void's work. They are boldest the closer they are to the edge, and they are always, always enemies of the StoryWeaver. Scholars at the Observatory of the Unseen noted that each kind of Fray seems to be a single hunger for one thing the world has made: writing, story, language, dream. Where a culture stops tending one of those things, the Fray that eats it arrives soon after. From the Fraying they spread inward along the frayed roads, and are now found far from the edge.
 
-**InkDrinkers.** Spindly, mosquito-like creatures that swarm out of the Void in long, whining clouds. They settle on anything written or printed and drain the ink with needled mouths, leaving pages blank and the Spirit of a place withered. Those who fight them carry sealed bottles, fresh quills, and a story ready to shout.
+**InkDrinkers.** Spindly, mosquito-like creatures that swarm in from the edge in long, whining clouds. They settle on anything written or printed and drain the ink with needled mouths, leaving pages blank and the Spirit of a place withered. Those who fight them carry sealed bottles, fresh quills, and a story ready to shout.
 
-**Storyvores.** Savage, goblin-like pack hunters, made almost entirely of mouth and belly, who roam the frayed roads in chattering, hungry packs. They devour stories in any form, spoken, sung, painted, half-remembered, and leave communities with only a vague sense of what they have lost. Dangerous in numbers, cowardly alone, they fear two things: a story told all the way to its end, and a StoryWeaver who keeps silent.
+**Storyvores.** Savage, goblin-like pack hunters, made almost entirely of mouth and belly, who roam the frayed roads in chattering, hungry packs. They devour stories in any form, spoken, sung, painted, half-remembered, and leave communities with only a vague sense of what they have lost. Dangerous in numbers, cowardly alone, they fear two things: a story told all the way to its end, and a StoryWeaver who refuses to be quiet.
 
 **Dream Hunters.** Stalkers of metaphor and imagination, most notorious in the Allegory Abyss, where they strip the poetry from the canyon walls stanza by stanza.
 
@@ -66,14 +67,15 @@ The Fraying is the clearest measure of what *Threadbare* has forgotten, but it i
 
 ## Connections
 
-- [[The Fray]] - the creatures born of the Fraying
+- [[The Fray]] - the Children of Null, set loose along the Fraying
 - [[The Void]] - the existential threat to Threadbare
 - [[Frays End]] - the last bastion of hope against the Void
 - [[StoryWeaver]] - the player, woven when the Weave has need
 - [[Hushrooms]] - watchful fungi that warn of danger
 - [[Core Threads]] - Memory, Imagination and Spirit
-- [[InkDrinkers]] - Void creatures that drain ink
-- [[Storyvores]] - Void creatures that devour stories
+- [[InkDrinkers]] - Null's creatures that drain ink
+- [[Storyvores]] - Null's creatures that devour stories
+- [[Null]] - who weaves the Fray
 - [[Frith FrayWalker]] - Elder lost to the Void
 - [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
 - [[HemsHollow]] - the shabby border town whose East Wall faces the Void
