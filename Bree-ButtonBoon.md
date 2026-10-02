@@ -13,7 +13,7 @@ You usually hear Bree before you see her. She moves through the world with a sof
 
 She is small, quick, and slightly stooped, as if permanently leaning in to listen. Her coat is the first thing anyone remembers: a long, patched greatcoat covered in pockets, hundreds of them, pockets on top of and inside other pockets, each one fastened with a different button. Nobody, Bree included, has ever counted them.
 
-She wears buttons as jewelry, and a button rings on every finger of her left hand, and pulls a small, overloaded handcart known affectionately as The Rattler, an old trading cart, filled with bits and bobs, trinkets, buttons (mostly), and bottles and scrolls, etc. Worn and well travelled. To be placed near her when she appears in the game. Bree is a wandering Button Trader.
+She wears buttons as jewellery, and a button rings on every finger of her left hand, and pulls a small, overloaded handcart known affectionately as The Rattler, an old trading cart, filled with bits and bobs, trinkets, buttons (mostly), and bottles and scrolls, etc. Worn and well travelled. To be placed near her when she appears in the game. Bree is a wandering Button Trader.
 
 ## The Button Trade
 
