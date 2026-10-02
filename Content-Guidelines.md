@@ -21,7 +21,7 @@ While we have tried to make these guidelines clear, with firm lines drawn where 
 | **Conflict** | Cartoon or fantastical combat (ink blobs, water pistols, cartoon dynamite) | Weapons that look close to real ones, even when stylized | Realistic violence or harm, blood, knives, guns, torture |
 | **Defeat** | Unraveling into thread, a shocked pose, a "try again" | Characters who are permanently lost as part of the story | Realistic injury or death animations |
 | **Loss** | Being unwoven, unravelled, or taken by the Void; grief, missing someone, remembrance | Characters permanently lost to the Void as part of the story | Death, dying, killing, dead bodies, and euphemisms for death (including sleep) |
-| **Animals** | Animals and creatures being cared for, rescued, protected, or simply living their lives; creatures of the Void being repelled or evaded | Animals or creatures lost to the Void as part of the story | Any harm to animals, in visuals, text, or sound |
+| **Animals** | Animals and creatures being cared for, rescued, protected, or simply living their lives; Null's creatures (the Fray) being repelled, outwitted or evaded | Animals or creatures lost to the Void as part of the story | Any harm to animals, in visuals, text, or sound |
 | **Language** | Gentle, character-driven humor and wordplay | Invented in-world exclamations that sound like real swearing | Swearing, profanity, slurs, innuendo, insults aimed at groups of people |
 | **Mature topics** | Loss, grief, fear, loneliness, courage, friendship | Illness, family conflict, difficult real-world history | Drugs, alcohol, smoking, sex, nudity, self-harm |
 | **Real world** | Myths, folktales, and traditions from cultures around the world, told respectfully | Real religions, real public figures, real places | Real-world politics, hate, stereotypes, gambling mechanics |
@@ -146,7 +146,7 @@ We do not accept, and will not publish, any depiction of harm to animals, whethe
 
 This sits alongside our stance on death and loss. Like people, animals and creatures may be taken by the Void, or lost to it, as part of a story, told gently and in the world's own language (see *Death, loss, and the Void*). But direct harm is never acceptable.
 
-The creatures of the Void, such as InkDrinkers and Storyvores, are a different matter: they are the Void's manifestations, not animals, and may be repelled, evaded, or cartoonishly defeated under the rules for violence. Even then, keep it fantastical and never cruel. Where the world's ordinary animals are in danger, the story should be about helping them: protecting, rescuing, and bringing them home.
+The Fray, such as InkDrinkers and Storyvores, are a different matter: they are Null's creations, woven to hasten the Void, not animals, and may be repelled, evaded, or cartoonishly defeated under the rules for violence. Even then, keep it fantastical and never cruel. Where the world's ordinary animals are in danger, the story should be about helping them: protecting, rescuing, and bringing them home.
 
 #### Language
 
