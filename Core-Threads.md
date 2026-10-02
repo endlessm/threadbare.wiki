@@ -26,7 +26,7 @@ Every famine, every plague, every war produces knowledge. Collective wisdom. Wit
 
 **In the narrative:** 
 
-The world of Threadbare is literally forgetting itself. The Elders preserve the last books while Memory Moths carry fragments of unfinished stories across the landscape, hoping to find someone to piece them together. The StoryWeaver's role is to recover and re-weave what has been lost before it vanishes entirely.
+The world of Threadbare is literally forgetting itself. The Elders preserve the last books while Null's Memory Moths feed on what the world remembers, and the fragments of unfinished stories lie scattered across the landscape, waiting for someone to piece them together. The StoryWeaver's role is to recover and re-weave what has been lost before it vanishes entirely.
 
 **In gameplay:** 
 
@@ -56,7 +56,7 @@ Imagination is the spark that resists The Void. Where The Void is absence and em
 
 Spirit is community, connection, and care. The Void is not just the absence of memory or imagination - it is the absence of Spirit: the slow erosion of community, the retreat into indifference, the replacement of care with convenience.
 
-**In the narrative:** The Legacy of Bobbin Blench shows how The Void spreads through neglect and disconnection. The Festival of Light in Loomlight thrived because of communal care - and fell because one person stopped caring. Frith FrayWalker's Letter closes with the defiant act of writing itself - connection across the darkness.
+**In the narrative:** The Legacy of Bobbin Blench shows how The Void spreads through neglect and disconnection. The LoomLight Festival at LoomLit thrived because of communal care - and fell because one person stopped caring. Frith FrayWalker's Letter closes with the defiant act of writing itself - connection across the darkness.
 
 **In gameplay:** Threadbare is built collaboratively by a global community. Every StoryQuest contributor adds their Spirit to the world. The open-source nature of the project is itself an expression of this pillar.
 
