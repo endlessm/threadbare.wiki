@@ -19,7 +19,7 @@ Knot was a beloved child. And Knot opened their eyes on a blank canvas. The Grea
 
 ## The Charge
 
-"I was made to make the perfect world." <br>
+> "I was made to make the perfect world." <br>
 -- Null
 
 The FirstSpun sent Knot down to *Threadbare*, and with them the Eternal Loom, on which life would continue to be woven. Knot's charge was to make and manage a perfect world.
