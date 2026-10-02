@@ -22,7 +22,7 @@ Null weaves from the last loose fibres that drift at the edge of the Fraying, th
 
 ## What It Weaves
 
-Every creature woven on the Last Loom is woven to hasten the Void's otherwise natural work. Among them are Null's three great children, one for each gift of the FirstSpun: the [[Memory Moths]], the [[InkDrinkers]] and the [[Storyvores]], along with the [[Woeverns]] and the rest of the Fray.
+Every creature woven on the Last Loom is woven to hasten the Void's otherwise natural work. Among them are Null's three great children, one for each gift of the FirstSpun: the [[MemoryMoths]], the [[InkDrinkers]] and the [[Storyvores]], along with the [[Woeverns]] and the rest of the Fray.
 
 ## The Last Loom and the StoryWeaver
 
