@@ -1,4 +1,4 @@
-A quiet, ink-stained fixture of the EverLasting Library, where Perrin PageSpun has spent so many years cataloguing Threadbare's recovered stories that some younger Threadlings assume Perrin is simply part of the building. Perrin's particular gift is not for the grand narratives that draw StoryWeavers and Elders alike, but for the fragments - the half-remembered tales, the stories missing their endings, the scraps rescued from the Memoir Mines before the Memory Moths could reach them.
+A quiet, ink-stained fixture of the EverLasting Library, where Perrin PageSpun has spent so many years cataloguing Threadbare's recovered stories that some younger Threadlings assume Perrin is simply part of the building. Perrin's particular gift is not for the grand narratives that draw StoryWeavers and Elders alike, but for the fragments - the half-remembered tales, the stories missing their endings, the scraps rescued from the Memoir Mines before the MemoryMoths could reach them.
 
 Perrin's desk is famously, chaotically organised, every scrap sorted by a system legible only to its keeper, and cross-referenced against a memory colleagues describe as unsettlingly precise. It is said that if a story has ever passed through Threadbare and left so much as a single surviving page, Perrin PageSpun can find it - eventually, and usually with a story of their own about how it got there.
 
@@ -10,4 +10,4 @@ Perrin's desk is famously, chaotically organised, every scrap sorted by a system
 - [[Threadlings]] - the people of Threadbare
 - [[StoryWeaver]] - the player, woven when the Weave has need
 - [[The Elders]] - the Elders of the Eternal Loom
-- [[Memory Moths]] - Null's creatures that feed on memory
+- [[MemoryMoths]] - Null's creatures that feed on memory
