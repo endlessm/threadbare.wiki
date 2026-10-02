@@ -96,11 +96,11 @@ The Obscurists are Null's followers, and any Threadling can become one. They fol
 
 They understand the Unweaving as a seamstress understands unpicking. When a seam is badly sewn, you unpick it, so that it can be sewn again properly. The Obscurists believe they are unpicking a flawed world, so that Null can weave it again, perfectly. Only Null knows there will be no second weaving. Null's perfect world is the nothing.
 
-The Obscurists go out into the world to release the Children of Null, the Memory Moths, InkDrinkers, Storyvores and Woeverns among them, and to facilitate the small mischiefs that let those creatures, and the Void behind them, arrive where they otherwise might not. They study the Absurdity Abyss as a kind of scripture, and call it sacred: the truest expression of the Void's honesty.
+The Obscurists go out into the world to release the Children of Null, the MemoryMoths, InkDrinkers, Storyvores and Woeverns among them, and to facilitate the small mischiefs that let those creatures, and the Void behind them, arrive where they otherwise might not. They study the Absurdity Abyss as a kind of scripture, and call it sacred: the truest expression of the Void's honesty.
 
 ## Children of Null
 
-The Memory Moths, the InkDrinkers, the Storyvores, the Woeverns and the other creatures Threadlings call [[The Fray]] were long believed to be part of the Void itself, bursting out of it to fall upon *Threadbare*. They are not. Nothing comes out of the Void. It is not sentient, it makes nothing, and anything that passes into it is unravelled forever. The Fray are Null's work.
+The MemoryMoths, the InkDrinkers, the Storyvores, the Woeverns and the other creatures Threadlings call [[The Fray]] were long believed to be part of the Void itself, bursting out of it to fall upon *Threadbare*. They are not. Nothing comes out of the Void. It is not sentient, it makes nothing, and anything that passes into it is unravelled forever. The Fray are Null's work.
 
 In the Observatory of the Obscure, Null has built a loom of their own. Null calls it [[the Last Loom|The Last Loom]], believing it is the last loom that will ever be needed: the one that will end everything, and leave a perfect world in the nothing. The scholars of the University of the Unseen know it as the Loom of the Three Denials. On it, with the three tools stolen from the LoomWardens, Null weaves creatures, and every one of them is woven to hasten the Void's otherwise natural work.
 
@@ -154,7 +154,7 @@ For contributors, Null and the Obscurists are the right source for any enemy, ob
 - [[The Unbound Book]] - Knot's book, its pages scattered across Threadbare
 - [[The Last Loom]] - Null's loom, on which the Fray are woven
 - [[The Fray]] - the Children of Null, woven on the Last Loom
-- [[Memory Moths]] - woven by Null against Memory
+- [[MemoryMoths]] - woven by Null against Memory
 - [[InkDrinkers]] - woven by Null against Imagination
 - [[Storyvores]] - woven by Null against Spirit
 - [[Woeverns]] - woven by Null, and named in the tellings of HemsHollow
