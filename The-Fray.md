@@ -1,12 +1,14 @@
 # Overview
 
-The collective name for the creatures born from [The Fraying](The-Fraying). Enemies of the [StoryWeaver](StoryWeaver). Mischievous denizens of [the Void](The-Void).
+The collective name for the creatures that haunt [The Fraying](The-Fraying) and follow its frayed roads inward. Enemies of the [StoryWeaver](StoryWeaver). Also called the Children of Null.
 
-The Fray are what the Void grows when it has something to feed on. Every one of them was born at the unraveling edge of *Threadbare*, where the fabric of the world thins to loose fibers and drifts away into nothing. They feed on the Void itself, which makes them bolder and hungrier the closer they are to the edge. Over time they have followed the frayed roads inward, and are now found far from the Fraying, anywhere a place has started to forget itself.
+For a long time the Fray were believed to be born of the Void, or of the Fraying itself, bursting out of the dark to fall upon *Threadbare*. They are not. Nothing comes out of the Void: it is not sentient, it makes nothing, and anything that passes into it is unravelled forever. The Fray were woven by [Null](Null), on the Hollow Loom in the ruins of the Observatory of the Obscure, using the three tools of the First Loom stolen from the LoomWardens. Null weaves them from the last loose fibers that drift at the Fraying's edge, and sets them loose there, which is why they seemed to be born at the edge, and why they are boldest and hungriest the closer they are to it. Over time they have followed the frayed roads inward, and are now found far from the Fraying, anywhere a place has started to forget itself.
+
+Every one of them was made for the same purpose: to hasten the Void's otherwise natural work. The Void spreads by neglect. The Fray make the neglect come faster.
 
 ## One Hunger Each
 
-Scholars at the [Observatory of the Unseen](The-Observatory-of-the-Unseen) note that each kind of Fray seems to be a single hunger for one thing the world has made. One eats writing. One eats story. One eats language. One eats dream. None of them seems able to eat anything else, and none of them ever has enough.
+Scholars at the [Observatory of the Unseen](The-Observatory-of-the-Unseen) noted that each kind of Fray seems to be a single hunger for one thing the world has made. The Elders now know why. Null spins each creature from a single want with If's Spindle, fixes it in place with Once's Warp Stones so that it can never become anything else, and binds it with Ever's Shuttle into a body that lasts as long as the hunger does. One eats writing. One eats story. One eats language. One eats dream. None of them seems able to eat anything else, and none of them ever has enough.
 
 This is why the Fray are never far behind the Void. Where a community stops tending one of the things that holds it together, the Fray that eats that thing is soon to follow. A town that has stopped reading will hear InkDrinkers whining at the windows. A village that has stopped telling its old tales will hear Storyvores chattering on the road. The Fray do not cause the forgetting, but they finish it.
 
@@ -22,18 +24,20 @@ They share a few habits:
 
 ## Known Fray
 
-**[InkDrinkers](InkDrinkers).** Spindly, mosquito-like creatures that swarm out of the Void in long, whining clouds. They settle on anything written or printed and drain the ink with needled mouths, leaving pages blank and the Spirit of a place withered. *Hunger: writing.*
+**[InkDrinkers](InkDrinkers).** Spindly, mosquito-like creatures that swarm in from the Fraying in long, whining clouds. They settle on anything written or printed and drain the ink with needled mouths, leaving pages blank and the Spirit of a place withered. *Hunger: writing.*
 
 **[Storyvores](Storyvores).** Savage, goblin-like pack hunters, made almost entirely of mouth and belly, who roam the frayed roads in chattering, hungry packs. They devour stories in any form, spoken, sung, painted, half-remembered, briefly imagined. Dangerous in numbers, cowardly alone. *Hunger: story.*
 
 **Dream Hunters.** Stalkers of metaphor and imagination, most notorious in [the Allegory Abyss](The-Allegory-Abyss), where they strip the poetry from the canyon walls stanza by stanza. *Hunger: dream.*
 
+**Woeverns.** Named among Null's creations in the tellings of [HemsHollow](HemsHollow). Full details in development.
+
 ## Standing Against the Fray
 
-Nobody in Frays End claims the Fray can be destroyed for good. They can be driven off, outlasted, and starved. Those who travel the frayed roads learn a few things quickly:
+Nobody in Frays End claims the Fray can be ended for good, not while Null still holds the tools to weave more. They can be driven off, outwitted, outlasted, and starved. Those who travel the frayed roads learn a few things quickly:
 
 - **Keep what matters closed and whole.** Those who fight InkDrinkers carry sealed bottles and fresh quills.
-- **Finish your stories.** Storyvores flee from a tale told all the way to its end, and from a StoryWeaver who keeps silent.
+- **Finish your stories.** Storyvores flee from a tale told all the way to its end, and from a StoryWeaver who refuses to be quiet.
 - **Watch the Hushrooms.** The soft-capped [Hushrooms](Hushrooms) that grow along frayed seams dim their glow when Fray are near. A cluster going suddenly silent is the surest warning a traveler will get.
 - **Tend what the Fray would eat.** Every act of reading, telling, singing, and weaving takes away a meal. The best defense against the Fray is a place that remembers itself.
 
@@ -41,7 +45,7 @@ Nobody in Frays End claims the Fray can be destroyed for good. They can be drive
 
 Contributors are welcome to add new Fray to *Threadbare*. A new creature belongs to the Fray if it:
 
-1. **Was born from the Fraying** and feeds on the Void.
+1. **Was woven by Null** on the Hollow Loom, to hasten the Void's work, and is set loose along the Fraying.
 2. **Has one hunger:** a single thing the world has made (writing, story, language, dream, or something new, such as song, color, craft, or names).
 3. **Opposes the StoryWeaver**, and can be driven off by the thing it eats being kept whole, finished, or tended.
 
@@ -51,12 +55,13 @@ Follow the [Naming Conventions](Naming-Conventions): Fray names should be compou
 
 ## Connections
 
-- [[The Fraying]] - the ever-encroaching borderland of the Void
+- [[Null]] - who weaves them on the Hollow Loom
+- [[The Fraying]] - the ever-encroaching borderland of the Void, where Null sets them loose
 - [[StoryWeaver]] - the player, woven when the Weave has need
 - [[The Void]] - the existential threat to Threadbare
 - [[The Observatory of the Unseen]] - the University's observatory, before Null took it
-- [[InkDrinkers]] - Void creatures that drain ink
-- [[Storyvores]] - Void creatures that devour stories
+- [[InkDrinkers]] - Null's creatures that drain ink
+- [[Storyvores]] - Null's creatures that devour stories
 - [[The Allegory Abyss]] - the canyon of poetry and prose
 - [[Frays End]] - the last bastion of hope against the Void
 - [[Hushrooms]] - watchful fungi that warn of danger
