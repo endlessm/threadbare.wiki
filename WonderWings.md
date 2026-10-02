@@ -9,7 +9,7 @@ WonderWings are the butterflies of Threadbare, and creations of [[If]], the Firs
 |---|---|
 | **Core Thread** | Imagination |
 | **Created by** | [[If]] |
-| **Found** | [[The Mythical Meadows]], [[The Song Sanctuaries]], [[The Imagine Isles]], and anywhere the Weave is well loved. Rarely seen near [[The Fraying]] |
+| **Found** | [[The Mythical Meadows]], [[The Song Sanctuaries]], [[The Imagine Isles]], and anywhere the Weave is well loved. Rarely seen near [[The Fraying]], with one famous exception: [[HemsHollow]] |
 | **Life cycle** | Ploterpillar, Manuscrysalis, WonderWing |
 | **Collective noun** | A Bolt of WonderWings |
 | **Known for** | WonderBlooms, Wonder Trails, and leaving Threadlings Wonderstruck |
@@ -83,6 +83,16 @@ The [[KnitWitches]] say a WonderWing can't be kept for the same reason imaginati
 - **Coming Home.** It is said that when [[The LoomLight Festival]] is lit once more, the WonderWings will come home to [[Frays End]] in the greatest Bolt Threadbare has ever seen.
 - **Sayings.** "Leave a window open for wonder" (Threadlings leave their windows open in spring, in case a WonderWing wanders in). "Wait for the wings" (be patient, the good things come back).
 
+## The WonderWings of HemsHollow
+
+WonderWings are rarely seen near the Fraying, with one famous exception. In [[HemsHollow]], the small, shabby border town whose East Wall holds back the Void, WonderWings are seen more often than almost anywhere else in *Threadbare*. They drift over the patched rooftops, dance above the wagon stage of [[The EverAfters]], and gather in Bolts around the town square whenever a story is being told, which in HemsHollow is always.
+
+Stranger still, the EverAfters are rumoured to be able to still them, and even to speak with them. A WonderWing that would never let a Patchling within arm's reach has been seen to settle on an EverAfter's shoulder, fold its wings, and rest there, sometimes for the length of a whole story. No one else in *Threadbare* has ever seen a WonderWing stay still for anyone. They are not caught. They simply choose to stay. Of all the troupe, it happens most often to [[Winn WellWhisper]], who is said to whisper to the WonderWings, and to be whispered back to.
+
+[[The University of the Unseen]] has sent scholar after scholar to HemsHollow, notebooks and jeweller's loupes at the ready, desperate to learn how it is done. Every one of them has come home with nothing to report. The EverAfters only smile and say that they are good listeners.
+
+Many in HemsHollow believe this is where the troupe's never-ending supply of fresh stories comes from. Every WonderWing carries a library of imagined worlds on its wings, and a WonderWing that rests a while on a storyteller's shoulder, they say, always leaves a story or two behind.
+
 ## Gameplay Notes
 
 - **Restoration feedback.** Reweaving an area releases WonderWings, and WonderBlooms spread across the map, showing the player at a glance that a place has been healed.
@@ -102,6 +112,9 @@ The [[KnitWitches]] say a WonderWing can't be kept for the same reason imaginati
 - [[The LoomLight Festival]] - Threadbare's lost festival of light
 - [[The World of Threadbare]] - the lore, landscape and denizens of Threadbare
 - [[WonderBlooms]] - the flowers they leave wherever they land
+- [[HemsHollow]] - the border town where WonderWings gather in remarkable numbers
+- [[The EverAfters]] - the storytellers WonderWings come to rest on
+- [[Winn WellWhisper]] - the EverAfter said to whisper with them
 
 ---
 
