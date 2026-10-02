@@ -19,7 +19,7 @@ InkDrinkers are spindly, mosquito-like creatures that swarm in from the edges of
 
 The old records of the Observatory of the Unseen called InkDrinkers Void-feeders, and for a long time Threadlings believed they were born of the Void itself. They are not. Nothing comes out of the Void: it makes nothing, and anything that passes into it is unravelled forever.
 
-InkDrinkers are among the Children of [[Null]]. In the ruins of the Observatory of the Obscure, on the Hollow Loom, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using the three tools stolen from the LoomWardens. Each InkDrinker is spun to a single hunger, writing, and fixed so that it can never want anything else. Null wove an enemy for each of the gifts the FirstSpun gave the world, and InkDrinkers are the enemy of If's gift, Imagination. They drink the ink, and the [[Inklings]] living in it, so that no new idea can ever reach the page. They are Null's first denial, *Not*, given a needle: *nothing could be otherwise*. The Void is drawn to absence, and a place that has stopped imagining anything new is the easiest place in *Threadbare* for it to take. Null sets them loose along the Fraying, and the swarms find their own way inward from there.
+InkDrinkers are among the Children of [[Null]]. In the Observatory of the Obscure, on the Last Loom, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using the three tools stolen from the LoomWardens. Each InkDrinker is spun to a hunger for writing, and like all the Fray will take any of the three gifts, but it favours Imagination above all. Null wove an enemy for each of the gifts the FirstSpun gave the world, and InkDrinkers are the enemy of If's gift, Imagination. They drink the ink, and the [[Inklings]] living in it, so that no new idea can ever reach the page. They are Null's first denial, *Not*, given a needle: *nothing new*. The Void is drawn to absence, and a place that has stopped imagining anything new is the easiest place in *Threadbare* for it to take. Null sets them loose along the Fraying, and the swarms find their own way inward from there.
 
 ---
 
@@ -115,7 +115,7 @@ For contributors, InkDrinkers show one of *Threadbare's* quieter truths: that st
 
 ## Connections
 
-- [[Null]] - who weaves them on the Hollow Loom
+- [[Null]] - who weaves them on the Last Loom
 - [[The Fray]] - the Children of Null, of whom they are one
 - [[The Void]] - whose work they were woven to hasten
 - [[The Ink Well]] - their richest feeding ground
