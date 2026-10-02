@@ -10,7 +10,7 @@
 
 ---
 
-> *"Not, for nothing could be otherwise.* <br>
+> *"Not, for nothing new.* <br>
 > *None, for nothing remains.* <br>
 > *Never, for nothing lasts.* <br>
 > *And so, Null."* <br>
