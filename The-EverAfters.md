@@ -44,6 +44,14 @@ To a Storyvore, a town that never stops telling stories is a feast that never en
 
 Every year on Snoring Night, the EverAfters tell the story of the Battle last, just before dawn.
 
+## The EverAfters and the WonderWings
+
+[[WonderWings]] are seen in HemsHollow more often than almost anywhere else in *Threadbare*, which is all the more remarkable for a town on the very edge of the Fraying. They gather above the wagon stage whenever a story is being told, and the EverAfters are rumoured to be able to still them, and to speak with them. WonderWings, which never stay still for anyone, have been seen to land on the troupe's shoulders, hats and hands, fold their wings, and rest there for the length of a whole story. It happens most of all to [[Winn WellWhisper]], who is said to whisper with them at the well.
+
+Nothing like it has been seen anywhere else. [[The University of the Unseen]] has sent scholar after scholar to HemsHollow to learn how it is done, and every one of them has come home with nothing to report. The EverAfters only smile and say that they are good listeners.
+
+Many say this is where the troupe's never-ending supply of fresh stories comes from. Every WonderWing carries a library of imagined worlds on its wings, and one that rests a while on a storyteller's shoulder, they say, always leaves a story or two behind.
+
 ## Members
 
 The EverAfters are ten strong:
@@ -73,6 +81,7 @@ The EverAfters are ten strong:
 - [[The Battle of HemsHollow]] - the night they told stories louder than ever
 - [[Peg PomPocket]] - the PomPuff Collector of HemsHollow
 - [[Storyvores]] - drawn to HemsHollow by the EverAfters' telling
+- [[WonderWings]] - who come to rest on the troupe, and are said to bring them stories
 - [[The Fraying]] - the frayed edge of the world where HemsHollow stands
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 
