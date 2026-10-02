@@ -119,7 +119,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the First
 
 ### Key Events
 - [[The LoomLight Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
-- [[The Fall of Knot]] - How Knot, the first Elder, made to bind the world, became Not and then Null, through the Three Denials.
+- [[The Undoing of Knot]] - How Knot, the first Elder, made to bind the world, became Not and then Null, through the Three Denials.
 - [[The Great Weaving]] - The founding act of all things, when Memory, Imagination, and Spirit were first drawn together into the Great Weave.
 - [[Void Birth]] - The first frayed edge. The night the LoomLight Festival went dark and the Void became a presence in the world.
 - [[The Fraying]] - The slow, spreading unravelling of the world's edges as the Void advances.
