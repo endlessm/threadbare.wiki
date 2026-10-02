@@ -1,6 +1,6 @@
 # ✍️ Core Thread 3 - Making a StoryQuest
 
-> *"Help us rebuild a world unraveling at the seams by recovering knowledge, crafting stories, and designing characters, quests, and cultures drawn from your own life."*
+> *"Help us rebuild a world unravelling at the seams by recovering knowledge, crafting stories, and designing characters, quests, and cultures drawn from your own life."*
 
 StoryQuests are self-contained stories that live alongside Threadbare's main narrative. They are the heart of the Threadbare learning programme - a creative and technical challenge that takes learners from first ideas to a shipped, open-source contribution.
 
