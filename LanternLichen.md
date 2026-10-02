@@ -21,7 +21,7 @@ LanternLichen grows in soft, scattered clusters of glowing French knots, followi
 
 ## Lighting the Way
 
-The lanterns of the Mines burn low these days, and many travellers find their way by LanternLichen alone. The [[Memory Moths]] keep to the dark stretches where the lichen has gone out, which makes a long, unlit tunnel the one place every sensible traveller avoids.
+The lanterns of the Mines burn low these days, and many travellers find their way by LanternLichen alone. The [[MemoryMoths]] keep to the dark stretches where the lichen has gone out, which makes a long, unlit tunnel the one place every sensible traveller avoids.
 
 Some say LanternLichen is a distant cousin of [[LanternLace]], the lost flower of the Lucent Lakes, and that its spores drifted down into the Mines long ago, carried on a memory of the LoomLight Festival.
 
@@ -32,7 +32,7 @@ Telling a story aloud in a tunnel makes the lichen around the teller brighten, a
 ## Gameplay Notes
 
 - **Light and guidance.** LanternLichen is a natural light source and path guide in the Memoir Mines.
-- **Warning.** Dark patches warn of Memory Moths.
+- **Warning.** Dark patches warn of MemoryMoths.
 - **Relighting.** Telling stories can relight a tunnel to open the way.
 
 ---
@@ -40,7 +40,7 @@ Telling a story aloud in a tunnel makes the lichen around the teller brighten, a
 ## Connections
 
 - [[The Memoir Mines]] - the tunnels it lights
-- [[Memory Moths]] - who keep to the dark where it has gone out
+- [[MemoryMoths]] - who keep to the dark where it has gone out
 - [[LanternLace]] - its lost cousin, some say
 - [[Once]] - FirstSpun, Keeper of Memory
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
