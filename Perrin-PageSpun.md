@@ -8,6 +8,6 @@ Perrin's desk is famously, chaotically organised, every scrap sorted by a system
 
 - [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[Threadlings]] - the people of Threadbare
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[MemoryMoths]] - Null's creatures that feed on memory
