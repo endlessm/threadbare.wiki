@@ -2,10 +2,105 @@ The Memoir Mines burrow deep beneath the bones of Threadbare - a labyrinth of tu
 
 ---
 
+## At a Glance
+
+| | |
+|---|---|
+| **Type** | Region (underground) |
+| **Location** | Deep beneath the world, its main entrance below [[LinenVille]] |
+| **Core Thread** | Memory |
+| **Patron** | [[Once]] |
+| **Residents** | The Delvers, miners of memory; [[MemoryMoths]] |
+| **Notable places** | The Upper Galleries, the Lantern Rows, the Village Unmade, the Deep Seams |
+| **Themes** | Memory, Loss, Remembrance, Neglect, Recovery |
+
+---
+
+## The Shape of the Mines
+
+The Mines run down in three great layers, and every layer is older than the one above it.
+
+### The Upper Galleries
+
+The youngest tunnels, closest to the light, where each chamber holds a single year of someone's life. Here the veins are bright and the memories are recent: a first day at school, a wedding dance, a pie that went wrong. The Upper Galleries were busy once, full of Delvers coming and going with lanterns and baskets, and LinenVille's own folded histories began as memories brought up from here.
+
+### The Lantern Rows
+
+Long, straight tunnels where the old Delvers hung a lantern for every life they found. Most of the lanterns are out now. Where [[LanternLichen]] still grows along the walls, it glows warm gold, and only where a memory is still whole. Where it has gone dark, the memory has begun to fray, and that is where the MemoryMoths keep.
+
+### The Deep Seams
+
+The oldest shafts in the Mines, which no Delver has entered in living memory. The veins down here hold the memories of the very first Threadlings, so old that they hum faintly in the rock. Few have seen them. Fewer still have come back up with anything to say about them, except that it is very quiet, and that something down there remembers them.
+
+---
+
+## The Delvers
+
+The Delvers were the miners of the Memoir Mines, a patient, lantern-carrying people who dug memories out of the dark so that they could be carried up into the light and kept. A Delver never takes a memory for themselves. They bring it up, hand it on, and go back down for the next. Their old rule is carved over every shaft head: *Dig gently. Someone is still in there.*
+
+There are few Delvers left. As the world forgot to visit the Mines, the Mines grew dark, and as the Mines grew dark, the Delvers stopped going down. The question they ask each other now is the one that keeps them up top: *why dig up what's gone?*
+
+---
+
+## Light and Telling
+
+The Mines answer to the same law as the rest of *Threadbare*: what the Void unravels, story, song and shared memory can reweave. Telling a story aloud in a tunnel makes the LanternLichen around the teller brighten, a small, local reversal of the kind the [[Observists|The Observists]] have recorded wherever stories are shared. A tunnel full of voices is a tunnel full of light, and a lit tunnel is one the MemoryMoths will not enter.
+
+[[Moss MothBane]], monk of the Order of the Humming Hem, is said to have walked the Lantern Rows humming the Whole Hum, and to have left every lantern she passed burning behind her.
+
+---
+
+## The MemoryMoths
+
+*Main article: [[MemoryMoths]]*
+
+In the Mines, the MemoryMoths are something close to custodians, thinning out memories already frayed past saving. Above ground, where memory is neglected, they swarm. As the Mines have grown darker, more of them have come down to feed, and the Lantern Rows have become their nesting grounds.
+
+---
+
+## The Village Unmade
+
+Somewhere in the Mines, halfway between the Lantern Rows and the Deep Seams, lies a village that has been forgotten twice over: by the people who lived there, and by everyone who might have remembered them. Its name has vanished from every road sign and every account. The Delvers say its buttons are still down there, scattered through the tunnels, each one holding a piece of its story, and that if anyone ever gathered them all, the village's name could be spoken aloud again.
+
+---
+
+## In the Threadbare Plot
+
+The Memoir Mines are the heart of the Warp Stones arc of the [[Threadbare Plot]]. Guided by the LoomWarden [[Echo]], the StoryWeaver enters through [[LinenVille]], relights the Lantern Rows by telling stories aloud, gathers the buttons of the Village Unmade until its name can be spoken, and descends to the Deep Seams, where [[Null]] hid Once's Warp Stones in the place where memory was thinnest, meaning them to be forgotten. A page of [[The Unbound Book]] also lies somewhere in the Mines.
+
+---
+
+## For Contributors
+
+- **Every shaft is a life.** A quest in the Mines can follow a single life, one chamber, one year, at a time.
+- **Light is hope.** Lit tunnels are safe; dark tunnels belong to the MemoryMoths. Telling a story is always the way to bring the light back.
+- **Dig gently.** Memories are never taken or destroyed by the StoryWeaver, only carried up and handed on.
+- **No one is lost for good.** Even the Village Unmade can be remembered again. See [[Content Guidelines]].
+
+---
+
 ## Connections
 
 - [[MemoryMoths]] - Null's creatures that feed on memory
+- [[LanternLichen]] - the glowing lichen that lights the tunnels
+- [[LinenVille]] - the town above the Mines, whose folded histories began down here
+- [[Echo]] - LoomWarden of Memory, who guides the StoryWeaver through the Mines
 - [[Rune]] - Keeper of the LoreQuests and Carver of Memory, child of Once
 - [[Once]] - the FirstSpun of Memory, the Weaver
+- [[Moss MothBane]] - whose Whole Hum keeps the Moths at bay
+- [[The Unbound Book]] - one of whose pages lies in the Mines
+- [[Threadbare Plot]] - the Warp Stones arc
 - [[The Void]] - the existential threat to Threadbare
-- [[LanternLichen]] - the glowing lichen that lights the tunnels
+- [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
+
+---
+
+## Resources
+
+### Images
+
+TBC
+
+### Audio and source files
+
+TBC
