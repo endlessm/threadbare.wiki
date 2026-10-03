@@ -14,7 +14,7 @@ Meanwhile, the Void keeps spreading, as it has since it was born at LoomLit. It 
 
 Null does more than wait. On the Last Loom, in the Observatory of the Obscure, Null uses the stolen tools to weave creatures: the InkDrinkers, the Storyvores, the Woeverns and the rest of [[The Fray]]. Null sets them loose along the Fraying to hasten the Void's work. Every tool the StoryWeaver recovers loosens Null's hold on the Last Loom.
 
-The Weave has need of a StoryWeaver. And so one is woven.
+The Weave has need of a StoryWeaver. And so, in WeaveWater, the Threadlings call for one.
 
 ## The FirstSpun's Tools
 
@@ -26,9 +26,9 @@ The Weave has need of a StoryWeaver. And so one is woven.
 
 ## The Story
 
-### Prologue: Woven
+### Prologue: The Last Calling
 
-The StoryWeaver is woven when the Weave has need of one, in an old sewing machine. They have no family, no guardian, and no home town. They wake alone: a strange being in a strange new land. There have been many StoryWeavers before, each unique and unrelated, each woven in their own time. This one is new. They start out unsure that stories matter at all, or that they could make any difference.
+The StoryWeaver is sewn on the Sacred Sewing Machine, in the Calling House of [[WeaveWater]], a river town of weavers on the edge of the Fraying. As the Void closed in, the town's last Threadlings hung a Calling Cloth for their own town, each stitching in a scrap of something they could not finish, and Arun ArrasWeave stayed behind to sew the final stitch. The StoryWeaver is sewn from those last loose ends, and wakes unfinished. They have no family, no guardian, and no home town, for every StoryWeaver is sewn in WeaveWater and not one of them stays. They wake alone: a strange being in a strange new land. There have been many StoryWeavers before, each unique and unrelated, each called in their own time. This one is new. They start out unsure that stories matter at all, or that they could make any difference.
 
 ### Act One: Frays End
 
@@ -36,7 +36,7 @@ The StoryWeaver finds their way to **Frays End**, the last bastion of hope again
 
 The StoryWeaver's first deep encounter with what the Void is, and what it is not, comes through **Frith FrayWalker's Letter**, the final words of the Elder who walked into the Void. Before the StoryWeaver sets out, they find the Elder **Yearn** at the water's edge in Frays End, where she sets a lantern on the water each evening for the lost Lucent Lakes. The WishWisps, born of those Lakes and unable to go home, have always gathered around her. But since the Void began its spread, many have been scattered: lost and dimming in the Void-touched places beyond Frays End, too frightened or too faint to find their way back. In **Gather the Scattered Wisps**, the StoryWeaver seeks them out, one by one, and guides each home to Yearn's shore. When the last is gathered, one Wisp chooses to travel with the StoryWeaver as a companion. Wisps almost never give away their wishes, for each one dims their light until it slowly rekindles, but because Yearn has vouched for the StoryWeaver, their Wisp offers them the same power it offers her: its wishes, freely given, whenever they are needed.
 
-Across the single bridge from Frays End lie the **Imagine Isles**, where the StoryWeaver can learn, practise, and play at any time.
+Out across the Sea of Sagas, reached only by boat from the Hem Harbour of Frays End, lie the **Imagine Isles**, where the StoryWeaver can learn, practise, and play at any time.
 
 ### Act Two: The Three Recoveries
 
@@ -56,7 +56,7 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 
 ## Key Characters
 
-- **The StoryWeaver** - the player; woven in an old sewing machine
+- **The StoryWeaver** - the player; sewn on the Sacred Sewing Machine in [[WeaveWater]], at the Last Calling
 - **The LoomWardens** - [[Echo]] (Once), [[Whim]] (If), and [[Vigil]] (Ever), the Keepers of the Eternal Loom, who lost the tools
 - **[[Null]]** - the First Elder, woven as Knot, and the enduring antagonist
 - **[[The Obscurists]]** - Null's followers
@@ -81,7 +81,6 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 ## Still in Development
 
 - Where each tool is hidden, and the three regions of Act Two
-- The sewing machine, and how the StoryWeaver is woven
 - The First Loom: where it stood, and what became of it
 - How Null took the tools from the LoomWardens
 - The Observist's name, and the other Elders' roles in the story
@@ -90,7 +89,7 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 
 ## Connections
 
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[Null]] - the Dark Elder and enduring antagonist
 - [[The Obscurists]] - Null's followers
