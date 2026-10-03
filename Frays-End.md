@@ -12,5 +12,5 @@ Frays End is the last bastion of hope against the ever-encroaching Void - the fi
 - [[Maud MendWell]] - solitary KnitWitch
 - [[Yearn]] - Keeper of What Is Missed, child of Once
 - [[Hearth WickWeaver]] - Lamplighter of Frays End
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[Threadbare Plot]] - the main story of the game
