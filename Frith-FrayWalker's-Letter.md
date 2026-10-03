@@ -48,4 +48,4 @@ Until my dying light is dimmed,
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The Ink Well]] - where written language was born
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
