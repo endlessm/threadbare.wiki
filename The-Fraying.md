@@ -70,7 +70,7 @@ The Fraying is the clearest measure of what *Threadbare* has forgotten, but it i
 - [[The Fray]] - the Children of Null, set loose along the Fraying
 - [[The Void]] - the existential threat to Threadbare
 - [[Frays End]] - the last bastion of hope against the Void
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[Hushrooms]] - watchful fungi that warn of danger
 - [[Core Threads]] - Memory, Imagination and Spirit
 - [[InkDrinkers]] - Null's creatures that drain ink
