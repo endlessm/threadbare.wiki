@@ -179,7 +179,6 @@ Open threads to settle as the entry firms up:
 - **The society of the Calling.** The Threadlings who keep the custom of the Calling need a name. Candidates: *the Sewing Circle*, *the Common Thread*, *the Calling Circle*.
 - **The Sacred Sewing Machine** may need a page of its own.
 - **After the Last Calling.** The Sacred Sewing Machine leaves WeaveWater with the StoryWeaver and rests in [[The EverLasting Library]] until their story is finished. Whether WeaveWater can be rewoven, and its first loom turned again, is still to be decided.
-- **The StoryWeaver page** says each StoryWeaver arises "from their own place and people". This still holds, as each is sewn from the scraps of the community that called them, but the page could mention WeaveWater and the Calling.
 
 ---
 
