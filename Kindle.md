@@ -39,4 +39,4 @@ For contributors, Kindle is a patron for the *Threadbare* community itself: shar
 - [[Ever]] - his parent
 - [[The Elders]] - his order
 - [[The Fraying]] - where he first stitched strangers into kin
-- [[Hearth WickWeaver]] - Lamplighter of Frays End, and his dearest friend there
+- [[Woal WickWeaver]] - Lamplighter of Frays End, and his dearest friend there
