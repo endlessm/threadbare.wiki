@@ -12,4 +12,4 @@ We welcome all submissions! Help us rebuild a world unravelling at the seams by 
 - [[If]] - the FirstSpun of Imagination, the Spinner
 - [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
 - [[LoreQuests]] - the main narrative, dominion of Once
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
