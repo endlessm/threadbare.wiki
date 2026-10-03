@@ -65,7 +65,7 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 - **[[Bree ButtonBoon]]** - the Button Collector, met throughout the journey
 - **[[Rune]]** and **[[Muse]]** - keepers of the LoreQuests and StoryQuests
 - **[[Page SpineStitch]]** - Chief Librarian of the EverLasting Library, where the StoryWeaver's journey begins
-- **[[Hearth WickWeaver]]** - Lamplighter of Frays End and keeper of the Book of Keepers, who leads the LoomLight's return
+- **[[Woal WickWeaver]]** - Lamplighter of Frays End and keeper of the Book of Keepers, who leads the LoomLight's return
 - **[[Yearn]]** - Keeper of What Is Missed, whose trust brings the Wisps to the StoryWeaver
 - **[[WishWisps]]** - scattered by the Void and gathered home; one becomes the StoryWeaver's companion, and gifts them its wishes
 
