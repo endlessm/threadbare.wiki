@@ -107,6 +107,12 @@ Monks of the Humming Hem are Attuned like all their kin, and move through the sa
 
 ---
 
+## In the Threadbare Plot
+
+The Song Sanctuaries open the Shuttle arc of the [[Threadbare Plot]]. Under Null's third Denial, *Never*, the songs of the Sanctuaries have begun stopping halfway: [[HummingBells]] ring flat, [[GatherGrass]] lies silent, and the oldest round on the hillside, planted by the [[SeedSingers]] to ring for ever, has fallen quiet. [[Refrain RoundSong]] has stopped teaching rounds, because no one believes the next voice will pick them up. Guided by the LoomWarden [[Vigil]], the StoryWeaver retunes the meadows and gathers voice after voice until the round rings again. Here, too, the StoryWeaver first hears how Knot became Not, in the land whose sight and sound first overwhelmed them. The trail of Ever's Shuttle leads on across the SunSpun Sands to the [[Performance Playa]].
+
+---
+
 ## Connections
 
 - [[The Attuned]] - the Threadlings of the Song Sanctuaries
