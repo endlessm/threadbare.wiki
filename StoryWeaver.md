@@ -6,6 +6,14 @@ The StoryWeaver is you - the wandering, weaving heart of Threadbare's last hope.
 
 There have been many StoryWeavers, and there has only ever been one of each. The role is not inherited, and it is not passed from parent to child or from teacher to student. Each StoryWeaver arises in their own time, from their own place and people, unrelated to any who came before, and usually by circumstance long before choice. What they share is not blood but a calling: whenever the Weave is in need, someone takes up the thread.
 
+## The Calling
+
+Every StoryWeaver is made in the Calling House of [[WeaveWater]], on the Sacred Sewing Machine, a machine built not by the FirstSpun or the Elders, but by ordinary Threadlings. A StoryWeaver cannot be called by one Threadling alone. When a community is in great need, it hangs a Calling Cloth, and every Threadling sews a single stitch into it and pins on a scrap of something they could not finish. When enough hands have stitched, the Sacred Sewing Machine hums awake and sews a StoryWeaver from those scraps.
+
+Every other being in *Threadbare* was woven. A StoryWeaver is sewn, pieced together from the world as it already is, and carries a little of everyone who called for them. This is why no two StoryWeavers are ever alike, and why every one of them feels, without quite knowing why, that they owe something to people they have never met. Every StoryWeaver is sewn in WeaveWater, and not one of them stays.
+
+The StoryWeaver of the [[Threadbare Plot]] was sewn from the last loose ends of WeaveWater itself, at the Last Calling, and woke unfinished.
+
 The Elders remember every StoryWeaver there has ever been, and keep their stories. They are careful never to tell a new StoryWeaver that they are like any of the others, because they never are.
 
 ---
@@ -19,6 +27,7 @@ The Elders remember every StoryWeaver there has ever been, and keep their storie
 - [[The Void]] - the existential threat to Threadbare
 - [[Core Threads]] - Memory, Imagination and Spirit
 - [[Threadlings]] - the people of Threadbare
+- [[WeaveWater]] - where every StoryWeaver is sewn, in the Calling House
 
 ---
 
