@@ -125,7 +125,7 @@ To keep standing when standing serves no purpose but its own is the purest form 
 
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[MemoryMoths]] - Null's creatures that feed on memory
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[The Void]] - the existential threat to Threadbare
 - [[StoryQuests]] - stories from every world, dominion of If
 - [[The Legacy of Bobbin Blench]] - Noria NeedleNest's account of the Void's birth
