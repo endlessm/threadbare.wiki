@@ -162,6 +162,12 @@ The [[StoryWeaver]] who comes to the Ink Well must look carefully: every word st
 
 ---
 
+## In the Threadbare Plot
+
+The Ink Well opens the Spindle arc of the [[Threadbare Plot]]. Under Null's first Denial, *Not*, the Well's springs are running thin, and writers across *Threadbare* have begun copying old books instead of writing new ones. Guided by the LoomWarden [[Whim]], the StoryWeaver helps the [[InkKeepers]] hide their ink from the [[InkDrinkers]] and gets the whole Well singing *The Stopper Song* again. Among the [[ReedKin]]'s standing stones they find the trail of If's Spindle, which runs underground with the Well's deepest spring, out to [[The Sea of Sagas]], and on to Spindrift in [[The Imagine Isles]].
+
+---
+
 ## Connections
 
 - [[ReedKin]] - the ancient reed people who first wrote with the Well's ink
