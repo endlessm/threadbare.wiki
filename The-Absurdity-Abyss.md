@@ -15,4 +15,4 @@ It is here, on the highest of those floating peaks, that the Observatory of the 
 - [[The Void]] - the existential threat to Threadbare
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
