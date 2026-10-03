@@ -14,6 +14,7 @@
 | **Leaves behind** | WormHoles, known to Threadlings as plot holes |
 | **Sacred Element** | Imagination (proposed) |
 | **Associated with** | [[The EverLasting Library]], [[Page SpineStitch]], [[Figment LooseEnd]], [[The Remnant Realms]], [[The Allegory Abyss]], [[StoryQuests]] |
+| **Credit** | Sean Kelly, IntoFilm |
 
 ## Overview
 
