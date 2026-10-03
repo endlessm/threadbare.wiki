@@ -116,7 +116,7 @@ Monks of the Humming Hem are Attuned like all their kin, and move through the sa
 - [[Hushrooms]] - watchful fungi that warn of danger
 - [[The Musician]] - the wandering player of the Song Sanctuaries
 - [[The Void]] - the existential threat to Threadbare
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[Threadlings]] - the people of Threadbare
 - [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
 - [[HummingBells]], [[GatherGrass]] and [[SalveSallows]] - the singing plants of the Sanctuaries
