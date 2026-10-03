@@ -53,7 +53,7 @@ When a Weft Wind suddenly turns about without warning, sailors call it a *Plot T
 
 ## Geography
 
-**The Hem Harbour** - The western waterfront of Frays End, where the city's streets run down to the sea. Its quays are lined with sail-menders, rope-knitters, story-sellers, and a small, very busy shop that sells nothing but bottles for messages. Most voyages on the Sea of Sagas begin and end here.
+**The Hem Harbour** - The western waterfront of Frays End, where the city's streets run down to the sea. Its quays are lined with sail-menders, rope-knitters, story-sellers, and a small, very busy shop that sells nothing but bottles for messages. Most voyages on the Sea of Sagas begin and end here, and it is the home port of the Ferries of Fable.
 
 **The Last Lighthouse** - A tall, stitched tower on the headland above the Hem Harbour, and the last light a ship sees as it leaves Frays End behind. Its keepers shine a single line of story out across the water every night, a different one each time, so that sailors far out at sea can always find their way home by following the thread of it. Travellers bound for the [[Mythical Meadows|The Mythical Meadows]] say that everything beyond the Last Lighthouse is a different kind of story altogether.
 
@@ -71,9 +71,34 @@ When a Weft Wind suddenly turns about without warning, sailors call it a *Plot T
 
 The [[Imagine Isles|The Imagine Isles]] are the Sea of Sagas' most famous and most mysterious passengers. Sailors call them *If's Scraps*, the offcuts of a world If is still deciding on, and say they must have been washed out to the Tattered Hem on some great tide at the very beginning of the Great Weaving.
 
-The Isles can only be reached by sea, and the ferry captains of the Hem Harbour will take a StoryWeaver out and back, though most will warn them to hold on tight when crossing a Cliffhanger, and never, ever to wish for anything out loud on the way. The Dev Archipelago, a small, separate group of islands within the Isles dedicated to game development education, is no exception. Its ferries land at the Selvedge Strand, the one shore of the Isles that never drifts.
+The Isles can only be reached by sea, and the only passage there is aboard the Ferries of Fable (see below), whose Tideteller captains will take a StoryWeaver out and back, though most will warn them to hold on tight when crossing a Cliffhanger, and never, ever to wish for anything out loud on the way. The Dev Archipelago, a small, separate group of islands within the Isles dedicated to game development education, is no exception. Its ferries land at the Selvedge Strand, the one shore of the Isles that never drifts.
 
 The Dev Archipelago is the reason many young Threadlings first set eyes on the Isles. [[Venture]] herself, the Elder of the Isles, crosses the Sea of Sagas more often than any other Elder, and it is said she has ridden every kind of wave there is, including one Tall Tale that she swears was taller than the WeaveWatch Wale.
+
+---
+
+## The Ferries of Fable
+
+The only way to the Imagine Isles is aboard the **Ferries of Fable**, the small fleet of Tideteller ferries that sail from the Hem Harbour of Frays End. And no one aboard a Ferry of Fable simply crosses the sea. On the way, they live through an entire story.
+
+A Ferry of Fable does not steer around the waves. It sails straight into them. As soon as the Last Lighthouse drops below the horizon, the ferry rides out onto a wave, and its passengers find themselves inside that wave's story, from the first line to the last. One crossing might be a voyage to the edge of every map in search of a fallen star. The next might be a race against a storm with a hold full of runaway wishes, or a long, slow drift through a Ballad that rhymes all the way to shore. No two crossings are ever the same story, and no passenger is ever told in advance which story they will get.
+
+### Sea Monsters
+
+A crossing is never short of them. The Kraken of Chapter Nine reaches its great knitted arms over the rail, looking for a story it has not heard yet. The Sulking Serpent coils around the hull and will not let go until somebody makes it laugh. More than one island has turned out to be a sleeping turtle that would very much rather not be woken. Every sea monster on the Ferries of Fable can be outwitted, befriended, sung to sleep or told a better tale, and none is ever harmed. Most of them, the Tidetellers say, only wanted company.
+
+### Pirates
+
+The most famous pirates on the Sea of Sagas are the **Plot Pirates**, who sail a patchwork galleon called the *Twist Ending* under a black flag stitched with a question mark. They board ferries not for gold, but for endings. Unless a passenger can beat them at a riddle, a sea shanty or a duel of tall tales, the Plot Pirates will make off with the end of the story, and everyone aboard will have to make up a new one. Their captain, **Bess BlackBinding**, has never lost a duel of tall tales, though she has been known to cheat. Nobody aboard is ever hurt. A Plot Pirate's cutlass is a quill, and their cannon fire confetti.
+
+### Grand Adventures
+
+Between the monsters and the pirates there is always an adventure: a treasure map that redraws itself whenever someone looks away, a mutiny settled by a vote and a pie, a night becalmed on top of a Cliffhanger, an island that is not on any chart, a rescue by a passing pod of Tomewhales. The story always ends, and the ferry always arrives.
+
+However long the story feels, and some passengers swear they were at sea for a year and a day, a Ferry of Fable always docks at the Selvedge Strand on the evening tide of the day it set sail. Its passengers step ashore with salt in their hair and a story they have lived, and the Tidetellers write it into the ferry's logbook. The journey home is a different story again. No one is ever lost overboard, and no ferry ever sinks. The story always brings its passengers home.
+
+> "You don't take a Ferry of Fable to get somewhere. You take it to have been somewhere." <br>
+-- Captain Maren CableKnit, Harbourmaster of the Hem Harbour
 
 ---
 
@@ -126,13 +151,14 @@ The Tidetellers have learned the only cure there is. When a boat drifts into the
 
 The Sea of Sagas is the great western sea of *Threadbare*, and the water that lies between Frays End and the Imagine Isles. It gives the world a sense of scale and adventure: the feeling that beyond the harbour wall there is always another story waiting to break.
 
-In the main narrative, the Sea of Sagas is the route to the Imagine Isles and the Dev Archipelago, and a natural setting for voyages, sea-crossings, set pieces on the water, and encounters with the creatures of the deep. The Slack offers a gentle, sea-going form of Void threat, in which the answer is always to tell a story together.
+In the main narrative, the Sea of Sagas is the route to the Imagine Isles and the Dev Archipelago, and a natural setting for voyages, crossings aboard the Ferries of Fable, set pieces on the water, and encounters with the creatures of the deep. The Slack offers a gentle, sea-going form of Void threat, in which the answer is always to tell a story together.
 
 ## For Contributors
 
 The Sea of Sagas is a playful, open setting for StoryQuests and LoreQuests alike, and every wave is an invitation. A few guidelines:
 
 - **Every wave is a story.** A quest set at sea can drop the StoryWeaver into the story of a single wave, and each wave type (Epic, Ballad, Fable, Limerick, Tall Tale, Cliffhanger, Riddle, Lullaby) suggests its own style of quest.
+- **Every crossing is a story.** A voyage aboard the Ferries of Fable is a ready-made StoryQuest: a self-contained adventure that begins at the Hem Harbour and ends at the Selvedge Strand. Sea monsters are outwitted or befriended, never harmed. Pirates steal endings, not treasure. Everyone arrives on the evening tide.
 - **Stories from every shore.** Because the sea carries stories from one land to another, it is a natural home for sea stories and seafaring folklore from every culture of Earth, retold in *Threadbare*'s own voice.
 - **Creatures of the deep are gentle.** The sea's creatures may be enormous, mysterious, mischievous, or a little bit spooky in the fog, but they are never cruel, and they are never hurt. Nothing is hunted, netted, or harmed. See the [[Content Guidelines]].
 - **No one is ever lost at sea.** Boats may be becalmed in the Slack, spun round by a Riddle, or stranded at the top of a Cliffhanger, but the sea always brings its travellers home. Boats may be taken by the Void, gently and in the world's own language, but never wrecked, sunk, or drowned.
