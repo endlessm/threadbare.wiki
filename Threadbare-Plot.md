@@ -36,7 +36,7 @@ The StoryWeaver finds their way to **Frays End**, the last bastion of hope again
 
 The StoryWeaver's first deep encounter with what the Void is, and what it is not, comes through **Frith FrayWalker's Letter**, the final words of the Elder who walked into the Void. Before the StoryWeaver sets out, they find the Elder **Yearn** at the water's edge in Frays End, where she sets a lantern on the water each evening for the lost Lucent Lakes. The WishWisps, born of those Lakes and unable to go home, have always gathered around her. But since the Void began its spread, many have been scattered: lost and dimming in the Void-touched places beyond Frays End, too frightened or too faint to find their way back. In **Gather the Scattered Wisps**, the StoryWeaver seeks them out, one by one, and guides each home to Yearn's shore. When the last is gathered, one Wisp chooses to travel with the StoryWeaver as a companion. Wisps almost never give away their wishes, for each one dims their light until it slowly rekindles, but because Yearn has vouched for the StoryWeaver, their Wisp offers them the same power it offers her: its wishes, freely given, whenever they are needed.
 
-Out across the Sea of Sagas, reached only by boat from the Hem Harbour of Frays End, lie the **Imagine Isles**, where the StoryWeaver can learn, practise, and play at any time.
+Out across the Sea of Sagas, reached only aboard the Ferries of Fable from the Hem Harbour of Frays End, lie the **Imagine Isles**, where the StoryWeaver can learn, practise, and play at any time.
 
 ### Act Two: The Three Recoveries
 
