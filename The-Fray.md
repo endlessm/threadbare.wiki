@@ -74,7 +74,7 @@ Follow the [Naming Conventions](Naming-Conventions): Fray names should be compou
 - [[Null]] - who weaves them on the Last Loom
 - [[The Last Loom]] - the loom on which they are woven
 - [[The Fraying]] - the ever-encroaching borderland of the Void, where Null sets them loose
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[The Void]] - the existential threat to Threadbare
 - [[The Observatory of the Unseen]] - the University's observatory, before Null took it
 - [[MemoryMoths]] - Null's creatures that eat memory
