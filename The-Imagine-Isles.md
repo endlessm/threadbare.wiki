@@ -93,13 +93,13 @@ Within the Imagine Isles lies a small, separate group of islands with a purpose 
 
 Venture created the Dev Archipelago in one small corner of the Isles, inviting learners not only from *Threadbare*, but from all possible worlds. It is the one place in *Threadbare* where the world openly acknowledges that visitors from elsewhere come to call.
 
-### The Selvedge Strand and the Bridge
+### The Selvedge Strand
 
 Unlike the rest of the Isles, the Dev Archipelago does not drift free. It is held in place by the **Selvedge Strand**, the sandy shore at its heart. A selvedge is the finished edge of a cloth, woven so that it will not fray. The Strand is the one edge of the Isles that holds its shape, so learners arrive there, return there, and set out from there.
 
-The Dev Archipelago is also the only part of the Isles joined to Frays End by land. A single bridge runs from the Selvedge Strand all the way back across the Sea of Sagas to Frays End, and a signpost at its foot points the way home. Venture imagined the bridge herself, and it is exactly as long as it needs to be: however far the Isles have drifted, the crossing always takes a single walk. The rest of the Imagine Isles can only be reached by sea.
+Like every part of the Imagine Isles, the Dev Archipelago can only be reached by boat. Ferries set out from the Hem Harbour of Frays End and sail west across the Sea of Sagas to the Selvedge Strand, and because the Strand holds its shape, it is the one landing on the Isles that every captain can find, however far the rest of the Isles have drifted. A signpost at the end of its jetty points the way home.
 
-Some journeys begin on the Dev Archipelago itself, with Frays End still far off. On those journeys the bridge lies broken, and the Archipelago is home, the place where every quest begins and ends.
+Some journeys begin on the Dev Archipelago itself, with Frays End still far off across the sea. On those journeys the Archipelago is home, the place where every quest begins and ends.
 
 ### The Islands of the Archipelago
 
@@ -134,7 +134,7 @@ The Imagine Isles are a real place in *Threadbare*, and should be written as one
 
 **The Imagine Isles** as a whole are a region of the wider game and its lore. Like every other region, they hold stories, dangers and wonders to be explored and restored, and they are open to LoreQuests and StoryQuests alike. They carry If's temperament more than any other region, and the StoryWeaver's allies of Imagination feel most at home there. They are reached by sea, across the Sea of Sagas.
 
-**The Dev Archipelago** is a specific, separate group of islands within the Isles, with its own purpose: game development education. It is *Threadbare*'s practice ground, where players and contributors learn how the game is built, and are invited to build anything they can imagine with it. In the language of the world, the other regions are the cloth. The Dev Archipelago is the swatch. In the main narrative, it is an optional destination reached across the bridge from Frays End: a place a StoryWeaver can visit at any time to learn, relearn, or simply play.
+**The Dev Archipelago** is a specific, separate group of islands within the Isles, with its own purpose: game development education. It is *Threadbare*'s practice ground, where players and contributors learn how the game is built, and are invited to build anything they can imagine with it. In the language of the world, the other regions are the cloth. The Dev Archipelago is the swatch. In the main narrative, it is an optional destination reached by boat from the Hem Harbour of Frays End: a place a StoryWeaver can visit at any time to learn, relearn, or simply play.
 
 ---
 
@@ -173,7 +173,7 @@ A Threadling who lives on the Isles is an **Imagine Islander**. The cheerful loc
 - [[Muse]] - Keeper of the StoryQuests, who waits on the Selvedge Strand
 - [[Core Threads]] - Imagination
 - [[The Sea of Sagas]] - the sea the Isles drift upon, far to the West
-- [[Frays End]] - joined to the Dev Archipelago by the only fixed bridge
+- [[Frays End]] - whose Hem Harbour ferries sail out to the Selvedge Strand
 - [[The Fraying]] - whose tattered hem runs out to sea as the Tattered Hem
 - [[The Void]] - whose deep currents run beneath the drift
 - [[The Mythical Meadows]] - the Isles' dreaming cousin on the mainland
