@@ -71,7 +71,7 @@ When a Weft Wind suddenly turns about without warning, sailors call it a *Plot T
 
 The [[Imagine Isles|The Imagine Isles]] are the Sea of Sagas' most famous and most mysterious passengers. Sailors call them *If's Scraps*, the offcuts of a world If is still deciding on, and say they must have been washed out to the Tattered Hem on some great tide at the very beginning of the Great Weaving.
 
-Most travellers reach the Isles by sea, and the ferry captains of the Hem Harbour will take a StoryWeaver out and back, though most will warn them to hold on tight when crossing a Cliffhanger, and never, ever to wish for anything out loud on the way. The one exception is the Dev Archipelago, a small, separate group of islands within the Isles dedicated to game development education. It alone is joined to Frays End by a bridge, which runs across the Sea of Sagas to the Selvedge Strand, and which Venture imagined to be exactly as long as it needs to be.
+The Isles can only be reached by sea, and the ferry captains of the Hem Harbour will take a StoryWeaver out and back, though most will warn them to hold on tight when crossing a Cliffhanger, and never, ever to wish for anything out loud on the way. The Dev Archipelago, a small, separate group of islands within the Isles dedicated to game development education, is no exception. Its ferries land at the Selvedge Strand, the one shore of the Isles that never drifts.
 
 The Dev Archipelago is the reason many young Threadlings first set eyes on the Isles. [[Venture]] herself, the Elder of the Isles, crosses the Sea of Sagas more often than any other Elder, and it is said she has ridden every kind of wave there is, including one Tall Tale that she swears was taller than the WeaveWatch Wale.
 
