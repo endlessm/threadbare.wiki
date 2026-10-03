@@ -157,6 +157,6 @@ In conversation she also uses homelier measures: a kettle, a yawn, a sigh, a lon
 - [[Once]] - the FirstSpun of Memory, the Weaver
 - [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[The Void]] - the existential threat to Threadbare
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[The Obscurists]] - Null's followers
 - [[The World of Threadbare]] - the three Creators of the Great Weave
