@@ -70,6 +70,6 @@ For contributors, Halcyon is the right voice for histories, golden ages, anniver
 - [[Maud MendWell]] - whose cottage finds her more often than it should
 - [[Noria NeedleNest]] - High KnitWitch, and her seasonal tea companion
 - [[The LoomLight Festival]] - the brightest celebration she remembers
-- [[Hearth WickWeaver]] - with whom she will light the LoomLight again
+- [[Woal WickWeaver]] - with whom she will light the LoomLight again
 - [[Yearn]] - who remembers everything as further away than it is
 - [[Null]] - and the denials *None* and *Never*
