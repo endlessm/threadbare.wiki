@@ -77,7 +77,7 @@ For contributors, Storyvores are the right enemy for any quest about a community
 - [[HemsHollow]] - the border town whose stories they hunted
 - [[Ever]] - the FirstSpun of Spirit, whose gift they were woven to devour
 - [[The Void]] - whose work they were woven to hasten, and which unravels them too
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 
 ---
 
