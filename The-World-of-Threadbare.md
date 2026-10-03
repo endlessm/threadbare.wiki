@@ -146,7 +146,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the First
 - [[WonderWings]] - The butterflies of Threadbare. Their wings are patchwork, and no two are ever alike. Where WonderWings gather, the Weave is still whole.  
 - [[BobbleBleats]] - The sheep of Threadbare. Round, woolly and unhurried, their fleece is the source of much of the wool in Threadbare, and always grows back.  
 - [[SpindleHops]] - The rabbits of Threadbare. Quick and bouncing, they spin and hop across the meadows and hills.  
-- [[BookWorms]] - Worms that live in the fabric of the world and feed on narrative. The holes they leave behind are portals.  
+- [[BookWorms]] - Reading worms that leave holes in books. Through them, readers can peer and portal into the living worlds each book holds.  
 - [[CapyCorn]] - Capybaras with a single unicorn horn. Calm, gentle, and friends to every creature in Threadbare.  
 
 ### Flora and Fauna
