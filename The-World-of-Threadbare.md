@@ -116,7 +116,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the First
 - [[The Interstice]] - The gaps in the fabric of the Weave, where Null hid in exile. Not the Void.
 - [[The Last Loom]] - Null's loom in the Observatory of the Obscure, on which the Fray are woven. Known to scholars as the Loom of the Three Denials.
 - [[The Unbound Book]] - Knot's book, whose torn pages lie scattered across Threadbare.
-- [[The Dev Archipelago|The Imagine Isles]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Joined to Frays End by a single bridge. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
+- [[The Dev Archipelago|The Imagine Isles]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Reached only by boat across the Sea of Sagas, like the rest of the Isles. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 
 ### Key Events
 - [[The LoomLight Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
