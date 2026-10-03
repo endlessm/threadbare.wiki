@@ -98,6 +98,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the First
 - [[LoomLit]] - The lost island village of Lake Lucid, in the Lucent Lakes, and the origin of the Void itself. Consumed, and beyond reach.
 - [[HemsHollow]] - A small and shabby border town on the Fraying, its East Wall held against the Void by the EverAfters, travelling storytellers who stayed and have told stories in the town square, day and night, ever since.
 - [[LinenVille]] - A quiet, sun-bleached town of spinners and bleachers, where every history is folded neatly on the shelves of the Press, kept with great care and almost never told.
+- [[WeaveWater]] - A river town of weavers on the edge of the Fraying, whose looms once wove cloth for all of Threadbare. Home of the Calling House and the Sacred Sewing Machine, where every StoryWeaver is made. Now abandoned, with the Void closing in.
 
 ### Oceans, Seas, and Rivers
 - [[The Odyssey Ocean]] - A vast ocean to the East, beyond and bordering the SunSpun Sands, stretching past the edge of every map. The Sea of Sagas will tell you a story. The Odyssey Ocean will make you one. It has never kept a traveller, only kept them waiting.
