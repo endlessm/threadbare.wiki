@@ -8,4 +8,4 @@ LoreQuests are the main narrative of Threadbare. LoreQuests are crafted by the T
 - [[Once]] - the FirstSpun of Memory, the Weaver
 - [[Threadbare Plot]] - the main story of the game
 - [[StoryQuests]] - stories from every world, dominion of If
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
