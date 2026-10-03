@@ -17,7 +17,7 @@ In the StoryWeaver's journey, it is by helping Yearn, gathering the Wisps the Vo
 ## Connections
 
 - [[The Lucent Lakes]] - the lost lakes where the Void was born
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[The Void]] - the existential threat to Threadbare
 - [[Yearn]] - Keeper of What Is Missed, child of Once
 - [[Frays End]] - the last bastion of hope against the Void
