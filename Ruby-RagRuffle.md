@@ -63,4 +63,4 @@ This has not slowed Ruby down in the least. If anything, she seems to find a sil
 - [[Perrin PageSpun]] - cataloguer of the EverLasting Library
 - [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
 - [[Moss MothBane]] - Sister of the Order of the Humming Hem
-- [[StoryWeaver]] - the player, woven when the Weave has need
+- [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
