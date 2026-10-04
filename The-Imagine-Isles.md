@@ -4,7 +4,7 @@
 **Location:** Adrift in the [[Sea of Sagas|The Sea of Sagas]], far to the West of Frays End, on the Tattered Hem, where the sea frays into the deep currents of the Void. <br>
 **Core Thread:** Imagination <br>
 **Patron:** If, the Spinner of What Might Be <br>
-**Notable Places:** The Dev Archipelago, the Selvedge Strand, Maybe, Cloudspun Keep, Turvy, Wishwalk, Spindrift, the Blank Bolts <br>
+**Notable Places:** The Dev Archipelago, the Selvedge Strand, Maybe, Cloudspun Keep, Turvy, Wishwalk, the Blank Bolts <br>
 **Notable Inhabitants:** Venture (the Elder of the Isles), the Imaginary Islander, the String-Stealing Sheep <br>
 **Themes:** Imagination, Play, Wonder, Invention, Exploration <br>
 
@@ -42,7 +42,6 @@ The charted Isles include:
 - **Cloudspun Keep** - A tall, towering castle spun entirely from cloud, and home to the Isles' most ambitious dreamers. The castle has a different number of towers every morning, depending on how hard its residents imagined overnight.
 - **Turvy** - A steep, green island where the rivers flow uphill, the rain falls up, and the waterfalls spill into the sky. Visitors are advised to tie down their hats, and their tea.
 - **Wishwalk** - The island where wishes spoken aloud grow legs and walk away. Its hills are dotted with small, wandering wishes, grazing, dozing, or looking for the Threadlings who made them. Catching your own wish is harder than it sounds. They are very quick.
-- **Spindrift** - A small island at the very edge of the drift, beside the Blank Bolts, that turns slowly like a top, its shores trailing loose yarn into the sea. It is the one island almost nobody imagines any more, which is why [[Null]] chose it to hide If's Spindle. With the Spindle caught at its heart, Spindrift winds every new idea in the Isles into itself, so the Blank Bolts stay blank and the charted Isles begin to fade at the edges. See [[Threadbare Plot]].
 - **The Blank Bolts** - Out past the charted isles, where the Void's current runs slow, drift islands that are only bare, uncut cloth. Nothing is on them yet. Venture says these are the islands no one has imagined, and that each new StoryWeaver who comes to the Isles with a new idea gives one of them its first shape.
 
 The charted Isles are not a complete list, and are not meant to be. When something new is imagined, a new island tends to drift in with it.
@@ -133,7 +132,7 @@ The Archipelago also keeps an old weaver's habit alive: *turning the cloth*. Any
 
 The Imagine Isles are a real place in *Threadbare*, and should be written as one: they have a history, a geography, inhabitants, creatures, and a place in the struggle against the Void. They play two distinct roles, and it helps to keep them apart.
 
-**The Imagine Isles** as a whole are a region of the wider game and its lore. Like every other region, they hold stories, dangers and wonders to be explored and restored, and they are open to LoreQuests and StoryQuests alike. They carry If's temperament more than any other region, and the StoryWeaver's allies of Imagination feel most at home there. They are reached by sea, across the Sea of Sagas. In the [[Threadbare Plot]], the StoryWeaver sails to the Isles in the Spindle arc, to free If's Spindle from Spindrift with the help of [[Venture]]. The Dev Archipelago is not part of the main plot.
+**The Imagine Isles** as a whole are a region of the wider game and its lore. Like every other region, they hold stories, dangers and wonders to be explored and restored, and they are open to LoreQuests and StoryQuests alike. They carry If's temperament more than any other region, and the StoryWeaver's allies of Imagination feel most at home there. They are reached by sea, across the Sea of Sagas. In the [[Threadbare Plot]], the StoryWeaver sails to the Isles at the start of the arc for the Not Loom, where [[Venture]] shows them the Blank Bolts lying empty, because nothing new has drifted in for a year, and sets them on the trail to the Ink Well. The Dev Archipelago is not part of the main plot.
 
 **The Dev Archipelago** is a specific, separate group of islands within the Isles, with its own purpose: game development education. It is *Threadbare*'s practice ground, where players and contributors learn how the game is built, and are invited to build anything they can imagine with it. In the language of the world, the other regions are the cloth. The Dev Archipelago is the swatch. It sits outside the main narrative, as an optional destination reached aboard the Ferries of Fable from the Hem Harbour of Frays End: a place a StoryWeaver can visit at any time to learn, relearn, or simply play.
 
