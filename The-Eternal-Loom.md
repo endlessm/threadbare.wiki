@@ -20,7 +20,7 @@ Thousands of years later, the birth of the Void at LoomLit woke Null in the Inte
 
 ## Mending, Not Making
 
-Without its elements, the Loom can still mend. When an old story is found and brought back to it, the Loom stitches it back into the world, the world is healed, and the Void is held back. But it cannot renew. Nothing new is woven, nothing is reinvented, and the world no longer grows. The Loom is tended by all the Elders, and three empty sockets in its frame show where its elements once sat.
+Without its elements, the Loom can still mend. When an old story is found and brought back to it, the Loom stitches it back into the world, the world is healed, and the Void is held back. But it cannot renew. Nothing new is woven, nothing is reinvented, and the world no longer grows. The Loom is tended by all the Elders, and three makeshift sockets in its frame, patched by the LoomWardens, show where its elements once sat.
 
 In the [[Threadbare Plot]], the StoryWeaver destroys Null's three Denial Looms and brings the elements home. When all three are back in the Eternal Loom, it is whole again, and for the first time since Null's theft it weaves something new.
 
