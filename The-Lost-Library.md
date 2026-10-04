@@ -40,7 +40,7 @@ The Void eats at the edges of the islands along the way, and some crumble soon a
 
 The Library's roof has half fallen in, and its walls are cracked open to the sky, so that rain and starlight fall straight onto the stacks. Many of its shelves hold only empty covers, spines with nothing inside, eaten hollow by Storyvores. The books that remain are written in the Remnant hand.
 
-**The Afterthreads** drift between the stacks: tattered, ethereal traces of the readers who once filled the hall, the spirit of their lives so strong it stayed behind. **One of the Unnamed** stands at the great door, silent, pointing in. Neither speaks, but both point the StoryWeaver to what they need.
+**The Bygones** drift between the stacks: tattered, ethereal traces of the readers who once filled the hall, the spirit of their lives so strong it stayed behind. **One of the Unnamed** stands at the great door, silent, pointing in. Neither speaks, but both point the StoryWeaver to what they need.
 
 **The piles of last pages.** The Obscurists have made the Library their stronghold. The last pages they tear from books across *Threadbare*, including the EverLasting Library, are carried here and heaped among the stacks: a library of endings no one is allowed to read. Wherever a last page is taken, a book loses its ending, and any reader still inside it is left [[lost between the lines|BookWorms]], with no way home.
 
@@ -51,7 +51,7 @@ The Library's roof has half fallen in, and its walls are cracked open to the sky
 ## Puzzles of the Library
 
 - **The scattered catalogue.** The Library's catalogue cards are strewn across the drifting islands. Recovering them and putting the stacks back in order unlocks each wing in turn.
-- **Pointing the way.** At every fork and locked door, Afterthreads and the Unnamed point to the answer. Not every Afterthread remembers truly: some still point to where a shelf used to stand, and the StoryWeaver must learn to tell a true memory from a stale one.
+- **Pointing the way.** At every fork and locked door, Bygones and the Unnamed point to the answer. Not every Bygone remembers truly: some still point to where a shelf used to stand, and the StoryWeaver must learn to tell a true memory from a stale one.
 - **Reading the pictures.** Doors are sealed with symbols in the Remnant hand, and opened by matching them to the sketches and etchings found around the Library.
 - **Finishing what was started.** BookWorms wait beside unfinished books throughout the Library. Finishing a story opens a WormHole shortcut between the drifting islands.
 
@@ -94,8 +94,8 @@ The Lost Library ends the arc for the Never Loom in Act Two of the [[Threadbare 
 ## For Contributors
 
 - **The library of a people who did not last.** Every corner should hint at the lives of those who read here: a pair of spectacles left on a desk, a child's drawing tucked into a book.
-- **Read through pictures.** The Remnant hand cannot be read, so clues come from sketches, etchings, symbols, and the pointing of Afterthreads.
-- **Afterthreads are lingering spirit, not the departed.** Never describe them as the dead or as ghosts of the dead.
+- **Read through pictures.** The Remnant hand cannot be read, so clues come from sketches, etchings, symbols, and the pointing of Bygones.
+- **Bygones are lingering spirit, not the departed.** Never describe them as the dead or as ghosts of the dead.
 - **Endings win.** Storyvores and BookBelly are driven off by finished stories, never harmed. See [[Content Guidelines]].
 
 ---
