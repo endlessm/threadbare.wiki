@@ -1,6 +1,6 @@
 # 🧵 Founding Fabric One - The World of Threadbare
 
-**[[Threadbare Plot]]** - The first full plot for the main body of the game: the three stolen tools of the First Loom, the LoomWardens, Null, and the StoryWeaver's journey.
+**[[Threadbare Plot]]** - The first full plot for the main body of the game: the Eternal Loom and its three stolen elements, Null's three Denial Looms, and the StoryWeaver's journey.
 
 ---
 
@@ -52,7 +52,7 @@ The FirstSpun are the three ultimate beings of Threadbare, the Creators of the G
 ---
 
 ## The Elders
-The Elders of the Eternal Loom, the first of all Threadlings, woven on the First Loom by the FirstSpun and guardians of the Eternal Loom, but not bound to it. There are nine Elders, three children of each FirstSpun, and before them all, Null. Each Elder is a child of one FirstSpun in particular, and is known by a single name. Only [[Frith FrayWalker]] carries a second, given by Threadlings for the Fraying she walked. See [[The Elders]].
+The Elders of the Eternal Loom, the first of all Threadlings, woven on the Eternal Loom by the FirstSpun and its guardians, but not bound to it. There are nine Elders, three children of each FirstSpun, and before them all, Null. Each Elder is a child of one FirstSpun in particular, and is known by a single name. Only [[Frith FrayWalker]] carries a second, given by Threadlings for the Fraying she walked. See [[The Elders]].
 
 **The LoomWardens, Keepers of the Eternal Loom:** [[Whim]] (Imagination), [[Echo]] (Memory), and [[Vigil]] (Spirit).
 
@@ -70,7 +70,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the First
 - [[Yearn]] - Keeper of What Is Missed, Elder of the Lucent Lakes, Mother of Wisps
 
 **Children of Ever (Spirit)**
-- [[Vigil]] - LoomWarden of Spirit, who has never once left the Loom untended. Keeper of Ever's Shuttle until it was stolen.
+- [[Vigil]] - LoomWarden of Spirit, who has never once left the Loom untended. Keeper of the empty socket where Ever's Shuttle once sat.
 - [[Frith FrayWalker]] - Elder of the Fraying, Lost to the Void.
 - [[Kindle]] - Joiner of kin, who stitches strangers into communities.
 
@@ -114,7 +114,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the First
 - [[The Canopy of Curiosity]] - The circus of the Performance Playa, and the one tent there that never changes shape. Behind each curtain around its ring waits a story from a different culture, and a home for StoryQuests alongside the EverLasting Library. 
 - [[The Diwan Dunes]] - A StoryQuest region dedicated to stories of Arabic culture from the world of Earth.
 - [[The Interstice]] - The gaps in the fabric of the Weave, where Null hid in exile. Not the Void.
-- [[The Last Loom]] - Null's loom in the Observatory of the Obscure, on which the Fray are woven. Known to scholars as the Loom of the Three Denials.
+- [[The Denial Looms]] - Null's three looms, the Not Loom, the None Loom and the Never Loom, built from the elements stolen from the Eternal Loom and hidden in fortresses in the Ink Well, the Remnant Realms and the Song Sanctuaries. The Fray are woven on them.
 - [[The Unbound Book]] - Knot's book, whose torn pages lie scattered across Threadbare.
 - [[The Dev Archipelago|The Imagine Isles]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Reached only aboard the Ferries of Fable across the Sea of Sagas, like the rest of the Isles, living through an entire story on the way. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 
@@ -140,7 +140,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the First
 - [[InkDrinkers]] - Mosquito-like creatures, woven by Null, that swarm in from the Fraying to drain the ink from books, leaving them blank and empty - starving the Imagination of the world.
 - [[Storyvores]] - Savage, goblin-like creatures, woven by Null, made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
 - [[Woeverns]] - Long, low, wyvern-like creatures of drooping grey felt, woven by Null, that breathe a grey mist of woe until nothing seems worth the bother.
-- [[MemoryMoths]] - Plush, moth-like creatures with pages for wings, woven by Null on the Last Loom, that feed on memory. Enemies of the StoryWeaver.
+- [[MemoryMoths]] - Plush, moth-like creatures with pages for wings, woven by Null on the None Loom, that feed on memory. Enemies of the StoryWeaver.
 - [[Noddlings]] - Small, soft, sleepy creatures who live inside sleep itself, stitching the dreams they visit onto patches that are sewn into the Quiet Quilt of the Drowsy Downs.
 - [[Inklings]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
 - [[WonderWings]] - The butterflies of Threadbare. Their wings are patchwork, and no two are ever alike. Where WonderWings gather, the Weave is still whole.  
@@ -173,8 +173,8 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the First
 - [[CrochetCaps]] - Lacy white mushrooms of the Forgotten Forests, whose crochet patterns are never repeated.
 
 ### Factions and Houses
-- [[The Elders]] - Ancient story keepers woven on the First Loom by the FirstSpun, guardians of the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
-- [[The Fray]] - The Children of Null. Creatures woven by Null on the Last Loom, with the three stolen tools, and set loose along the Fraying to hasten the Void's work. Enemies of the StoryWeaver. 
+- [[The Elders]] - Ancient story keepers woven on the Eternal Loom by the FirstSpun, guardians of the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
+- [[The Fray]] - The Children of Null. Creatures woven by Null on the three Denial Looms, from the elements stolen from the Eternal Loom, and set loose along the Fraying to hasten the Void's work. Enemies of the StoryWeaver. 
 - [[ClothBorn Coven]] - The ancient and magical house of the High KnitWitches. Sanctuary of all manner of magical creatures. Led by the High KnitWitch Noria NeedleNest.  
 - [[InkKeepers]] - The merchants, miners, and hosts of Threadbare. Ancient custodians of the world's ink supply, and the quiet, indispensable backbone of its creative culture.
 - [[The Observists]] - Threadbare's scientific community. Theorists and thinkers. Researchers and academics. Housed at The University of the Unseen. 
