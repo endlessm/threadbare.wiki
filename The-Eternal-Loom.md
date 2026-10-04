@@ -4,19 +4,25 @@ The Eternal Loom is the slow, breathing heart of all creation - an ancient mecha
 
 ## The Loom of the FirstSpun
 
-The Eternal Loom is the loom of the FirstSpun, once called the First Loom. On it, If, Once and Ever wove life onto the Great Weave: first [[Knot|Null]], the only Elder woven by all three of them, and then the nine Elders who came after. It was made with three elements, one gift from each of the FirstSpun: **If's Spindle**, which spins new thread out of nothing; **Once's Warp Stones**, which set new threads in place; and **Ever's Shuttle**, which carries each thread across and binds it to last.
+The Eternal Loom is the loom of the FirstSpun, once called the First Loom. On it, If, Once and Ever wove the Great Weave itself (see [[The Great Weaving]]), and then life upon it: first [[Knot|Null]], the only Elder woven by all three of them, and in time the nine Elders who came after. It was made with three elements, one gift from each of the FirstSpun: **If's Spindle**, which spins new thread out of nothing; **Once's Warp Stones**, which set new threads in place; and **Ever's Shuttle**, which carries each thread across and binds it to last.
 
-The FirstSpun sent the Loom down to *Threadbare* with Knot, to oversee the new life of the world and make it perfect. The Loom is powered by stories, and for thousands of years it worked almost on its own. Every new story told anywhere in the world became new thread, and the Loom wove it into new life: new creatures, new peoples, new customs and whole new lands. The Song Sanctuaries were woven on it from a single new story.
+The FirstSpun sent the Loom down to *Threadbare* with Knot, to continue the creation of the world, and from then on it was called the Eternal Loom. The Loom is powered by stories, and it works almost on its own. Every new story told anywhere in the world became new thread, and the Loom wove it into new life: new creatures, new peoples, new customs and whole new lands. The Song Sanctuaries were woven on it from a single new story.
 
-## The Stripping of the Loom
+## Abandoned
 
-When the Song Sanctuaries arrived, Knot could not bear it. In the first of the Three Denials, Knot refused to weave another new thing, and became Not. Not tore the three elements out of the Eternal Loom, so that it could never make anything new again, and abandoned it (see [[The Undoing of Knot]]). The elements were never returned. Null later built the three [[Denial Looms|The Denial Looms]] from them.
+When Knot discovered the Song Sanctuaries, they could not bear it. In the first of the Three Denials, Knot refused to weave another new thing, became Not, and abandoned the Loom (see [[The Undoing of Knot]]). But the Loom, powered by stories, went on weaving without them. For thousands of years the world grew, and grew worn, until it was threadbare.
+
+In time, seeing that Knot no longer kept the world, the FirstSpun sent the nine Elders into the world, and three of them were set apart to keep the Loom and carry on its work: the **LoomWardens**, Keepers of the Eternal Loom - Whim for Imagination, Echo for Memory, and Vigil for Spirit.
+
+## The Theft of the Elements
+
+Thousands of years later, the birth of the Void at LoomLit woke Null in the Interstice. Null returned to Frays End and stole the Loom's three elements, and from them built the three [[Denial Looms|The Denial Looms]]. How Null took them from under the LoomWardens' hands is a wound the LoomWardens do not speak of.
 
 ## Mending, Not Making
 
-The FirstSpun sent the nine Elders down into the world, and three of them were set apart to keep the stripped Loom: the **LoomWardens**, Keepers of the Eternal Loom - Whim for Imagination, Echo for Memory, and Vigil for Spirit. They patched the Loom as well as they could, so that it could keep turning. It can still mend. When an old story is found and brought back to it, the Loom stitches it back into the world, the world is healed, and the Void is held back. But without its elements it cannot renew. Nothing new is woven, nothing is reinvented, and the world no longer grows. The Loom is tended by all the Elders, and three empty sockets in its frame show where its elements once sat.
+Without its elements, the Loom can still mend. When an old story is found and brought back to it, the Loom stitches it back into the world, the world is healed, and the Void is held back. But it cannot renew. Nothing new is woven, nothing is reinvented, and the world no longer grows. The Loom is tended by all the Elders, and three empty sockets in its frame show where its elements once sat.
 
-In the [[Threadbare Plot]], the StoryWeaver destroys Null's three Denial Looms and brings the elements home. When all three are back in the Eternal Loom, it is whole again, and for the first time since Knot's first Denial it weaves something new.
+In the [[Threadbare Plot]], the StoryWeaver destroys Null's three Denial Looms and brings the elements home. When all three are back in the Eternal Loom, it is whole again, and for the first time since Null's theft it weaves something new.
 
 ---
 
@@ -29,7 +35,7 @@ In the [[Threadbare Plot]], the StoryWeaver destroys Null's three Denial Looms a
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[Threadbare Plot]] - the main story of the game
-- [[Null]] - the Dark Elder, who stripped the Loom of its elements
+- [[Null]] - the Dark Elder, who abandoned the Loom and later stole its elements
 - [[The Denial Looms]] - the three looms Null built from the stolen elements
 
 ---
