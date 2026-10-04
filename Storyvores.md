@@ -63,7 +63,7 @@ The Never Loom, hidden in the Lost Library in the Remnant Realms, weaves Storyvo
 | **Gulpers** | Big and slow; they chew the edges of islands away | A trail of PomPuffs to lead them off |
 | **Chatterers** | Call the pack in with their chattering | Being dealt with first, for alone a Storyvore loses its nerve |
 
-The Library's guardian is a giant Storyvore, swollen with every ending in the Library (name to be decided). See [[The Denial Looms]] and [[The Lost Library]].
+The Library's guardian is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library, each head hungry for a different kind of story: spoken, written and pictured. See [[The Denial Looms]] and [[The Lost Library]].
 
 ## The Battle of HemsHollow
 
