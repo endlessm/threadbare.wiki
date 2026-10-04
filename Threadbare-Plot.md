@@ -51,25 +51,25 @@ The Weave has need of a StoryWeaver. And so, in WeaveWater, the Threadlings call
 ```mermaid
 flowchart TD
   subgraph B["The Beginning"]
-    B1["The Great Weaving<br/>The FirstSpun weave the Great Weave on the First Loom"] --> B2["Knot, the first Elder, is woven<br/>and sent to the Great Weave with the Eternal Loom"]
+    B1["The Great Weaving<br/>FirstSpun weave the<br/>Great Weave on<br/>the First Loom"] --> B2["Knot is woven<br/>and sent with<br/>the Eternal Loom"]
   end
   subgraph F["The Fall"]
-    F1["The First Denial: NOT<br/>Knot discovers the Song Sanctuaries, abandons the Loom and becomes Not"] --> F2["Thousands of years pass<br/>Not wanders; the world grows, and grows threadbare"]
-    F2 --> F3["The Elders are sent<br/>The LoomWardens keep the Eternal Loom"]
-    F3 --> F4["The Second Denial: NONE<br/>Echo fails; Not tears the pages from their book"]
-    F4 --> F5["The Third Denial: NEVER<br/>The KnitWitches cannot cast off the world; Not becomes Null"]
+    F1["First Denial: NOT<br/>Knot meets the<br/>Song Sanctuaries,<br/>abandons the Loom"] --> F2["Thousands of years<br/>Not wanders; the world<br/>grows threadbare"]
+    F2 --> F3["The Elders are sent<br/>LoomWardens keep<br/>the Eternal Loom"]
+    F3 --> F4["Second Denial: NONE<br/>Echo fails; Not tears<br/>pages from their book"]
+    F4 --> F5["Third Denial: NEVER<br/>KnitWitches refuse;<br/>Not becomes Null"]
   end
   subgraph X["The Exile"]
-    X1["Null disappears into the Interstice<br/>Thousands of years pass"]
+    X1["Null hides in<br/>the Interstice<br/>Thousands of years"]
   end
   subgraph R["The Return"]
-    R1["The Legacy of Bobbin Blench<br/>The Void is born; Null wakes"] --> R2["The Theft of the Elements<br/>Null steals them from the Eternal Loom at Frays End"]
-    R2 --> R3["The three Denial Looms<br/>hidden in fortresses; the Fray are woven"]
-    R3 --> R4["The Fall of the Observatory<br/>Null marches North and takes the Observatory of the Unseen"]
-    R4 --> R5["Many years pass<br/>The Void creeps towards Frays End; Null watches"]
+    R1["The Void is born<br/>Bobbin Blench, LoomLit<br/>Null wakes"] --> R2["Theft of the Elements<br/>stolen from the<br/>Eternal Loom"]
+    R2 --> R3["The Denial Looms<br/>hidden in fortresses;<br/>the Fray are woven"]
+    R3 --> R4["Fall of the Observatory<br/>Null marches North"]
+    R4 --> R5["Many years pass<br/>the Void creeps on;<br/>Null watches"]
   end
   subgraph S["The StoryWeaver"]
-    S1["The Last Calling<br/>The StoryWeaver is sewn on the Sacred Sewing Machine"] --> S2["The journey<br/>Find the stories, recover the elements, make the Loom whole"]
+    S1["The Last Calling<br/>StoryWeaver sewn on<br/>the Sacred Sewing<br/>Machine"] --> S2["The journey<br/>recover the elements,<br/>make the Loom whole"]
   end
   B2 --> F1
   F5 --> X1
