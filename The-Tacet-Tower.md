@@ -3,7 +3,7 @@
 **Built by:** The Attuned, long ago; silenced by [[Null]] <br>
 **Holds:** The None Loom, one of [[The Denial Looms]], and the stolen element Once's Warp Stones <br>
 **Creatures:** [[MemoryMoths]]: Flitters, Dusters and Pinners <br>
-**Guardian:** Murmer, a swarm of MemoryMoths <br>
+**Guardian:** Murmur, a swarm of MemoryMoths <br>
 **Status:** Silenced <br>
 
 > *"Silence isn't empty, little one. It's full of everything that's waiting to be sung. That Tower is the only silence I've ever heard that's truly empty."* <br>
@@ -94,13 +94,13 @@ The None Loom weaves many kinds of MemoryMoth, and all of them are disturbed by 
 
 ## The Guardian
 
-The guardian of the Tacet Tower is **Murmer**: not one moth, but thousands of small MemoryMoths moving together as one. Murmer gathers itself into shapes, and each shape attacks in a different way:
+The guardian of the Tacet Tower is **Murmur**: not one moth, but thousands of small MemoryMoths moving together as one. Murmur gathers itself into shapes, and each shape attacks in a different way:
 
 - **The Whirlwind**, which picks the StoryWeaver up and throws them.
 - **The Hammer**, which comes down to squash the StoryWeaver.
 - **The Giant Moth**, which slashes at the StoryWeaver.
 
-The only way to beat Murmer is with the Tower's bells. The StoryWeaver must free each bell from its felt, then ring the bells in the right order and at the right time, playing *The Curtain Call*. Pell PealKeeper hums the order. Every phrase that rings true disperses part of the swarm and weakens it, and Murmer re-forms smaller each time, changing its shape and its attack. A missed note gives the swarm time to gather again. When the last phrase rings out, Murmer can no longer hold together, and scatters into ordinary MemoryMoths that drift away down the valley.
+The only way to beat Murmur is with the Tower's bells. The StoryWeaver must free each bell from its felt, then ring the bells in the right order and at the right time, playing *The Curtain Call*. Pell PealKeeper hums the order. Every phrase that rings true disperses part of the swarm and weakens it, and Murmur re-forms smaller each time, changing its shape and its attack. A missed note gives the swarm time to gather again. When the last phrase rings out, Murmur can no longer hold together, and scatters into ordinary MemoryMoths that drift away down the valley.
 
 With the bells ringing again, the StoryWeaver destroys the None Loom, which unravels back to loose fibre, and takes Once's Warp Stones home to the Eternal Loom. As the bells ring out over the valley, the Hushrooms on the slopes light up again, one by one.
 
