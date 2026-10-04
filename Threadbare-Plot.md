@@ -126,11 +126,13 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 ## Key Characters
 
 - **The StoryWeaver** - the player; sewn on the Sacred Sewing Machine in [[WeaveWater]], at the Last Calling
+- **Arun ArrasWeave** - the Threadling of WeaveWater who sewed the final stitch of the Last Calling, and travels with the StoryWeaver to Frays End
 - **The LoomWardens** - [[Echo]] (Once), [[Whim]] (If), and [[Vigil]] (Ever), the Keepers of the Eternal Loom, from whom Null stole its elements, and who guide the three arcs
 - **[[Null]]** - the first Elder, woven as Knot, maker of the three Denial Looms, and the enduring antagonist
 - **[[The Obscurists]]** - Null's followers
 - **[[Frith FrayWalker]]** - Elder lost to the Void, met through her letter
 - **[[Venture]]** - Elder of the Imagine Isles, who sets the StoryWeaver on the trail of the Not Loom
+- **[[InkKeepers]]** - the keepers of the Ink Well, who give the StoryWeaver ink and water for the BlotWorks
 - **[[Rook RagRavel]]** - the Rag King, whose Tattered Troupe teaches the StoryWeaver their songs, and who leads them to the Song Sanctuaries, for a price
 - **[[Moss MothBane]]** - Sister of the Humming Hem, who knows the pitches MemoryMoths cannot bear
 - **[[Peg PomPocket]]** - the PomPuff Collector of HemsHollow, who teaches the StoryWeaver how to lure Storyvores
