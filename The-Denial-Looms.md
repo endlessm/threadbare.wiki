@@ -12,7 +12,7 @@
 
 ## Overview
 
-The Denial Looms are the three looms Null built from the elements they tore out of the Eternal Loom. Each is a twisted copy of the Eternal Loom, built around a single stolen element, and each is named for one of Null's Three Denials: **the Not Loom**, **the None Loom** and **the Never Loom**. Each weaves one of the three great kinds of [[The Fray]], and Null hid each one in a fortress in a different corner of *Threadbare*, so that together they would spread the Void faster than it could ever spread by neglect alone.
+The Denial Looms are the three looms Null built from the elements they stole from the Eternal Loom. Each is a twisted copy of the Eternal Loom, built around a single stolen element, and each is named for one of Null's Three Denials: **the Not Loom**, **the None Loom** and **the Never Loom**. Each weaves one of the three great kinds of [[The Fray]], and Null hid each one in a fortress in a different corner of *Threadbare*, so that together they would spread the Void faster than it could ever spread by neglect alone.
 
 | Denial Loom | FirstSpun | Stolen Element | Creatures | Region Hidden | Fortress |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@ The Denial Looms are the three looms Null built from the elements they tore out 
 
 ## How the Looms Were Made
 
-When Knot made the first Denial and became Not, they tore the three elements out of the Eternal Loom, so that it could never weave anything new again. They carried the elements with them into the Interstice, through the long exile that followed. When the birth of the Void at LoomLit drew Null back out, Null had found their purpose: not to stop the world growing, but to unmake it.
+When Knot made the first Denial and became Not, they abandoned the Eternal Loom, but left it whole. Thousands of years later, after the third Denial and the long exile in the Interstice, the birth of the Void at LoomLit woke Null, and Null found their purpose: not to stop the world growing, but to unmake it. Null returned to Frays End and stole the three elements from the Eternal Loom, so that it could never weave anything new again.
 
 On the Eternal Loom, the three elements had worked together, spinning new thread, setting it in place and binding it to last. Null split them apart. Each Denial Loom has only one element, and each does only one thing, turned against the gift it came from. The Spindle that once spun every new idea now spins only hunger for ideas. The Warp Stones that once held every memory in place now hold only forgetting. The Shuttle that once carried every thread onward now carries only endings. Null weaves from the last loose fibres that drift at the edge of the Fraying, the threads the world has almost let go.
 
@@ -109,7 +109,7 @@ The Never Loom stands in the great reading room. With every pass, Ever's Shuttle
 
 ## The Denial Looms and the StoryWeaver
 
-In the [[Threadbare Plot]], each Denial Loom is the goal of one of the three arcs of Act Two. Guided by a LoomWarden, the StoryWeaver must find each Loom's hidden fortress through a journey across *Threadbare*, defeat the guardian waiting there, destroy the Loom, and carry its element home to the Eternal Loom. When all three are destroyed and all three elements are home, the Eternal Loom is whole again, and can weave something new for the first time since Knot's first Denial.
+In the [[Threadbare Plot]], each Denial Loom is the goal of one of the three arcs of Act Two. Guided by a LoomWarden, the StoryWeaver must find each Loom's hidden fortress through a journey across *Threadbare*, defeat the guardian waiting there, destroy the Loom, and carry its element home to the Eternal Loom. When all three are destroyed and all three elements are home, the Eternal Loom is whole again, and can weave something new for the first time since Null stole its elements.
 
 ## For Contributors
 
