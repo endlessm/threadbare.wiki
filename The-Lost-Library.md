@@ -2,6 +2,8 @@
 **Region:** [[The Remnant Realms]] <br>
 **Built by:** Unknown, the people of the Remnant Realms <br>
 **Held by:** [[The Obscurists]] <br>
+**Holds:** The Never Loom, one of [[The Denial Looms]], and the stolen element Ever's Shuttle <br>
+**Creatures:** [[Storyvores]], in many kinds <br>
 **Status:** Ruined, drifting <br>
 
 *Not to be confused with [[The EverLasting Library]] in Frays End, the eternal repository of story.*
@@ -9,29 +11,91 @@
 > *"Every book in there has a beginning. That's the cruel part."* <br>
 -- Traveller's saying, on the Road of Second Chapters
 
+---
+
 ## Overview
 
-The Lost Library is the great library of the Remnant Realms, built by a people no one remembers, in an age before any record in *Threadbare*. Its shelves and reading rooms have broken away and scattered across dozens of drifting islands. Its ruined heart stands on the last and highest island of the Realms, anchored to nothing, circling slowly at the edge of the Unfinished Country. It is hidden, and hard to reach, and it is where Null keeps the Never Loom, one of the three [[Denial Looms|The Denial Looms]].
+The Lost Library is the great library of the Remnant Realms, built by a people no one remembers, in an age before any record in *Threadbare*. Its shelves and reading rooms have broken away and scattered across dozens of drifting islands. Its ruined heart stands on the last and highest island of the Realms, anchored to nothing, circling slowly at the edge of the Unfinished Country. It is hidden, and very hard to reach, and it is where Null keeps the Never Loom.
 
-## The Approach
+The Lost Library is *Never* made into a place: the library of a people who did not last, full of stories that will never be finished.
 
-No bridge or road reaches the Lost Library. The StoryWeaver must follow the shelves that have broken away from it, island by island, as you might follow pages blown from a book, and make the hardest chain of grapples in the Realms, timed for the moment the islands line up. The Void eats at the edges of the islands on the way, and Storyvores pour out to meet anyone who comes near.
+---
+
+## A Library Older Than Writing
+
+No one knows who built the Lost Library, or when. Everything in it is marked in the Remnant hand, a script no one living can read, and scholars of [[The University of the Unseen]] still argue over whether it is writing at all. What can be pieced together comes from pictures: sketches in the margins, etchings on the shelf-ends, carvings over the doors. They show a great hall at the heart of a city, full of people reading together, with a schoolhouse beside it and a lamplit street beyond. Whatever the Realms' people were, they loved this place. It was the last thing they built, and like everything else in the Realms, it was never finished.
+
+---
+
+## The Drift
+
+No bridge or road reaches the Lost Library. Around it, across the sky, drifts what has broken away from it: single shelves turning slowly in the wind, reading desks still set with an open book, a staircase that climbs to nothing, whole reading rooms hanging upside down. The StoryWeaver follows them inward, island by island, as you might follow pages blown from a book. The last stretch is the hardest chain of grapples in the Realms, timed for the brief moment the islands line up.
+
+The Void eats at the edges of the islands along the way, and some crumble soon after anyone lands on them. Storyvores pour out of the Library to meet anyone who comes near.
+
+---
 
 ## The Ruin
 
-The Library's roof has half fallen in, and its walls are cracked open to the sky. Many of its shelves hold only empty covers, spines with nothing inside, eaten hollow by Storyvores. The books that remain are written in the Remnant hand, which no one living can read. Afterthreads drift between the stacks, and one of the Unnamed stands at the door, silent, pointing in.
+The Library's roof has half fallen in, and its walls are cracked open to the sky, so that rain and starlight fall straight onto the stacks. Many of its shelves hold only empty covers, spines with nothing inside, eaten hollow by Storyvores. The books that remain are written in the Remnant hand.
 
-The Obscurists have made the Library their stronghold. The last pages they tear from books across *Threadbare*, including the EverLasting Library, are carried here and piled among the stacks: a library of endings no one is allowed to read.
+**The Afterthreads** drift between the stacks: tattered, ethereal memories of the readers who once filled the hall, so strong they stayed behind. **One of the Unnamed** stands at the great door, silent, pointing in. Neither speaks, but both point the StoryWeaver to what they need.
+
+**The piles of last pages.** The Obscurists have made the Library their stronghold. The last pages they tear from books across *Threadbare*, including the EverLasting Library, are carried here and heaped among the stacks: a library of endings no one is allowed to read. Wherever a last page is taken, a book loses its ending, and any reader still inside it is left [[lost between the lines|BookWorms]], with no way home.
+
+**The Grand BookWorm.** Beneath the Library, coiled in the rock of its island, lies a Grand BookWorm, still waiting for an ending.
+
+---
+
+## Puzzles of the Library
+
+- **The scattered catalogue.** The Library's catalogue cards are strewn across the drifting islands. Recovering them and putting the stacks back in order unlocks each wing in turn.
+- **Pointing the way.** At every fork and locked door, Afterthreads and the Unnamed point to the answer. Not every Afterthread remembers truly: some still point to where a shelf used to stand, and the StoryWeaver must learn to tell a true memory from a stale one.
+- **Reading the pictures.** Doors are sealed with symbols in the Remnant hand, and opened by matching them to the sketches and etchings found around the Library.
+- **Finishing what was started.** BookWorms wait beside unfinished books throughout the Library. Finishing a story opens a WormHole shortcut between the drifting islands.
+
+---
 
 ## The Never Loom
 
-The Never Loom stands in the Library's great reading room. With every pass, Ever's Shuttle carries another ending across its warp, so that every story near it stops short, and the Loom weaves another [[Storyvores|Storyvore]]. From here the packs spill out of the broken windows and across the Realms.
+The Never Loom stands in the Library's great reading room. With every pass, Ever's Shuttle carries another ending across its warp, so that every story near it stops short, and the Loom weaves another Storyvore. From here the packs spill out of the broken windows and across the Realms.
 
-Beneath the Library, coiled in the rock of its island, lies a Grand BookWorm, still waiting for an ending.
+---
+
+## Creatures of the Library
+
+The Never Loom weaves Storyvores of many kinds, shaped to hunt travellers who cross by grapple. (Working names.)
+
+| Kind | Behaviour | Driven off by |
+|---|---|---|
+| **Snippers** | Bite through grapple lines mid-swing | Swinging past fast, or a PomPuff to lure them from the anchor |
+| **Skippers** | Leap from island to island in pursuit | A story fragment finished aloud, which scatters the pack |
+| **Clingers** | Hang beneath islands and grab from below | Landing lightly, or a heavy landing to shake them loose |
+| **Gulpers** | Big and slow; they chew the edges of islands away | A trail of PomPuffs to lead them off |
+| **Chatterers** | Call the pack in with their chattering | Being dealt with first, for alone a Storyvore loses its nerve |
+
+---
+
+## The Guardian
+
+The guardian of the Lost Library (name to be decided) is a giant Storyvore, swollen with every ending in the Library, crouched beside the Never Loom. As the battle goes on it chews through the shelves, and the Library breaks apart around the StoryWeaver, balcony by balcony, stack by stack. Grappling between what still stands, the StoryWeaver gathers last pages from the Obscurists' piles and reads each ending aloud, because a Storyvore cannot bear a tale told all the way to its end. Every ending drives the guardian back. Last of all, the StoryWeaver pieces together the Remnant people's own story, scattered across the Library, and finishes it.
+
+The guardian drops everything and flees into the drifting Realms. The StoryWeaver destroys the Never Loom, which unravels back to loose fibre, and takes Ever's Shuttle home to the Eternal Loom. The finished story wakes the Grand BookWorm beneath the Library, which opens a WormHole straight home to Frays End.
+
+---
 
 ## In the Threadbare Plot
 
-The Lost Library is the end of the arc for the Never Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Vigil]]. Its guardian (name to be decided) is a giant Storyvore, swollen with every ending in the Library. As the battle goes on it chews through the shelves, and the Library breaks apart around the StoryWeaver, who must grapple between what still stands, gathering last pages from the Obscurists' piles and reading each ending aloud. Storyvores cannot bear a tale told all the way to its end. Last of all, the StoryWeaver pieces together the Remnant people's own story, and finishes it. The guardian flees into the drifting Realms. The StoryWeaver destroys the Never Loom and carries Ever's Shuttle home, and the finished story wakes the Grand BookWorm, which opens a WormHole straight home to Frays End.
+The Lost Library ends the arc for the Never Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Vigil]]. In [[HemsHollow]], [[Peg PomPocket]] teaches the StoryWeaver the PomPuff lure she used at the Battle of HemsHollow. From there they follow the broken Road of Second Chapters into the Remnant Realms, and grapple their way across the floating islands to the Library.
+
+---
+
+## For Contributors
+
+- **The library of a people who did not last.** Every corner should hint at the lives of those who read here: a pair of spectacles left on a desk, a child's drawing tucked into a book.
+- **Read through pictures.** The Remnant hand cannot be read, so clues come from sketches, etchings, symbols, and the pointing of Afterthreads.
+- **Afterthreads are memories, not the departed.** Never describe them as the dead or as ghosts of the dead.
+- **Endings win.** Storyvores and the guardian are driven off by finished stories, never harmed. See [[Content Guidelines]].
 
 ---
 
@@ -42,6 +106,8 @@ The Lost Library is the end of the arc for the Never Loom in Act Two of the [[Th
 - [[Storyvores]] - woven on the Never Loom
 - [[The Obscurists]] - who hold the Library
 - [[BookWorms]] - who wait beside every unfinished story
+- [[Peg PomPocket]] - whose PomPuff lure helps the StoryWeaver past the Storyvores
+- [[Ever]] - the FirstSpun of Spirit, whose Shuttle drives the Never Loom
 - [[The EverLasting Library]] - a different library entirely, at the heart of Frays End
 - [[Threadbare Plot]] - the StoryWeaver's journey
 
