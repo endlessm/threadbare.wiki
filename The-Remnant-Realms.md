@@ -1,4 +1,4 @@
-The Remnant Realms are older than any record in *Threadbare*. High in the air hang islands of land, each holding a fragment of a city that was never finished: half a hall still in its scaffolding, a doorway with no house behind it, a lone bench beneath a streetlamp that has never been lit. No one knows who built them, how, or why, only that it was long before the Loom Theft. They are all that remains of a fallen people, and their spirit lingers in every one of them.
+The Remnant Realms are the remains of a fallen city, older than any record in *Threadbare*. High in the air hang chunks of land, broken loose and floating, and on each stands a fragment of the city that was: a half-built hall still in its scaffolding, a lone bench beneath a streetlamp, a doorway with no house behind it, a scatter of belongings left exactly where their owners set them down. No one remembers who built the city, how, or why, only that it was long before the Loom Theft. The Realms are filled with the haunting memories of the people who lived there, and with something more: the city has ghosts.
 
 ---
 
@@ -7,57 +7,101 @@ The Remnant Realms are older than any record in *Threadbare*. High in the air ha
 | | |
 |---|---|
 | **Type** | Region |
-| **Known as** | The Unfinished Country |
+| **Known as** | The Unfinished Country, the Fallen City |
 | **Core Thread** | Spirit |
 | **Residents** | Afterthreads, the Unnamed, [[BookWorms]], and now [[The Obscurists]] and [[Storyvores]] |
-| **Notable places** | The Road of Second Chapters, the Schoolhouse Drift, the Last Bench, the Half-Built Citadels, [[The Lost Library]] |
+| **Notable places** | The Ruined Road, the Schoolhouse Drift, the Last Bench, the Half-Built Citadels, [[The Lost Library]] |
 | **Themes** | Lost Civilisations, Unfinished Stories, Endings, Patience |
 
 ---
 
-## The Unfinished Country
+## The Fallen City
 
-The Realms precede all written record. The histories of *Threadbare* say that written language was born at [[The Ink Well]], and that [[Rune]] cut the first marks in stone, and the histories may well be right, for no one remembers the Realms at all. What survives of their people survives only in pieces: torn letters, etchings, sigils, fading diaries and old sketchbooks. A schoolhouse lies broken across a cluster of drifting islands, its slates still chalked with lessons. A great library lies scattered through the sky. Everything left behind is marked in the **Remnant hand**, a script no one living can read. Scholars of [[The University of the Unseen]] still argue over whether it is writing at all, or something older, and so the Realms are mostly read through their pictures.
+The Remnant Realms precede all written record. The histories of *Threadbare* say that written language was born at [[The Ink Well]], and that [[Rune]] cut the first marks in stone, and the histories may well be right, for no one remembers the Realms at all. Whoever built the city, they were gone long before the Loom Theft, and long before anyone thought to write their story down.
 
-Nothing in the Realms was ever finished. Banners hang with half their emblems stitched. Bridges reach out from one island towards the next and stop in the air. A teacup sits on a table, set down mid-sip. The Realms are not the ruins of things that fell. They are the remains of things that were never completed, by a people who did not last long enough to complete them, and they have been waiting a very long time.
+What is left is a city in pieces. Its streets, squares, homes and halls have broken apart and drifted up into the sky, so that the Realms are now dozens upon dozens of floating chunks of land, some as large as a town square, some barely big enough to stand on. Each one holds a fragment of ordinary life, stopped mid-moment:
 
-Of the three [[Core Threads]], it is Spirit that runs richest through the Realms. Not the spirit of song, as in the Song Sanctuaries, but the spirit that carries a people onward: the will to build, to gather, to begin. The Realms' people had it in abundance, and it outlasted them. It lingers in every unfinished wall and every belonging left behind, and it is why Null hid the Never Loom, which carries only endings, here of all places.
+- a half-built house, its scaffolding still lashed to its walls
+- a lone bench beneath a streetlamp that has never been lit
+- a market stall with its awning still up and its shelves still stocked
+- a table set for supper, a teacup set down mid-sip
+- a child's toy left on a doorstep that leads nowhere
+- a bridge that reaches out towards the next chunk and stops in the air
+
+Nothing in the city was ever finished. It is not a ruin of things that fell, but the remains of things that were never completed, by a people who did not last long enough to complete them.
+
+Of the three [[Core Threads]], it is Spirit that runs richest through the Realms. Not the spirit of song, as in the Song Sanctuaries, but the spirit that carries a people onward: the will to build, to gather, to begin. The city's people had it in abundance, and it outlasted them. It lingers in every unfinished wall and every belonging left behind, and it is why Null hid the Never Loom, which carries only endings, here of all places.
 
 ---
 
-## The Afterthreads and the Unnamed
+## The Remnant Hand
 
-The Realms are haunted by their own past. Tattered, ethereal Threadlings drift between the islands, thin as worn cloth held up to the light. Threadlings call them **Afterthreads**: what is left of a story after the thread has gone. They are not the people who once lived here, but the spirit of their lives, so strong it stayed behind, and they have been held in the Remnants for as long as anyone knows.
+Everything the city's people left behind is marked in the **Remnant hand**, a script no one living can read. Scholars of [[The University of the Unseen]] still argue over whether it is writing at all, or something older. So the Realms are read through what they left: their pictures, their belongings, and their old stories, scattered in pieces across the sky.
 
-Among them walk the **Unnamed**, taller and stranger, of a shape that matches nothing else in *Threadbare*. No one knows what they are, or were.
+- **Torn letters.** Halves and quarters of letters, caught in railings and tucked under stones. Matching the torn edges of two halves found on different chunks is often the first step to understanding what happened in a place.
+- **Etchings.** Pictures cut into walls, doorframes and paving: faces, homes, gatherings, and the shapes of buildings as they were meant to look when finished.
+- **Symbols.** The same small marks, over and over, on doors, signposts and keys. Learning which symbol belongs to which place is how locked doors are opened.
+- **Fading diaries.** Whole lives in the Remnant hand, unreadable, but full of little drawings in the margins that tell the story anyway. The pages fade further the longer the Never Loom stands.
+- **Old sketchbooks.** The truest record of the city. Someone, long ago, sketched it street by street, and their sketchbooks are now the StoryWeaver's best map.
+- **The ruined schoolhouse.** Broken across a cluster of turning chunks, its slates still chalked with picture lessons, its desks still in their rows.
+- **The scattered library.** The city's great library, its shelves and reading rooms spread across dozens of floating chunks, its heart on the highest of all (see [[The Lost Library]]).
 
-Neither speaks. But both will turn to face a traveller, and point, and wait. Those who follow are led to clues: a page of a diary, a sketch of a door, the way across to the next island. Not every Afterthread remembers truly. Some still point to where a road used to go.
+---
+
+## The Ghosts of the Remnants
+
+The fallen city is haunted. Its ghosts have been held in the Remnants for as long as anyone knows, and they cannot leave: they drift to the very edge of a chunk and no further, as if the city itself were holding on to them. No one knows why. Some say they are waiting for the city to be finished. Others say they are waiting for someone to finish its story.
+
+The ghosts never speak. But they are not idle, and they are not hostile. They notice those who pass through the city, and they help them, in the only way they can: **they point**.
+
+### The Afterthreads
+
+Most of the ghosts are **Afterthreads**: tattered, ethereal Threadlings, thin as worn cloth held up to the light, their edges fraying into the air. They are not the people who once lived in the city, but the spirit of their lives, so strong it stayed behind. Each one still keeps to the habits of a life: one sweeps a doorstep that has no house behind it; one sits forever writing a letter that never ends; one stands in the ruined schoolhouse with a hand raised to a slate.
+
+When the StoryWeaver comes near, an Afterthread stops what it is doing, turns, and points: at a torn half of a letter, at a symbol over a door, at the next chunk across the gap, at the place in a sketchbook where a missing street should be. Sometimes it leads the way, drifting ahead and waiting. When the StoryWeaver finds what it was pointing at, the Afterthread nods, and fades a little, and goes back to its sweeping.
+
+Not every Afterthread remembers truly. Some point to where a road used to run, or a bridge used to stand, long before the city broke apart. Learning to tell a true memory from a stale one is part of crossing the Realms.
+
+### The Unnamed
+
+Among the Afterthreads walk the **Unnamed**: taller and stranger, of a shape that matches nothing else in *Threadbare*. No one knows what they are, or were. Some believe they were the city's builders; others, its guardians; others, something that came after. They are rare, and found only at the city's great thresholds: at the foot of the Half-Built Citadels, on the Last Bench, at the door of the Lost Library. Where an Afterthread points to the next step, an Unnamed points to the next mystery, and its clues open the biggest doors in the Realms.
 
 ---
 
 ## Places of the Realms
 
-### The Road of Second Chapters
+### The Ruined Road
 
-An old road that once wound through the whole country, now broken into pieces that drift apart. Every milestone has a first line carved into it, and nothing beneath.
+The great road that once wound through the whole city, now broken into pieces that drift apart in the sky. The StoryWeaver enters the Realms along it, grappling from one broken stretch to the next. Its milestones still stand, each carved with a first line in the Remnant hand and nothing beneath it.
 
 ### The Schoolhouse Drift
 
-A ruined schoolhouse, spread across a cluster of slowly turning islands, its slates still chalked with picture lessons in the Remnant hand.
+The ruined schoolhouse, spread across a cluster of slowly turning chunks. Its slates still hold picture lessons in the Remnant hand, and an Afterthread still stands at the front of the class.
 
 ### The Last Bench
 
-A single island holding a lone bench beneath an unlit streetlamp. One of the Unnamed sits here, as though waiting for someone to light it.
+A single chunk holding a lone bench beneath an unlit streetlamp. One of the Unnamed sits here, as though waiting for someone to light it.
 
 ### The Half-Built Citadels
 
-The great fortresses of the Realms, each the beginning of a tale of kings, queens, sieges and long-lost heirs that no one ever told to the end. Their scaffold towers lean against one another like old friends keeping each other upright, and their courtyards are full of statues halfway out of the stone.
+The great fortresses of the city, each the beginning of a tale of kings, queens, sieges and long-lost heirs that no one ever told to the end. Their scaffold towers lean against one another like old friends keeping each other upright, and their courtyards are full of statues halfway out of the stone.
 
 ### The Lost Library
 
 *Main article: [[The Lost Library]]*
 
-The Realms' great library, its shelves and reading rooms broken off and scattered across dozens of drifting islands. Its ruined heart stands on the last and highest island of all, hardest of all to reach. It is not, and never was, the [[EverLasting Library|The EverLasting Library]].
+The city's great library, its shelves and reading rooms broken off and scattered across dozens of floating chunks. Its ruined heart stands on the last and highest chunk of all, hardest of all to reach. It is not, and never was, the [[EverLasting Library|The EverLasting Library]].
+
+---
+
+## Crossing the Realms
+
+The Realms are crossed by **precision grappling**, from chunk to chunk, across gaps with nothing beneath them but the Void.
+
+- **The Void** creeps up from beneath the Realms and eats at the edges of the chunks. Some crumble soon after anyone lands on them, turning whole stretches into timed runs.
+- **Storyvores**, woven on the Never Loom, hunt the Realms in packs of many kinds, shaped to hunt travellers who cross by grapple (see [[Storyvores]]).
+- **Directional puzzles.** At forks in the Ruined Road and across scattered clusters of chunks, the ghosts point the way, and the StoryWeaver must follow, and learn which ghosts remember truly.
+- **Locked-door puzzles.** Doors, gates and chests are sealed with symbols in the Remnant hand. The ghosts point to the clues that open them: the other half of a torn letter, an etching that matches the seal, a page of a sketchbook showing what lies behind.
 
 ---
 
@@ -75,21 +119,19 @@ The Realms make a natural home for [[The Obscurists]], who believe every story i
 
 The last pages the Obscurists tear from books across the world, including the EverLasting Library, are carried here and piled among the Library's stacks: a library of endings no one is allowed to read. Wherever a last page is taken, a book loses its ending, and any reader still inside it is left [[lost between the lines|BookWorms]], with no way home.
 
-The Void is here too. It creeps up from beneath the islands and eats at their edges, and some islands crumble soon after anyone lands on them.
-
 ---
 
 ## In the Threadbare Plot
 
-The Remnant Realms hide the Never Loom, the goal of one of the three arcs of Act Two of the [[Threadbare Plot]]. Guided by the LoomWarden [[Vigil]], and armed with the PomPuff lure that [[Peg PomPocket]] used at the Battle of HemsHollow, the StoryWeaver crosses the Realms along the broken Road of Second Chapters. The journey is one of precision grappling from island to island, while the Void eats the ground away and packs of Storyvores of many kinds try to stop them. Afterthreads and the Unnamed point the way, through a series of directional puzzles and locked doors. At the Lost Library, the StoryWeaver drives off its guardian, the three-headed Storyvore BookBelly, destroys the Never Loom, recovers the stolen last pages, and carries Ever's Shuttle home to the Eternal Loom.
+The Remnant Realms hide the Never Loom, the goal of one of the three arcs of Act Two of the [[Threadbare Plot]]. Guided by the LoomWarden [[Vigil]], and armed with the PomPuff lure that [[Peg PomPocket]] used at the Battle of HemsHollow, the StoryWeaver enters the Realms along the Ruined Road and crosses them by precision grappling, while the Void eats the ground away and packs of Storyvores try to stop them. The ghosts of the city, the Afterthreads and the Unnamed, point the way through directional puzzles and locked doors. At the Lost Library, the StoryWeaver drives off its guardian, the three-headed Storyvore BookBelly, destroys the Never Loom, recovers the stolen last pages, and carries Ever's Shuttle home to the Eternal Loom.
 
 ---
 
 ## For Contributors
 
-- **Every island is a fragment.** A place in the Realms should feel like one piece of a larger life: a room, a street corner, a belonging left behind.
-- **Read the Realms through pictures.** The Remnant hand cannot be read, so clues come from sketches, etchings, symbols, and the pointing of Afterthreads.
-- **Afterthreads are lingering spirit, not the departed.** They are never described as the dead or as ghosts of the dead. See [[Content Guidelines]].
+- **Every chunk is a fragment of a life.** A place in the Realms should feel like one moment of an ordinary day, stopped: a room, a street corner, a belonging left behind.
+- **Read the Realms through pictures.** The Remnant hand cannot be read, so clues come from sketches, etchings, symbols, torn letters and the pointing of ghosts.
+- **The ghosts help, silently.** Afterthreads and the Unnamed never speak and never harm. They point, lead and wait. They are the spirit of the city's people, never described as the dead. See [[Content Guidelines]].
 - **Endings open doors.** Finishing a story always gives a BookWorm somewhere new to go, so a finished quest in the Realms should open a new way through the world.
 - **A natural home for learners' work.** Unfinished stories are an ideal invitation for contributors to write endings of their own.
 
@@ -97,7 +139,7 @@ The Remnant Realms hide the Never Loom, the goal of one of the three arcs of Act
 
 ## Connections
 
-- [[The Lost Library]] - the Realms' ruined library, and the fortress of the Never Loom
+- [[The Lost Library]] - the city's ruined library, and the fortress of the Never Loom
 - [[BookWorms]] - who wait beside every unfinished story
 - [[The Obscurists]] - who have made the Lost Library their stronghold
 - [[Storyvores]] - woven on the Never Loom
