@@ -9,7 +9,7 @@ The Remnant Realms are the remains of a fallen city, older than any record in *T
 | **Type** | Region |
 | **Known as** | The Unfinished Country, the Fallen City |
 | **Core Thread** | Spirit |
-| **Residents** | Afterthreads, the Unnamed, [[BookWorms]], and now [[The Obscurists]] and [[Storyvores]] |
+| **Residents** | Bygones, the Unnamed, [[BookWorms]], and now [[The Obscurists]] and [[Storyvores]] |
 | **Notable places** | The Ruined Road, the Schoolhouse Drift, the Last Bench, the Half-Built Citadels, [[The Lost Library]] |
 | **Themes** | Lost Civilisations, Unfinished Stories, Endings, Patience |
 
@@ -54,17 +54,17 @@ The fallen city is haunted. Its ghosts have been held in the Remnants for as lon
 
 The ghosts never speak. But they are not idle, and they are not hostile. They notice those who pass through the city, and they help them, in the only way they can: **they point**.
 
-### The Afterthreads
+### The Bygones
 
-Most of the ghosts are **Afterthreads**: tattered, ethereal Threadlings, thin as worn cloth held up to the light, their edges fraying into the air. They are not the people who once lived in the city, but the spirit of their lives, so strong it stayed behind. Each one still keeps to the habits of a life: one sweeps a doorstep that has no house behind it; one sits forever writing a letter that never ends; one stands in the ruined schoolhouse with a hand raised to a slate.
+Most of the ghosts are **Bygones**: tattered, ethereal Threadlings, thin as worn cloth held up to the light, their edges fraying into the air. They are not the people who once lived in the city, but the spirit of their lives, so strong it stayed behind. Threadlings call them Bygones, for they belong to days long gone by. Each one still keeps to the habits of a life: one sweeps a doorstep that has no house behind it; one sits forever writing a letter that never ends; one stands in the ruined schoolhouse with a hand raised to a slate.
 
-When the StoryWeaver comes near, an Afterthread stops what it is doing, turns, and points: at a torn half of a letter, at a symbol over a door, at the next chunk across the gap, at the place in a sketchbook where a missing street should be. Sometimes it leads the way, drifting ahead and waiting. When the StoryWeaver finds what it was pointing at, the Afterthread nods, and fades a little, and goes back to its sweeping.
+When the StoryWeaver comes near, an Bygone stops what it is doing, turns, and points: at a torn half of a letter, at a symbol over a door, at the next chunk across the gap, at the place in a sketchbook where a missing street should be. Sometimes it leads the way, drifting ahead and waiting. When the StoryWeaver finds what it was pointing at, the Bygone nods, and fades a little, and goes back to its sweeping.
 
-Not every Afterthread remembers truly. Some point to where a road used to run, or a bridge used to stand, long before the city broke apart. Learning to tell a true memory from a stale one is part of crossing the Realms.
+Not every Bygone remembers truly. Some point to where a road used to run, or a bridge used to stand, long before the city broke apart. Learning to tell a true memory from a stale one is part of crossing the Realms.
 
 ### The Unnamed
 
-Among the Afterthreads walk the **Unnamed**: taller and stranger, of a shape that matches nothing else in *Threadbare*. No one knows what they are, or were. Some believe they were the city's builders; others, its guardians; others, something that came after. They are rare, and found only at the city's great thresholds: at the foot of the Half-Built Citadels, on the Last Bench, at the door of the Lost Library. Where an Afterthread points to the next step, an Unnamed points to the next mystery, and its clues open the biggest doors in the Realms.
+Among the Bygones walk the **Unnamed**: taller and stranger, of a shape that matches nothing else in *Threadbare*. No one knows what they are, or were. Some believe they were the city's builders; others, its guardians; others, something that came after. They are rare, and found only at the city's great thresholds: at the foot of the Half-Built Citadels, on the Last Bench, at the door of the Lost Library. Where an Bygone points to the next step, an Unnamed points to the next mystery, and its clues open the biggest doors in the Realms.
 
 ---
 
@@ -76,7 +76,7 @@ The great road that once wound through the whole city, now broken into pieces th
 
 ### The Schoolhouse Drift
 
-The ruined schoolhouse, spread across a cluster of slowly turning chunks. Its slates still hold picture lessons in the Remnant hand, and an Afterthread still stands at the front of the class.
+The ruined schoolhouse, spread across a cluster of slowly turning chunks. Its slates still hold picture lessons in the Remnant hand, and an Bygone still stands at the front of the class.
 
 ### The Last Bench
 
@@ -123,7 +123,7 @@ The last pages the Obscurists tear from books across the world, including the Ev
 
 ## In the Threadbare Plot
 
-The Remnant Realms hide the Never Loom, the goal of one of the three arcs of Act Two of the [[Threadbare Plot]]. Guided by the LoomWarden [[Vigil]], and armed with the PomPuff lure that [[Peg PomPocket]] used at the Battle of HemsHollow, the StoryWeaver enters the Realms along the Ruined Road and crosses them by precision grappling, while the Void eats the ground away and packs of Storyvores try to stop them. The ghosts of the city, the Afterthreads and the Unnamed, point the way through directional puzzles and locked doors. At the Lost Library, the StoryWeaver drives off its guardian, the three-headed Storyvore BookBelly, destroys the Never Loom, recovers the stolen last pages, and carries Ever's Shuttle home to the Eternal Loom.
+The Remnant Realms hide the Never Loom, the goal of one of the three arcs of Act Two of the [[Threadbare Plot]]. Guided by the LoomWarden [[Vigil]], and armed with the PomPuff lure that [[Peg PomPocket]] used at the Battle of HemsHollow, the StoryWeaver enters the Realms along the Ruined Road and crosses them by precision grappling, while the Void eats the ground away and packs of Storyvores try to stop them. The ghosts of the city, the Bygones and the Unnamed, point the way through directional puzzles and locked doors. At the Lost Library, the StoryWeaver drives off its guardian, the three-headed Storyvore BookBelly, destroys the Never Loom, recovers the stolen last pages, and carries Ever's Shuttle home to the Eternal Loom.
 
 ---
 
@@ -131,7 +131,7 @@ The Remnant Realms hide the Never Loom, the goal of one of the three arcs of Act
 
 - **Every chunk is a fragment of a life.** A place in the Realms should feel like one moment of an ordinary day, stopped: a room, a street corner, a belonging left behind.
 - **Read the Realms through pictures.** The Remnant hand cannot be read, so clues come from sketches, etchings, symbols, torn letters and the pointing of ghosts.
-- **The ghosts help, silently.** Afterthreads and the Unnamed never speak and never harm. They point, lead and wait. They are the spirit of the city's people, never described as the dead. See [[Content Guidelines]].
+- **The ghosts help, silently.** Bygones and the Unnamed never speak and never harm. They point, lead and wait. They are the spirit of the city's people, never described as the dead. See [[Content Guidelines]].
 - **Endings open doors.** Finishing a story always gives a BookWorm somewhere new to go, so a finished quest in the Realms should open a new way through the world.
 - **A natural home for learners' work.** Unfinished stories are an ideal invitation for contributors to write endings of their own.
 
