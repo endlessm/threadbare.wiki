@@ -26,7 +26,7 @@ flowchart LR
   end
   subgraph S["The StoryWeaver"]
     direction TB
-    S1["The Last Calling<br/>StoryWeaver sewn on<br/>the Sacred Sewing<br/>Machine"] --> S2["The journey<br/>recover the elements,<br/>make the Loom whole"]
+    S1["Summons for a<br/>StoryWeaver: sewn on<br/>the Sacred Sewing<br/>Machine"] --> S2["The journey<br/>recover the elements,<br/>make the Loom whole"]
   end
   B --> F
   F --> X
