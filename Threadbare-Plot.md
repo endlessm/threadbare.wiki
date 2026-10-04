@@ -70,7 +70,7 @@ The StoryWeaver is sewn on the Sacred Sewing Machine, in the Calling House of [[
 
 At the centre of **Frays End** stands the **Eternal Loom**, still turning, with three empty sockets where its elements once sat. There the StoryWeaver meets the LoomWardens, **Whim**, **Echo** and **Vigil**, and learns what Null took: the Loom can mend the world, but it can no longer make anything new.
 
-The StoryWeaver makes a home in the **EverLasting Library**, where Page SpineStitch gives them **Frith FrayWalker's Letter**, the last words of the Elder who walked into the Void, found floating beside the Tangled Temple in the Ink Well. It is their first deep encounter with what the Void really costs. At the water's edge, the Elder **Yearn** sets a lantern on the water each evening for the lost Lucent Lakes. In **Gather the Scattered Wisps**, the StoryWeaver crosses the Void-touched waters beyond Frays End to find the WishWisps the Void has scattered and guide each one home. One stays as their companion, and because Yearn vouches for them, it gifts them its wishes freely.
+The StoryWeaver makes a home in the **EverLasting Library**, where Page PaperPleat gives them **Frith FrayWalker's Letter**, the last words of the Elder who walked into the Void, found floating beside the Tangled Temple in the Ink Well. It is their first deep encounter with what the Void really costs. At the water's edge, the Elder **Yearn** sets a lantern on the water each evening for the lost Lucent Lakes. In **Gather the Scattered Wisps**, the StoryWeaver crosses the Void-touched waters beyond Frays End to find the WishWisps the Void has scattered and guide each one home. One stays as their companion, and because Yearn vouches for them, it gifts them its wishes freely.
 
 Act One ends with the LoomWardens' charge: find Null's three Denial Looms, destroy them, and bring the elements home.
 
@@ -115,7 +115,7 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 - **The Observist** - a scientist of the University of the Unseen, trapped in the Observatory of the Obscure (name in development)
 - **[[Bree ButtonBoon]]** - the Button Collector, met throughout the journey
 - **[[Rune]]** and **[[Muse]]** - keepers of the LoreQuests and StoryQuests
-- **[[Page SpineStitch]]** - Chief Librarian of the EverLasting Library, the StoryWeaver's home in Frays End
+- **[[Page PaperPleat]]** - Chief Librarian of the EverLasting Library, the StoryWeaver's home in Frays End
 - **[[Woal WickWeaver]]** - Lamplighter of Frays End and keeper of the Book of Keepers, who leads the LoomLight's return
 - **[[Yearn]]** - Keeper of What Is Missed, whose trust brings the Wisps to the StoryWeaver
 - **[[WishWisps]]** - scattered by the Void and gathered home; one becomes the StoryWeaver's companion, and gifts them its wishes
