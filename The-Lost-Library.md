@@ -10,7 +10,7 @@
 *Not to be confused with [[The EverLasting Library]] in Frays End, the eternal repository of story.*
 
 > *"Every book in there has a beginning. That's the cruel part."* <br>
--- Traveller's saying, on the Road of Second Chapters
+-- Traveller's saying, on the Ruined Road
 
 ---
 
@@ -87,7 +87,7 @@ BookBelly drops everything and flees into the drifting Realms. The StoryWeaver d
 
 ## In the Threadbare Plot
 
-The Lost Library ends the arc for the Never Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Vigil]]. In [[HemsHollow]], [[Peg PomPocket]] teaches the StoryWeaver the PomPuff lure she used at the Battle of HemsHollow. From there they follow the broken Road of Second Chapters into the Remnant Realms, and grapple their way across the floating islands to the Library.
+The Lost Library ends the arc for the Never Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Vigil]]. In [[HemsHollow]], [[Peg PomPocket]] teaches the StoryWeaver the PomPuff lure she used at the Battle of HemsHollow. From there they follow the Ruined Road into the Remnant Realms, and grapple their way across the floating islands to the Library.
 
 ---
 
