@@ -53,18 +53,7 @@ Null built the BlotWorks to drain the Ink Well and pull out its [[Inklings]], so
 
 **The StoryWeaver's tools.** The InkKeepers give the StoryWeaver two tools for the journey: ink, to write and draw things into existence, and clean water in stoppered bottles, to wash away redactions and drive off Smudgers.
 
-**Rescuing the Inklings.** Inklings are too small to see, but in the BlotWorks they show as a shimmer or glow in the ink, and each colour has its own temper. Freeing them is threaded through the whole rig, in many kinds of puzzle:
-
-- **Pipe routing.** Turning valves and swapping pipe sections to flush trapped Inklings back to the swamp instead of into the vats.
-- **Pressure balancing.** Evening out the pressure across linked tanks before opening them, or they burst and the Inklings scatter.
-- **Waking the sleepers.** Dull Inklings will not move until the StoryWeaver gives them an idea, by writing a word or telling a story into the vat: the oldest bargain in *Threadbare*.
-- **Stopping the separators.** Jamming a spinning drum at the right moment to free the Inklings caught in it.
-- **Clearing the filters.** Washing Inklings out of fine mesh sieves with water, without diluting them away.
-- **Red Inklings** are restless and dart off the moment they are freed, so they must be guided along fast, timed routes.
-- **Gold Inklings** are generous, and share their glow, lighting dark sections and powering dead machinery.
-- **Blue Inklings** are patient, and follow only a StoryWeaver who keeps still and quiet, making for stealth and escort past InkDrinkers.
-
-Every Inkling freed joins the StoryWeaver's ink, so the more they rescue, the stronger and longer-lasting the things they write and draw become. When the Not Loom falls, every rescued Inkling goes home to the swamp.
+**Rescuing the Inklings.** The StoryWeaver must rescue the captured Inklings from the holding vats, guiding them through a piping puzzle of pipes, valves, separators and filters to BookWorm Portals that carry them home. Every Inkling freed makes the StoryWeaver's ink stronger. See [[The BlotWorks]] for the gameplay notes.
 
 **The guardian** (name to be decided) is a vast, swollen InkDrinker queen, heavy with everything the BlotWorks has drained, coiled around the InkWheel at the summit of the Blotted Spire. She cannot be beaten by force, only diluted. As she thins, the ink in her chamber drops, and the fight changes around her: she moves from the pool to the feed channels to the nib slit, changing her tactics each time. When she runs clear, all the stolen ink pours out of her and back into the swamp, the coloured springs run again, and she shrinks to an ordinary InkDrinker and whines away into the mist. The InkWheel slows and stops.
 
