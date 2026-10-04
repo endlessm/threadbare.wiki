@@ -13,7 +13,7 @@ At its heart is a question of perception: what perfection is, and who decides. K
 
 ## The First Thread
 
-Knot was the first life on the Great Weave. They were woven on the First Loom, the loom of the FirstSpun, by If, Once and Ever together, each giving an equal thread of Imagination, Memory and Spirit, tied fast where the three threads met. Knot is the only Elder ever woven by all three FirstSpun together. Every Elder since has been woven on the First Loom too, but as the child of one.
+Knot was the first life on the Great Weave. They were woven on the Eternal Loom, the loom of the FirstSpun, once called the First Loom, by If, Once and Ever together, each giving an equal thread of Imagination, Memory and Spirit, tied fast where the three threads met. Knot is the only Elder ever woven by all three FirstSpun together. Every Elder since has been woven on the Eternal Loom too, but as the child of one.
 
 Knot was a beloved child. And Knot opened their eyes on a blank canvas. The Great Weave was new and empty: quiet, dark and still. Nothing rippled. Nothing frayed. Nothing needed mending. That first memory was imprinted on Knot more deeply than any other, and it never left them. Many Elders now believe it explains everything that followed: all the light, colour, noise and difference of the life that came after was measured, in Knot's mind, against that first stillness.
 
@@ -46,7 +46,7 @@ And slowly, Knot's belief twisted towards a new ideal: a world where silence and
 
 Then came the Song Sanctuaries. No one had asked for them. They were woven on the Eternal Loom from a single new story, and they arrived all at once: a whole land that sang. The plants sang, the animals sang, the people sang, and every song came with colour, so that the land was as loud to the eye as it was to the ear. None of it was in tune with anything Knot had made. It was the most alive place *Threadbare* had ever seen, and it pushed Knot beyond what they could bear.
 
-For the first time, Knot stood at the Eternal Loom and refused to weave the next story.
+For the first time, Knot stood at the Eternal Loom and refused to weave the next story. Then they tore out its three elements, If's Spindle, Once's Warp Stones and Ever's Shuttle, so that it could never weave anything new again.
 
 Of all the FirstSpun, Knot blamed If, because it was new ideas, new stories and new creations that seemed to have put the world beyond control. So Knot's first denial was aimed at If: **Not**, *for nothing new*. Knot, who bound, became Not, who refused.
 
@@ -54,9 +54,9 @@ Threadlings have their own story about it, passed down through the ages: that th
 
 ## The Elders Are Sent
 
-Shortly after Knot became Not, the FirstSpun decided that *Threadbare* would never again rest on a single pair of hands. They wove the Elders on the First Loom and sent them into the world: nine singular beings, each a child of one of the FirstSpun, each with a focus on one gift, each with their own way of tending the world.
+Shortly after Knot became Not, the FirstSpun decided that *Threadbare* would never again rest on a single pair of hands. They sent down the Elders, whom they had woven on the Eternal Loom after Knot, into the world: nine singular beings, each a child of one of the FirstSpun, each with a focus on one gift, each with their own way of tending the world.
 
-Not abandoned the Eternal Loom. They had no interest in its power to create through stories, for it had been creating the very chaos they could not bear. Three Elders were assigned to the Loom to continue its work: the LoomWardens, [[Whim]] for Imagination, [[Echo]] for Memory and [[Vigil]] for Spirit. They are its keepers still.
+Not abandoned the Eternal Loom. They had no interest in its power to create through stories, for it had been creating the very chaos they could not bear. Three Elders were assigned to the stripped Loom, and patched it so that it could go on mending the world from old stories, though it could never again make anything new: the LoomWardens, [[Whim]] for Imagination, [[Echo]] for Memory and [[Vigil]] for Spirit. They are its keepers still.
 
 ## The Second Denial: None
 
@@ -112,7 +112,7 @@ Or Knot will come and steal your dreams."
 
 After the longest exile, it was the LoomLight Festival at LoomLit, and the birth of the Void there, that drew Null back out. The Void was born by accident (see [[The Legacy of Bobbin Blench]]), from a very real lack of care, attention and community. Null had no hand in it. But Null saw it as a calling: what they had been waiting for all along. The Interstice was only a hiding place. The Void offered a permanent answer, and a perfect reset.
 
-So Null re-emerged. They stole the tools of the First Loom from the LoomWardens and built a loom of their own, which Null calls [[the Last Loom|The Last Loom]], and which the scholars of the University of the Unseen know as the Loom of the Three Denials. On it, Null weaves creatures to speed the Void's natural growth (see [[The Fray]]).
+So Null re-emerged. From the three elements they had torn from the Eternal Loom, and carried with them through the long exile, they fashioned three looms of their own, one for each Denial: the Not Loom, the None Loom and the Never Loom (see [[The Denial Looms]]). On them, Null weaves creatures to speed the Void's natural growth (see [[The Fray]]), and Null hid each Loom in a fortress in a different corner of *Threadbare*.
 
 ## Null's Heart
 
@@ -160,15 +160,15 @@ Still in development:
 ## Connections
 
 - [[Null]] - the Dark Elder, woven as Knot
-- [[If]], [[Once]], [[Ever]] - the FirstSpun, who wove Knot on the First Loom
+- [[If]], [[Once]], [[Ever]] - the FirstSpun, who wove Knot on the Eternal Loom
 - [[The Elders]] - the nine, woven after Knot became Not
-- [[The Eternal Loom]] - sent to Threadbare with Knot, and abandoned by them
-- [[Whim]], [[Echo]], [[Vigil]] - the LoomWardens, assigned to the Eternal Loom
+- [[The Eternal Loom]] - the loom of the FirstSpun, sent to Threadbare with Knot, then stripped and abandoned by them
+- [[Whim]], [[Echo]], [[Vigil]] - the LoomWardens, who patched the stripped Eternal Loom
 - [[The Song Sanctuaries]] - the land whose song drove Knot to the first denial
 - [[KnitWitches]] - keepers of continuity, who refused to cast off the Weave
 - [[The Unbound Book]] - Knot's book, its pages scattered across Threadbare
 - [[The Interstice]] - the gaps in the Weave, where Null hid in exile
-- [[The Last Loom]] - Null's loom, also called the Loom of the Three Denials
+- [[The Denial Looms]] - Null's three looms, made from the stolen elements
 - [[The Obscurists]] - who believe Null is building a perfect world
 - [[The Void]] - the permanent answer Null was waiting for
 - [[The Legacy of Bobbin Blench]] - the birth of the Void
