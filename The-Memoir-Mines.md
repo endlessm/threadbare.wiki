@@ -66,7 +66,7 @@ Somewhere in the Mines, halfway between the Lantern Rows and the Deep Seams, lie
 
 ## In the Threadbare Plot
 
-The Memoir Mines lie on the road to the None Loom in the [[Threadbare Plot]]. Guided by the LoomWarden [[Echo]], the StoryWeaver enters through [[LinenVille]], relights the Lantern Rows by telling stories aloud, and gathers the buttons of the Village Unmade until its name can be spoken. The MemoryMoths swarming through the Mines are not born there. Down in the Deep Seams, the StoryWeaver finds their trail leading out of the Mines altogether, to the None Loom in the Roofless Citadel of [[The Remnant Realms]] (see [[The Denial Looms]]). A page of [[The Unbound Book]] also lies somewhere in the Mines.
+The Memoir Mines lie on the road to the None Loom in the [[Threadbare Plot]]. Guided by the LoomWarden [[Echo]], the StoryWeaver enters through [[LinenVille]], relights the Lantern Rows by telling stories aloud, and gathers the buttons of the Village Unmade until its name can be spoken. The MemoryMoths swarming through the Mines are not born there. Here the StoryWeaver learns that the MemoryMoths come from the None Loom, hidden in the Tacet Tower in [[The Song Sanctuaries]] (see [[The Denial Looms]]). A page of [[The Unbound Book]] also lies somewhere in the Mines.
 
 ---
 
