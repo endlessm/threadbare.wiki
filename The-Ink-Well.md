@@ -164,7 +164,7 @@ The [[StoryWeaver]] who comes to the Ink Well must look carefully: every word st
 
 ## In the Threadbare Plot
 
-The Ink Well opens the Spindle arc of the [[Threadbare Plot]]. Under Null's first Denial, *Not*, the Well's springs are running thin, and writers across *Threadbare* have begun copying old books instead of writing new ones. Guided by the LoomWarden [[Whim]], the StoryWeaver helps the [[InkKeepers]] hide their ink from the [[InkDrinkers]] and gets the whole Well singing *The Stopper Song* again. Among the [[ReedKin]]'s standing stones they find the trail of If's Spindle, which runs underground with the Well's deepest spring, out to [[The Sea of Sagas]], and on to Spindrift in [[The Imagine Isles]].
+The Ink Well hides the Not Loom, one of Null's three [[Denial Looms|The Denial Looms]], in the **Blotted Spire**: a crooked tower of dried and cracking ink that has grown up through the roots of the Tangled Temple. The Spire drinks the Well's springs, and the Not Loom spins the stolen ink into [[InkDrinkers]]. This is why the springs of ink are running dry, and why writers across *Threadbare* have begun copying old books instead of writing new ones. In the [[Threadbare Plot]], the StoryWeaver reaches the Well on the trail from [[The Imagine Isles]], guided by the LoomWarden [[Whim]]. With the help of the [[InkKeepers]] and the clue in Frith FrayWalker's Letter, they find the Blotted Spire, defeat its guardian, destroy the Not Loom, and carry If's Spindle home to the Eternal Loom.
 
 ---
 
