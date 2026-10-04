@@ -3,7 +3,7 @@
 *Classification: Weave-dweller. Primary range: the EverLasting Library, Frays End. Diet: stories (borrowed, never kept).*
 
 > "Never interrupt a BookWorm mid-chapter. They will forgive you, but they will make a little tutting sound, and you will hear it for a week." <br>
--- Page SpineStitch - Chief Librarian of the EverLasting Library
+-- Page PaperPleat - Chief Librarian of the EverLasting Library
 
 | | |
 |---|---|
@@ -13,7 +13,7 @@
 | **Feeds on** | Finished stories, read one line at a time |
 | **Leaves behind** | WormHoles, known to Threadlings as plot holes |
 | **Sacred Element** | Imagination (proposed) |
-| **Associated with** | [[The EverLasting Library]], [[Page SpineStitch]], [[Figment LooseEnd]], [[The Remnant Realms]], [[The Allegory Abyss]], [[StoryQuests]] |
+| **Associated with** | [[The EverLasting Library]], [[Page PaperPleat]], [[Figment LooseEnd]], [[The Remnant Realms]], [[The Allegory Abyss]], [[StoryQuests]] |
 | **Credit** | Sean Kelly, IntoFilm - www.intofilm.org |
 
 ## Overview
@@ -113,7 +113,7 @@ Open threads to settle as the entry firms up:
 - **Dotlings** replaces *Inklings* as the name for young BookWorms, because Inklings are already canon as the microbial creatures of the Ink Well. Alternatives: *Commas*, *Bookmites*.
 - **The Bookbound.** Confirm the name for Threadlings lost inside books (alternatives: *the Well-Read*, *the Shelved*), and whether the Listeners are the right order to send in after them, or a new order of the Threadbare is needed.
 - **Grand BookWorms and world travel.** The Remnant Realms and Plot pages rely on a Grand BookWorm's WormHole opening the way North. This page keeps that as a rare power of Grand BookWorms only (reading the Great Weave itself). Confirm, or move the Plot's route North elsewhere.
-- **The Grand BookWorm beneath the EverLasting Library** needs a name. Candidates: *Marginalia*, *Errata*. (*Quarto* was considered but belongs to the SpineStitch line.)
+- **The Grand BookWorm beneath the EverLasting Library** needs a name. Candidates: *Marginalia*, *Errata*, *Quarto*.
 - **The StoryWeaver's companion BookWorm** needs a name. Candidates: *Spectacle*, *Dog-Ear*, *Pip* (for the full stop it hatched from).
 - **Sacred Element and patron.** Imagination is proposed, as every WormHole opens onto a world someone imagined. A link to [[If]] or to [[Muse]], Keeper of the StoryQuests, is worth considering.
 - **The world within a book** may need its own term.
@@ -123,7 +123,7 @@ Open threads to settle as the entry firms up:
 ## Connections
 
 - [[The EverLasting Library]] - the BookWorms' great nest
-- [[Page SpineStitch]] - Chief Librarian, long-suffering friend of the BookWorms
+- [[Page PaperPleat]] - Chief Librarian, long-suffering friend of the BookWorms
 - [[Figment LooseEnd]] - Curator of the Archive of the Unfinished
 - [[The Remnant Realms]] - home of unfinished stories, and patient BookWorms
 - [[The Allegory Abyss]] - cliffs of poetry, and smug BookWorms
