@@ -114,7 +114,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Canopy of Curiosity]] - The circus of the Performance Playa, and the one tent there that never changes shape. Behind each curtain around its ring waits a story from a different culture, and a home for StoryQuests alongside the EverLasting Library. 
 - [[The Diwan Dunes]] - A StoryQuest region dedicated to stories of Arabic culture from the world of Earth.
 - [[The Interstice]] - The gaps in the fabric of the Weave, where Null hid in exile. Not the Void.
-- [[The Denial Looms]] - Null's three looms, the Not Loom, the None Loom and the Never Loom, built from the elements stolen from the Eternal Loom and hidden in fortresses in the Ink Well, the Remnant Realms and the Song Sanctuaries. The Fray are woven on them.
+- [[The Denial Looms]] - Null's three looms, the Not Loom, the None Loom and the Never Loom, built from the elements stolen from the Eternal Loom and hidden in fortresses in the Ink Well, the Song Sanctuaries and the Remnant Realms. The Fray are woven on them.
 - [[The Unbound Book]] - Knot's book, whose torn pages lie scattered across Threadbare.
 - [[The Dev Archipelago|The Imagine Isles]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Reached only aboard the Ferries of Fable across the Sea of Sagas, like the rest of the Isles, living through an entire story on the way. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 
