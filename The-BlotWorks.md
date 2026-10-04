@@ -3,7 +3,8 @@
 **Region:** [[The Ink Well]] <br>
 **Built by:** [[Null]] <br>
 **Holds:** The Not Loom, one of [[The Denial Looms]], and the stolen element If's Spindle <br>
-**Creatures:** [[InkDrinkers]] and [[Smudgers]] <br>
+**Creatures:** [[InkDrinkers]] (Splugs, Sploads and Splats) and [[Smudgers]] <br>
+**Guardian:** The BlotQueen <br>
 **Status:** Active <br>
 
 > *"Ye'll hear it before ye see it. Clank and hiss and that whine underneath, and the water gone still as a held breath. If ye can hear the Black Mill, love, ye've already come too far."* <br>
@@ -128,14 +129,16 @@ The rescue is built around a piping puzzle that runs through the whole rig, grow
 
 ## Creatures of the BlotWorks
 
-- **[[InkDrinkers]].** Woven on the Not Loom, they swarm the rig in long, whining clouds, and come and go laden with drained ink.
+- **[[InkDrinkers]].** Woven on the Not Loom, they swarm the rig in long, whining clouds, and come and go laden with drained ink. Three kinds haunt the BlotWorks: **Splugs**, the regular InkDrinkers, which spit ink from their trunks; **Sploads**, bloated and slow, which explode when they get near the StoryWeaver, shaking the ground and throwing off their aim; and **Splats**, small and fast, which fly straight at the StoryWeaver and burst, briefly blotting out part of their view.
 - **[[Smudgers]].** Oily, slug-like Fray that breed in the sludge sumps and the wetter layers of the Spire, and leap at the StoryWeaver to smudge them out. Driven off by water.
 
 ---
 
 ## The Guardian
 
-The guardian of the BlotWorks (name to be decided) is a vast, swollen InkDrinker queen, heavy with everything the rig has drained, coiled around the InkWheel at the summit of the Blotted Spire. She cannot be beaten by force, only diluted. Bottle by bottle, the StoryWeaver thins her, and as she thins the ink in her chamber drops and the fight changes around her: she moves from the pool to the feed channels to the nib slit, changing her tactics each time, calling in swarms and Smudgers as she goes. When at last she runs clear, all the stolen ink pours out of her and back into the swamp, the coloured springs at the swamp's edge run again, and she shrinks to an ordinary InkDrinker and whines away into the mist. The InkWheel slows and stops.
+The guardian of the BlotWorks is the **BlotQueen**: a huge, bloated InkDrinker, heavy with everything the rig has drained, coiled around the InkWheel at the summit of the Blotted Spire. She has not one trunk but many, and every one of them spits ink. She can fire single drops of ink at the StoryWeaver, or fire and hold whole lines of ink right across the chamber. Wherever her ink lands it stays, in sticky puddles that slow the StoryWeaver to a crawl, so the summit grows harder to cross the longer the fight goes on. The StoryWeaver's grapple is their best friend here: swinging over the puddles and out of the path of her lines keeps them moving.
+
+She cannot be beaten by force, only diluted. Bottle by bottle, the StoryWeaver thins her, and as she thins the ink in her chamber drops and the fight changes around her: she moves from the pool to the feed channels to the nib slit, changing her tactics each time, and calling in Splugs, Sploads, Splats and Smudgers as she goes. When at last she runs clear, all the stolen ink pours out of her and back into the swamp, the coloured springs at the swamp's edge run again, and she shrinks to an ordinary InkDrinker and whines away into the mist. The InkWheel slows and stops.
 
 Then the StoryWeaver destroys the Not Loom, which unravels back to loose fibre, and takes If's Spindle home to the Eternal Loom.
 
