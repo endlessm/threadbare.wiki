@@ -19,7 +19,7 @@ Storyvores are savage, goblin-like creatures who hunt the frayed roads of *Threa
 
 Storyvores were long believed to be creatures of the Void, bursting out of it to raid the edges of the world. They are not. Nothing comes out of the Void: it makes nothing, and anything that passes into it is unravelled forever.
 
-Storyvores are among the Children of [[Null]]. On the Last Loom, in the Observatory of the Obscure, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using the three tools stolen from the LoomWardens. Each one is spun to a hunger for story, and like all the Fray will take any of the three gifts, but it favours Spirit above all. Null wove an enemy for each of the gifts the FirstSpun gave the world, and Storyvores are the enemy of Ever's gift, Spirit. They eat the stories that already exist, so that no one can read them and be inspired to live a better, more informed life, or to hope for a better future. They are Null's third denial, *Never*, made all mouth and belly: *nothing lasts*. The Void is drawn to absence, and a people who no longer have their stories to carry them forward are the easiest in *Threadbare* for it to take. Null sets the packs loose along the Fraying, and they find their own way inward, following the smell of telling.
+Storyvores are among the Children of [[Null]]. On the Never Loom, hidden in the Final Cadence in the Song Sanctuaries, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using Ever's Shuttle, torn from the Eternal Loom. Each one is spun to a hunger for story, and like all the Fray will take any of the three gifts, but it favours Spirit above all. Null wove an enemy for each of the gifts the FirstSpun gave the world, and Storyvores are the enemy of Ever's gift, Spirit. They eat the stories that already exist, so that no one can read them and be inspired to live a better, more informed life, or to hope for a better future. They are Null's third denial, *Never*, made all mouth and belly: *nothing lasts*. The Void is drawn to absence, and a people who no longer have their stories to carry them forward are the easiest in *Threadbare* for it to take. Null sets the packs loose along the Fraying, and they find their own way inward, following the smell of telling.
 
 ---
 
@@ -43,7 +43,7 @@ A town that never stops telling stories is a town that holds the Void at bay. It
 
 ## Keeping Them Away
 
-Storyvores cannot be ended for good, not while Null still holds the tools to weave more. But they can be driven off and outwitted, and like everything in *Threadbare*, they are not beyond the Void. Those who live near the Fraying rely on a few things:
+Storyvores cannot be ended for good, not while the Never Loom still stands to weave more. But they can be driven off and outwitted, and like everything in *Threadbare*, they are not beyond the Void. Those who live near the Fraying rely on a few things:
 
 - **Finish your stories.** A story told all the way to its end is whole, and the Fray have no way into things that are whole.
 - **Tell them loudly.** A Storyvore will not stay where a story is being told at the top of someone's voice, and a StoryWeaver who refuses to be quiet is the thing they fear most.
@@ -67,7 +67,7 @@ For contributors, Storyvores are the right enemy for any quest about a community
 
 ## Connections
 
-- [[Null]] - who weaves them on the Last Loom
+- [[Null]] - who weaves them on the Never Loom
 - [[The Fray]] - the Children of Null, of whom they are one
 - [[The Fraying]] - the ever-encroaching borderland of the Void, where Null sets them loose
 - [[InkDrinkers]] - Null's creatures that drain ink
