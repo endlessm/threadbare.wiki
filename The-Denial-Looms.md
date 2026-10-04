@@ -16,7 +16,7 @@ The Denial Looms are the three looms Null built from the elements they tore out 
 
 | Denial Loom | FirstSpun | Stolen Element | Creatures | Region Hidden | Fortress |
 |---|---|---|---|---|---|
-| **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] and [[Smudgers]] | [[The Ink Well]] | The Blotted Spire |
+| **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] and [[Smudgers]] | [[The Ink Well]] | The BlotWorks |
 | **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Song Sanctuaries]] | The Tacet Tower |
 | **The Never Loom** | [[Ever]] | Ever's Shuttle | [[Storyvores]] | [[The Remnant Realms]] | [[The Lost Library]] |
 
@@ -28,25 +28,43 @@ On the Eternal Loom, the three elements had worked together, spinning new thread
 
 Each Loom is hidden where its Denial already feels at home. *Not* hides in the Ink Well, where every new word in *Threadbare* begins. *None* hides in a silenced corner of the Song Sanctuaries, where a song that stops leaves nothing behind. *Never* hides in the Remnant Realms, the remains of a whole people who did not last.
 
-## The Not Loom: The Blotted Spire
+## The Not Loom: The BlotWorks
 
 *Element: If's Spindle. Creatures: InkDrinkers and Smudgers. Region: the Ink Well.*
 
-The Blotted Spire is a giant fountain pen, standing nib-up out of the roots of the Tangled Temple. Its barrel is the tower, its feed climbs the inside like a ridged channel, and the split nib is the summit. Its roots reach down into the Temple and drink the Well, the way a pen fills its reservoir.
+The **BlotWorks** is a vast ink extraction rig, built by Null deep in the swamp of the Ink Well, far beyond the punt routes and the InkKeepers' Keeps, where the mangroves close overhead and the black water goes perfectly still. Reaching it is a long and arduous journey that few ordinary Threadlings would ever attempt. The InkKeepers call it the Black Mill, and do not like to say even that too loudly.
 
-The Spire is wet and dry at once. Its outside is built in layers of dried ink, set like wax that has dripped and dripped, in bands of indigo, violet and blue-black. The oldest layers are dull and cracking. The newest are still soft, glossy and slick, with an oily sheen of purple and green where the light catches. Inside, wet ink climbs the feed channels, slow and oily, against all reason. Every wall is covered in writing: sigils, scribbles and symbols that no one can read, some in the old stitch-script of the Ink Well's standing stones, many of them redacted under heavy black bars. Across all that blue-black, the bright blotches left by feeding InkDrinkers are the most vivid colours in sight. The Spire is never truly quiet. InkDrinkers whine, unseen nibs scratch, the old layers creak as they crack, and somewhere wet ink is always bubbling in a channel or dripping from above.
+The BlotWorks rises out of the ink on iron stilts blackened by ink, a grim echo of the InkKeepers' own stilt-houses. It is a place of catwalks, gantries and ladders; of pipes, thick and dented and sweating ink at every joint; of levers, valves, stopcocks and pressure gauges whose needles never rest. Pump jacks shaped like giant dip pens nod endlessly into the swamp, and pipelines snake out from the rig across the swamp to every spring they can reach. Waste pipes spew bright splashes of hollow ink across the reeds. Everything is blue, purple and blue-black, slick with an oily sheen. The rig is never quiet: it clanks, hisses and groans, ink bubbles in its pipes and drips from every rail, and over it all comes the whine of InkDrinkers.
 
-Ink drawn up the feed spills out of the nib slit at the summit and pours down over the **InkWheel**, a great wheel built like a water wheel, slick and dripping and groaning as it turns. The InkWheel drives the Not Loom, which spins If's Spindle into InkDrinkers. As long as the Spire drinks, the wheel turns, and the Loom never stops.
+Null built the BlotWorks to drain the Ink Well and pull out its [[Inklings]], so that no new idea could ever reach a page. It is *Not* made into machinery. Pumps draw the ink up from the swamp. Separators spin the Inklings out of it. The Inklings are locked away in holding vats, where, with no ideas to feed them, they slowly grow dull and fall asleep. The drained ink is carried to the top of the **Blotted Spire**, the rig's great derrick, where it pours over the **InkWheel**, a great wheel built like a water wheel, which drives the Not Loom. The Not Loom spins If's Spindle into InkDrinkers, and the InkDrinkers fly out across *Threadbare*, drain pages, and carry the ink and its Inklings back to the BlotWorks. That is where the Inklings go.
 
-**The ascent.** The StoryWeaver climbs the Spire in five stages:
+**The Blotted Spire** is the final climb. It is built like a giant fountain pen, nib-up, its barrel the tower and its split nib the summit, in layers of wet and dry ink set like dripping wax, in bands of indigo, violet and blue-black. Its walls are covered in writing: sigils, scribbles and symbols that no one can read, many of them redacted under heavy black bars.
 
-1. **The Sump.** The roots and the Temple base, where the water has run clear. Ink sinks in clear water, so the StoryWeaver must find root and stone to write on.
-2. **The Barrel.** The waxy layers. Washing redaction bars with water reveals hidden sigils (the needle, spool, thimble, shears, crescent and disc of the standing stones), which must be matched to open sealed doors.
-3. **The Feed.** The ridged channels, where opening and blocking the flow of rising ink fills the right chambers and lifts the StoryWeaver on its surface.
-4. **The Drip Gallery.** Ink drips from above and sets like wax for a few heartbeats before it softens again, making a climb of timing and rhythm.
-5. **The Crossed-Out Hall.** Every line on the walls has been struck through mid-sentence. Writing each one a new ending opens the way to the summit.
+**The route.**
 
-**The guardian** (name to be decided) is a vast, swollen InkDrinker queen, heavy with every drop the Spire has drunk, coiled around the InkWheel. She cannot be beaten by force, only diluted. As she thins, the ink in her chamber drops, and the fight changes around her: she moves from the pool to the feed channels to the nib slit, changing her tactics each time. When she runs clear, all the stolen ink pours out of her and back down the Spire to the Well, the coloured springs at the swamp's edge run again, and she shrinks to an ordinary InkDrinker and whines away into the mist. The InkWheel slows and stops.
+1. **The Wellhead.** The stilt approach, beneath the nodding pump jacks, where InkDrinker swarms first rise to meet the StoryWeaver.
+2. **The Pump Deck.** Timing puzzles across moving pump arms and pistons.
+3. **The Separators.** Halls of great spinning drums that pull the Inklings out of the ink.
+4. **The Holding Vats.** A vast tank farm glowing faintly with captured Inklings, and the greatest rescue in the BlotWorks.
+5. **The Pressure Hall.** The pipework heart of the rig. Smudgers breed in the sludge sumps below.
+6. **The Blotted Spire.** The final climb, through the Barrel, the Feed, the Drip Gallery and the Crossed-Out Hall, to the InkWheel, the Not Loom and the guardian.
+
+**The StoryWeaver's tools.** The InkKeepers give the StoryWeaver two tools for the journey: ink, to write and draw things into existence, and clean water in stoppered bottles, to wash away redactions and drive off Smudgers.
+
+**Rescuing the Inklings.** Inklings are too small to see, but in the BlotWorks they show as a shimmer or glow in the ink, and each colour has its own temper. Freeing them is threaded through the whole rig, in many kinds of puzzle:
+
+- **Pipe routing.** Turning valves and swapping pipe sections to flush trapped Inklings back to the swamp instead of into the vats.
+- **Pressure balancing.** Evening out the pressure across linked tanks before opening them, or they burst and the Inklings scatter.
+- **Waking the sleepers.** Dull Inklings will not move until the StoryWeaver gives them an idea, by writing a word or telling a story into the vat: the oldest bargain in *Threadbare*.
+- **Stopping the separators.** Jamming a spinning drum at the right moment to free the Inklings caught in it.
+- **Clearing the filters.** Washing Inklings out of fine mesh sieves with water, without diluting them away.
+- **Red Inklings** are restless and dart off the moment they are freed, so they must be guided along fast, timed routes.
+- **Gold Inklings** are generous, and share their glow, lighting dark sections and powering dead machinery.
+- **Blue Inklings** are patient, and follow only a StoryWeaver who keeps still and quiet, making for stealth and escort past InkDrinkers.
+
+Every Inkling freed joins the StoryWeaver's ink, so the more they rescue, the stronger and longer-lasting the things they write and draw become. When the Not Loom falls, every rescued Inkling goes home to the swamp.
+
+**The guardian** (name to be decided) is a vast, swollen InkDrinker queen, heavy with everything the BlotWorks has drained, coiled around the InkWheel at the summit of the Blotted Spire. She cannot be beaten by force, only diluted. As she thins, the ink in her chamber drops, and the fight changes around her: she moves from the pool to the feed channels to the nib slit, changing her tactics each time. When she runs clear, all the stolen ink pours out of her and back into the swamp, the coloured springs run again, and she shrinks to an ordinary InkDrinker and whines away into the mist. The InkWheel slows and stops.
 
 ## The None Loom: The Tacet Tower
 
@@ -89,9 +107,9 @@ In the [[Threadbare Plot]], each Denial Loom is the goal of one of the three arc
 
 ## For Contributors
 
-- **Each Loom is a Denial made into a place.** The Blotted Spire is thirsty and crossed out, the Tacet Tower is silent and forgetting, and the Lost Library is all endings. Scenes set in or near a fortress should feel like the Denial it serves.
+- **Each Loom is a Denial made into a place.** The BlotWorks is thirsty and mechanical, the Tacet Tower is silent and forgetting, and the Lost Library is all endings. Scenes set in or near a fortress should feel like the Denial it serves.
 - **Each Loom weaves one kind of Fray.** InkDrinkers and Smudgers come from the Not Loom, MemoryMoths from the None Loom and Storyvores from the Never Loom. Other Fray, such as the [[Woeverns]], are said to be woven on them too.
-- **Each fortress has its own tools.** Ink and water in the Blotted Spire, sound in the Tacet Tower, and precision grappling in the Lost Library.
+- **Each fortress has its own tools.** Ink, water and Inkling rescue in the BlotWorks, sound in the Tacet Tower, and precision grappling in the Lost Library.
 - **A Loom can be destroyed. Null cannot.** Destroying a Denial Loom unravels it back to loose fibre and frees its element. The Fray it wove, guardians included, can be driven off and outwitted, but never cruelly harmed. See [[Content Guidelines]].
 
 ---
