@@ -79,7 +79,7 @@ Many mysteries remain even to the Threadbare themselves. No archivist has ever f
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
 - [[Page PaperPleat]] - Chief Librarian of the EverLasting Library
 - [[Rune]] - Keeper of the LoreQuests, child of Once
-- [[Figment LooseEnd]] - Curator of the Archive of the Unfinished
+- [[Figment FarFetched]] - Curator of the Archive of the Unfinished
 - [[Muse]] - Keeper of the StoryQuests, child of If
 - [[Perrin PageSpun]] - cataloguer of the EverLasting Library
 - [[The Elders]] - the Elders of the Eternal Loom
