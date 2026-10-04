@@ -45,7 +45,7 @@ It was a small thing, and it changed everything. A stone could not leave the swa
 
 Every story recovered by a StoryWeaver comes, in the end, across Rune's stone desk in the EverLasting Library. He reads it, checks it twice, and copies it, and copies it again, and sends the copies out, so that no story in *Threadbare* ever lives on a single page. The stories that belong to the canon of the world, he carves as well: a single line for each, cut into the stone tablets he carries, so that even if every page were lost, the shape of the story would remain.
 
-He works beside the Chief Librarian of the EverLasting Library, [[Page SpineStitch]], and beside the long line of SpineStitch librarians who came before her. The SpineStitches like to say that their family's habit of naming its children for the parts of a book began with the first page Rune ever wrote. Rune has never confirmed it. He has never denied it either, and he keeps a small, careful record of every SpineStitch who has ever held the post.
+He works beside the Chief Librarian of the EverLasting Library, [[Page PaperPleat]], and beside the long line of PaperPleat librarians who came before her. The PaperPleats like to say that their family's habit of naming its children for the written word began with the first page Rune ever wrote. Rune has never confirmed it. He has never denied it either, and he keeps a small, careful record of every PaperPleat who has ever held the post.
 
 ## Rune and Venture
 
@@ -88,7 +88,7 @@ For contributors, Rune is the face of the LoreQuests: the stories crafted by the
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[LoreQuests]] - the main narrative, dominion of Once
 - [[The EverLasting Library]] - where he keeps his stone desk
-- [[Page SpineStitch]] - Chief Librarian of the EverLasting Library
+- [[Page PaperPleat]] - Chief Librarian of the EverLasting Library
 - [[The Ink Well]] - where he wrote the first page
 - [[ReedKin]] - who carved in his tradition, and taught him to write
 - [[The WeaveWatch Wale]] - where his oldest waymarks are found
