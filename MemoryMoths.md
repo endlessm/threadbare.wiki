@@ -8,7 +8,7 @@ MemoryMoths are among the Children of [[Null]], the creatures Null wove to haste
 
 ## Origin and Nature
 
-For a long time no one in Frays End claimed to know where the first MemoryMoth came from, and many believed they were born of the Void. They are not. Nothing comes out of the Void. MemoryMoths were woven by Null on the Last Loom, in the Observatory of the Obscure, using the three tools stolen from the LoomWardens. Like all the Fray they will take any of the three gifts, but they hunger for memory above all.
+For a long time no one in Frays End claimed to know where the first MemoryMoth came from, and many believed they were born of the Void. They are not. Nothing comes out of the Void. MemoryMoths are woven by Null on the None Loom, hidden in the Roofless Citadel of the Remnant Realms, using Once's Warp Stones, torn from the Eternal Loom. Like all the Fray they will take any of the three gifts, but they hunger for memory above all.
 
 Null wove an enemy for each of the gifts the FirstSpun gave the world, and MemoryMoths are the enemy of Once's gift, Memory. They are Null's second denial, *None*, given wings: *nothing remains*. The Void is drawn to absence, and a place that has lost its memories is the easiest place in *Threadbare* for it to take.
 
@@ -47,7 +47,7 @@ Among the half-remembered stories told in Frays End is one about a settlement wh
 ## Connections
 
 - [[The Memoir Mines]] - the deep tunnels of memory
-- [[Null]] - who wove them on the Last Loom
+- [[Null]] - who weaves them on the None Loom
 - [[The Fray]] - the Children of Null, of whom they are one
 - [[Once]] - the FirstSpun of Memory, whose gift they were woven to devour
 - [[The Void]] - whose work they were woven to hasten
