@@ -8,7 +8,7 @@ MemoryMoths are among the Children of [[Null]], the creatures Null wove to haste
 
 ## Origin and Nature
 
-For a long time no one in Frays End claimed to know where the first MemoryMoth came from, and many believed they were born of the Void. They are not. Nothing comes out of the Void. MemoryMoths are woven by Null on the None Loom, hidden in the Roofless Citadel of the Remnant Realms, using Once's Warp Stones, torn from the Eternal Loom. Like all the Fray they will take any of the three gifts, but they hunger for memory above all.
+For a long time no one in Frays End claimed to know where the first MemoryMoth came from, and many believed they were born of the Void. They are not. Nothing comes out of the Void. MemoryMoths are woven by Null on the None Loom, hidden in the Tacet Tower in the Song Sanctuaries, using Once's Warp Stones, torn from the Eternal Loom. Like all the Fray they will take any of the three gifts, but they hunger for memory above all.
 
 Null wove an enemy for each of the gifts the FirstSpun gave the world, and MemoryMoths are the enemy of Once's gift, Memory. They are Null's second denial, *None*, given wings: *nothing remains*. The Void is drawn to absence, and a place that has lost its memories is the easiest place in *Threadbare* for it to take.
 
@@ -37,6 +37,20 @@ Swarms are far more dangerous, not because any single Moth grows stronger, but b
 Threadbare's magic runs on the same logic as its threat: what the Void unravels, story, song, and communal memory can reweave. MemoryMoths are no exception. The Observatory's research notes that storytelling and communal weaving can produce localised reversals of Void growth, and travellers who work the Memoir Mines swear by the same principle at a smaller scale: told stories, sung names, and shared memory are the only things a MemoryMoth reliably avoids.
 
 This is very likely the reason behind Moss MothBane's name and her long fascination with the Void. As a wandering monk of the Order of the Humming Hem, her Whole Hum, a song of Void-restoration, would be a natural and fitting ward against exactly this creature: memory made audible and kept alive faster than a Moth can strip it away. Any future page for her should make this connection explicit, since right now it lives only in the shape of her surname.
+
+## The Moths of the Tacet Tower
+
+The None Loom, hidden in the Tacet Tower in the Song Sanctuaries, weaves many kinds of MemoryMoth. Among the Attuned, histories are kept in song, and the moths of the Tower have learned to eat the memory a song carries. All of them are disturbed by vibration, and cannot settle where a true note is ringing. The kinds known so far (working names):
+
+| Moth | Colour | Behaviour | Driven off by |
+|---|---|---|---|
+| **MemoryMoths** | Cream and rust | Swarm and feed | Any ChimeStone or song |
+| **AshMoths** | Felt-grey | Invisible against the Tower's felt; they ambush the unwary | Wind Chimes to reveal them, then any note |
+| **LullMoths** | Dusk lavender | Their wing dust spreads a silence that mutes ChimeStones nearby | A planted HummingBell, or *The High-Wire Hum* |
+| **DamperMoths** | Deep umber | Heavy; they settle on bells and mechanisms and jam them | *The Tattered Waltz*, or a Tuning Fork |
+| **HoldMoths** | Pale gold | Pin a traveller in place mid-move | A timed tune that breaks their rhythm |
+
+The Tower's guardian is a giant moth with wings of grey felt (name to be decided). See [[The Denial Looms]].
 
 ## A Village Unmade
 
