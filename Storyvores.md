@@ -61,8 +61,8 @@ All Storyvores hunt stories to their source, but different kinds of Storyvore do
 |---|---|---|---|
 | **[Gnashers](#gnashers)** | Small to middling | Slow, always hungry, eats anything in its way | Finish a story aloud, or fill it with PomPuffs until it sleeps |
 | **[Nippers](#nippers)** | Small | Hovers, darts, bites through grappling rope mid-swing | Swing fast and time it well, or toss a PomPuff to lure it off |
-| **[Gulpers](#gulpers)** | Large | Bounces, lands on its prey and tries to gulp its story | Read its bounce and dodge, then slip past while it is dizzy |
-| **[Bloaters](#bloaters)** | Swells as it eats | Gorges until it is fit to burst, then pops beside the unwary | Keep your distance, or lure it into popping somewhere useful |
+| **[Gulpers](#gulpers)** | Large | Bounces, lands on its prey and gulps it down | Read its bounce and dodge, then slip past while it is dizzy |
+| **[Bloaters](#bloaters)** | Swells as it eats | Gorges until it is fit to burst, then explodes beside the unwary | Keep your distance, or lure it into exploding somewhere useful |
 | **[Gobblers](#gobblers)** | Giant | Digs into the ground and waits to snaffle up whoever walks over | Read the signs, or drop a PomPuff into the hole and cross while it sleeps |
 
 ### Gnashers
@@ -75,15 +75,15 @@ Smaller than Gnashers, and much faster, Nippers hover on stubby, buzzing wings a
 
 ### Gulpers
 
-Larger Storyvores that get about by bouncing, round and heavy as a full sack. A Gulper bounces closer and closer, then lands on its prey and tries to gulp down its story. A StoryWeaver caught by a Gulper is never kept for long: no Storyvore can stomach a StoryWeaver, who is far too full of stories, and it soon spits them out again, back where they last stood safe. The trick is to read the rhythm of the bounce, dodge the landing, and slip past while the Gulper is still dizzy.
+Larger Storyvores that get about by bouncing, round and heavy as a full sack. A Gulper bounces closer and closer, then lands on its prey and gulps it down, stories and all. A StoryWeaver caught by a Gulper unravels into a pile of thread, and is rewoven by the KnitWitches to try again. The trick is to read the rhythm of the bounce, dodge the landing, and slip past while the Gulper is still dizzy.
 
 ### Bloaters
 
-Bloaters cannot stop eating. They gorge on story after story until they swell up like balloons, then drift, wobbling, towards anyone with more stories to give. When a Bloater gets too close to an unwary StoryWeaver, it pops with a great bang, in a shower of half-eaten words and scraps of story that knocks the StoryWeaver flying, and leaves the Bloater a small, sheepish, deflated thing that scurries off to start eating again. A careful StoryWeaver keeps their distance, and a clever one lures a Bloater into popping where the blast will do some good, such as knocking down a stuck bridge or blowing open a jammed door.
+Bloaters cannot stop eating. They gorge on story after story until they swell up like balloons, then drift, wobbling, towards anyone with more stories to give. When a Bloater gets too close to an unwary StoryWeaver, it explodes with a great bang, in a shower of half-eaten words and scraps of story. A StoryWeaver caught in the blast unravels, and is rewoven by the KnitWitches to try again. The Bloater is left a small, sheepish, deflated thing that scurries off to start eating again. A careful StoryWeaver keeps their distance, and a clever one lures a Bloater into exploding where the blast will do some good, such as knocking down a stuck bridge or blowing open a jammed door.
 
 ### Gobblers
 
-The biggest Storyvores of all. A Gobbler digs itself into the ground and waits, mouth open just beneath the surface, for an unsuspecting StoryWeaver to walk over. Then it snaffles them up. Like a Gulper, a Gobbler cannot stomach a StoryWeaver, and spits them out again, but the fright is real, and the way is lost. There are always signs, for those who look: the ground ripples faintly, loose scraps of story drift down into a hole that was not there before, and nearby [[Hushrooms]] dim their glow. A PomPuff dropped into the hole will send a Gobbler to sleep, and a sleeping Gobbler makes a very good bridge.
+The biggest Storyvores of all. A Gobbler digs itself into the ground and waits, mouth open just beneath the surface, for an unsuspecting StoryWeaver to walk over. Then it snaffles them up. A StoryWeaver swallowed by a Gobbler unravels into a pile of thread, and is rewoven by the KnitWitches to try again. There are always signs, for those who look: the ground ripples faintly, loose scraps of story drift down into a hole that was not there before, and nearby [[Hushrooms]] dim their glow. A PomPuff dropped into the hole will send a Gobbler to sleep, and a sleeping Gobbler makes a very good bridge.
 
 ## The Defenders of the Lost Library
 
