@@ -35,7 +35,7 @@ If named him Whim, for he had been woven on one. Once frowned and then laughed, 
 
 ## The Loss of the Spindle
 
-As the ages wheeled and passed, the LoomWardens kept the Eternal Loom turning without its three elements, the Gifts of the FirstSpun, which Not had torn out at the first Denial. Of the three, it is If's Spindle whose loss Whim feels most: the spindle with which If spun the first thread from nothing, all things thereafter, and the very thread Whim himself had come from.
+As the ages wheeled and passed, the LoomWardens kept the Eternal Loom turning, until Null returned and stole its three elements, the Gifts of the FirstSpun. Of the three, it is If's Spindle whose loss Whim feels most: the spindle with which If spun the first thread from nothing, all things thereafter, and the very thread Whim himself had come from.
 
 ## Whim and the Void
 
