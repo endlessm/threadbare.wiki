@@ -105,7 +105,7 @@ Threadbare does not contain realistic violence or harm.
 
 The combat that is present in Threadbare is fantastical or cartoon in nature. For example, the InkDrinkers throw blobs of ink at the protagonist. A scene involving water pistols would be acceptable; a scene involving knives would not be.
 
-When characters are defeated (such as when StoryWeaver is caught in a stealth challenge or by the Void), the animations are cartoonish and appropriate to the theme: StoryWeaver unravels into a pile of thread. Characters may not come to realistic harm.
+When characters are defeated (such as when StoryWeaver is caught in a stealth challenge or by the Void), the animations are cartoonish and appropriate to the theme: StoryWeaver unravels into a pile of thread, and is rewoven by the KnitWitches to try again. Creatures such as Storyvores may catch and eat the StoryWeaver, who unravels in the same way. Characters may not come to realistic harm: no maiming, gore or blood, and no finality of death.
 
 #### Death, loss, and the Void
 
