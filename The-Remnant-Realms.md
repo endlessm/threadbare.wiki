@@ -145,7 +145,7 @@ The Remnant Realms hide the Never Loom, the goal of one of the three arcs of Act
 - [[Storyvores]] - woven on the Never Loom
 - [[The Denial Looms]] - Null's three looms
 - [[The EverLasting Library]] - whose stolen last pages are piled in the Realms
-- [[Figment LooseEnd]] - Curator of the Archive of the Unfinished
+- [[Figment FarFetched]] - Curator of the Archive of the Unfinished
 - [[Threadbare Plot]] - in which the StoryWeaver crosses the Realms to the Never Loom
 - [[The Void]] - the existential threat to Threadbare
 - [[The Fraying]] - the ever-encroaching borderland of the Void
