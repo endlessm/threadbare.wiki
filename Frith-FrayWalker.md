@@ -28,7 +28,6 @@ She is the first Elder lost to the Void in living memory. She may not be the las
 ## Narrative function
 Frith is not met. She is read. Her letter is the player's first deep encounter with what the Void is, and what it is not - the thesis statement of the game's worldview, delivered by someone who paid for its truth with her life. Later artifacts - Noria's historical account, AllPatch's observations, ReWeaver's case reports - are all in dialogue with what Frith wrote first.
 She may surface elsewhere as a felt absence: a page from her satchel found in a derelict camp; a Wisp who once travelled with her, dimming in a corner of an inn; a villager at Parable Pass who remembers a quiet, grey-clad Elder who asked one question and left.
-One more letter waits to be found. Hidden in the Blotted Spire, behind a redaction only water will wash away, is a letter Frith wrote before she walked into the Void. It suggests that she found the Spire while it was still growing, understood what Null meant to do, and stepped into the Void to learn what no one else could (see [[The Denial Looms]]).
 
 ---
 
