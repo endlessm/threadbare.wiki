@@ -20,9 +20,9 @@ The Weave has need of a StoryWeaver. And so, in WeaveWater, the Threadlings call
 
 | Denial Loom | FirstSpun | Stolen Element | Creatures | Region Hidden | Fortress |
 |---|---|---|---|---|---|
-| **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] | [[The Ink Well]] | The Blotted Spire |
-| **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Remnant Realms]] | The Roofless Citadel |
-| **The Never Loom** | [[Ever]] | Ever's Shuttle | [[Storyvores]] | [[The Song Sanctuaries]] | The Final Cadence |
+| **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] and [[Smudgers]] | [[The Ink Well]] | The Blotted Spire |
+| **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Song Sanctuaries]] | The Tacet Tower |
+| **The Never Loom** | [[Ever]] | Ever's Shuttle | [[Storyvores]] | [[The Remnant Realms]] | [[The Lost Library]] |
 
 See [[The Denial Looms]] for the full story of each Loom and its fortress.
 
@@ -44,9 +44,9 @@ Act One ends with the LoomWardens' charge: find Null's three Denial Looms, destr
 
 The three arcs can be played in any order. Each is a reversal of one of Null's Denials, guided by the LoomWarden of that gift. No arc goes straight to its Loom. Each Loom is hidden, and the StoryWeaver must find it through a journey across *Threadbare*: following clues, solving puzzles, trading for help, winning over allies, and fighting off the Fray. Each arc ends in the Loom's fortress with a boss battle, after which the StoryWeaver destroys the Denial Loom, takes back its element, and returns it to the Eternal Loom.
 
-- **The Not Loom**, with **Whim**. *Not* is reversed by imagining something new. Aboard the **Ferries of Fable**, the only boats to the Isles, the StoryWeaver sails to [[The Imagine Isles]], where [[Venture]] shows them the Blank Bolts lying empty: nothing new has drifted in for a year. The trail leads to [[The Ink Well]], where the springs of ink are running dry and InkDrinkers swarm the punt routes. With the help of the [[InkKeepers]], and the clue in Frith's Letter, the StoryWeaver finds the **Blotted Spire**, grown up through the roots of the Tangled Temple. There the Not Loom weaves InkDrinkers from the Well's own ink.
-- **The None Loom**, with **Echo**. *None* is reversed by remembering what was lost. In [[LinenVille]], the Press has stayed shut and the town has stopped airing its histories. Beneath it, in [[The Memoir Mines]], the StoryWeaver relights the tunnels by telling stories aloud and restores the name of the Village Unmade. The MemoryMoths swarming through the Mines are coming from somewhere, and their trail leads out into [[The Remnant Realms]], where the BookWorms wait beside unfinished stories. In the **Roofless Citadel**, a fortress that was never finished, the None Loom weaves MemoryMoths.
-- **The Never Loom**, with **Vigil**. *Never* is reversed by passing things on. At the [[Performance Playa]], the Rag King, [[Rook RagRavel]], has watched Storyvores cut his Grand Show short every night, and he knows where they come from. For a price, he leads the StoryWeaver across the SunSpun Sands to [[The Song Sanctuaries]], where the songs have begun stopping halfway. With the help of [[Refrain RoundSong]] and the Order of the Humming Hem, they find the **Final Cadence**, a black bell tower in a valley where every song is cut off before its end. There the Never Loom weaves Storyvores.
+- **The Not Loom**, with **Whim**. *Not* is reversed by imagining something new. Aboard the **Ferries of Fable**, the only boats to the Isles, the StoryWeaver sails to [[The Imagine Isles]], where [[Venture]] shows them the Blank Bolts lying empty: nothing new has drifted in for a year. The trail leads to [[The Ink Well]], where the springs of ink are running dry and InkDrinkers swarm the punt routes. With the help of the [[InkKeepers]], and the clue in Frith's Letter, the StoryWeaver finds the **Blotted Spire**, a giant fountain pen of layered ink grown up through the roots of the Tangled Temple, which drinks the Well to turn the InkWheel that drives the Not Loom. The InkKeepers give the StoryWeaver two tools for the climb: ink, to write and draw things into existence, and water, to wash away redactions and drive off the [[Smudgers]]. At the summit, the Spire's guardian, a vast InkDrinker queen, can only be beaten by diluting her. Hidden partway up the Spire is a second letter from Frith FrayWalker, written before she walked into the Void.
+- **The None Loom**, with **Echo**. *None* is reversed by remembering what was lost. In [[LinenVille]], the Press has stayed shut and the town has stopped airing its histories. Beneath it, in [[The Memoir Mines]], the StoryWeaver relights the tunnels by telling stories aloud and restores the name of the Village Unmade, and learns from [[Moss MothBane]] that the pitches MemoryMoths cannot bear are kept in the Song Sanctuaries. At the [[Performance Playa]], the Rag King, [[Rook RagRavel]], knows the way, and for a price his Tattered Troupe teaches the StoryWeaver their songs and leads them across the SunSpun Sands to [[The Song Sanctuaries]]. There, with the help of [[Refrain RoundSong]] and the Order of the Humming Hem, they climb the **Tacet Tower**, a ruined bell tower wrapped in grey felt, where every sound is swallowed. Armed with ChimeStones and the Troupe's songs, they face a series of sound-based challenges floor by floor, and at the top they must ring the silenced bells in the right order and at the right time to drive off the Tower's guardian, a giant moth.
+- **The Never Loom**, with **Vigil**. *Never* is reversed by passing things on. In [[HemsHollow]], [[Peg PomPocket]] teaches the StoryWeaver the PomPuff lure she used at the Battle of HemsHollow, because Storyvores can never resist a PomPuff. From there the StoryWeaver follows the broken Road of Second Chapters into [[The Remnant Realms]], the floating remains of a people no one remembers. The journey is one of precision grappling from island to island, while the Void eats the ground away and packs of Storyvores of many kinds try to stop them. The Realms' silent Afterthreads and Unnamed point the way through directional puzzles and locked doors, to the last and highest island of all, and the ruin of [[The Lost Library]]. There the Never Loom weaves Storyvores, and its guardian, a giant Storyvore swollen with every ending in the Library, waits beside it.
 
 As each element returns, the Eternal Loom begins to recover a little of what it lost. When all three are home, it is whole again, and for the first time since Knot's first Denial it weaves something new.
 
@@ -70,7 +70,11 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 - **[[The Obscurists]]** - Null's followers
 - **[[Frith FrayWalker]]** - Elder lost to the Void, met through her letter
 - **[[Venture]]** - Elder of the Imagine Isles, who sets the StoryWeaver on the trail of the Not Loom
-- **[[Rook RagRavel]]** - the Rag King, who leads the StoryWeaver to the Never Loom, for a price
+- **[[Rook RagRavel]]** - the Rag King, whose Tattered Troupe teaches the StoryWeaver their songs, and who leads them to the Song Sanctuaries, for a price
+- **[[Moss MothBane]]** - Sister of the Humming Hem, who knows the pitches MemoryMoths cannot bear
+- **[[Peg PomPocket]]** - the PomPuff Collector of HemsHollow, who teaches the StoryWeaver how to lure Storyvores
+- **Pell PealKeeper** and **Tamber ToneForge** - the Tacet Tower's last bellringer, and the SongSmith who forges ChimeStones
+- **The Afterthreads and the Unnamed** - the silent memories of the Remnant Realms, who point the StoryWeaver to clues
 - **[[Refrain RoundSong]]** - Cantor of the Order of the Humming Hem, ally in the Song Sanctuaries
 - **The Observist** - a scientist of the University of the Unseen, trapped in the Observatory of the Obscure (name in development)
 - **[[Bree ButtonBoon]]** - the Button Collector, met throughout the journey
@@ -85,14 +89,15 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 - **[[WeaveWater]]** - where the StoryWeaver is sewn
 - **[[Frays End]]** - the last bastion of hope against the Void, the home hub, and the site of the final battle
 - **[[The EverLasting Library]]** and **[[The Eternal Loom]]** - the heart of Frays End
-- **[[The Ink Well]]**, **[[The Remnant Realms]]** and **[[The Song Sanctuaries]]** - where the three Denial Looms are hidden
-- **[[The Imagine Isles]]**, **[[LinenVille]]**, **[[The Memoir Mines]]** and the **[[Performance Playa]]** - on the roads to the Looms
+- **[[The Ink Well]]**, **[[The Song Sanctuaries]]** and **[[The Remnant Realms]]** - where the three Denial Looms are hidden, in the Blotted Spire, the Tacet Tower and [[The Lost Library]]
+- **[[The Imagine Isles]]**, **[[LinenVille]]**, **[[The Memoir Mines]]**, the **[[Performance Playa]]** and **[[HemsHollow]]** - on the roads to the Looms
 - **[[The WeaveWatch Wale]]**, **[[The Absurdity Abyss]]**, and **[[The Observatory of the Obscure]]** - the journey North
 - **[[LoomLit]]** - where the Void was born; see [[The Legacy of Bobbin Blench]]
 
 ## Still in Development
 
-- The bosses of the three Denial Loom fortresses
+- Names for the three fortress guardians. Candidates for the Blotted Spire: Queen Quench, Mother Murk, the Gall, the Brimming, Sepia. For the Tacet Tower: the Diminuendo, Pianissima, Old Muffle, the Grand Rest. For the Lost Library: Old Gorge, the Bookbelly, the Last Reader
+- The kinds of MemoryMoth in the Tacet Tower and of Storyvore in the Remnant Realms (working names on their pages)
 - The Observist's name, and the other Elders' roles in the story
 - A new name for the WeaveWatch Wale, which is easily confused with WeaveWater
 
