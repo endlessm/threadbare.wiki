@@ -19,13 +19,13 @@ Spinners in Frays End still teach this story to their apprentices, for a practic
 
 ## Depictions
 
-No two tellings describe If the same way, and the KnitWitches say this is entirely the point. If is most often pictured as a figure whose outline is never quite finished, as though still being imagined, trailing a spindle that turns a thread of light. Some tell of If as a laughing entity, often depicted with a wide smile, while others show their mouth and sometimes eyes as open doors. Rare depictions show If as a child, a Patchling playing with a wheel, and sometimes the wheel is a world. In almost every telling If holds If's Spindle: the spindle of the First Loom, on which the Great Weave was made, with which If spun the first thread from nothing. It was kept for ages at Frays End by the LoomWardens, until Null stole it (see [[Threadbare Plot]]). 
+No two tellings describe If the same way, and the KnitWitches say this is entirely the point. If is most often pictured as a figure whose outline is never quite finished, as though still being imagined, trailing a spindle that turns a thread of light. Some tell of If as a laughing entity, often depicted with a wide smile, while others show their mouth and sometimes eyes as open doors. Rare depictions show If as a child, a Patchling playing with a wheel, and sometimes the wheel is a world. In almost every telling If holds If's Spindle: the spindle of the Eternal Loom, with which If spun the first thread from nothing. Not tore it out of the Loom at the first Denial, and Null built the Not Loom around it (see [[The Denial Looms]]). 
 
 Of the three FirstSpun, If is the most playful. The Elders of the Eternal Loom tell young Threadlings that the Imagine Isles carry If's temperament. A region of hope, exploration, imagination, and wonder. 
 
 ## If's Gift
 
-The first Threadlings of all were the Elders, children of the creators, and they were not born. They were woven on the First Loom, the loom of the FirstSpun, and each is a child of one of the FirstSpun in particular. If's three children among the Elders, [[Whim]], [[Muse]] and [[Venture]], carry If's restlessness: however old they grow, they can still be surprised, and they still surprise everyone else. Only Null was woven by all three FirstSpun equally.
+The first Threadlings of all were the Elders, children of the creators, and they were not born. They were woven on the Eternal Loom, the loom of the FirstSpun, and each is a child of one of the FirstSpun in particular. If's three children among the Elders, [[Whim]], [[Muse]] and [[Venture]], carry If's restlessness: however old they grow, they can still be surprised, and they still surprise everyone else. Only Null was woven by all three FirstSpun equally.
 
 When the first Threadlings were woven into the world, each of the FirstSpun gave them a gift. If's gift was the ability to picture a world slightly different from the one in front of them. To create for themselves using the threads of the world around them. Some say If is why they themselves exist. 
 
