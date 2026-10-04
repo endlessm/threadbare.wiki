@@ -58,6 +58,7 @@ Peg still collects PomPuffs, and still keeps one in her pocket for any Patchling
 
 - **Quest giver.** Peg is a natural quest giver for Storyvore encounters, teaching the player to lure Storyvores with PomPuffs rather than fight them.
 - **Lure and sleep.** Laying a trail of PomPuffs can lead Storyvores away from a story, and a Storyvore that eats enough of them falls asleep, so the player can slip past.
+- **In the main plot.** In the arc for the Never Loom, Peg teaches the StoryWeaver her PomPuff lure before they set out for the Storyvore-haunted Remnant Realms (see [[Threadbare Plot]]).
 - **The nose peg.** A clothes peg, given by Peg, could let the player walk through clouds of StorySpores without being carried off into a story.
 
 ---
