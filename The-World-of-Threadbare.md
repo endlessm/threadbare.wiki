@@ -98,7 +98,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[LoomLit]] - The lost island village of Lake Lucid, in the Lucent Lakes, and the origin of the Void itself. Consumed, and beyond reach.
 - [[HemsHollow]] - A small and shabby border town on the Fraying, its East Wall held against the Void by the EverAfters, travelling storytellers who stayed and have told stories in the town square, day and night, ever since.
 - [[LinenVille]] - A quiet, sun-bleached town of spinners and bleachers, where every history is folded neatly on the shelves of the Press, kept with great care and almost never told.
-- [[WeaveWater]] - A river town of weavers on the edge of the Fraying, whose looms once wove cloth for all of Threadbare. Home of the Calling House and the Sacred Sewing Machine, where every StoryWeaver is made. Now abandoned, with the Void closing in.
+- [[WeaveWater]] - A river town of weavers on the edge of the Fraying, whose looms once wove cloth for all of Threadbare. Home of the Summoning Square and the Sacred Sewing Machine, where every StoryWeaver is made. Now abandoned, with the Void closing in.
 
 ### Oceans, Seas, and Rivers
 - [[The Odyssey Ocean]] - A vast ocean to the East, beyond and bordering the SunSpun Sands, stretching past the edge of every map. The Sea of Sagas will tell you a story. The Odyssey Ocean will make you one. It has never kept a traveller, only kept them waiting.
@@ -114,9 +114,9 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Canopy of Curiosity]] - The circus of the Performance Playa, and the one tent there that never changes shape. Behind each curtain around its ring waits a story from a different culture, and a home for StoryQuests alongside the EverLasting Library. 
 - [[The Diwan Dunes]] - A StoryQuest region dedicated to stories of Arabic culture from the world of Earth.
 - [[The Interstice]] - The gaps in the fabric of the Weave, where Null hid in exile. Not the Void.
-- [[The Denial Looms]] - Null's three looms, the Not Loom, the None Loom and the Never Loom, built from the elements stolen from the Eternal Loom and hidden in fortresses in the Ink Well, the Song Sanctuaries and the Remnant Realms. The Fray are woven on them.
+- [[The Denial Looms]] - Null's three looms, the Not Loom, the None Loom and the Never Loom, built from the elements stolen from the Eternal Loom and hidden in fortresses in the Ink Well, the Memoir Mines and the Remnant Realms. The Fray are woven on them.
 - [[The BlotWorks]] - Null's vast ink extraction rig, deep in the swamp of the Ink Well, built to drain the swamp and imprison its Inklings. Crowned by the Blotted Spire, and fortress of the Not Loom.
-- [[The Tacet Tower]] - A huge, ruined bell tower in a silent valley of the Song Sanctuaries, wrapped by Null in grey felt so that it swallows every sound. Fortress of the None Loom.
+- [[The Tacet Tower]] - A ruined bell tower in the Forgotten Village, deep in the Memoir Mines, whose bells once signalled the start and end of every shift in the Mines. Fortress of the None Loom.
 - [[The Lost Library]] - The ruined library of a forgotten people, drifting on the last and highest island of the Remnant Realms. Not the EverLasting Library. Fortress of the Never Loom.
 - [[The Dev Archipelago|The Imagine Isles]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Reached only aboard the Ferries of Fable across the Sea of Sagas, like the rest of the Isles, living through an entire story on the way. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 
@@ -214,6 +214,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[Refrain RoundSong]] - Cantor of the Order of the Humming Hem, who teaches the Song Sanctuaries to sing in rounds, and began a round that has never ended.
 - [[Woal WickWeaver]] - Lamplighter of Frays End, last of the WickWeavers of LoomLit, and keeper of the Book of Keepers of the Hand Binding.
 - [[Peg PomPocket]] - The PomPuff Collector of HemsHollow, with a peg on her nose, who led the Battle of HemsHollow, luring a pack of Storyvores into a cage of PomPuffs and lowering them into the Void, from which only the rope returned.
+- [[Wist WishWeaver]] - The KnitWitch of WeaveWater, keeper of the Sacred Sewing Machine, who keeps watch through the night as each StoryWeaver is sewn.
 
 ---
 
