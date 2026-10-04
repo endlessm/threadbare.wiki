@@ -207,7 +207,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.
 - [[Milly MinuteMender]] - Horologist of the Observatory of the Unseen. Professor of KnitWitch studies.
 - [[Rook RagRavel]] - His Tattered Majesty, the Rag King of the Performance Playa and the Carnival of Curiosity. The silver-tongued, sharp-eyed ringleader who gathers every castoff, stray and forgotten act the world has thrown away and stitches them into the greatest show in Threadbare, and one that never ends.
-- [[Figment LooseEnd]] - Curator of the Archive of the Unfinished at the EverLasting Library, who keeps every idea no one ever finished and gives them away again.
+- [[Figment FarFetched]] - Curator of the Archive of the Unfinished at the EverLasting Library, who keeps every idea no one ever finished and gives them away again.
 - [[Reverie RestWell]] - Keeper of the Quiet Quilt in the Drowsy Downs, who stitches unfinished dreams into its patchwork, usually while fast asleep.
 - [[Page PaperPleat]] - Chief Librarian of the EverLasting Library, keeper of every story ever written and every story yet to be written, and the latest of a long line of PaperPleat librarians.
 - [[Halcyon HeyDay]] - Professor of History at the University of the Unseen, historian of brighter times, and maker of the Looking-Back Glass, a telescope that sees into the past through faintly rose-tinted lenses.
