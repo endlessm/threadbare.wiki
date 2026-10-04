@@ -48,7 +48,7 @@ Threadlings say the K was If's part of the name: the small, bright flourish at t
 
 With the K went the wonder in If's question. In Not's mouth, *what if?* stopped being a door and became a warning. *What if we plant this seed, and it grows into a giant tree that blooms with magic fruit?* became *what if the sky falls on us?* Every possibility became a danger, and every danger became a reason to stay still. If asks what might be. Not answers: *nothing new*. This is the First Denial, and it is still the first of the Tenets of Null.
 
-Not was not yet Null. They were still an Elder, still woven of all three threads, and for a long, long time Not was the only name they answered to. It was in those years that the FirstSpun wove the nine other Elders and sent them into the world, so the Elders knew Not, and remember them. Not tore the three elements out of the Eternal Loom, which had been weaving the very chaos they could not bear, and abandoned it, and the LoomWardens were set apart to patch it and keep it in their place.
+Not was not yet Null. They were still an Elder, still woven of all three threads, and for a long, long time Not was the only name they answered to. Not abandoned the Eternal Loom, which had been weaving the very chaos they could not bear, and for thousands of years wandered the Great Weave looking for ways to slow its growth, while the world grew, and grew threadbare. At last, seeing that Knot no longer kept the world, the FirstSpun wove the nine other Elders and sent them into the world, so the Elders knew Not, and remember them. Three, the LoomWardens, were set apart to keep the Eternal Loom in Knot's place.
 
 That is why, Threadlings say, the K in *knot* is still silent today. The letter is still written, in memory of what the word once meant, but no one has sounded it since.
 
@@ -78,13 +78,15 @@ Null had no hand in the Void's birth. But in the Void, Null saw everything they 
 
 Null does not command the Void, and the Void does not answer to Null, work for Null, or respond to Null in any way. The Void is not sentient. It does what it does by its very nature, spreading wherever culture, community, and care are no longer passed on. Null simply sees it for what it is, and helps it along. Where the Void spreads by neglect, one forgotten thread at a time, the Unweaving is neglect made into a creed. It needs no forgetting to succeed. It needs only permission.
 
-## The March North
+## The Theft and the March North
 
 In a final confrontation with the other Elders at Frays End, Null implored them to consider the peace of a world of nothing. The Elders answered with the oldest line attributed to Once in scripture:
 
 > *"Gone is not the same as nothing."*
 
-Null left Frays End that day, and has not returned. They marched the Obscurists North into the WeaveWatch Wale and took the famed Observatory of the Unseen from the University of the Unseen. Null wanted it for one reason above all: it had been built at the very top of the Great Weave, high in the mountains, to have a full view of the whole world, and the University had filled it with lenses of every kind to watch and study it.
+Null left Frays End that day, and has not returned. But they did not leave empty-handed. They took with them the three elements of the Eternal Loom, If's Spindle, Once's Warp Stones and Ever's Shuttle, leaving the Loom able to mend, but never again to create. How Null took them from under the LoomWardens' hands is a wound the LoomWardens do not speak of. From the three elements Null built the three Denial Looms, and hid each in a fortress far from the others (see Children of Null).
+
+Then Null marched the Obscurists North into the WeaveWatch Wale and took the famed Observatory of the Unseen from the University of the Unseen. Null wanted it for one reason above all: it had been built at the very top of the Great Weave, high in the mountains, to have a full view of the whole world, and the University had filled it with lenses of every kind to watch and study it.
 
 The taking tore the mountains open. Around the Observatory, the Absurdity Abyss formed, and the Void poured in to fill it, consuming the deep valleys and leaving the mountain tops cut off, floating high above the Abyss and crusted with Void Creep. Null renamed the Observatory the Observatory of the Obscure. Here Null remains: watching the world disappear, waiting, and weaving the creatures that speed the Void's spread.
 
@@ -122,9 +124,9 @@ The Void is drawn to absence: wherever Memory, Imagination or Spirit go missing,
 
 The Obscurists call them the Children of Null. Null has never been heard to call them anything at all.
 
-## The Theft of the FirstSpun's Tools
+## The Theft of the Elements
 
-The Eternal Loom was made with three elements, one gift from each FirstSpun: If's Spindle, Once's Warp Stones, and Ever's Shuttle. Not tore all three out of it at the first Denial, so that it could never weave anything new again, and Null later built the three Denial Looms from them.
+The Eternal Loom was made with three elements, one gift from each FirstSpun: If's Spindle, Once's Warp Stones, and Ever's Shuttle. When Knot abandoned the Loom at the first Denial, they left it whole. It was only thousands of years later, when the birth of the Void woke them in the Interstice, that Null returned to Frays End and stole all three, so that the Loom could never weave anything new again, and built the three Denial Looms from them.
 
 The Elders know why. Without its elements, the Eternal Loom can mend the Weave from old stories, but it cannot renew it, and the world can no longer grow. With the elements, Null does not have to wait for the world to forget itself: the Denial Looms weave the Fray that hasten the Unweaving (see Children of Null). See [[Threadbare Plot]].
 
@@ -161,5 +163,5 @@ For contributors, Null and the Obscurists are the right source for any enemy, ob
 - [[The Legacy of Bobbin Blench]] - the birth of the Void
 - [[The Observatory of the Obscure]] - Null's lair, formerly the Observatory of the Unseen
 - [[The Absurdity Abyss]] - the Obscurists' scripture
-- [[The Eternal Loom]] - the loom of the FirstSpun, stripped of its elements by Not
+- [[The Eternal Loom]] - the loom of the FirstSpun, whose elements Null stole
 - [[Threadbare Plot]] - Null's part in the main story
