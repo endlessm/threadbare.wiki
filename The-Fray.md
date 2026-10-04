@@ -38,9 +38,9 @@ They share a few habits:
 
 ## Known Fray
 
-**[MemoryMoths](MemoryMoths).** Plush, moth-like creatures with wings of faded handwriting, at home in the Memoir Mines, who eat what a memory is made of and what it means. Quiet custodians alone, a plague in swarms. *Favourite hunger: Memory.*
+**[MemoryMoths](MemoryMoths).** Plush, moth-like creatures with wings of faded handwriting, at home in the Memoir Mines, who eat what a memory is made of and what it means. Quiet custodians alone, a plague in swarms. Three kinds are known: Flitters, Dusters and Pinners. *Favourite hunger: Memory.*
 
-**[InkDrinkers](InkDrinkers).** Spindly, mosquito-like creatures that swarm in from the Fraying in long, whining clouds. They settle on anything written or printed and drain the ink with needled mouths, leaving pages blank and the Imagination of a place withered. *Favourite hunger: Imagination.*
+**[InkDrinkers](InkDrinkers).** Spindly, mosquito-like creatures that swarm in from the Fraying in long, whining clouds. They settle on anything written or printed and drain the ink with needled mouths, leaving pages blank and the Imagination of a place withered. Three kinds are known: Splugs, Sploads and Splats. *Favourite hunger: Imagination.*
 
 **[Storyvores](Storyvores).** Savage, goblin-like pack hunters, made almost entirely of mouth and belly, who roam the frayed roads in chattering, hungry packs. They devour stories in any form, spoken, sung, painted, half-remembered, briefly imagined. Dangerous in numbers, cowardly alone. Five kinds are known: Gnashers, Nippers, Gulpers, Bloaters and Gobblers. *Favourite hunger: Spirit.*
 
