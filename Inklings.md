@@ -64,6 +64,10 @@ What the InkKeepers do know is that copying helps. When Yarnlings on copy-nights
 
 ---
 
+## Inklings and the BlotWorks
+
+The Inklings drained from pages across *Threadbare* do not vanish. The InkDrinkers carry them back to the **BlotWorks**, the ink extraction rig Null built deep in the swamp of the Ink Well, where separators spin them out of the ink and lock them away in holding vats. With no ideas to feed them, they slowly grow dull and fall asleep. In the [[Threadbare Plot]], rescuing them is threaded all through the StoryWeaver's journey across the rig: waking sleepers with a word or a story, flushing them back to the swamp, and guiding each colour according to its temper. Every Inkling freed joins the StoryWeaver's ink and makes it stronger. See [[The Denial Looms]].
+
 ## Narrative Function
 
 Inklings are never met as characters. They are felt in every act of writing the [[StoryWeaver]] helps with or sees, and contributors should treat them as the quiet magic behind every good idea that seems to arrive from nowhere.
