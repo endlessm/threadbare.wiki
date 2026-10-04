@@ -8,11 +8,11 @@ There have been many StoryWeavers, and there has only ever been one of each. The
 
 ## The Calling
 
-Every StoryWeaver is made in the Calling House of [[WeaveWater]], on the Sacred Sewing Machine, a machine built not by the FirstSpun or the Elders, but by ordinary Threadlings. A StoryWeaver cannot be called by one Threadling alone. When a community is in great need, it hangs a Calling Cloth, and every Threadling sews a single stitch into it and pins on a scrap of something they could not finish. When enough hands have stitched, the Sacred Sewing Machine hums awake and sews a StoryWeaver from those scraps.
+Every StoryWeaver is made in the Summoning Square of [[WeaveWater]], on the Sacred Sewing Machine, a machine built not by the FirstSpun or the Elders, but by ordinary Threadlings. A StoryWeaver cannot be called by one Threadling alone. When a community is in great need, it hangs a Calling Cloth, and every Threadling sews a single stitch into it and pins on a scrap of something they could not finish. When enough hands have stitched, the KnitWitch of WeaveWater begins the long ritual on the Sacred Sewing Machine, and it sews a StoryWeaver from those scraps through the night.
 
 Every other being in *Threadbare* was woven. A StoryWeaver is sewn, pieced together from the world as it already is, and carries a little of everyone who called for them. This is why no two StoryWeavers are ever alike, and why every one of them feels, without quite knowing why, that they owe something to people they have never met. Every StoryWeaver is sewn in WeaveWater, and not one of them stays.
 
-The StoryWeaver of the [[Threadbare Plot]] was sewn from the last loose ends of WeaveWater itself, at the Last Calling, and woke unfinished.
+The StoryWeaver of the [[Threadbare Plot]] was sewn from the last loose ends of WeaveWater itself, in the Summons for a StoryWeaver, while the KnitWitch [[Wist WishWeaver]] kept watch, and woke to a world in peril.
 
 The Elders remember every StoryWeaver there has ever been, and keep their stories. They are careful never to tell a new StoryWeaver that they are like any of the others, because they never are.
 
@@ -27,7 +27,7 @@ The Elders remember every StoryWeaver there has ever been, and keep their storie
 - [[The Void]] - the existential threat to Threadbare
 - [[Core Threads]] - Memory, Imagination and Spirit
 - [[Threadlings]] - the people of Threadbare
-- [[WeaveWater]] - where every StoryWeaver is sewn, in the Calling House
+- [[WeaveWater]] - where every StoryWeaver is sewn, in the Summoning Square
 
 ---
 
