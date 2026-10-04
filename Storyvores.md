@@ -25,6 +25,8 @@ Storyvores are among the Children of [[Null]]. On the Never Loom, hidden in the 
 
 ## How They Feed
 
+All Storyvores are drawn to stories. They can hear them, smell them, and even see them on the air: drifting up from the pages of books, spilling from the lips of storytellers, even glimmering in the minds of Patchlings dreaming up a tale of their own. They follow every story back to its source, and devour it there.
+
 A Storyvore does not need a book. It can smell a story through a keyhole, and it will eat one wherever it finds it: from a page, from a painted wall, from a song on the wind, or straight from the lips of a storyteller mid-sentence.
 
 Storyvores are greedy but lazy, and they always start with the easiest part. They chew the endings off bedtime stories and the punchlines off jokes first, because an unfinished story is the softest thing to bite. Then they work backwards, and what they leave behind is not a blank, but a vague, uneasy feeling that something used to be there. A village that has been visited by Storyvores knows that something nice once happened in its square. It simply cannot remember what.
@@ -51,19 +53,41 @@ Storyvores cannot be ended for good, not while the Never Loom still stands to we
 
 ---
 
-## The Storyvores of the Remnant Realms
+## Kinds of Storyvore
 
-The Never Loom, hidden in the Lost Library in the Remnant Realms, weaves Storyvores of many kinds, and the packs that roam the floating islands of the Realms have shaped themselves to hunt travellers who cross by grapple. The kinds known so far (working names):
+All Storyvores hunt stories to their source, but different kinds of Storyvore do it in different ways. Five kinds are known.
 
-| Kind | Behaviour | Driven off by |
-|---|---|---|
-| **Snippers** | Bite through grapple lines mid-swing | Swinging past fast, or a PomPuff to lure them from the anchor |
-| **Skippers** | Leap from island to island in pursuit | A story fragment finished aloud, which scatters the pack |
-| **Clingers** | Hang beneath islands and grab from below | Landing lightly, or a heavy landing to shake them loose |
-| **Gulpers** | Big and slow; they chew the edges of islands away | A trail of PomPuffs to lead them off |
-| **Chatterers** | Call the pack in with their chattering | Being dealt with first, for alone a Storyvore loses its nerve |
+| Kind | Size | How it hunts | How the StoryWeaver drives it off |
+|---|---|---|---|
+| **[Gnashers](#gnashers)** | Small to middling | Slow, always hungry, eats anything in its way | Finish a story aloud, or fill it with PomPuffs until it sleeps |
+| **[Nippers](#nippers)** | Small | Hovers, darts, bites through grappling rope mid-swing | Swing fast and time it well, or toss a PomPuff to lure it off |
+| **[Gulpers](#gulpers)** | Large | Bounces, lands on its prey and tries to gulp its story | Read its bounce and dodge, then slip past while it is dizzy |
+| **[Bloaters](#bloaters)** | Swells as it eats | Gorges until it is fit to burst, then pops beside the unwary | Keep your distance, or lure it into popping somewhere useful |
+| **[Gobblers](#gobblers)** | Giant | Digs into the ground and waits to snaffle up whoever walks over | Read the signs, or drop a PomPuff into the hole and cross while it sleeps |
 
-The Library's guardian is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library, each head hungry for a different kind of story: spoken, written and pictured. See [[The Denial Looms]] and [[The Lost Library]].
+### Gnashers
+
+The Storyvores most Threadlings picture, and the ones that roam the frayed roads in chattering, torch-carrying packs. Gnashers are slow, and always hungry. They eat everything and anything in their way: pages and banners, signposts and song sheets, and every story clinging to them, gnashing through it all with no thought for what comes next. A Gnasher is easy to see coming and hard to stop once it has started. Like all Storyvores, it cannot bear a story told all the way to its end, and it cannot resist a PomPuff.
+
+### Nippers
+
+Smaller than Gnashers, and much faster, Nippers hover on stubby, buzzing wings and dart from story to story, snatching them out of the air. They are the bane of anyone crossing by grapple: a Nipper will bite clean through a grappling rope mid-swing, then hover nearby, chattering, to see what happens next. The StoryWeaver must swing fast and time each crossing well, or toss a PomPuff wide to lure the Nippers away from the anchor.
+
+### Gulpers
+
+Larger Storyvores that get about by bouncing, round and heavy as a full sack. A Gulper bounces closer and closer, then lands on its prey and tries to gulp down its story. A StoryWeaver caught by a Gulper is never kept for long: no Storyvore can stomach a StoryWeaver, who is far too full of stories, and it soon spits them out again, back where they last stood safe. The trick is to read the rhythm of the bounce, dodge the landing, and slip past while the Gulper is still dizzy.
+
+### Bloaters
+
+Bloaters cannot stop eating. They gorge on story after story until they swell up like balloons, then drift, wobbling, towards anyone with more stories to give. When a Bloater gets too close to an unwary StoryWeaver, it pops with a great bang, in a shower of half-eaten words and scraps of story that knocks the StoryWeaver flying, and leaves the Bloater a small, sheepish, deflated thing that scurries off to start eating again. A careful StoryWeaver keeps their distance, and a clever one lures a Bloater into popping where the blast will do some good, such as knocking down a stuck bridge or blowing open a jammed door.
+
+### Gobblers
+
+The biggest Storyvores of all. A Gobbler digs itself into the ground and waits, mouth open just beneath the surface, for an unsuspecting StoryWeaver to walk over. Then it snaffles them up. Like a Gulper, a Gobbler cannot stomach a StoryWeaver, and spits them out again, but the fright is real, and the way is lost. There are always signs, for those who look: the ground ripples faintly, loose scraps of story drift down into a hole that was not there before, and nearby [[Hushrooms]] dim their glow. A PomPuff dropped into the hole will send a Gobbler to sleep, and a sleeping Gobbler makes a very good bridge.
+
+## The Defenders of the Lost Library
+
+The Never Loom, hidden in [[The Lost Library]] in [[The Remnant Realms]], weaves every kind of Storyvore. Gnashers, Nippers, Gulpers, Bloaters and Gobblers all roam the floating chunks of the Realms and defend the Library itself, and every kind has learned to hunt a traveller who crosses by grapple. The Library's guardian is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library, each head hungry for a different kind of story: spoken, written and pictured. See [[The Denial Looms]].
 
 ## The Battle of HemsHollow
 
@@ -73,7 +97,7 @@ The most famous Storyvore story in *Threadbare* is [[The Battle of HemsHollow]],
 
 ## Narrative Function
 
-Storyvores are a challenge met by cleverness rather than force: luring them away with PomPuffs, slipping past while they sleep, and keeping stories whole by telling them to the end. The StoryWeaver first learns how they move and behave on Wrangler's Shoal in [[The Imagine Isles]].
+Storyvores are a challenge met by cleverness rather than force, and each kind asks for a different kind of cleverness: luring them away with PomPuffs, slipping past while they sleep, and keeping stories whole by telling them to the end. The StoryWeaver first learns how they move and behave on Wrangler's Shoal in [[The Imagine Isles]].
 
 For contributors, Storyvores are the right enemy for any quest about a community's stories: the tales a town tells about itself, and what happens when it stops. Keep encounters playful and never cruel. Storyvores may be outwitted, lured, repelled or evaded, but never harmed (see [[Content Guidelines]]).
 
