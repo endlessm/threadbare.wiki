@@ -17,7 +17,7 @@ The Denial Looms are the three looms Null built from the elements they stole fro
 | Denial Loom | FirstSpun | Stolen Element | Creatures | Region Hidden | Fortress |
 |---|---|---|---|---|---|
 | **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] and [[Smudgers]] | [[The Ink Well]] | [[The BlotWorks]] |
-| **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Song Sanctuaries]] | [[The Tacet Tower]] |
+| **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Memoir Mines]] | [[The Tacet Tower]] |
 | **The Never Loom** | [[Ever]] | Ever's Shuttle | [[Storyvores]] | [[The Remnant Realms]] | [[The Lost Library]] |
 
 ## How the Looms Were Made
@@ -26,7 +26,7 @@ When Knot made the first Denial and became Not, they abandoned the Eternal Loom,
 
 On the Eternal Loom, the three elements had worked together, spinning new thread, setting it in place and binding it to last. Null split them apart. Each Denial Loom has only one element, and each does only one thing, turned against the gift it came from. The Spindle that once spun every new idea now spins only hunger for ideas. The Warp Stones that once held every memory in place now hold only forgetting. The Shuttle that once carried every thread onward now carries only endings. Null weaves from the last loose fibres that drift at the edge of the Fraying, the threads the world has almost let go.
 
-Each Loom is hidden where its Denial already feels at home. *Not* hides in the Ink Well, where every new word in *Threadbare* begins. *None* hides in a silenced corner of the Song Sanctuaries, where a song that stops leaves nothing behind. *Never* hides in the Remnant Realms, the remains of a whole people who did not last.
+Each Loom is hidden where its Denial already feels at home. *Not* hides in the Ink Well, where every new word in *Threadbare* begins. *None* hides in the Forgotten Village, deep in the Memoir Mines, a place forgotten so completely that no one would think to look. *Never* hides in the Remnant Realms, the remains of a whole people who did not last.
 
 ## The Not Loom: The BlotWorks
 
@@ -61,26 +61,19 @@ Null built the BlotWorks to drain the Ink Well and pull out its [[Inklings]], so
 
 *Main article: [[The Tacet Tower]]*
 
-*Element: Once's Warp Stones. Creatures: MemoryMoths. Region: the Song Sanctuaries.*
+*Element: Once's Warp Stones. Creatures: MemoryMoths. Region: the Memoir Mines.*
 
-In music, *tacet* is the instruction for a part to fall silent. The Tacet Tower is a huge, ruined bell tower in a silent valley of the Song Sanctuaries, the land whose sound first overwhelmed Knot. Null has wrapped it in grey felt and wadding, quilted and padded like a cell, so that it swallows every sound. The bells at its summit are still there, but their clappers have been bound in felt woven on the None Loom. Around it, the SeedSingers' terraced gardens have stopped growing because no one sings to them, the rivers run without their choruses, and every [[Hushrooms|Hushroom]] on the slopes has gone dark. Inside, footsteps make no sound, and voices die a step from the speaker.
+In music, *tacet* is the instruction for a part to fall silent. The Tacet Tower is a ruined bell tower at the heart of the Forgotten Village, deep in the Memoir Mines. Its bells once rang through every tunnel, signalling the start and end of each shift, until the village was forgotten twice over and the bells fell silent. The village's gates stayed sealed for as long as its name was lost, and so Null hid the None Loom in the one place no one would ever think to look. Its stairs have fallen away, its floors are cracked open, its bell ropes hang broken, and the [[LanternLichen]] on the village walls has gone dark.
 
-The None Loom stands in the belfry, its Warp Stones fixing every fibre into a forgetting. The Attuned keep their histories in song, so a song silenced here is a memory lost, and the MemoryMoths that come from the Loom have learned to eat it. Many kinds of moth are woven here, each with its own colour and habits (see [[MemoryMoths]]). All of them are disturbed by vibration, and cannot settle where a true note is ringing.
+The None Loom stands in the belfry, its Warp Stones fixing every fibre into a forgetting, and the MemoryMoths that come from it swarm the village. Many kinds of moth are woven here, each with its own colour and habits (see [[MemoryMoths]]). All of them are disturbed by vibration, and cannot settle where a true note is ringing.
 
-**The floors.** Each floor of the Tower tests every skill the StoryWeaver has: sneaking, grappling, battle and puzzle.
+**Finding the Tower.** The StoryWeaver restores the village's name by retelling the stories of its people, matching names to deeds and places, and its gates open. Finding the None Loom guarded by swarms of moths, they retreat, and return prepared to climb the Tower floor by floor, through sound-based challenges and battles.
 
-1. **The Fading Folly.** A courtyard of fallen chimes and toppled instruments, and the inner gate, which opens only to a retuned chime.
-2. **The Wadding.** Felt-stuffed floors where sound dies a step from your hand, and ChimeStones ring only on patches of bare stone.
-3. **The Caesura.** A floor split in two by a great break, crossed by grappling, with a rhythm challenge in which you may only move during the rests.
-4. **The Rope Walk.** A tall shaft of hanging bell ropes, almost all grappling, where the right ropes lower the counterweights that open the way up.
-5. **MothHall.** The nesting hall, where every kind of moth gathers, and a bell-wheel lies jammed.
-6. **The Belfry.** The muffled bells, the None Loom, and the guardian.
+**The StoryWeaver's sound kit.** In the temples of the Humming Hem, in the Song Sanctuaries, the StoryWeaver learns the notes and pitches MemoryMoths cannot bear, and seals them into **ChimeStones**, small stones each tuned to one note and coloured to match it, which ring out a pocket of vibration when thrown. Thrown in sequence, they play a tune. Some moths can only be beaten with **WardWords**, word magic of the theatrical arts, which the Tattered Troupe teaches the StoryWeaver at the [[Performance Playa]], for a price. The StoryWeaver can also place set pieces: planted [[HummingBells]] for a steady hum, Tuning Forks staked in the ground, and Wind Chimes to reveal hidden moths.
 
-**The StoryWeaver's sound kit.** The SongSmiths forge **ChimeStones**, small stones each tuned to one note and coloured to match it, which ring out a pocket of vibration when thrown. Thrown in sequence, they play a tune. Before the journey, at the [[Performance Playa]], the Tattered Troupe teaches the StoryWeaver their songs, among them *The Barker's Call*, *The High-Wire Hum*, *The Tattered Waltz*, *The Encore*, and *The Curtain Call*, which is unfinished, and which only the bells can complete. The StoryWeaver can also place set pieces: planted [[HummingBells]] for a steady hum, Tuning Forks staked in the ground, Wind Chimes to reveal hidden moths, and the Troupe's great drums.
+**Allies.** [[Moss MothBane]] of the Order of the Humming Hem tells the StoryWeaver of the pitches MemoryMoths cannot bear. [[Refrain RoundSong]] welcomes them to the temples of the Humming Hem, where the SongSmith Tamber ToneForge helps them forge their ChimeStones. [[Rook RagRavel]] and the Tattered Troupe teach them WardWords. In the belfry, Pell PealKeeper, the village's last bellringer, has forgotten almost everything, but she remembers the order of the bells, and hums it. The mysterious [[The Musician|Musician]] turns up where least expected, with a hint.
 
-**Allies.** [[Moss MothBane]] of the Order of the Humming Hem knows the pitches MemoryMoths cannot bear. [[Refrain RoundSong]] walks with the StoryWeaver to the valley. Tamber ToneForge, a SongSmith camped at the valley's edge, forges and restocks ChimeStones. Monks of the Order sit humming on the landings, holding safe rooms on the stair. In the belfry, Pell PealKeeper, the Tower's last bellringer, trapped beneath the felt, can only hum, but she remembers the order of the bells. The mysterious [[The Musician|Musician]] turns up where least expected, with a hint or a new song.
-
-**The guardian** is **Murmur**, thousands of small MemoryMoths moving as one, gathering into a whirlwind that throws the StoryWeaver, a hammer that squashes them, or a giant moth that slashes at them. The StoryWeaver must free the bells, then ring them in the right order and at the right time, playing *The Curtain Call*. Every phrase that rings true disperses and weakens the swarm, and when the last phrase rings out, Murmur can no longer hold together, and scatters into ordinary MemoryMoths that drift away down the valley. One by one, the Hushrooms on the slopes light up again.
+**The guardian** is **Murmur**, a swarm of thousands of small MemoryMoths moving as one, gathering into a whirlwind that throws the StoryWeaver, a hammer that squashes them, or a giant moth that slashes at them. The StoryWeaver must clear and mend the bells, then ring them in the right order and at the right time, playing the old peal that once called the Delvers home. Every phrase that rings true disperses and weakens the swarm, and when the last phrase rings out, Murmur can no longer hold together, and scatters into ordinary MemoryMoths that drift away into the tunnels. One by one, the LanternLichen on the village walls glows gold again.
 
 ## The Never Loom: The Lost Library
 
@@ -114,7 +107,7 @@ In the [[Threadbare Plot]], each Denial Loom is the goal of one of the three arc
 - [[Null]] - who built them
 - [[The Eternal Loom]] - the loom their elements were stolen from
 - [[The Fray]] - the creatures woven on them
-- [[The Ink Well]], [[The Song Sanctuaries]] and [[The Remnant Realms]] - where they are hidden
+- [[The Ink Well]], [[The Memoir Mines]] and [[The Remnant Realms]] - where they are hidden
 - [[The BlotWorks]], [[The Tacet Tower]] and [[The Lost Library]] - the three fortresses
 - [[The Undoing of Knot]] - how Null came to steal the elements
 - [[Threadbare Plot]] - the StoryWeaver's journey to destroy them
