@@ -24,7 +24,7 @@ Whim is bowed like all Elders, but less than most; he is said to stand up straig
 
 The Elders tell this story of how Whim came to be.
 
-When the FirstSpun wove the first Elders on the First Loom, every thread was measured and meant. Each had its place in the warp before it was spun. But partway through the weaving, If stopped, laughed at something none of the others could see, and spun one more thread that no one had asked for.
+When the FirstSpun wove the first Elders on the Eternal Loom, every thread was measured and meant. Each had its place in the warp before it was spun. But partway through the weaving, If stopped, laughed at something none of the others could see, and spun one more thread that no one had asked for.
 
 Once manifested, there was no place set for it in the warp, and a thread with no place, Once said, would only drift. Ever said nothing at all, took the shuttle, and wove the thread in anyway, right where it had fallen. When the cloth was cut free, there stood an Elder no one had planned for, blinking in delight at everything around it.
 
@@ -35,7 +35,7 @@ If named him Whim, for he had been woven on one. Once frowned and then laughed, 
 
 ## The Loss of the Spindle
 
-As the ages wheeled and passed, the LoomWardens kept the three tools of the First Loom - Gifts of the FirstSpun. Whim's charge was If's Spindle, the spindle with which If spun the first thread from nothing, all things thereafter, and the very thread Whim himself had come from. When Null stole the tools, it was the Spindle's loss that Whim felt most.
+As the ages wheeled and passed, the LoomWardens kept the Eternal Loom turning without its three elements, the Gifts of the FirstSpun, which Not had torn out at the first Denial. Of the three, it is If's Spindle whose loss Whim feels most: the spindle with which If spun the first thread from nothing, all things thereafter, and the very thread Whim himself had come from.
 
 ## Whim and the Void
 
@@ -50,7 +50,7 @@ Whim does not answer the Void with grand gestures. He answers it with small, stu
 
 ## Narrative Function
 
-Whim is one of the StoryWeaver's three guides from Frays End, and the ally of Imagination. He is the most approachable of the LoomWardens, and the one most likely to encourage the StoryWeaver to try something no one has tried before. His arc in the main story is the recovery of If's Spindle.
+Whim is one of the StoryWeaver's three guides from Frays End, and the ally of Imagination. He is the most approachable of the LoomWardens, and the one most likely to encourage the StoryWeaver to try something no one has tried before. His arc in the main story is the search for the Not Loom, and the return of If's Spindle.
 In the StoryWeaver's journey, Whim guides the recovery of If's Spindle, and the confrontation with Null's first denial: *Not*. Null holds that there should be nothing new. Whim, the Elder no one planned, is living proof that there always is.
 
 For contributors, Whim is a voice for play, spontaneity and experiment, and a natural presence wherever the StoryWeaver is asked to imagine a way forward.
