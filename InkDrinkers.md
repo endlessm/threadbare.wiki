@@ -74,6 +74,38 @@ Each season they come a little further from the Fraying, and a little deeper int
 
 ---
 
+## Kinds of InkDrinker
+
+Three kinds of InkDrinker are known, and all three are woven on the Not Loom in [[The BlotWorks]].
+
+| Kind | Size | What it does | How the StoryWeaver deals with it |
+|---|---|---|---|
+| **Splugs** | Songbird-sized | The regular InkDrinkers. They spit ink from their trunks | Dodge the spit, and wash away what lands with water |
+| **Sploads** | Large and bloated | Slow, heavy and full to bursting. They explode when they get near the StoryWeaver, shaking the ground and throwing off the StoryWeaver's aim | Keep your distance, or lure them into exploding somewhere harmless |
+| **Splats** | Small | Fast, darting InkDrinkers that fly straight at the StoryWeaver and burst in a splat of ink, briefly blotting out part of the view | Dodge them; the splat soon fades |
+
+### Splugs
+
+The InkDrinkers most Threadlings know, and the ones already flying in the game: spindly, whining and always thirsty. A Splug drains ink with its trunk and spits it back out, in bright blots of hollow ink that blot out writing and splash across the ground.
+
+### Sploads
+
+A Spload is an InkDrinker that has drunk far too much. It hangs heavy and swollen in the air, drifting slowly towards anything with ink in it. When it gets near the StoryWeaver, it explodes in a great burst of ink, shaking the ground and throwing off the StoryWeaver's aim. *Gameplay: screen shake, and a brief wobble to the StoryWeaver's aim.*
+
+### Splats
+
+Small, fast InkDrinkers that dart straight at the StoryWeaver and burst on impact. A Splat leaves a splat of ink right across the traveller's eyes, partly blotting out their view until it fades. *Gameplay: a Splat flies into the screen, and an ink splat briefly covers part of the player's view.*
+
+## The BlotQueen
+
+*Main article: [[The BlotWorks]]*
+
+The **BlotQueen** is the largest InkDrinker ever woven, and the guardian of the Not Loom: a huge, bloated InkDrinker, heavy with everything the rig has drained, coiled around the InkWheel at the summit of the Blotted Spire. She has not one trunk but many, and every one of them spits ink. She can fire single drops of ink at the StoryWeaver, or fire and hold whole lines of ink right across the chamber. Wherever her ink lands it stays, in sticky puddles that slow the StoryWeaver to a crawl, so the summit grows harder to cross the longer the fight goes on. The StoryWeaver's grapple is their best friend here: swinging over the puddles and out of the path of her lines keeps them moving.
+
+She cannot be beaten by force, only diluted. Bottle by bottle, the StoryWeaver thins her, and as she thins the ink in her chamber drops and the fight changes around her: she moves from the pool to the feed channels to the nib slit, changing her tactics each time, and calling in Splugs, Sploads, Splats and Smudgers as she goes. When at last she runs clear, all the stolen ink pours out of her and back into the swamp, the coloured springs at the swamp's edge run again, and she shrinks to an ordinary InkDrinker and whines away into the mist. The InkWheel slows and stops.
+
+---
+
 ## Keeping Them Away
 
 An InkDrinker can be driven off, but a swarm is always bigger than it looks, and there are always more behind it. So those who keep them at bay rely on three things:
