@@ -16,8 +16,8 @@ The Denial Looms are the three looms Null built from the elements they tore out 
 
 | Denial Loom | FirstSpun | Stolen Element | Creatures | Region Hidden | Fortress |
 |---|---|---|---|---|---|
-| **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] and [[Smudgers]] | [[The Ink Well]] | The BlotWorks |
-| **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Song Sanctuaries]] | The Tacet Tower |
+| **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] and [[Smudgers]] | [[The Ink Well]] | [[The BlotWorks]] |
+| **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Song Sanctuaries]] | [[The Tacet Tower]] |
 | **The Never Loom** | [[Ever]] | Ever's Shuttle | [[Storyvores]] | [[The Remnant Realms]] | [[The Lost Library]] |
 
 ## How the Looms Were Made
@@ -29,6 +29,8 @@ On the Eternal Loom, the three elements had worked together, spinning new thread
 Each Loom is hidden where its Denial already feels at home. *Not* hides in the Ink Well, where every new word in *Threadbare* begins. *None* hides in a silenced corner of the Song Sanctuaries, where a song that stops leaves nothing behind. *Never* hides in the Remnant Realms, the remains of a whole people who did not last.
 
 ## The Not Loom: The BlotWorks
+
+*Main article: [[The BlotWorks]]*
 
 *Element: If's Spindle. Creatures: InkDrinkers and Smudgers. Region: the Ink Well.*
 
@@ -68,6 +70,8 @@ Every Inkling freed joins the StoryWeaver's ink, so the more they rescue, the st
 
 ## The None Loom: The Tacet Tower
 
+*Main article: [[The Tacet Tower]]*
+
 *Element: Once's Warp Stones. Creatures: MemoryMoths. Region: the Song Sanctuaries.*
 
 In music, *tacet* is the instruction for a part to fall silent. The Tacet Tower is a huge, ruined bell tower in a silent valley of the Song Sanctuaries, the land whose sound first overwhelmed Knot. Null has wrapped it in grey felt and wadding, quilted and padded like a cell, so that it swallows every sound. The bells at its summit are still there, but their clappers have been bound in felt woven on the None Loom. Around it, the SeedSingers' terraced gardens have stopped growing because no one sings to them, the rivers run without their choruses, and every [[Hushrooms|Hushroom]] on the slopes has gone dark. Inside, footsteps make no sound, and voices die a step from the speaker.
@@ -90,6 +94,8 @@ The None Loom stands in the belfry, its Warp Stones fixing every fibre into a fo
 **The guardian** (name to be decided) is a giant moth draped over the belfry, her wings of the same grey felt as the Tower, shedding silence with every beat. The StoryWeaver must free each bell, then ring them in the right order and at the right time, playing *The Curtain Call* while her wings are open. Every phrase that rings true shakes her loose and drives her to a new perch. When the last phrase rings out, she can no longer hold on, shrinks to an ordinary moth, and flutters away down the valley. One by one, the Hushrooms on the slopes light up again.
 
 ## The Never Loom: The Lost Library
+
+*Main article: [[The Lost Library]]*
 
 *Element: Ever's Shuttle. Creatures: Storyvores. Region: the Remnant Realms.*
 
@@ -120,7 +126,7 @@ In the [[Threadbare Plot]], each Denial Loom is the goal of one of the three arc
 - [[The Eternal Loom]] - the loom their elements were stolen from
 - [[The Fray]] - the creatures woven on them
 - [[The Ink Well]], [[The Song Sanctuaries]] and [[The Remnant Realms]] - where they are hidden
-- [[The Lost Library]] - the fortress of the Never Loom
+- [[The BlotWorks]], [[The Tacet Tower]] and [[The Lost Library]] - the three fortresses
 - [[The Undoing of Knot]] - how Null came to steal the elements
 - [[Threadbare Plot]] - the StoryWeaver's journey to destroy them
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
