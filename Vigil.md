@@ -24,7 +24,7 @@ Vigil has kept the longest watch in *Threadbare*. In all the ages since the Loom
 
 ## The Loss of the Shuttle
 
-For ages the LoomWardens kept the three tools of the First Loom. Vigil's charge was Ever's Shuttle, the shuttle that first carried the weft across Once's warp. That it was taken from them, during a watch they had never once broken, is a wound Vigil does not speak of. In the StoryWeaver's journey, Vigil guides the recovery of the Shuttle, and the confrontation with Null's third denial: *Never*.
+Vigil's particular charge is the empty socket where Ever's Shuttle once sat: the shuttle that first carried the weft across Once's warp. That the Loom was stripped before the LoomWardens ever reached it is a wound Vigil does not speak of. In the StoryWeaver's journey, Vigil guides the search for the Never Loom, the return of the Shuttle, and the confrontation with Null's third denial: *Never*.
 
 ## Depictions
 
@@ -45,4 +45,4 @@ For contributors, Vigil is the right voice for perseverance, courage in the dark
 - [[The Eternal Loom]] - which they keep as a LoomWarden
 - [[Whim]] and [[Echo]] - their fellow LoomWardens
 - [[Threadbare Plot]] - and the recovery of Ever's Shuttle
-- [[Null]] - who stole the Shuttle, and whose third denial is *Never*
+- [[Null]] - who tore the Shuttle from the Eternal Loom, and whose third denial is *Never*
