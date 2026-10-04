@@ -24,7 +24,7 @@ Vigil has kept the longest watch in *Threadbare*. In all the ages since the Loom
 
 ## The Loss of the Shuttle
 
-Vigil's particular charge is the empty socket where Ever's Shuttle once sat: the shuttle that first carried the weft across Once's warp. That the Loom was stripped before the LoomWardens ever reached it is a wound Vigil does not speak of. In the StoryWeaver's journey, Vigil guides the search for the Never Loom, the return of the Shuttle, and the confrontation with Null's third denial: *Never*.
+Vigil's particular charge is the empty socket where Ever's Shuttle once sat: the shuttle that first carried the weft across Once's warp. That the Loom was stripped before the LoomWardens ever reached it is a wound Vigil does not speak of. In the StoryWeaver's journey, Vigil guides the search for the Never Loom in the Remnant Realms, the return of the Shuttle, and the confrontation with Null's third denial: *Never*.
 
 ## Depictions
 
