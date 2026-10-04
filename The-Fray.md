@@ -2,13 +2,13 @@
 
 The collective name for the creatures that haunt [The Fraying](The-Fraying) and follow its frayed roads inward. Enemies of the [StoryWeaver](StoryWeaver). Also called the Children of Null.
 
-For a long time the Fray were believed to be born of the Void, or of the Fraying itself, bursting out of the dark to fall upon *Threadbare*. They are not. Nothing comes out of the Void: it is not sentient, it makes nothing, and anything that passes into it is unravelled forever. The Fray were woven by [Null](Null), on [the Last Loom](The-Last-Loom) in the Observatory of the Obscure, using the three tools of the First Loom stolen from the LoomWardens. Null weaves them from the last loose fibres that drift at the Fraying's edge, and sets them loose there, which is why they seemed to be born at the edge. They gather in the Fraying still, because it is where the Void is pushing at the boundaries of the world, and where they can speed its growth the most, and they are boldest and hungriest the closer they are to it. But they do not feed on the Void. Over time they have followed the frayed roads inward, and are now found far from the Fraying, anywhere there are stories, memories and songs to devour, and anywhere a place has started to forget itself.
+For a long time the Fray were believed to be born of the Void, or of the Fraying itself, bursting out of the dark to fall upon *Threadbare*. They are not. Nothing comes out of the Void: it is not sentient, it makes nothing, and anything that passes into it is unravelled forever. The Fray were woven by [Null](Null), on the three [Denial Looms](The-Denial-Looms), built from the elements torn out of the Eternal Loom and hidden in fortresses across *Threadbare*. Null weaves them from the last loose fibres that drift at the Fraying's edge, and sets them loose there, which is why they seemed to be born at the edge. They gather in the Fraying still, because it is where the Void is pushing at the boundaries of the world, and where they can speed its growth the most, and they are boldest and hungriest the closer they are to it. But they do not feed on the Void. Over time they have followed the frayed roads inward, and are now found far from the Fraying, anywhere there are stories, memories and songs to devour, and anywhere a place has started to forget itself.
 
 Every one of them was made for the same purpose: to hasten the Void's otherwise natural work. The Void spreads by neglect. The Fray make the neglect come faster.
 
 ## A Hunger for Each Gift
 
-Scholars at the [Observatory of the Unseen](The-Observatory-of-the-Unseen) once noted that each kind of Fray seemed to favour one thing the world has made. The Elders now know why. Null spins each creature from a want with If's Spindle, fixes it in place with Once's Warp Stones, and binds it with Ever's Shuttle into a body that lasts as long as the hunger does. The InkDrinkers hunger most for Imagination. The MemoryMoths hunger most for Memory. The Storyvores hunger most for Spirit. The truth is that all of them will eat all three, but each has a hunger it prefers above all others, and none of them ever has enough.
+Scholars at the [Observatory of the Unseen](The-Observatory-of-the-Unseen) once noted that each kind of Fray seemed to favour one thing the world has made. The Elders now know why. Each Denial Loom is built around one stolen element and weaves one great kind of Fray: the Not Loom spins InkDrinkers with If's Spindle, the None Loom weaves MemoryMoths with Once's Warp Stones, and the Never Loom weaves Storyvores with Ever's Shuttle. The InkDrinkers hunger most for Imagination. The MemoryMoths hunger most for Memory. The Storyvores hunger most for Spirit. The truth is that all of them will eat all three, but each has a hunger it prefers above all others, and none of them ever has enough.
 
 This is why the Fray are never far behind the Void. Where a community stops tending one of the things that holds it together, the Fray that eats that thing is soon to follow. A town that has stopped reading will hear InkDrinkers whining at the windows. A village that has stopped telling its old tales will hear Storyvores chattering on the road. The Fray do not cause the forgetting, but they finish it.
 
@@ -50,7 +50,7 @@ They share a few habits:
 
 ## Standing Against the Fray
 
-Nobody in Frays End claims the Fray can be ended for good, not while Null still holds the tools to weave more. They are not beyond the Void, though. Nothing is: not Elders, not Threadlings, not plants or buildings or hills, and not the Children of Null. Anything that passes into the Void is unravelled, the Fray included. They can be driven off, outwitted, outlasted, and starved. Those who travel the frayed roads learn a few things quickly:
+Nobody in Frays End claims the Fray can be ended for good, not while Null's Denial Looms still stand to weave more. They are not beyond the Void, though. Nothing is: not Elders, not Threadlings, not plants or buildings or hills, and not the Children of Null. Anything that passes into the Void is unravelled, the Fray included. They can be driven off, outwitted, outlasted, and starved. Those who travel the frayed roads learn a few things quickly:
 
 - **Keep what matters closed and whole.** Those who fight InkDrinkers carry sealed bottles and fresh quills.
 - **Finish your stories.** Storyvores flee from a tale told all the way to its end, and from a StoryWeaver who refuses to be quiet.
@@ -61,7 +61,7 @@ Nobody in Frays End claims the Fray can be ended for good, not while Null still 
 
 Contributors are welcome to add new Fray to *Threadbare*. A new creature belongs to the Fray if it:
 
-1. **Was woven by Null** on the Last Loom, to hasten the Void's work, and is set loose along the Fraying.
+1. **Was woven by Null** on one of the Denial Looms, to hasten the Void's work, and is set loose along the Fraying.
 2. **Has a favourite hunger:** one of the three gifts of the FirstSpun, Imagination, Memory or Spirit, above all, often in a particular form (such as writing, story, dream, song, colour, craft, or names).
 3. **Opposes the StoryWeaver**, and can be driven off by the thing it eats being kept whole, finished, or tended.
 
@@ -71,8 +71,8 @@ Follow the [Naming Conventions](Naming-Conventions): Fray names should be compou
 
 ## Connections
 
-- [[Null]] - who weaves them on the Last Loom
-- [[The Last Loom]] - the loom on which they are woven
+- [[Null]] - who weaves them on the Denial Looms
+- [[The Denial Looms]] - the looms on which they are woven
 - [[The Fraying]] - the ever-encroaching borderland of the Void, where Null sets them loose
 - [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[The Void]] - the existential threat to Threadbare
