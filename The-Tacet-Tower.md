@@ -2,7 +2,8 @@
 **Region:** [[The Song Sanctuaries]] <br>
 **Built by:** The Attuned, long ago; silenced by [[Null]] <br>
 **Holds:** The None Loom, one of [[The Denial Looms]], and the stolen element Once's Warp Stones <br>
-**Creatures:** [[MemoryMoths]], in many kinds <br>
+**Creatures:** [[MemoryMoths]]: Flitters, Dusters and Pinners <br>
+**Guardian:** Murmer, a swarm of MemoryMoths <br>
 **Status:** Silenced <br>
 
 > *"Silence isn't empty, little one. It's full of everything that's waiting to be sung. That Tower is the only silence I've ever heard that's truly empty."* <br>
@@ -40,7 +41,7 @@ Each floor of the Tower tests every skill the StoryWeaver has: sneaking, grappli
 2. **The Wadding.** Felt-stuffed floors where sound dies a step from your hand, and ChimeStones ring only on patches of bare stone. Tearing the wadding away opens routes that carry sound.
 3. **The Caesura.** A floor split in two by a great break, crossed by grappling, with a rhythm challenge in which the StoryWeaver may only move during the rests. Here the silences matter as much as the notes.
 4. **The Rope Walk.** A tall shaft of hanging bell ropes, climbed almost entirely by grappling, where pulling the right ropes lowers the counterweights that open the way up.
-5. **MothHall.** The nesting hall, where every kind of moth gathers, and a great bell-wheel lies jammed by DamperMoths. The StoryWeaver must choose and place their set pieces carefully.
+5. **MothHall.** The nesting hall, where every kind of moth gathers, and a great bell-wheel lies jammed with sleeping moths. The StoryWeaver must choose and place their set pieces carefully.
 6. **The Belfry.** The muffled bells, the None Loom, and the guardian.
 
 ---
@@ -70,15 +71,13 @@ Each floor of the Tower tests every skill the StoryWeaver has: sneaking, grappli
 
 ## The Moths of the Tower
 
-The None Loom weaves many kinds of MemoryMoth, and all of them are disturbed by vibration: none can settle where a true note is ringing. They are driven off, never harmed. (Working names.)
+The None Loom weaves many kinds of MemoryMoth, and all of them are disturbed by vibration: none can settle where a true note is ringing. Three kinds are known (see [[MemoryMoths]]):
 
-| Moth | Colour | Behaviour | Driven off by |
-|---|---|---|---|
-| **MemoryMoths** | Cream and rust | Swarm and feed | Any ChimeStone or song |
-| **AshMoths** | Felt-grey | Invisible against the felt; they ambush the unwary | Wind Chimes to reveal them, then any note |
-| **LullMoths** | Dusk lavender | Their wing dust spreads a silence that mutes ChimeStones nearby | A planted HummingBell, or *The High-Wire Hum* |
-| **DamperMoths** | Deep umber | Heavy; they settle on bells and mechanisms and jam them | *The Tattered Waltz*, or a Tuning Fork |
-| **HoldMoths** | Pale gold | Pin a traveller in place mid-move | A timed tune that breaks their rhythm |
+| Kind | What it does | How the StoryWeaver drives it off |
+|---|---|---|
+| **Flitters** | The regular MemoryMoths. They strike and slash at the StoryWeaver | Any ChimeStone note or song scatters them |
+| **Dusters** | Sprinkle memory-dust across the ground as they fight. A StoryWeaver caught in a dust cloud forgets where they are, and finds themselves back at a random KnitWitch point | A planted HummingBell, whose steady hum clears the dust |
+| **Pinners** | Land on the StoryWeaver and pin them down for a set time. Pinned too many times, the StoryWeaver unravels | A timed tune that shakes them off |
 
 ---
 
@@ -95,11 +94,13 @@ The None Loom weaves many kinds of MemoryMoth, and all of them are disturbed by 
 
 ## The Guardian
 
-The guardian of the Tacet Tower (name to be decided) is a giant moth draped over the belfry, her wings of the same grey felt as the Tower, shedding silence with every beat. The battle is a puzzle of sound:
+The guardian of the Tacet Tower is **Murmer**: not one moth, but thousands of small MemoryMoths moving together as one. Murmer gathers itself into shapes, and each shape attacks in a different way:
 
-1. **Freeing the bells.** DamperMoths and felt smother every bell. The StoryWeaver grapples up and frees them one by one, while LullMoths try to silence their ChimeStones.
-2. **Ringing the right order at the right time.** The bells play *The Curtain Call*, and must be struck in order, on the beat, while the guardian's wings are open. Pell PealKeeper hums the order. A missed note lets the guardian settle and muffle a bell again.
-3. **Finishing the song.** Every phrase that rings true shakes her loose and drives her to a new perch, and her tactics change each time. When the last phrase rings out, she can no longer hold on in the vibration, shrinks to an ordinary moth, and flutters away down the valley.
+- **The Whirlwind**, which picks the StoryWeaver up and throws them.
+- **The Hammer**, which comes down to squash the StoryWeaver.
+- **The Giant Moth**, which slashes at the StoryWeaver.
+
+The only way to beat Murmer is with the Tower's bells. The StoryWeaver must free each bell from its felt, then ring the bells in the right order and at the right time, playing *The Curtain Call*. Pell PealKeeper hums the order. Every phrase that rings true disperses part of the swarm and weakens it, and Murmer re-forms smaller each time, changing its shape and its attack. A missed note gives the swarm time to gather again. When the last phrase rings out, Murmer can no longer hold together, and scatters into ordinary MemoryMoths that drift away down the valley.
 
 With the bells ringing again, the StoryWeaver destroys the None Loom, which unravels back to loose fibre, and takes Once's Warp Stones home to the Eternal Loom. As the bells ring out over the valley, the Hushrooms on the slopes light up again, one by one.
 
