@@ -58,7 +58,7 @@ The Playa is the loudest of the SunSpun Sands' gathering places, but not the onl
 
 - **A place to be found.** The Playa is where a StoryWeaver who has lost their way can always find the story they need. It is a natural place for encounters, side quests and allies.
 - **The Canopy and the StoryQuests.** The Playa itself is not a home for the StoryQuests, and its other venues do not host them. Only [[The Canopy of Curiosity]], at the Playa's heart, holds StoryQuests, as a second home alongside [[The EverLasting Library]] in Frays End.
-- **The road to the Never Loom.** In Act Two of the [[Threadbare Plot]], Storyvores have been cutting the Rag King's Grand Show short every night, and [[Rook RagRavel]] knows where they come from. For a price, a button, he leads the StoryWeaver across the SunSpun Sands to the Never Loom in [[The Song Sanctuaries]] (see [[The Denial Looms]]).
+- **The road to the None Loom.** In Act Two of the [[Threadbare Plot]], [[Rook RagRavel]] knows the way to the Tacet Tower in [[The Song Sanctuaries]]. For a price, a button, the Tattered Troupe teaches the StoryWeaver the songs they will need there, among them *The Barker's Call*, *The High-Wire Hum*, *The Tattered Waltz*, *The Encore* and the unfinished *Curtain Call*, and Rook leads them across the SunSpun Sands (see [[The Denial Looms]]).
 
 ## Notes for Contributors
 
