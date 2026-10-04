@@ -3,7 +3,7 @@
 **Built by:** Unknown, the people of the Remnant Realms <br>
 **Held by:** [[The Obscurists]] <br>
 **Holds:** The Never Loom, one of [[The Denial Looms]], and the stolen element Ever's Shuttle <br>
-**Creatures:** [[Storyvores]], in many kinds <br>
+**Creatures:** [[Storyvores]]: Gnashers, Nippers, Gulpers, Bloaters and Gobblers <br>
 **Guardian:** BookBelly, a three-headed Storyvore <br>
 **Status:** Ruined, drifting <br>
 
@@ -63,17 +63,19 @@ The Never Loom stands in the Library's great reading room. With every pass, Ever
 
 ---
 
-## Creatures of the Library
+## Defenders of the Library
 
-The Never Loom weaves Storyvores of many kinds, shaped to hunt travellers who cross by grapple. (Working names.)
+The Never Loom weaves every kind of Storyvore, and all of them defend the Library and the drifting chunks around it (see [[Storyvores]]):
 
-| Kind | Behaviour | Driven off by |
-|---|---|---|
-| **Snippers** | Bite through grapple lines mid-swing | Swinging past fast, or a PomPuff to lure them from the anchor |
-| **Skippers** | Leap from island to island in pursuit | A story fragment finished aloud, which scatters the pack |
-| **Clingers** | Hang beneath islands and grab from below | Landing lightly, or a heavy landing to shake them loose |
-| **Gulpers** | Big and slow; they chew the edges of islands away | A trail of PomPuffs to lead them off |
-| **Chatterers** | Call the pack in with their chattering | Being dealt with first, for alone a Storyvore loses its nerve |
+| Kind | Size | How it hunts | How the StoryWeaver drives it off |
+|---|---|---|---|
+| **[Gnashers](Storyvores#gnashers)** | Small to middling | Slow, always hungry, eats anything in its way | Finish a story aloud, or fill it with PomPuffs until it sleeps |
+| **[Nippers](Storyvores#nippers)** | Small | Hovers, darts, bites through grappling rope mid-swing | Swing fast and time it well, or toss a PomPuff to lure it off |
+| **[Gulpers](Storyvores#gulpers)** | Large | Bounces, lands on its prey and tries to gulp its story | Read its bounce and dodge, then slip past while it is dizzy |
+| **[Bloaters](Storyvores#bloaters)** | Swells as it eats | Gorges until it is fit to burst, then pops beside the unwary | Keep your distance, or lure it into popping somewhere useful |
+| **[Gobblers](Storyvores#gobblers)** | Giant | Digs into the ground and waits to snaffle up whoever walks over | Read the signs, or drop a PomPuff into the hole and cross while it sleeps |
+
+Nippers harry the grapple routes in, Gobblers lie buried in the courtyards, Bloaters drift through the reading rooms, and Gulpers and Gnashers crowd the stacks.
 
 ---
 
