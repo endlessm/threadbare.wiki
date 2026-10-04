@@ -48,8 +48,6 @@ Ink drawn up the feed spills out of the nib slit at the summit and pours down ov
 
 **The guardian** (name to be decided) is a vast, swollen InkDrinker queen, heavy with every drop the Spire has drunk, coiled around the InkWheel. She cannot be beaten by force, only diluted. As she thins, the ink in her chamber drops, and the fight changes around her: she moves from the pool to the feed channels to the nib slit, changing her tactics each time. When she runs clear, all the stolen ink pours out of her and back down the Spire to the Well, the coloured springs at the swamp's edge run again, and she shrinks to an ordinary InkDrinker and whines away into the mist. The InkWheel slows and stops.
 
-**Frith's other letter.** Hidden partway up the Spire, behind a redaction bar that only water will wash away, is a second letter in [[Frith FrayWalker]]'s small, careful hand, written before she walked into the Void. It suggests that she found the Spire while it was still growing, understood what Null meant to do, and went into the Void to learn what no one else could. It may also explain how her final letter came to be floating beside the Tangled Temple: the Spire's roots drink every drop of ink they can reach, perhaps even at the edge of the Void. For this to hold, the Not Loom must be the first of the three Null built.
-
 ## The None Loom: The Tacet Tower
 
 *Element: Once's Warp Stones. Creatures: MemoryMoths. Region: the Song Sanctuaries.*
@@ -105,7 +103,6 @@ In the [[Threadbare Plot]], each Denial Loom is the goal of one of the three arc
 - [[The Fray]] - the creatures woven on them
 - [[The Ink Well]], [[The Song Sanctuaries]] and [[The Remnant Realms]] - where they are hidden
 - [[The Lost Library]] - the fortress of the Never Loom
-- [[Frith FrayWalker]] - who may have found the Blotted Spire before anyone else
 - [[The Undoing of Knot]] - how Null came to steal the elements
 - [[Threadbare Plot]] - the StoryWeaver's journey to destroy them
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
