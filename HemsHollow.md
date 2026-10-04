@@ -70,7 +70,7 @@ A town that never stops telling stories is a town that holds the Void at bay. It
 
 ## Narrative Function
 
-HemsHollow shows, as clearly as anywhere in *Threadbare*, that stories and the people who share them are what hold the world together. It is shabby, brave and kind, a place where nothing is fancy but everything matters, and it is a natural home for quests on the edge of the Fraying: patching the Wall, taking a turn on the Listening Rota, bringing new stories for the EverAfters to tell, and keeping Storyvores away from the Library.
+HemsHollow shows, as clearly as anywhere in *Threadbare*, that stories and the people who share them are what hold the world together. It is shabby, brave and kind, a place where nothing is fancy but everything matters, and it is a natural home for quests on the edge of the Fraying: patching the Wall, taking a turn on the Listening Rota, bringing new stories for the EverAfters to tell, and keeping Storyvores away from the Library. In the [[Threadbare Plot]], HemsHollow is the first stop on the road to the Never Loom, where [[Peg PomPocket]] teaches the StoryWeaver how to lure Storyvores.
 
 ## For Contributors
 
