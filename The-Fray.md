@@ -44,7 +44,7 @@ They share a few habits:
 
 **[Storyvores](Storyvores).** Savage, goblin-like pack hunters, made almost entirely of mouth and belly, who roam the frayed roads in chattering, hungry packs. They devour stories in any form, spoken, sung, painted, half-remembered, briefly imagined. Dangerous in numbers, cowardly alone. *Favourite hunger: Spirit.*
 
-**[Smudgers](Smudgers).** Oily, slug-like creatures of the Blotted Spire, woven on the Not Loom, that leap at travellers to smudge them out and smear writing past reading. Driven off by water. *Favourite hunger: Imagination, in the form of clarity.*
+**[Smudgers](Smudgers).** Oily, slug-like creatures of the BlotWorks, woven on the Not Loom, that leap at travellers to smudge them out and smear writing past reading. Driven off by water. *Favourite hunger: Imagination, in the form of clarity.*
 
 **Dream Hunters.** Stalkers of metaphor and imagination, most notorious in [the Allegory Abyss](The-Allegory-Abyss), where they strip the poetry from the canyon walls stanza by stanza. *Favourite hunger: Imagination, in the form of dream and metaphor.*
 
