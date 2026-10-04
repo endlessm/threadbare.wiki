@@ -58,7 +58,7 @@ The Playa is the loudest of the SunSpun Sands' gathering places, but not the onl
 
 - **A place to be found.** The Playa is where a StoryWeaver who has lost their way can always find the story they need. It is a natural place for encounters, side quests and allies.
 - **The Canopy and the StoryQuests.** The Playa itself is not a home for the StoryQuests, and its other venues do not host them. Only [[The Canopy of Curiosity]], at the Playa's heart, holds StoryQuests, as a second home alongside [[The EverLasting Library]] in Frays End.
-- **The Shuttle arc.** In Act Two of the [[Threadbare Plot]], the trail of Ever's Shuttle leads from [[The Song Sanctuaries]] to the Playa, where [[Rook RagRavel]] won the Shuttle from the Obscurists and is using it to make his Grand Show last for ever. The StoryWeaver must pay the Rag King's price, a button, and stage a Final Act that passes the show from the oldest performer to the youngest.
+- **The road to the Never Loom.** In Act Two of the [[Threadbare Plot]], Storyvores have been cutting the Rag King's Grand Show short every night, and [[Rook RagRavel]] knows where they come from. For a price, a button, he leads the StoryWeaver across the SunSpun Sands to the Never Loom in [[The Song Sanctuaries]] (see [[The Denial Looms]]).
 
 ## Notes for Contributors
 
