@@ -50,15 +50,15 @@ The None Loom, hidden in the Tacet Tower in the Song Sanctuaries, weaves many ki
 
 **KnitWitch points** are the places where the KnitWitches gather a StoryWeaver's thread and reweave them (see [[KnitWitches]]).
 
-## Murmer
+## Murmur
 
-The guardian of the Tacet Tower is **Murmer**: not one moth, but thousands of small MemoryMoths that move together as one, gathering into shapes and attacking in different ways:
+The guardian of the Tacet Tower is **Murmur**: not one moth, but thousands of small MemoryMoths that move together as one, gathering into shapes and attacking in different ways:
 
 - **The Whirlwind.** The swarm spins into a whirlwind that picks the StoryWeaver up and throws them.
 - **The Hammer.** The swarm packs itself into a great hammer that comes down to squash the StoryWeaver.
 - **The Giant Moth.** The swarm takes the shape of an enormous moth that slashes at the StoryWeaver.
 
-Murmer can only be beaten with the Tower's bells. Every bell rung in the right order and at the right time disperses part of the swarm and weakens it, and when the whole of *The Curtain Call* rings out, Murmer can no longer hold together, and scatters into ordinary MemoryMoths that drift away down the valley. See [[The Tacet Tower]].
+Murmur can only be beaten with the Tower's bells. Every bell rung in the right order and at the right time disperses part of the swarm and weakens it, and when the whole of *The Curtain Call* rings out, Murmur can no longer hold together, and scatters into ordinary MemoryMoths that drift away down the valley. See [[The Tacet Tower]].
 
 ## A Village Unmade
 
