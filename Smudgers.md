@@ -1,4 +1,4 @@
-*Classification: Child of Null, one of [[The Fray]]. Primary range: the Blotted Spire, in the Ink Well. Diet: clarity, in writing and in those who write.*
+*Classification: Child of Null, one of [[The Fray]]. Primary range: the BlotWorks, in the Ink Well. Diet: clarity, in writing and in those who write.*
 
 > *"If it leaps, throw. If it lands, scrub. If it's already on you, don't panic, love, just don't let it get a second go."* <br>
 -- InkKeepers' advice to travellers bound for the Spire
@@ -7,7 +7,7 @@
 
 ## Overview
 
-Smudgers are oily, slug-like Fray, dark and glistening, that lurk in the wetter layers of the Blotted Spire. They are woven on the Not Loom from the ink the Spire drinks, and they leave a grey, smeared trail wherever they go. Where an InkDrinker drains a page, a Smudger ruins it: it smears writing until no one can read what it once said. Like all the Fray they will take any of the three gifts, but they favour Imagination, in the form of clarity: a clear line, a clear thought, a clear outline.
+Smudgers are oily, slug-like Fray, dark and glistening, that lurk in the sludge sumps of the BlotWorks and the wetter layers of the Blotted Spire. They are woven on the Not Loom from the ink the Spire drinks, and they leave a grey, smeared trail wherever they go. Where an InkDrinker drains a page, a Smudger ruins it: it smears writing until no one can read what it once said. Like all the Fray they will take any of the three gifts, but they favour Imagination, in the form of clarity: a clear line, a clear thought, a clear outline.
 
 ## Behaviour
 
@@ -26,7 +26,7 @@ Smudgers cannot abide water. A bottle of clean water, carried from the InkKeeper
 
 ## Connections
 
-- [[The Denial Looms]] - Smudgers are woven on the Not Loom, in the Blotted Spire
+- [[The Denial Looms]] - Smudgers are woven on the Not Loom, in the BlotWorks
 - [[The Ink Well]] - the region where they are found
 - [[InkDrinkers]] - the other Fray of the Not Loom
 - [[InkKeepers]] - who supply the water that drives them off
