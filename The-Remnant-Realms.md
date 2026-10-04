@@ -81,7 +81,7 @@ The Void is here too. It creeps up from beneath the islands and eats at their ed
 
 ## In the Threadbare Plot
 
-The Remnant Realms hide the Never Loom, the goal of one of the three arcs of Act Two of the [[Threadbare Plot]]. Guided by the LoomWarden [[Vigil]], and armed with the PomPuff lure that [[Peg PomPocket]] used at the Battle of HemsHollow, the StoryWeaver crosses the Realms along the broken Road of Second Chapters. The journey is one of precision grappling from island to island, while the Void eats the ground away and packs of Storyvores of many kinds try to stop them. Afterthreads and the Unnamed point the way, through a series of directional puzzles and locked doors. At the Lost Library, the StoryWeaver drives off its guardian, destroys the Never Loom, recovers the stolen last pages, and carries Ever's Shuttle home to the Eternal Loom.
+The Remnant Realms hide the Never Loom, the goal of one of the three arcs of Act Two of the [[Threadbare Plot]]. Guided by the LoomWarden [[Vigil]], and armed with the PomPuff lure that [[Peg PomPocket]] used at the Battle of HemsHollow, the StoryWeaver crosses the Realms along the broken Road of Second Chapters. The journey is one of precision grappling from island to island, while the Void eats the ground away and packs of Storyvores of many kinds try to stop them. Afterthreads and the Unnamed point the way, through a series of directional puzzles and locked doors. At the Lost Library, the StoryWeaver drives off its guardian, the three-headed Storyvore BookBelly, destroys the Never Loom, recovers the stolen last pages, and carries Ever's Shuttle home to the Eternal Loom.
 
 ---
 
