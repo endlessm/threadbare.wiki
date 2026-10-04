@@ -71,8 +71,8 @@ The Never Loom weaves every kind of Storyvore, and all of them defend the Librar
 |---|---|---|---|
 | **[Gnashers](Storyvores#gnashers)** | Small to middling | Slow, always hungry, eats anything in its way | Finish a story aloud, or fill it with PomPuffs until it sleeps |
 | **[Nippers](Storyvores#nippers)** | Small | Hovers, darts, bites through grappling rope mid-swing | Swing fast and time it well, or toss a PomPuff to lure it off |
-| **[Gulpers](Storyvores#gulpers)** | Large | Bounces, lands on its prey and tries to gulp its story | Read its bounce and dodge, then slip past while it is dizzy |
-| **[Bloaters](Storyvores#bloaters)** | Swells as it eats | Gorges until it is fit to burst, then pops beside the unwary | Keep your distance, or lure it into popping somewhere useful |
+| **[Gulpers](Storyvores#gulpers)** | Large | Bounces, lands on its prey and gulps it down | Read its bounce and dodge, then slip past while it is dizzy |
+| **[Bloaters](Storyvores#bloaters)** | Swells as it eats | Gorges until it is fit to burst, then explodes beside the unwary | Keep your distance, or lure it into exploding somewhere useful |
 | **[Gobblers](Storyvores#gobblers)** | Giant | Digs into the ground and waits to snaffle up whoever walks over | Read the signs, or drop a PomPuff into the hole and cross while it sleeps |
 
 Nippers harry the grapple routes in, Gobblers lie buried in the courtyards, Bloaters drift through the reading rooms, and Gulpers and Gnashers crowd the stacks.
