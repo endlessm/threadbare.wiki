@@ -11,7 +11,8 @@ The Memoir Mines burrow deep beneath the bones of Threadbare - a labyrinth of tu
 | **Core Thread** | Memory |
 | **Patron** | [[Once]] |
 | **Residents** | The Delvers, miners of memory; [[MemoryMoths]] |
-| **Notable places** | The Upper Galleries, the Lantern Rows, the Village Unmade, the Deep Seams |
+| **Fortress** | [[The Tacet Tower]], in the Forgotten Village, home of the None Loom |
+| **Notable places** | The Upper Galleries, the Lantern Rows, the Forgotten Village, the Deep Seams |
 | **Themes** | Memory, Loss, Remembrance, Neglect, Recovery |
 
 ---
@@ -58,15 +59,17 @@ In the Mines, the MemoryMoths are something close to custodians, thinning out me
 
 ---
 
-## The Village Unmade
+## The Forgotten Village
 
-Somewhere in the Mines, halfway between the Lantern Rows and the Deep Seams, lies a village that has been forgotten twice over: by the people who lived there, and by everyone who might have remembered them. Its name has vanished from every road sign and every account. The Delvers say its buttons are still down there, scattered through the tunnels, each one holding a piece of its story, and that if anyone ever gathered them all, the village's name could be spoken aloud again.
+Somewhere in the Mines, halfway between the Lantern Rows and the Deep Seams, lies a village that has been forgotten twice over: by the people who lived there, and by everyone who might have remembered them. It was the Delvers' own village, and the bells of its tower, [[The Tacet Tower]], once rang through every tunnel to signal the start and end of each shift. Its name has vanished from every road sign and every account, and its gates have stayed sealed for as long as its name has been lost. The Delvers say its stories are still down there, scattered through the tunnels, and that if anyone ever told them all again, matching every name to its deeds and places, the village's name could be spoken aloud, and its gates would open.
+
+Null has hidden the None Loom in the Tacet Tower, in the one place no one would think to look (see [[The Denial Looms]]).
 
 ---
 
 ## In the Threadbare Plot
 
-The Memoir Mines lie on the road to the None Loom in the [[Threadbare Plot]]. Guided by the LoomWarden [[Echo]], the StoryWeaver enters through [[LinenVille]], relights the Lantern Rows by telling stories aloud, and gathers the buttons of the Village Unmade until its name can be spoken. The MemoryMoths swarming through the Mines are not born there. Here the StoryWeaver learns that the MemoryMoths come from the None Loom, hidden in the Tacet Tower in [[The Song Sanctuaries]] (see [[The Denial Looms]]). A page of [[The Unbound Book]] also lies somewhere in the Mines.
+The Memoir Mines lie on the road to the None Loom in the [[Threadbare Plot]]. Guided by the LoomWarden [[Echo]], the StoryWeaver enters through [[LinenVille]], and relights the tunnels by discovering and retelling the stories of the Threadlings of *Threadbare*, matching names to deeds and places. This restores the name of the Forgotten Village and opens its long-sealed gates. Inside, the StoryWeaver finds the None Loom in the Tacet Tower, guarded by swarms of MemoryMoths, and retreats to prepare, learning the pitches of the Humming Hem in [[The Song Sanctuaries]] and WardWords at the [[Performance Playa]], before returning to climb the Tower. A page of [[The Unbound Book]] also lies somewhere in the Mines.
 
 ---
 
@@ -75,7 +78,7 @@ The Memoir Mines lie on the road to the None Loom in the [[Threadbare Plot]]. Gu
 - **Every shaft is a life.** A quest in the Mines can follow a single life, one chamber, one year, at a time.
 - **Light is hope.** Lit tunnels are safe; dark tunnels belong to the MemoryMoths. Telling a story is always the way to bring the light back.
 - **Dig gently.** Memories are never taken or destroyed by the StoryWeaver, only carried up and handed on.
-- **No one is lost for good.** Even the Village Unmade can be remembered again. See [[Content Guidelines]].
+- **No one is lost for good.** Even the Forgotten Village can be remembered again. See [[Content Guidelines]].
 
 ---
 
