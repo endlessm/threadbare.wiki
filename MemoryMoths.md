@@ -40,17 +40,25 @@ This is very likely the reason behind Moss MothBane's name and her long fascinat
 
 ## The Moths of the Tacet Tower
 
-The None Loom, hidden in the Tacet Tower in the Song Sanctuaries, weaves many kinds of MemoryMoth. Among the Attuned, histories are kept in song, and the moths of the Tower have learned to eat the memory a song carries. All of them are disturbed by vibration, and cannot settle where a true note is ringing. The kinds known so far (working names):
+The None Loom, hidden in the Tacet Tower in the Song Sanctuaries, weaves many kinds of MemoryMoth. Among the Attuned, histories are kept in song, and the moths of the Tower have learned to eat the memory a song carries. All of them are disturbed by vibration, and cannot settle where a true note is ringing. Three kinds are known:
 
-| Moth | Colour | Behaviour | Driven off by |
-|---|---|---|---|
-| **MemoryMoths** | Cream and rust | Swarm and feed | Any ChimeStone or song |
-| **AshMoths** | Felt-grey | Invisible against the Tower's felt; they ambush the unwary | Wind Chimes to reveal them, then any note |
-| **LullMoths** | Dusk lavender | Their wing dust spreads a silence that mutes ChimeStones nearby | A planted HummingBell, or *The High-Wire Hum* |
-| **DamperMoths** | Deep umber | Heavy; they settle on bells and mechanisms and jam them | *The Tattered Waltz*, or a Tuning Fork |
-| **HoldMoths** | Pale gold | Pin a traveller in place mid-move | A timed tune that breaks their rhythm |
+| Kind | What it does | How the StoryWeaver drives it off |
+|---|---|---|
+| **Flitters** | The regular MemoryMoths. They strike and slash at the StoryWeaver | Any ChimeStone note or song scatters them |
+| **Dusters** | Sprinkle memory-dust across the ground as they fight. A StoryWeaver caught in a dust cloud forgets where they are, and finds themselves back at a random KnitWitch point | A planted HummingBell, whose steady hum clears the dust |
+| **Pinners** | Land on the StoryWeaver and pin them down for a set time. Pinned too many times, the StoryWeaver unravels | A timed tune that shakes them off |
 
-The Tower's guardian is a giant moth with wings of grey felt (name to be decided). See [[The Denial Looms]].
+**KnitWitch points** are the places where the KnitWitches gather a StoryWeaver's thread and reweave them (see [[KnitWitches]]).
+
+## Murmer
+
+The guardian of the Tacet Tower is **Murmer**: not one moth, but thousands of small MemoryMoths that move together as one, gathering into shapes and attacking in different ways:
+
+- **The Whirlwind.** The swarm spins into a whirlwind that picks the StoryWeaver up and throws them.
+- **The Hammer.** The swarm packs itself into a great hammer that comes down to squash the StoryWeaver.
+- **The Giant Moth.** The swarm takes the shape of an enormous moth that slashes at the StoryWeaver.
+
+Murmer can only be beaten with the Tower's bells. Every bell rung in the right order and at the right time disperses part of the swarm and weakens it, and when the whole of *The Curtain Call* rings out, Murmer can no longer hold together, and scatters into ordinary MemoryMoths that drift away down the valley. See [[The Tacet Tower]].
 
 ## A Village Unmade
 
