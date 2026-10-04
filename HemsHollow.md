@@ -68,6 +68,8 @@ For a town on the very edge of the Fraying, HemsHollow sees a remarkable number 
 
 A town that never stops telling stories is a town that holds the Void at bay. It is also, to a Storyvore, a feast that never ends. HemsHollow is most famous for the night a pack of [[Storyvores]] came for its stories and its Library, and the PomPuff Collector [[Peg PomPocket]] lured them all into a cage of [[PomPuffs]], waited until they fell asleep, and then lowered them, cage and all, into the Void. All that came back up was the tattered end of the rope. Not a single story was lost. See [[The Battle of HemsHollow]].
 
+In the [[Threadbare Plot]], the StoryWeaver helps to defend HemsHollow's constantly besieged walls, and in thanks, Peg teaches them her PomPuff lure for the arc of the Never Loom.
+
 ## Narrative Function
 
 HemsHollow shows, as clearly as anywhere in *Threadbare*, that stories and the people who share them are what hold the world together. It is shabby, brave and kind, a place where nothing is fancy but everything matters, and it is a natural home for quests on the edge of the Fraying: patching the Wall, taking a turn on the Listening Rota, bringing new stories for the EverAfters to tell, and keeping Storyvores away from the Library. In the [[Threadbare Plot]], HemsHollow is the first stop on the road to the Never Loom, where [[Peg PomPocket]] teaches the StoryWeaver how to lure Storyvores.
