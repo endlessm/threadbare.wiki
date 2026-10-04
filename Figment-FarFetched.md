@@ -1,4 +1,4 @@
-**Name:** Figment LooseEnd <br>
+**Name:** Figment FarFetched <br>
 **Title / Role:** Curator of the Archive of the Unfinished <br>
 **Species:** Threadling <br>
 **Affiliation:** [[The EverLasting Library]] <br>
@@ -10,11 +10,11 @@
 ---
 
 > *"No idea is ever wasted. Some of them are simply early."* <br>
--- Figment LooseEnd
+-- Figment FarFetched
 
 ## Identity
 
-Figment LooseEnd is the Curator of the Archive of the Unfinished, the smallest, dustiest and most crowded wing of the EverLasting Library. Where the Elder [[Rune]] keeps the stories that were told, and the Elder [[Muse]] keeps the stories that were made, Figment keeps everything that came before them: the notions, sketches, half-thoughts and what-ifs that were imagined once and never carried any further. The crumpled paper in the wastepaper basket is his domain.
+Figment FarFetched is the Curator of the Archive of the Unfinished, the smallest, dustiest and most crowded wing of the EverLasting Library. Where the Elder [[Rune]] keeps the stories that were told, and the Elder [[Muse]] keeps the stories that were made, Figment keeps everything that came before them: the notions, sketches, half-thoughts and what-ifs that were imagined once and never carried any further. The crumpled paper in the wastepaper basket is his domain.
 
 Figment is stooped from years spent peering at small scraps on floors and in bins. He wears the browns and greys of dust, mixed with vibrant glitter, and an old hooded patchwork robe, with a pair of dusty spectacles pushed up onto his forehead and forgotten there. He carries a catalogue thousands of entries long, and every entry begins with the same two words: *what if...?*
 
@@ -22,7 +22,7 @@ He is quiet, fussy, and deeply sentimental, with a magpie's eye for anything unf
 
 ## The Name
 
-Threadlings call him LooseEnd because he has never been able to leave one alone. A loose end is the last trailing thread of an unfinished piece of work, and every weaver knows the temptation to snip it off and be done with it. Figment ties it off instead, carefully, and keeps it, in case someone wants to pick the work up again.
+Threadlings call him FarFetched, because the ideas he keeps are the ones everyone else gave up on: too strange, too unlikely, or too far from anything that already exists. Figment fetches them anyway. He will go to the farthest corner of the dustiest shelf, or the very bottom of the fullest wastepaper basket, to bring back an idea someone let go of, and he has never once agreed that any of them was too far-fetched to try.
 
 ## The Archive of the Unfinished
 
@@ -37,7 +37,7 @@ Figment does not keep them to hoard them. He keeps them to give away. When a Thr
 Since the Void came, Figment's work has become urgent. Forgotten things are what the Void feeds on, and an idea no one remembers is the easiest thing in the world to lose. His archive is one of the last places in *Threadbare* where the unfinished is still safe.
 
 > *"The Void takes what no one remembers. So I remember. All of it. Every tiny, lovely, unfinished thing. That's my fight."* <br>
--- Figment LooseEnd
+-- Figment FarFetched
 
 Where the Void spreads, the ideas themselves begin to fade. Labels on Figment's shelves have started to blur, jars have been found empty, and some of the oldest books in his archive hold nothing but the words *what if...?* with nothing after them. It is Null's first denial, *Not*, working quietly on the unfinished: if there should be nothing new, then no idea is worth keeping. Figment disagrees, fussily and absolutely. He has begun giving his ideas away faster than ever, because an idea in someone's hands is far harder for the Void to reach than an idea on a shelf.
 
