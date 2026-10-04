@@ -87,7 +87,7 @@ The biggest Storyvores of all. A Gobbler digs itself into the ground and waits, 
 
 ## The Defenders of the Lost Library
 
-The Never Loom, hidden in [[The Lost Library]] in [[The Remnant Realms]], weaves every kind of Storyvore. Gnashers, Nippers, Gulpers, Bloaters and Gobblers all roam the floating chunks of the Realms and defend the Library itself, and every kind has learned to hunt a traveller who crosses by grapple. The Library's guardian is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library, each head hungry for a different kind of story: spoken, written and pictured. See [[The Denial Looms]].
+The Never Loom, hidden in [[The Lost Library]] in [[The Remnant Realms]], weaves every kind of Storyvore. Gnashers, Nippers, Gulpers, Bloaters and Gobblers all roam the floating chunks of the Realms and defend the Library itself, and every kind has learned to hunt a traveller who crosses by grapple. The Library's guardian is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library. Its three heads, **Mash**, **Gnash** and **Lash**, each hunger for a different kind of story: Mash for stories spoken, Gnash for stories written, and Lash for stories told in pictures. See [[The Denial Looms]].
 
 ## The Battle of HemsHollow
 
