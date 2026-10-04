@@ -118,7 +118,6 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The BlotWorks]] - Null's vast ink extraction rig, deep in the swamp of the Ink Well, built to drain the swamp and imprison its Inklings. Crowned by the Blotted Spire, and fortress of the Not Loom.
 - [[The Tacet Tower]] - A huge, ruined bell tower in a silent valley of the Song Sanctuaries, wrapped by Null in grey felt so that it swallows every sound. Fortress of the None Loom.
 - [[The Lost Library]] - The ruined library of a forgotten people, drifting on the last and highest island of the Remnant Realms. Not the EverLasting Library. Fortress of the Never Loom.
-- [[The Unbound Book]] - Knot's book, whose torn pages lie scattered across Threadbare.
 - [[The Dev Archipelago|The Imagine Isles]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Reached only aboard the Ferries of Fable across the Sea of Sagas, like the rest of the Isles, living through an entire story on the way. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 
 ### Key Events
