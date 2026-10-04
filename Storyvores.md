@@ -19,7 +19,7 @@ Storyvores are savage, goblin-like creatures who hunt the frayed roads of *Threa
 
 Storyvores were long believed to be creatures of the Void, bursting out of it to raid the edges of the world. They are not. Nothing comes out of the Void: it makes nothing, and anything that passes into it is unravelled forever.
 
-Storyvores are among the Children of [[Null]]. On the Never Loom, hidden in the Final Cadence in the Song Sanctuaries, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using Ever's Shuttle, torn from the Eternal Loom. Each one is spun to a hunger for story, and like all the Fray will take any of the three gifts, but it favours Spirit above all. Null wove an enemy for each of the gifts the FirstSpun gave the world, and Storyvores are the enemy of Ever's gift, Spirit. They eat the stories that already exist, so that no one can read them and be inspired to live a better, more informed life, or to hope for a better future. They are Null's third denial, *Never*, made all mouth and belly: *nothing lasts*. The Void is drawn to absence, and a people who no longer have their stories to carry them forward are the easiest in *Threadbare* for it to take. Null sets the packs loose along the Fraying, and they find their own way inward, following the smell of telling.
+Storyvores are among the Children of [[Null]]. On the Never Loom, hidden in the Lost Library in the Remnant Realms, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using Ever's Shuttle, torn from the Eternal Loom. Each one is spun to a hunger for story, and like all the Fray will take any of the three gifts, but it favours Spirit above all. Null wove an enemy for each of the gifts the FirstSpun gave the world, and Storyvores are the enemy of Ever's gift, Spirit. They eat the stories that already exist, so that no one can read them and be inspired to live a better, more informed life, or to hope for a better future. They are Null's third denial, *Never*, made all mouth and belly: *nothing lasts*. The Void is drawn to absence, and a people who no longer have their stories to carry them forward are the easiest in *Threadbare* for it to take. Null sets the packs loose along the Fraying, and they find their own way inward, following the smell of telling.
 
 ---
 
@@ -50,6 +50,20 @@ Storyvores cannot be ended for good, not while the Never Loom still stands to we
 - **Fill them up.** Storyvores love [[PomPuffs]] even more than they love stories, and a Storyvore that eats too many falls fast asleep for days. Threadlings call this the PomPocket Plan: fill them up, let them sleep, and let the Void do the rest.
 
 ---
+
+## The Storyvores of the Remnant Realms
+
+The Never Loom, hidden in the Lost Library in the Remnant Realms, weaves Storyvores of many kinds, and the packs that roam the floating islands of the Realms have shaped themselves to hunt travellers who cross by grapple. The kinds known so far (working names):
+
+| Kind | Behaviour | Driven off by |
+|---|---|---|
+| **Snippers** | Bite through grapple lines mid-swing | Swinging past fast, or a PomPuff to lure them from the anchor |
+| **Skippers** | Leap from island to island in pursuit | A story fragment finished aloud, which scatters the pack |
+| **Clingers** | Hang beneath islands and grab from below | Landing lightly, or a heavy landing to shake them loose |
+| **Gulpers** | Big and slow; they chew the edges of islands away | A trail of PomPuffs to lead them off |
+| **Chatterers** | Call the pack in with their chattering | Being dealt with first, for alone a Storyvore loses its nerve |
+
+The Library's guardian is a giant Storyvore, swollen with every ending in the Library (name to be decided). See [[The Denial Looms]] and [[The Lost Library]].
 
 ## The Battle of HemsHollow
 
