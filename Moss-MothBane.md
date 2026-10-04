@@ -35,6 +35,10 @@ Whether such a song is possible is a subject of much disagreement within the Ord
 > "I was quiet for such a long time because to me, silence was the first and most important step. To hear the world hum in the beating of a bees wings, the flapping of a sheet in the wind, the cry of a newly woven Patchling, or the breathy whisper of the Void, that is the key to learning how to hum back at it with any meaning or impact."  
 - Moss MothBane - Sister of the Order of the Humming Hem
 
+## In the Threadbare Plot
+
+In the arc for the None Loom, Moss knows the pitches MemoryMoths cannot bear, and helps the StoryWeaver through the Tacet Tower in the Song Sanctuaries, where the moths of the None Loom are thickest (see [[The Denial Looms]]).
+
 ---
 
 ## Connections
