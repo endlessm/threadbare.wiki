@@ -32,7 +32,7 @@ A paper pleat is the fold at the heart of every book: a sheet folded once, then 
 - **Parable PaperPleat**, her grandfather, arranged the Stackwood so that walking its aisles from end to end tells a story, with a lesson waiting at the end of it, and no reader need ever lose their way. He hung a ribbon bookmark at the end of every aisle. The ribbons are pale now, and Page will not let anyone replace them.
 - **Pamphlet PaperPleat**, her aunt, set up a hand press on the Library steps and began printing little folded stories that anyone could make and anyone could take. The Binders were appalled. The Pamphlet Stair is now the busiest corner of the Library, and the Binders have never quite forgiven her.
 - **Pica and Penny PaperPleat**, her uncles, are twins, one very tall and one very small (Pica, naturally, is the small one), who have disagreed about how to shelve the Stackwood for sixty years and are, by their own account, both right. Penny still keeps sweets in the returns trolley.
-- **Prologue PaperPleat**, her mother, was Chief Librarian before her, and is said to have read every book in the Stackwood at least once. The only story she never finished was her own. Its pages sit on Page's desk, in a neat stack tied with string. [[Figment LooseEnd]] has asked for them more than once, for his Archive of the Unfinished. Page always tells him the same thing: *not yet*.
+- **Prologue PaperPleat**, her mother, was Chief Librarian before her, and is said to have read every book in the Stackwood at least once. The only story she never finished was her own. Its pages sit on Page's desk, in a neat stack tied with string. [[Figment FarFetched]] has asked for them more than once, for his Archive of the Unfinished. Page always tells him the same thing: *not yet*.
 - **Primer PaperPleat**, her younger brother, taught half the Patchlings of Frays End their letters before becoming a Listener, who walks out into the world gathering stories before they are lost. He can tell you where every story in *Threadbare* was first told, and has never once known where he left his hat.
 - **Posy PaperPleat**, her niece, is the youngest of the family, and the smallest. She writes tiny verses inside everything she can find, from thimbles to teapot lids, and she asks the best questions in the Library.
 
@@ -75,7 +75,7 @@ For contributors, Page is the right voice for stories about reading, libraries, 
 - [[The EverLasting Library]] - the eternal repository of story at Frays End, which she keeps
 - [[Rune]] - Keeper of the LoreQuests, who wrote the first page
 - [[Perrin PageSpun]] - cataloguer of the EverLasting Library
-- [[Figment LooseEnd]] - Curator of the Archive of the Unfinished, who would dearly like her mother's pages
+- [[Figment FarFetched]] - Curator of the Archive of the Unfinished, who would dearly like her mother's pages
 - [[Muse]] - Keeper of the StoryQuests
 - [[Frays End]] - the last bastion of hope against the Void
 - [[Threadlings]] - the people of *Threadbare*
