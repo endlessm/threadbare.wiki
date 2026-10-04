@@ -55,7 +55,7 @@ For contributors, Figment belongs to anyone who has ever abandoned an idea. He i
 - [[Perrin PageSpun]] - Chief Archivist of the EverLasting Library, who gave him his first room
 - [[Muse]] - Keeper of the StoryQuests, who sends makers to his door
 - [[Rune]] - Keeper of the LoreQuests
-- [[Page SpineStitch]] - Chief Librarian of the EverLasting Library, whose mother's unfinished novel he would dearly love to keep
+- [[Page PaperPleat]] - Chief Librarian of the EverLasting Library, whose mother's unfinished novel he would dearly love to keep
 - [[If]] - the FirstSpun of Imagination, the Spinner of What Might Be
 - [[Threadlings]] - the people of *Threadbare*
 - [[Null]] - the Dark Elder, and the denial *Not*
