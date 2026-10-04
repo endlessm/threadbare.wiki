@@ -4,6 +4,7 @@
 **Held by:** [[The Obscurists]] <br>
 **Holds:** The Never Loom, one of [[The Denial Looms]], and the stolen element Ever's Shuttle <br>
 **Creatures:** [[Storyvores]], in many kinds <br>
+**Guardian:** BookBelly, a three-headed Storyvore <br>
 **Status:** Ruined, drifting <br>
 
 *Not to be confused with [[The EverLasting Library]] in Frays End, the eternal repository of story.*
@@ -78,9 +79,9 @@ The Never Loom weaves Storyvores of many kinds, shaped to hunt travellers who cr
 
 ## The Guardian
 
-The guardian of the Lost Library (name to be decided) is a giant Storyvore, swollen with every ending in the Library, crouched beside the Never Loom. As the battle goes on it chews through the shelves, and the Library breaks apart around the StoryWeaver, balcony by balcony, stack by stack. Grappling between what still stands, the StoryWeaver gathers last pages from the Obscurists' piles and reads each ending aloud, because a Storyvore cannot bear a tale told all the way to its end. Every ending drives the guardian back. Last of all, the StoryWeaver pieces together the Remnant people's own story, scattered across the Library, and finishes it.
+The guardian of the Lost Library is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library, crouched beside the Never Loom. Each of its three heads hungers for a different kind of story: one for stories spoken, one for stories written, and one for stories told in pictures. As the battle goes on, BookBelly chews through the shelves, and the Library breaks apart around the StoryWeaver, balcony by balcony, stack by stack. Grappling between what still stands, the StoryWeaver gathers last pages from the Obscurists' piles and turns each ending against the head that hungers for it: reading endings aloud to the first, writing them out for the second, and piecing together the pictured endings in the Library's sketches and etchings for the third. A Storyvore cannot bear a tale told all the way to its end, and every ending drives a head back. Last of all, the StoryWeaver pieces together the Remnant people's own story, scattered across the Library, and finishes it.
 
-The guardian drops everything and flees into the drifting Realms. The StoryWeaver destroys the Never Loom, which unravels back to loose fibre, and takes Ever's Shuttle home to the Eternal Loom. The finished story wakes the Grand BookWorm beneath the Library, which opens a WormHole straight home to Frays End.
+BookBelly drops everything and flees into the drifting Realms. The StoryWeaver destroys the Never Loom, which unravels back to loose fibre, and takes Ever's Shuttle home to the Eternal Loom. The finished story wakes the Grand BookWorm beneath the Library, which opens a WormHole straight home to Frays End.
 
 ---
 
@@ -95,7 +96,7 @@ The Lost Library ends the arc for the Never Loom in Act Two of the [[Threadbare 
 - **The library of a people who did not last.** Every corner should hint at the lives of those who read here: a pair of spectacles left on a desk, a child's drawing tucked into a book.
 - **Read through pictures.** The Remnant hand cannot be read, so clues come from sketches, etchings, symbols, and the pointing of Afterthreads.
 - **Afterthreads are lingering spirit, not the departed.** Never describe them as the dead or as ghosts of the dead.
-- **Endings win.** Storyvores and the guardian are driven off by finished stories, never harmed. See [[Content Guidelines]].
+- **Endings win.** Storyvores and BookBelly are driven off by finished stories, never harmed. See [[Content Guidelines]].
 
 ---
 
