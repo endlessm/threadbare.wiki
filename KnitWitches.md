@@ -45,6 +45,10 @@ From these three threads the coven has shaped four disciplines:
 
 The first and gentlest of the arts, and the one every apprentice learns before any other. Mend Magic coaxes a broken thing to remember its own wholeness - darning a frayed heart, easing a snapped promise back into true, stitching a wound shut with the right stanza said in the right measure. A Mender does not force a repair; she asks the tear what it wants to be, and works with the grain of it. The saying in the circles is "a mend well made is stronger than the whole," and it is generally meant as comfort, though the eldest Menders will tell you it is also simply true. Marl MendMarrow is counted the finest living Mender, known for repairs so quiet the mended never notice they were unwoven at all.
 
+**Reweaving the StoryWeaver**
+
+When a StoryWeaver is unravelled, caught by the Void, eaten by a Storyvore, or undone in any other way, it is the KnitWitches who gather up the loose thread and reweave them, so that they can try again. No StoryWeaver is ever unravelled for good while the coven's needles are moving.
+
 **Purl Power**
 
 The strength of the reverse side. Where the knit stitch faces the world, the purl works behind it, unseen, and the KnitWitches hold that everything visible is held up by something turned the other way. Purl Power is the discipline of tension and reversal: untying knots that will not come loose, turning misfortune's face, drawing quiet structural strength from the underside of a situation where none seemed to be. It is slow, unshowy magic, and its practitioners tend to be the same. Elda EverPurl, eldest of the coven, is its keeper; she is fond of saying that anyone can pull a thread, but it takes a lifetime to learn which way to pull.
