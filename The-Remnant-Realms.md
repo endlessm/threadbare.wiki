@@ -43,13 +43,13 @@ A BookWorm cannot make a door from a story without an ending. So in the Remnant 
 
 ## The Realms and the Obscurists
 
-The Realms make a natural home for [[The Obscurists]], who believe every story in *Threadbare* is flawed and must be unpicked so that Null can write it again, perfectly. Here, nothing is finished, so nothing needs undoing. The Obscurists have made the Roofless Citadel their stronghold, and the last pages they tear from books across the world, including the [[EverLasting Library|The EverLasting Library]], are carried here and piled in its great hall: a library of endings no one is allowed to read. Wherever a last page is taken, a book loses its ending, and any reader still inside it is left [[lost between the lines|BookWorms]], with no way home.
+The Realms make a natural home for [[The Obscurists]], who believe every story in *Threadbare* is flawed and must be unpicked so that Null can write it again, perfectly. Here, nothing is finished, so nothing needs undoing. The Obscurists have made the Roofless Citadel their stronghold, and Null hid the None Loom, one of the three [[Denial Looms|The Denial Looms]], in its roofless hall, where it weaves MemoryMoths from forgotten things. The Realms are the perfect hiding place for a loom that makes nothing remain: a country where nothing was ever finished, so nothing will be missed. The Obscurists guard it, and the last pages they tear from books across the world, including the [[EverLasting Library|The EverLasting Library]], are carried here and piled in its great hall: a library of endings no one is allowed to read. Wherever a last page is taken, a book loses its ending, and any reader still inside it is left [[lost between the lines|BookWorms]], with no way home.
 
 ---
 
 ## In the Threadbare Plot
 
-The Remnant Realms close Act Two of the [[Threadbare Plot]]. After the Obscurists' raid on the EverLasting Library, and once all three tools of the First Loom are home, the StoryWeaver follows the Unbinder, a leader of the Obscurists, to the Roofless Citadel. There they finish stalled stories so that the waiting BookWorms can reach their endings and reopen their WormHoles, bring home the Bookbound readers trapped inside books with no ending, recover the Library's stolen last pages, and wake the Grand BookWorm beneath the citadel, whose WormHole opens the way North to the [[WeaveWatch Wale|The WeaveWatch Wale]].
+The Remnant Realms hide the None Loom, the goal of one of the three arcs of Act Two of the [[Threadbare Plot]]. Following the trail of the MemoryMoths out of [[The Memoir Mines]], and guided by the LoomWarden [[Echo]], the StoryWeaver crosses the Realms, finishing stalled stories so that the waiting BookWorms can reach their endings and reopen their WormHoles, and bringing home the Bookbound readers trapped inside books with no ending. At the Roofless Citadel they defeat its guardian, destroy the None Loom, recover the Library's stolen last pages, and carry Once's Warp Stones home to the Eternal Loom.
 
 ---
 
