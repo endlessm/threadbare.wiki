@@ -37,7 +37,7 @@ At the centre of what remains stands Frays End: the last bastion of hope against
 
 The Void does not rest. In the outer regions, whole settlements have gone quiet without warning - not destroyed, not abandoned, simply unremembered and disappeared, as though they never existed at all. The frayed ruins that dot the landscape are its monuments: the hollow settings of great stories that no one can now recall, standing like empty frames where paintings once hung.
 
-No one remembers how the world came to be called Threadbare. That story, too, is gone. But the Loom still turns, and somewhere in the unravelling, powerful threads remain - Memory, Imagination, and Spirit - waiting to be gathered and woven into something that can restore the Weave.
+The world came by its name in the long ages after Knot abandoned the Eternal Loom, when it grew, and was loved, and wore so thin that Threadlings began to call it *Threadbare*. But the Loom still turns, and somewhere in the unravelling, powerful threads remain - Memory, Imagination, and Spirit - waiting to be gathered and woven into something that can restore the Weave.
 
 ---
 
@@ -122,14 +122,15 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Dev Archipelago|The Imagine Isles]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Reached only aboard the Ferries of Fable across the Sea of Sagas, like the rest of the Isles, living through an entire story on the way. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 
 ### Key Events
-- [[The LoomLight Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
-- [[The Undoing of Knot]] - How Knot, the first Elder, made to bind the world, became Not and then Null, through the Three Denials.
+*In order, from the Great Weaving to the present. For the full timeline, see [[Threadbare Plot]].*
 - [[The Great Weaving]] - The founding act of all things, when Memory, Imagination, and Spirit were first drawn together into the Great Weave.
+- [[The Undoing of Knot]] - How Knot, the first Elder, made to bind the world, became Not and then Null, through the Three Denials.
+- [[The LoomLight Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
 - [[Void Birth]] - The first frayed edge. The night the LoomLight Festival went dark and the Void became a presence in the world.
 - [[The Fraying]] - The slow, spreading unravelling of the world's edges as the Void advances.
 - [[The Unweaving]] - The doctrine of Null and the Obscurists, who believe they are unpicking a flawed world so that Null can weave it again, perfectly.
-- [[The Battle of HemsHollow]] - The night Peg PomPocket and the townsfolk of HemsHollow lured a pack of Storyvores into a cage of PomPuffs and lowered them into the Void, where they faded away, saving the town and its Lending Library without a single story lost.
 - [[The Fall of the Observatory of the Unseen]] - The day Null took the University of the Unseen's summit campus, tearing open the Absurdity Abyss around it, and it became the Observatory of the Obscure.
+- [[The Battle of HemsHollow]] - The night Peg PomPocket and the townsfolk of HemsHollow lured a pack of Storyvores into a cage of PomPuffs and lowered them into the Void, where they faded away, saving the town and its Lending Library without a single story lost.
 
 ---
 
