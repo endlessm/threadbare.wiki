@@ -37,7 +37,7 @@ Whether such a song is possible is a subject of much disagreement within the Ord
 
 ## In the Threadbare Plot
 
-In the arc for the None Loom, Moss knows the pitches MemoryMoths cannot bear, and helps the StoryWeaver through the Tacet Tower in the Song Sanctuaries, where the moths of the None Loom are thickest (see [[The Denial Looms]]).
+In the arc for the None Loom, after the StoryWeaver finds the None Loom in the Forgotten Village and retreats, Moss tells them of the notes and pitches MemoryMoths cannot bear, which can be learned in the temples of the Humming Hem in the Song Sanctuaries and sealed into ChimeStones. With them, the StoryWeaver climbs [[The Tacet Tower]] (see [[The Denial Looms]]).
 
 ---
 
