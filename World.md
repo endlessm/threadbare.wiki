@@ -14,7 +14,7 @@ Elders
 <img width="50%" src="https://github.com/user-attachments/assets/7af1447b-7009-4341-8dc8-2d162ca55c8c" alt="Concept art of elderly person, bent over with books on their back and a staff in their hand.">
 
 The ancient story keepers, children of the FirstSpun and guardians of the Eternal
-Loom. Woven on the First Loom and guardians of the Eternal Loom at Frays End, though never bound to it, they bear books
+Loom. Woven on the Eternal Loom and guardians of the Eternal Loom at Frays End, though never bound to it, they bear books
 that hold the last remaining stories of Threadbare.
 
 InkKeepers
@@ -57,5 +57,5 @@ MemoryMoths
 
 <img width=50% src="https://github.com/user-attachments/assets/a6a5fba7-487e-4721-97c3-a55aaf811c88" alt="Concept art of insect with paper pages for wings">
 
-Children of Null, woven on the Last Loom, with pages for wings. They feed on memory
+Children of Null, woven on the None Loom, with pages for wings. They feed on memory
 above all, and are enemies of the StoryWeaver. See [[MemoryMoths]].
