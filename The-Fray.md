@@ -42,7 +42,7 @@ They share a few habits:
 
 **[InkDrinkers](InkDrinkers).** Spindly, mosquito-like creatures that swarm in from the Fraying in long, whining clouds. They settle on anything written or printed and drain the ink with needled mouths, leaving pages blank and the Imagination of a place withered. *Favourite hunger: Imagination.*
 
-**[Storyvores](Storyvores).** Savage, goblin-like pack hunters, made almost entirely of mouth and belly, who roam the frayed roads in chattering, hungry packs. They devour stories in any form, spoken, sung, painted, half-remembered, briefly imagined. Dangerous in numbers, cowardly alone. *Favourite hunger: Spirit.*
+**[Storyvores](Storyvores).** Savage, goblin-like pack hunters, made almost entirely of mouth and belly, who roam the frayed roads in chattering, hungry packs. They devour stories in any form, spoken, sung, painted, half-remembered, briefly imagined. Dangerous in numbers, cowardly alone. Five kinds are known: Gnashers, Nippers, Gulpers, Bloaters and Gobblers. *Favourite hunger: Spirit.*
 
 **[Smudgers](Smudgers).** Oily, slug-like creatures of the BlotWorks, woven on the Not Loom, that leap at travellers to smudge them out and smear writing past reading. Driven off by water. *Favourite hunger: Imagination, in the form of clarity.*
 
