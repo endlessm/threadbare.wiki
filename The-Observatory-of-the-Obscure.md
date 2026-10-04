@@ -2,7 +2,7 @@ The dark heart of *Threadbare*. The Observatory of the Obscure stands on the flo
 
 That view is why Null wanted it. Null marched the Obscurists North and took the Observatory from the University, and the taking tore the mountains open: around the Observatory, the Absurdity Abyss formed. The Void poured in to fill it, consuming the deep valleys, and the mountain tops were left cut off, floating high above the Abyss and crusted with Void Creep. The Observatory now stands on the highest of them, makeshift and half in ruin: shattered telescopes, lecture halls open to the sky, and a new tenancy.
 
-Here Null remains, with the Obscurists, watching the world disappear, waiting, and weaving on [[the Last Loom|The Last Loom]] the creatures that speed the Void's spread. The Obscurists insist that a place built to observe the unknown was always destined to become one.
+Here Null remains, with the Obscurists, watching the world disappear, waiting, and sending out the creatures of the Fray, woven on the three [[Denial Looms|The Denial Looms]] hidden across *Threadbare*, to speed the Void's spread. The Obscurists insist that a place built to observe the unknown was always destined to become one.
 
 ---
 
@@ -15,5 +15,5 @@ Here Null remains, with the Obscurists, watching the world disappear, waiting, a
 - [[The Observatory of the Unseen]] - the University's observatory, before Null took it
 - [[The Obscurists]] - Null's followers
 - [[Null]] - the Dark Elder, who took the Observatory
-- [[The Last Loom]] - Null's loom, which stands here
+- [[The Denial Looms]] - Null's three looms, hidden far from here
 - [[The Absurdity Abyss]] - the Void-filled chasm that formed around it
