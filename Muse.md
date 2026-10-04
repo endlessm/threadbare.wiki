@@ -64,5 +64,5 @@ For contributors, Muse is the face of every StoryQuest submission, and a patron 
 - [[StoryQuests]] - stories from every world, dominion of If
 - [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[Rune]] - Keeper of the LoreQuests, child of Once
-- [[Figment LooseEnd]] - Curator of the Archive of the Unfinished
+- [[Figment FarFetched]] - Curator of the Archive of the Unfinished
 - [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
