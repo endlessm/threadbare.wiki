@@ -59,7 +59,7 @@ Narrative Function
 
 Ever is not encountered as a character. Ever is felt in every act of community the StoryWeaver helps restore, and contributors should treat Ever as the reason the StoryWeaver's journey is never walked alone.
 
-In the main narrative, Ever's presence runs through every region rich in Spirit, most of all the Song Sanctuaries, and the StoryWeaver's allies of Spirit echo Ever's role. The story's end is Ever's in particular: the first LoomLight Festival since LoomLit, held at Frays End, where the Hand Binding string is passed not to a single keeper but hand to hand through every community, and the re-enactment of the Great Weaving casts one ally as the Binder.
+In the main narrative, Ever's presence runs through every region rich in Spirit, most of all the Song Sanctuaries, and the StoryWeaver's allies of Spirit echo Ever's role. The story's end belongs to all three FirstSpun, and to Ever in particular: the first LoomLight Festival since LoomLit, held at Frays End, where the Hand Binding string is passed not to a single keeper but hand to hand through every community, in remembrance of If, Once and Ever, and the re-enactment of the Great Weaving casts one ally as the Binder.
 
 For contributors, Ever is the patron of the Threadbare community itself. Every StoryQuest shared, every contribution reviewed, every learner helped by another is a pass of Ever's shuttle.
 
