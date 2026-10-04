@@ -99,7 +99,7 @@ The city's great library, its shelves and reading rooms broken off and scattered
 The Realms are crossed by **precision grappling**, from chunk to chunk, across gaps with nothing beneath them but the Void.
 
 - **The Void** creeps up from beneath the Realms and eats at the edges of the chunks. Some crumble soon after anyone lands on them, turning whole stretches into timed runs.
-- **Storyvores**, woven on the Never Loom, hunt the Realms in packs of many kinds, shaped to hunt travellers who cross by grapple (see [[Storyvores]]).
+- **Storyvores**, woven on the Never Loom, hunt the Realms and defend the Lost Library: slow, hungry Gnashers; Nippers that bite through grappling rope mid-swing; bouncing Gulpers; Bloaters that swell and burst; and Gobblers buried in the ground, waiting (see [[Storyvores]]).
 - **Directional puzzles.** At forks in the Ruined Road and across scattered clusters of chunks, the ghosts point the way, and the StoryWeaver must follow, and learn which ghosts remember truly.
 - **Locked-door puzzles.** Doors, gates and chests are sealed with symbols in the Remnant hand. The ghosts point to the clues that open them: the other half of a torn letter, an etching that matches the seal, a page of a sketchbook showing what lies behind.
 
