@@ -4,57 +4,59 @@
 
 ## Summary
 
-The Great Weave, the fabric of all existence, was made by the FirstSpun on the First Loom, with three tools: **If's Spindle**, **Once's Warp Stones**, and **Ever's Shuttle**. When the FirstSpun wove themselves into the Weave, the tools stayed behind. For ages they were kept at Frays End by the **LoomWardens**, the Keepers of the Eternal Loom: three Elders set apart to tend the Loom, one each for Imagination, Memory, and Spirit.
+The **Eternal Loom** is the loom of the FirstSpun, once called the First Loom. On it, If, Once and Ever wove life onto the Great Weave: first **Knot**, the only Elder woven by all three of them, and then the nine Elders who came after. The Loom was made with three elements, one gift from each of the FirstSpun: **If's Spindle**, **Once's Warp Stones** and **Ever's Shuttle**. Together they let it spin new thread, set it in place, and bind it to last. In other words, they let it make things that had never existed before.
 
-The Eternal Loom mends the Weave. It turns day and night, and any story recovered in *Threadbare* returns to it to be stitched back into the world. But it cannot make the Weave, and it cannot unmake it. Only the tools of the Great Weaving could do that.
+The FirstSpun sent Knot down to *Threadbare* with the Eternal Loom, to oversee the new life of the world and to make it perfect. The Loom is powered by stories, and for thousands of years it worked almost on its own. Every new story told anywhere in the world became new thread, and the Loom wove it into new life: new creatures, new peoples, whole new lands.
 
-Null, the first of the Elders, the only one woven by all three of the FirstSpun, understood this better than anyone. Null took the three tools from the LoomWardens and hid them across *Threadbare*. Each theft is a statement of Null's Three Denials. With the tools in hand, the Unweaving would no longer need to wait for the world to forget itself one thread at a time. It could unpick the Great Weave entirely.
+Then the Song Sanctuaries arrived, a whole land that sang, and Knot could not bear it. In the first of their **Three Denials**, Knot refused to weave another new thing, and became **Not**. Not tore the three elements out of the Eternal Loom, so that it could never make anything new again, and abandoned it. The FirstSpun sent the nine Elders down into the world. Three of them, the **LoomWardens** Whim, Echo and Vigil, patched the Eternal Loom as well as they could. It still turns at the centre of Frays End, and it can still mend: when an old story is found and brought back to it, the world is healed and the Void held back. But it cannot renew. Nothing new is woven, nothing is reinvented, and the world no longer grows.
 
-Meanwhile, the Void keeps spreading, as it has since it was born at LoomLit. It does not serve Null. It simply does what it does, and Null uses it: every region it frays is somewhere the Obscurists can work unseen, and somewhere a stolen tool can be hidden.
+After the second and third Denials, Not became **Null**, and withdrew with the three elements into the Interstice, the gaps in the Weave, for an exile longer than most of history. It was the birth of the Void at LoomLit that drew Null back out. Null returned to Frays End and urged the Elders to accept the peace of a world of nothing. They answered, "Gone is not the same as nothing." Null left, marched the Obscurists North, and took the Observatory of the Unseen, which became the Observatory of the Obscure.
 
-Null does more than wait. On the Last Loom, in the Observatory of the Obscure, Null uses the stolen tools to weave creatures: the InkDrinkers, the Storyvores, the Woeverns and the rest of [[The Fray]]. Null sets them loose along the Fraying to hasten the Void's work. Every tool the StoryWeaver recovers loosens Null's hold on the Last Loom.
+From the three stolen elements, Null fashioned **three Denial Looms**, each a twisted copy of the Eternal Loom built around a single element, and each named for one of the Three Denials. Each weaves one of the three great kinds of the Fray, and Null hid each one in a fortress in a different corner of *Threadbare*, so that together they would spread the Void faster than it could ever spread alone.
 
 The Weave has need of a StoryWeaver. And so, in WeaveWater, the Threadlings call for one.
 
-## The FirstSpun's Tools
+## The Denial Looms
 
-| Tool | FirstSpun | Core Thread | Null's Denial | What its loss means |
-|---|---|---|---|---|
-| **If's Spindle** | [[If]] | Imagination | **Not** | Nothing new can be spun |
-| **Once's Warp Stones** | [[Once]] | Memory | **None** | Nothing is held in place |
-| **Ever's Shuttle** | [[Ever]] | Spirit | **Never** | Nothing is bound to last |
+| Denial Loom | FirstSpun | Stolen Element | Creatures | Region Hidden | Fortress |
+|---|---|---|---|---|---|
+| **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] | [[The Ink Well]] | The Blotted Spire |
+| **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Remnant Realms]] | The Roofless Citadel |
+| **The Never Loom** | [[Ever]] | Ever's Shuttle | [[Storyvores]] | [[The Song Sanctuaries]] | The Final Cadence |
+
+See [[The Denial Looms]] for the full story of each Loom and its fortress.
 
 ## The Story
 
 ### Prologue: The Last Calling
 
-The StoryWeaver is sewn on the Sacred Sewing Machine, in the Calling House of [[WeaveWater]], a river town of weavers on the edge of the Fraying. As the Void closed in, the town's last Threadlings hung a Calling Cloth for their own town, each stitching in a scrap of something they could not finish, and Arun ArrasWeave stayed behind to sew the final stitch. The StoryWeaver is sewn from those last loose ends, and wakes unfinished. They have no family, no guardian, and no home town, for every StoryWeaver is sewn in WeaveWater and not one of them stays. They wake alone: a strange being in a strange new land. There have been many StoryWeavers before, each unique and unrelated, each called in their own time. This one is new. They start out unsure that stories matter at all, or that they could make any difference.
+The StoryWeaver is sewn on the Sacred Sewing Machine, in the Calling House of [[WeaveWater]], a river town of weavers on the edge of the Fraying. Every StoryWeaver in history was sewn here. The Void has taken almost all of WeaveWater, but not the Calling House, which is held up by every stitch ever sewn there. The town's last Threadlings hung a Calling Cloth for their own town, each stitching in a scrap of something they could not finish, and Arun ArrasWeave stayed behind to sew the final stitch. The StoryWeaver is sewn from those last loose ends, and wakes unfinished, alone, and unsure that stories matter at all. With Arun, they set out for Frays End.
 
 ### Act One: Frays End
 
-The StoryWeaver finds their way to **Frays End**, the last bastion of hope against the ever-encroaching Void, protected by the presence of the Elders and the Eternal Loom. In the **EverLasting Library** they meet the LoomWardens, **Echo**, **Whim**, and **Vigil**, and learn what has been lost: the three tools of the First Loom, stolen by one of the Elders' own.
+At the centre of **Frays End** stands the **Eternal Loom**, patched and turning, with three empty sockets where its elements once sat. There the StoryWeaver meets the LoomWardens, **Whim**, **Echo** and **Vigil**, and learns what was lost long ago: the Loom can mend the world, but it can no longer make anything new.
 
-The StoryWeaver's first deep encounter with what the Void is, and what it is not, comes through **Frith FrayWalker's Letter**, the final words of the Elder who walked into the Void. Before the StoryWeaver sets out, they find the Elder **Yearn** at the water's edge in Frays End, where she sets a lantern on the water each evening for the lost Lucent Lakes. The WishWisps, born of those Lakes and unable to go home, have always gathered around her. But since the Void began its spread, many have been scattered: lost and dimming in the Void-touched places beyond Frays End, too frightened or too faint to find their way back. In **Gather the Scattered Wisps**, the StoryWeaver seeks them out, one by one, and guides each home to Yearn's shore. When the last is gathered, one Wisp chooses to travel with the StoryWeaver as a companion. Wisps almost never give away their wishes, for each one dims their light until it slowly rekindles, but because Yearn has vouched for the StoryWeaver, their Wisp offers them the same power it offers her: its wishes, freely given, whenever they are needed.
+The StoryWeaver makes a home in the **EverLasting Library**, where Page SpineStitch gives them **Frith FrayWalker's Letter**, the last words of the Elder who walked into the Void, found floating beside the Tangled Temple in the Ink Well. It is their first deep encounter with what the Void really costs. At the water's edge, the Elder **Yearn** sets a lantern on the water each evening for the lost Lucent Lakes. In **Gather the Scattered Wisps**, the StoryWeaver crosses the Void-touched waters beyond Frays End to find the WishWisps the Void has scattered and guide each one home. One stays as their companion, and because Yearn vouches for them, it gifts them its wishes freely.
 
-Out across the Sea of Sagas, reached only aboard the Ferries of Fable from the Hem Harbour of Frays End, lie the **Imagine Isles**, where, the Tidetellers say, an island at the very edge of the drift has started to spin.
+Act One ends with the LoomWardens' charge: find Null's three Denial Looms, destroy them, and bring the elements home.
 
-### Act Two: The Three Recoveries
+### Act Two: The Three Denial Looms
 
-The StoryWeaver sets out to recover the three tools. The three arcs can be played in any order, and each runs across two regions of *Threadbare*, from where the Denial is felt to where the tool is hidden. Each is guided by the LoomWarden of that thread: **Whim** for If's Spindle, **Echo** for Once's Warp Stones, and **Vigil** for Ever's Shuttle.
+The three arcs can be played in any order. Each is a reversal of one of Null's Denials, guided by the LoomWarden of that gift. No arc goes straight to its Loom. Each Loom is hidden, and the StoryWeaver must find it through a journey across *Threadbare*: following clues, solving puzzles, trading for help, winning over allies, and fighting off the Fray. Each arc ends in the Loom's fortress with a boss battle, after which the StoryWeaver destroys the Denial Loom, takes back its element, and returns it to the Eternal Loom.
 
-- **If's Spindle:** from [[The Ink Well]], where the springs of new words are running thin, across the Sea of Sagas aboard the Ferries of Fable to **Spindrift**, an island at the very edge of [[The Imagine Isles]], where [[Venture]] helps the StoryWeaver reach the Spindle.
-- **Once's Warp Stones:** from [[LinenVille]], which has stopped airing its histories, down through [[The Memoir Mines]] and the Village Unmade to the Deep Seams.
-- **Ever's Shuttle:** from [[The Song Sanctuaries]], where the songs have begun stopping halfway, to the [[Performance Playa]], where the Rag King, [[Rook RagRavel]], is using the Shuttle to make his Grand Show last for ever.
+- **The Not Loom**, with **Whim**. *Not* is reversed by imagining something new. Aboard the **Ferries of Fable**, the only boats to the Isles, the StoryWeaver sails to [[The Imagine Isles]], where [[Venture]] shows them the Blank Bolts lying empty: nothing new has drifted in for a year. The trail leads to [[The Ink Well]], where the springs of ink are running dry and InkDrinkers swarm the punt routes. With the help of the [[InkKeepers]], and the clue in Frith's Letter, the StoryWeaver finds the **Blotted Spire**, grown up through the roots of the Tangled Temple. There the Not Loom weaves InkDrinkers from the Well's own ink.
+- **The None Loom**, with **Echo**. *None* is reversed by remembering what was lost. In [[LinenVille]], the Press has stayed shut and the town has stopped airing its histories. Beneath it, in [[The Memoir Mines]], the StoryWeaver relights the tunnels by telling stories aloud and restores the name of the Village Unmade. The MemoryMoths swarming through the Mines are coming from somewhere, and their trail leads out into [[The Remnant Realms]], where the BookWorms wait beside unfinished stories. In the **Roofless Citadel**, a fortress that was never finished, the None Loom weaves MemoryMoths.
+- **The Never Loom**, with **Vigil**. *Never* is reversed by passing things on. At the [[Performance Playa]], the Rag King, [[Rook RagRavel]], has watched Storyvores cut his Grand Show short every night, and he knows where they come from. For a price, he leads the StoryWeaver across the SunSpun Sands to [[The Song Sanctuaries]], where the songs have begun stopping halfway. With the help of [[Refrain RoundSong]] and the Order of the Humming Hem, they find the **Final Cadence**, a black bell tower in a valley where every song is cut off before its end. There the Never Loom weaves Storyvores.
 
-Each arc is also a confrontation with one of Null's Three Denials, felt in the lives of the Threadlings who live there. A place that has stopped imagining believes *Not*. A place that has stopped remembering believes *None*. A place that has stopped passing things on believes *Never*. Each arc ends when the StoryWeaver answers that denial, recovers the tool, and overcomes what the Obscurists and the Void have left to guard it.
+As each element returns, the Eternal Loom begins to recover a little of what it lost. When all three are home, it is whole again, and for the first time since Knot's first Denial it weaves something new.
 
-Once all three tools are home, the StoryWeaver follows the Obscurists to their stronghold in [[The Remnant Realms]], where the last pages torn from the EverLasting Library are piled in the Roofless Citadel. Finishing the Realms' unfinished stories reopens the BookWorms' WormHoles, and the last of them opens the way North.
+### Act Three: The Battle for Frays End
 
-### Act Three: The Observatory of the Obscure
+The final battle comes in two parts.
 
-With the tools recovered, the StoryWeaver journeys North to the **WeaveWatch Wale**, through the passages beneath the mountains and over the **Absurdity Abyss**, to the **Observatory of the Obscure**. An Observist of the University of the Unseen, trapped in the Observatory when Null took it, becomes the StoryWeaver's source of the truth about Null and the Void.
+**The Observatory of the Obscure.** With the Eternal Loom whole, the StoryWeaver travels North through the [[WeaveWatch Wale|The WeaveWatch Wale]] and across the floating peaks of the [[Absurdity Abyss|The Absurdity Abyss]] to the **Observatory of the Obscure**, to drive out the Obscurists and Null with them. They sneak, battle, grapple and puzzle their way up through the Observatory, helped by an Observist of the University of the Unseen who has been trapped there since Null took it. But when they reach Null's chamber at the top, it is empty. Through the Observatory's great lenses, which can see the whole world, the StoryWeaver sees where Null has gone: Null is leading the Obscurists and the Fray in an attack on Frays End, to take the restored Eternal Loom.
 
-The final confrontation with Null is not a battle of blows but of meaning. Null argues each of the Three Denials, and the StoryWeaver answers each with what their journey has proven: that there is always something new to imagine, that gone is not the same as nothing, and that lasting is passing on. Null is not redeemed, and is not destroyed. Null endures, as absence always does. But the Unweaving fails, and the Void is driven back.
+**Frays End.** The StoryWeaver races home through a WormHole opened by the Grand BookWorm beneath the EverLasting Library, and finds Frays End under siege. The last battle is fought at the Eternal Loom, against Null. Null fights with the Three Denials themselves, unravelling everything they touch, and the StoryWeaver answers each with the restored gifts of the FirstSpun: there is always something new to imagine, gone is not the same as nothing, and lasting is passing on. Null is defeated, but not destroyed, and not redeemed. They step back into a gap between the threads, into the Interstice, and are gone. Null endures, as absence always does. But the Unweaving fails, the world begins to knit back together, and the Void draws back to the edges of the world.
 
 ### Finale: The LoomLight at Frays End
 
@@ -63,44 +65,50 @@ For the first time since LoomLit was lost to the Void, the **LoomLight Festival*
 ## Key Characters
 
 - **The StoryWeaver** - the player; sewn on the Sacred Sewing Machine in [[WeaveWater]], at the Last Calling
-- **The LoomWardens** - [[Echo]] (Once), [[Whim]] (If), and [[Vigil]] (Ever), the Keepers of the Eternal Loom, who lost the tools
-- **[[Null]]** - the First Elder, woven as Knot, and the enduring antagonist
+- **The LoomWardens** - [[Echo]] (Once), [[Whim]] (If), and [[Vigil]] (Ever), the Keepers of the Eternal Loom, who patched it after Not stripped its elements, and who guide the three arcs
+- **[[Null]]** - the first Elder, woven as Knot, maker of the three Denial Looms, and the enduring antagonist
 - **[[The Obscurists]]** - Null's followers
 - **[[Frith FrayWalker]]** - Elder lost to the Void, met through her letter
+- **[[Venture]]** - Elder of the Imagine Isles, who sets the StoryWeaver on the trail of the Not Loom
+- **[[Rook RagRavel]]** - the Rag King, who leads the StoryWeaver to the Never Loom, for a price
+- **[[Refrain RoundSong]]** - Cantor of the Order of the Humming Hem, ally in the Song Sanctuaries
 - **The Observist** - a scientist of the University of the Unseen, trapped in the Observatory of the Obscure (name in development)
 - **[[Bree ButtonBoon]]** - the Button Collector, met throughout the journey
 - **[[Rune]]** and **[[Muse]]** - keepers of the LoreQuests and StoryQuests
-- **[[Page SpineStitch]]** - Chief Librarian of the EverLasting Library, where the StoryWeaver's journey begins
+- **[[Page SpineStitch]]** - Chief Librarian of the EverLasting Library, the StoryWeaver's home in Frays End
 - **[[Woal WickWeaver]]** - Lamplighter of Frays End and keeper of the Book of Keepers, who leads the LoomLight's return
 - **[[Yearn]]** - Keeper of What Is Missed, whose trust brings the Wisps to the StoryWeaver
 - **[[WishWisps]]** - scattered by the Void and gathered home; one becomes the StoryWeaver's companion, and gifts them its wishes
 
 ## Key Places
 
-- **[[Frays End]]** - the last bastion of hope against the Void, and the home hub
+- **[[WeaveWater]]** - where the StoryWeaver is sewn
+- **[[Frays End]]** - the last bastion of hope against the Void, the home hub, and the site of the final battle
 - **[[The EverLasting Library]]** and **[[The Eternal Loom]]** - the heart of Frays End
-- **[[The Imagine Isles]]** - the learning and practice ground, including the Dev Archipelago
-- **The three regions of the Recoveries** - in development
-- **[[The WeaveWatch Wale]]**, **[[The Absurdity Abyss]]**, and **[[The Observatory of the Obscure]]** - the final journey North
+- **[[The Ink Well]]**, **[[The Remnant Realms]]** and **[[The Song Sanctuaries]]** - where the three Denial Looms are hidden
+- **[[The Imagine Isles]]**, **[[LinenVille]]**, **[[The Memoir Mines]]** and the **[[Performance Playa]]** - on the roads to the Looms
+- **[[The WeaveWatch Wale]]**, **[[The Absurdity Abyss]]**, and **[[The Observatory of the Obscure]]** - the journey North
 - **[[LoomLit]]** - where the Void was born; see [[The Legacy of Bobbin Blench]]
 
 ## Still in Development
 
-- The First Loom: where it stood, and what became of it
-- How Null took the tools from the LoomWardens
+- The bosses of the three Denial Loom fortresses
 - The Observist's name, and the other Elders' roles in the story
+- A new name for the WeaveWatch Wale, which is easily confused with WeaveWater
 
 ---
 
 ## Connections
 
 - [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
+- [[The Denial Looms]] - Null's three looms, the Not Loom, the None Loom and the Never Loom
+- [[The Eternal Loom]] - the loom of the FirstSpun, at the heart of Frays End
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[Null]] - the Dark Elder and enduring antagonist
 - [[The Obscurists]] - Null's followers
+- [[The Fray]] - the creatures woven on the Denial Looms
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The EverLasting Library]] - the eternal repository of story at Frays End
-- [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
 - [[Yearn]] - Keeper of What Is Missed, child of Once
 - [[WishWisps]] - lights of hope, born of the Lucent Lakes
 - [[The Observatory of the Obscure]] - Null's lair, formerly the Observatory of the Unseen
