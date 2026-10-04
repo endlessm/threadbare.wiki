@@ -53,7 +53,7 @@ There is one exception to the Void's silence, and Echo holds it dearer than anyt
 
 ## The Loss of the Warp Stones
 
-Echo's particular charge is the empty socket where Once's Warp Stones once sat: the loom weights that held the Eternal Loom's warp long and taut. The LoomWardens came down to find the Loom already stripped by Not, and Echo has spent every age since patching what the Stones once held. She remembers every thread of the Loom as it was, and can never forget a single detail of it. Bringing the Stones home is her single focus. 
+Echo's particular charge is the empty socket where Once's Warp Stones once sat: the loom weights that held the Eternal Loom's warp long and taut. Echo kept the Loom whole for thousands of years, and was there when Null came back and took the Stones. She has spent every day since holding together what the Stones once held. She remembers every thread of the Loom as it was, and can never forget a single detail of it. Bringing the Stones home is her single focus. 
 
 ## Narrative Function
 
