@@ -129,6 +129,7 @@ Open threads to settle as the entry firms up:
 - [[The Allegory Abyss]] - cliffs of poetry, and smug BookWorms
 - [[StoryQuests]] - each one a world inside a book, reached through a BookWorm's door
 - [[Inklings]] - the tiny creatures of the ink, not to be confused with Dotlings
+- [[The BlotWorks]] - where BookWorm Portals carry rescued Inklings home
 - [[MemoryMoths]] - no relation, thank you very much
 - [[Null]] and [[The Obscurists]] - who cannot abide a hole that leads somewhere
 - [[The World of Threadbare]] - the lore, landscape and denizens of Threadbare
