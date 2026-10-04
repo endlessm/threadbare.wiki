@@ -13,7 +13,7 @@
 | **Feeds on** | Finished stories, read one line at a time |
 | **Leaves behind** | WormHoles, known to Threadlings as plot holes |
 | **Sacred Element** | Imagination (proposed) |
-| **Associated with** | [[The EverLasting Library]], [[Page PaperPleat]], [[Figment LooseEnd]], [[The Remnant Realms]], [[The Allegory Abyss]], [[StoryQuests]] |
+| **Associated with** | [[The EverLasting Library]], [[Page PaperPleat]], [[Figment FarFetched]], [[The Remnant Realms]], [[The Allegory Abyss]], [[StoryQuests]] |
 | **Credit** | Sean Kelly, IntoFilm - www.intofilm.org |
 
 ## Overview
@@ -83,7 +83,7 @@ The Threadbare keep a ledger of every reader known to be inside a book, and the 
 - **The EverLasting Library, Frays End.** The BookWorms' great nest. The lowest shelves are dotted with tiny glowing doorways, and the librarians long ago gave up trying to plug them. Every book on those shelves is kept propped open with a brass weight, just in case.
 - **The Allegory Abyss.** A feast, with whole cliff faces of poetry to read. The BookWorms who live there are notoriously smug about it.
 - **The Remnant Realms.** Here, BookWorms sit patiently, glasses on, beside stories that were never finished. A BookWorm cannot make a door from a story without an ending, so they wait, sometimes for centuries, for someone to come along and finish it.
-- **The Archive of the Unfinished.** The one place BookWorms find quite heartbreaking. [[Figment LooseEnd]] keeps a basket of tiny handkerchiefs for them by the door.
+- **The Archive of the Unfinished.** The one place BookWorms find quite heartbreaking. [[Figment FarFetched]] keeps a basket of tiny handkerchiefs for them by the door.
 
 ## BookWorms and the Void
 
@@ -124,7 +124,7 @@ Open threads to settle as the entry firms up:
 
 - [[The EverLasting Library]] - the BookWorms' great nest
 - [[Page PaperPleat]] - Chief Librarian, long-suffering friend of the BookWorms
-- [[Figment LooseEnd]] - Curator of the Archive of the Unfinished
+- [[Figment FarFetched]] - Curator of the Archive of the Unfinished
 - [[The Remnant Realms]] - home of unfinished stories, and patient BookWorms
 - [[The Allegory Abyss]] - cliffs of poetry, and smug BookWorms
 - [[StoryQuests]] - each one a world inside a book, reached through a BookWorm's door
