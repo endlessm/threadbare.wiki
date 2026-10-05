@@ -216,6 +216,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[Woal WickWeaver]] - Lamplighter of Frays End, last of the WickWeavers of LoomLit, and keeper of the Book of Keepers of the Hand Binding.
 - [[Peg PomPocket]] - The PomPuff Collector of HemsHollow, with a peg on her nose, who led the Battle of HemsHollow, luring a pack of Storyvores into a cage of PomPuffs and lowering them into the Void, from which only the rope returned.
 - [[Wist WishWeaver]] - The KnitWitch of WeaveWater, keeper of the Sacred Sewing Machine, who keeps watch through the night as each StoryWeaver is sewn.
+- [[Tess TreadleFoot]] - The young runner of WeaveWater, who guides the StoryWeaver on the perilous path to Frays End.
 
 ---
 
