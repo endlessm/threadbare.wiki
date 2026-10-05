@@ -58,7 +58,7 @@ The Playa is the loudest of the SunSpun Sands' gathering places, but not the onl
 
 - **A place to be found.** The Playa is where a StoryWeaver who has lost their way can always find the story they need. It is a natural place for encounters, side quests and allies.
 - **The Canopy and the StoryQuests.** The Playa itself is not a home for the StoryQuests, and its other venues do not host them. Only [[The Canopy of Curiosity]], at the Playa's heart, holds StoryQuests, as a second home alongside [[The EverLasting Library]] in Frays End.
-- **WardWords.** In Act Two of the [[Threadbare Plot]], the StoryWeaver learns that some MemoryMoths can only be beaten with WardWords, powerful word magic known only to those in the theatrical arts. For a price, [[Rook RagRavel]] and the Tattered Troupe teach the StoryWeaver the WardWords they will need in [[The Tacet Tower]] (see [[The Denial Looms]]).
+- **A Dress Rehearsal.** In Act Two of the [[Threadbare Plot]], the StoryWeaver needs ChimeStones to drive the MemoryMoths from [[The Tacet Tower]], and the Playa is where they are found. To earn them, the StoryWeaver must take the lead role in a play staged by [[Rook RagRavel]] and the Tattered Troupe: a theatrical retelling of a great battle, played out on a tiny stage of wooden props and painted backdrops, against costumed actors playing InkDrinkers, Storyvores and other Fray (see [[The Denial Looms]]).
 
 ## Notes for Contributors
 
