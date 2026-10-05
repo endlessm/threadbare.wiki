@@ -80,6 +80,8 @@ Rune is the LoreQuest Elder, and the keeper of *Threadbare*'s canon. He is the n
 
 For contributors, Rune is the face of the LoreQuests: the stories crafted by the core team that form the canonical heart of the world. Any contribution offered for the main lore passes, in the language of the world, across Rune's desk. He is also a patron for ancient history, monuments, ancestral stories, and any lore meant to feel old and permanent.
 
+In the [[Threadbare Plot]], the StoryWeaver finds Rune on the Imagine Isles at the start of the arc for the Not Loom, where he and his old friend [[Venture]] have been defending the fading Isles from swarms of [[InkDrinkers]].
+
 ---
 
 ## Connections
