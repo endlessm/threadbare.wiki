@@ -46,7 +46,7 @@ The None Loom, hidden in the Tacet Tower in the Forgotten Village, weaves many k
 |---|---|---|
 | **Flitters** | The regular MemoryMoths. They strike and slash at the StoryWeaver | Any ChimeStone note scatters them |
 | **Dusters** | Sprinkle memory-dust across the ground as they fight. A StoryWeaver caught in a dust cloud forgets where they are, and finds themselves back at a random KnitWitch point | A planted HummingBell, whose steady hum clears the dust |
-| **Pinners** | Land on the StoryWeaver and pin them down for a set time. Pinned too many times, the StoryWeaver unravels | A WardWord, spoken in time, which shakes them off |
+| **Pinners** | Land on the StoryWeaver and pin them down for a set time. Pinned too many times, the StoryWeaver unravels | A ChimeStone combination, played in time, which shakes them off |
 
 **KnitWitch points** are the places where the KnitWitches gather a StoryWeaver's thread and reweave them (see [[KnitWitches]]).
 
