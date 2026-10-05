@@ -66,7 +66,7 @@ See [[The Denial Looms]] for the full story of each Loom and its fortress.
 
 In the Summoning Square of [[WeaveWater]], a river town of weavers on the edge of the [[Fraying|The Fraying]], the StoryWeaver is sewn. The [[Void|The Void]] has taken almost all of WeaveWater, but not the Summoning Square. The town's last [[Threadlings]] hang a Calling Cloth, each stitching in a scrap of something they own, or donating old objects, among which are a button, a thimble, and a needle. The town's resident KnitWitch, [[Wist WishWeaver]], begins the long ritual on the Sacred Sewing Machine and keeps watch all night as it thrums through its creative process. The StoryWeaver is sewn from those last loose ends, and wakes to a world in peril. With the button, thimble and needle, they set out for [[Frays End]].
 
-**Missions:**
+**Prologue Missions**:
 - **Journey to Frays End** - The StoryWeaver must take the perilous path to Frays End, accompanied by a brave Threadling of WaterWeave.  
 
 ### Act One: Frays End
@@ -89,7 +89,7 @@ The three arcs can be played in any order. Each is a reversal of one of Null's D
 
 They discover that all Isles' ink comes from [[The Ink Well]], and the last barrels arrived months ago. Something is happening in the Well. Venture sends the StoryWeaver to the [[InkKeepers]] of the Well, where the springs of ink are running dry and InkDrinkers swarm the punt routes. With the InkKeepers' help, and the clue in Frith's Letter, the StoryWeaver makes the long, hard journey deep into the swamp to **[[The BlotWorks]]**, a vast ink extraction rig of pipes, pumps and levers that Null built to drain the Ink Well and pull out its Inklings, so that no new idea could ever be had. The InkKeepers give the StoryWeaver two tools: ink, to write and draw things into existence, and water, to wash away redactions and drive off the [[Smudgers]]. Across the rig, the StoryWeaver must also rescue the captured [[Inklings]] and send them home. The final climb is the **[[Blotted Spire|The Blotted Spire]]**, the rig's great derrick, where the drained ink turns the InkWheel that drives the Not Loom. At the summit, the guardian, the **BlotQueen**, a vast InkDrinker queen, must be beaten. With the Not Loom destroyed, the StoryWeaver returns to find the refugees of the Isles preparing to sail home, their ships filled with barrels of fresh ink.
 
-**Not Missions:**
+**Not Missions**:
 - **Port in a Storm** - Venture asks the StoryWeaver to sneak into the Port of Possibility, clear a ship of InkDrinkers, take charge of it, and ferry the refugees to safety on the mainland.
 - **A Dry Spell** - The StoryWeaver makes the journet through the InkWell, to visit the InkKeepers while InkDrinkers swarm the routes. The InkKeepers give the StoryWeaver ink to shape the dark path through the well, and water to wash away the Smudgers. The StoryWeaver makes the long, hard journey deep into the swamp to the BlotWorks, a huge ink rig, draining the Well and imprisoning the Inklings. Across the rig, they rescue the captured Inklings and send them home, and climb towards the Blotted Spire.
 - **A Clean Slate (Boss Level)** - At the summit of the Blotted Spire, the StoryWeaver faces the BlotQueen, a vast, bloated InkDrinker queen coiled around the InkWheel, whose ink-spitting trunks fire drops and lines of sticky ink across her chamber. Using the InkKeepers' water, the StoryWeaver dilutes her until she runs clear, and the stolen ink pours back into the swamp, leaving the Not Loom unguarded.
