@@ -37,7 +37,7 @@ Whether such a song is possible is a subject of much disagreement within the Ord
 
 ## In the Threadbare Plot
 
-In the arc for the None Loom, after the StoryWeaver finds the None Loom in the Forgotten Village and retreats, Moss tells them of the notes and pitches MemoryMoths cannot bear, which can be learned in the temples of the Humming Hem in the Song Sanctuaries and sealed into ChimeStones. With them, the StoryWeaver climbs [[The Tacet Tower]] (see [[The Denial Looms]]).
+In the arc for the None Loom, after the StoryWeaver finds the None Loom in the Forgotten Village and retreats, they visit Moss in the temples of the Humming Hem in the Song Sanctuaries. In **Pitch Perfect**, Moss teaches them the right combinations of notes and pitches for deterring MemoryMoths, which they play on ChimeStones earned at the Performance Playa. With them, the StoryWeaver climbs [[The Tacet Tower]] (see [[The Denial Looms]]).
 
 ---
 
