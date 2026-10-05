@@ -15,7 +15,7 @@ WeaveWater wove for everyone. In the end, it forgot to weave for itself.
 | **Type** | Settlement |
 | **Region** | [[The Fraying]], a few days' walk from [[Frays End]], downriver of [[LinenVille]] |
 | **Residents** | Weavers, dyers, bargefolk and their families |
-| **Notable residents** | Wist WishWeaver, Maddie MadderMoss, Mabel MillRace, Ossie OverShot, Tibb TwillTwist |
+| **Notable residents** | Wist WishWeaver, Tess TreadleFoot, Maddie MadderMoss, Mabel MillRace, Ossie OverShot, Tibb TwillTwist |
 | **Trades in** | Woven and dyed cloth of every kind, sold in market towns across *Threadbare* |
 | **Core Thread** | Spirit |
 | **Famous for** | Its water mills and the finest weaves in *Threadbare*, the Summoning Square, and the Sacred Sewing Machine |
@@ -140,7 +140,7 @@ The Void took almost all of WeaveWater, but not the Summoning Square. Before the
 
 Each of them stitched in a scrap of something they owned, or donated an old object: a half-woven house pattern, a Patchling's name only half learned, a Bolt Day song with no last verse, and among them a button, a thimble and a needle. Tibb TwillTwist carried the cloth across the Summoning Square to the Sacred Sewing Machine. Wist WishWeaver, the town's resident KnitWitch, began the long ritual, and kept watch all night as the machine thrummed through its work.
 
-The StoryWeaver of this story was sewn from WeaveWater's last loose ends, and woke to a world in peril. With the button, the thimble and the needle, they set out for Frays End. See [[Threadbare Plot]].
+The StoryWeaver of this story was sewn from WeaveWater's last loose ends, and woke to a world in peril. With the button, the thimble and the needle, they set out for Frays End, guided by [[Tess TreadleFoot]], the town's young runner, who knows every path out of WeaveWater. Wist stayed behind with the Sacred Sewing Machine. See [[Threadbare Plot]].
 
 > "StoryWeaver, I'm so glad you've come." <br>
 -- Wist WishWeaver - KnitWitch of WeaveWater
@@ -154,6 +154,7 @@ The StoryWeaver of this story was sewn from WeaveWater's last loose ends, and wo
 - **Ossie OverShot** - Bargemaster of Bolt Day, who has steered more cloth down the Long Warp than anyone alive, and says so. Born in the Overshot Mills, and named for them.
 - **Maddie MadderMoss** - Master Dyer of the Walls, whose hands have been stained a different colour every day of her life. She knows every pattern the Dyers have ever made, and has never written one down.
 - **Tibb TwillTwist** - The Patchling who carried the last Calling Cloth through the square.
+- **[[Tess TreadleFoot]]** - The town's young runner and errand-weaver, named for the loom's foot pedal, who knows every path out of WeaveWater. She guides the StoryWeaver on the perilous path to Frays End.
 
 ---
 
