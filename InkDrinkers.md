@@ -141,6 +141,8 @@ A MemoryMoth carries what it takes. An InkDrinker empties, and spoils what it ca
 
 InkDrinkers are a challenge met by protecting and restoring: sealing ink before dusk, keeping well clear of a roused swarm, copying fading pages, and filling quiet places with stories.
 
+In the [[Threadbare Plot]], InkDrinker swarms have overrun the Port of Possibility on [[The Imagine Isles]], cutting the Isles off from the mainland, and the StoryWeaver must clear a ship of them in **Port in a Storm** before following the trail to [[The BlotWorks]].
+
 For contributors, InkDrinkers show one of *Threadbare's* quieter truths: that stories are kept alive by being used, shared, and passed on, and that anything left unread and unattended is the easiest thing for the Void to take.
 
 ---
