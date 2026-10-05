@@ -20,7 +20,7 @@ She has watched over more Callings than anyone alive, and seen every one of thos
 
 When the Void had taken almost all of WeaveWater, and only the Summoning Square still stood, the town's last Threadlings hung a Calling Cloth for themselves. Each stitched in a scrap of something they owned, or donated an old object, among them a button, a thimble and a needle. Wist began the ritual on the Sacred Sewing Machine, and kept watch all night as it thrummed through its work.
 
-By morning, the StoryWeaver of the [[Threadbare Plot]] had been sewn from WeaveWater's last loose ends. Wist was the first face they saw, and the first voice they heard. She sent them out with the button, the thimble and the needle, towards Frays End, and a world in peril.
+By morning, the StoryWeaver of the [[Threadbare Plot]] had been sewn from WeaveWater's last loose ends. Wist was the first face they saw, and the first voice they heard. She sent them out with the button, the thimble and the needle, towards Frays End and a world in peril, in the care of the town's young runner, [[Tess TreadleFoot]]. Wist herself stayed behind, keeping watch over the Sacred Sewing Machine.
 
 ---
 
