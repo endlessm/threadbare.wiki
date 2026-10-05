@@ -66,7 +66,7 @@ See [[The Denial Looms]] for the full story of each Loom and its fortress.
 
 In the Summoning Square of [[WeaveWater]], a river town of weavers on the edge of the [[Fraying|The Fraying]], the StoryWeaver is sewn. The [[Void|The Void]] has taken almost all of WeaveWater, but not the Summoning Square. The town's last [[Threadlings]] hang a Calling Cloth, each stitching in a scrap of something they own, or donating old objects, among which are a button, a thimble, and a needle. The town's resident KnitWitch, [[Wist WishWeaver]], begins the long ritual on the Sacred Sewing Machine and keeps watch all night as it thrums through its creative process. The StoryWeaver is sewn from those last loose ends, and wakes to a world in peril. With the button, thimble and needle, they set out for [[Frays End]].
 
-**Prologue Missions**:
+Prologue Missions:
 - **Journey to Frays End** - The StoryWeaver must take the perilous path to Frays End, accompanied by a brave Threadling of WaterWeave.  
 
 ### Act One: Frays End
@@ -75,7 +75,7 @@ The StoryWeaver arrives in **Frays End**. At the centre of the town stands the *
 
 The StoryWeaver meets [[Page PaperPleat]] and is invited to make a home in the **[[EverLasting Library|The EverLasting Library]]**, and explore it's varied halls. Page gives the StoryWeaver **[[Frith FrayWalker's Letter]]**, the last words of the Elder who walked into the Void, found floating beside the [[Tangled Temple|The-Ink-Well#the-tangled-temple]] in the Ink Well. It is their first deep encounter with what the Void really is and what it costs. 
 
-** Prologue Missions:**
+Act One Missions:
 - **A Light for the Lost** - At the water's edge, the Elder **[[Yearn]]** sets a lantern on the water each evening for the lost [[Lucent Lakes|The Lucent Lakes]] and invites the StoryWeaver to do the same. After gathering the lantern parts, they do so. 
 - **Will o' the Wisps** - The StoryWeaver ventures beyond Frays End to find the [[WishWisps]] lost in the wilderness, and guide each one back to safety. One becomes their companion, and gifts them its wishes.
 
@@ -105,7 +105,9 @@ They discover that all Isles' ink comes from [[The Ink Well]], and the last barr
 **The Never Loom**, with **Vigil**. *Never* is reversed by passing things on. In [[HemsHollow]], [[Peg PomPocket]] teaches the StoryWeaver the PomPuff lure she used at the [[Battle of HemsHollow|The Battle of HemsHollow]], as thanks for defending the constantly besieged walls. From there the StoryWeaver follows the Ruined Road into [[The Remnant Realms]], the floating remains of a people no one remembers, collecting [[PomPuffs]] along the way. The journey is one of precision grappling from island to island, while the Void eats the ground away and every kind of Storyvore tries to stop them: slow, hungry Gnashers, rope-biting Nippers, bouncing Gulpers, bursting Bloaters and buried Gobblers. The Realms' silent Bygones and Unnamed point the way through directional puzzles and locked doors, to the last and highest island of all, and the ruin of [[The Lost Library]]. The StoryWeaver must sneak past, battle, and entice Storyvores, carefully placing PomPuffs to lure them into traps and falls. There, the Never Loom weaves Storyvores, and every kind of them defends the Library. Its final guardian is **BookBelly**, a giant three-headed Storyvore swollen with every ending in the Library, which can only be driven off with stories told all the way to their end.
 
 **Never Missions:**
-- **A Dress Rehearsal** - A Stitch in Time
+- **Hold the Fort** - Storyvores are besieging the walls of HemsHollow, and Peg PomPocket teaches the StoryWeaver the PomPuff lure she used at the Battle of HemsHollow. Together they hold the walls, scattering PomPuffs to lure the Storyvores away from the breaches and into cages, while the townsfolk patch the holes behind them.
+- **The Road Less Travelled** - From HemsHollow, the StoryWeaver follows the Ruined Road into the Remnant Realms, grappling from island to island while the Void eats the ground away. They gather PomPuffs and use them to lure Storyvores into traps and falls, while the silent Bygones and the Unnamed point the way. The route ends on the last and highest island, at the ruin of the Lost Library.
+- **Heads or Tales (Boss Level)** - In the ruin of the Lost Library, BookBelly, a giant three-headed Storyvore swollen with every ending in the Library, guards the Never Loom. Mash hungers for stories spoken, Gnash for stories written and Lash for stories told in pictures. As the Library breaks apart around them, the StoryWeaver battles BookBelly to unravel the creature and free all the books.
 
 As each element returns, the Eternal Loom begins to recover a little of what it lost. When all three are home, it is whole again, and for the first time since Null stole its elements it weaves something new.
 
