@@ -109,7 +109,7 @@ Monks of the Humming Hem are Attuned like all their kin, and move through the sa
 
 ## In the Threadbare Plot
 
-In the arc for the None Loom in the [[Threadbare Plot]], guided by the LoomWarden [[Echo]], the StoryWeaver comes to the Song Sanctuaries after finding the None Loom in [[The Tacet Tower]], deep in [[The Memoir Mines]], guarded by MemoryMoths. On the advice of [[Moss MothBane]], they seek out the temples of the Order of the Humming Hem, where [[Refrain RoundSong]] and the monks teach them the notes and pitches MemoryMoths cannot bear, and the StoryWeaver seals them into ChimeStones, with the help of the SongSmith Tamber ToneForge. Here, too, the StoryWeaver first hears how Knot became Not, in the land whose sight and sound first overwhelmed them.
+In the arc for the None Loom in the [[Threadbare Plot]], guided by the LoomWarden [[Echo]], the StoryWeaver comes to the Song Sanctuaries after finding the None Loom in [[The Tacet Tower]], deep in [[The Memoir Mines]], guarded by MemoryMoths. They seek out [[Moss MothBane]] in the temples of the Order of the Humming Hem, where [[Refrain RoundSong]] welcomes them, and in **Pitch Perfect**, Moss teaches them the right combinations of notes and pitches for deterring MemoryMoths, in a music puzzle. The ChimeStones needed to play them are found at the [[Performance Playa]]. Here, too, the StoryWeaver first hears how Knot became Not, in the land whose sight and sound first overwhelmed them.
 
 ---
 
