@@ -5,7 +5,7 @@
 **Core Thread:** Imagination, with Memory in its depths <br>
 **Patron:** If, the Spinner of What Might Be, though Once is said to keep the seabed <br>
 **Notable Inhabitants:** The Tidetellers, the Tomewhales, ThimbleCrabs, Blurbfish <br>
-**Notable Places:** The Last Lighthouse, the Hem Harbour, the Riddle Reef, the Cliffhangers, the Undercloth, the Tattered Hem, the Imagine Isles <br>
+**Notable Places:** The Last Lighthouse, the Hem Harbour, the Port of Possibility, the Riddle Reef, the Cliffhangers, the Undercloth, the Tattered Hem, the Imagine Isles <br>
 **Themes:** Adventure, Epic, Voyage, Retelling, Wonder <br>
 
 ---
@@ -71,7 +71,7 @@ When a Weft Wind suddenly turns about without warning, sailors call it a *Plot T
 
 The [[Imagine Isles|The Imagine Isles]] are the Sea of Sagas' most famous and most mysterious passengers. Sailors call them *If's Scraps*, the offcuts of a world If is still deciding on, and say they must have been washed out to the Tattered Hem on some great tide at the very beginning of the Great Weaving.
 
-The Isles can only be reached by sea, and the only passage there is aboard the Ferries of Fable (see below), whose Tideteller captains will take a StoryWeaver out and back, though most will warn them to hold on tight when crossing a Cliffhanger, and never, ever to wish for anything out loud on the way. The Dev Archipelago, a small, separate group of islands within the Isles dedicated to game development education, is no exception. Its ferries land at the Selvedge Strand, the one shore of the Isles that never drifts.
+The Isles can only be reached by sea, and the only passage there is aboard the Ferries of Fable (see below), whose Tideteller captains will take a StoryWeaver out and back, though most will warn them to hold on tight when crossing a Cliffhanger, and never, ever to wish for anything out loud on the way. The ferries dock at [[The Port of Possibility]], the great harbour of the Isles. The Dev Archipelago, a small, separate group of islands within the Isles dedicated to game development education, is no exception to the rule of the sea, but its ferries land at the Selvedge Strand, the one shore of the Isles that never drifts.
 
 The Dev Archipelago is the reason many young Threadlings first set eyes on the Isles. [[Venture]] herself, the Elder of the Isles, crosses the Sea of Sagas more often than any other Elder, and it is said she has ridden every kind of wave there is, including one Tall Tale that she swears was taller than the WeaveWatch Wale.
 
@@ -95,7 +95,7 @@ The most famous pirates on the Sea of Sagas are the **Plot Pirates**, who sail a
 
 Between the monsters and the pirates there is always an adventure: a treasure map that redraws itself whenever someone looks away, a mutiny settled by a vote and a pie, a night becalmed on top of a Cliffhanger, an island that is not on any chart, a rescue by a passing pod of Tomewhales. The story always ends, and the ferry always arrives.
 
-However long the story feels, and some passengers swear they were at sea for a year and a day, a Ferry of Fable always docks at the Selvedge Strand on the evening tide of the day it set sail. Its passengers step ashore with salt in their hair and a story they have lived, and the Tidetellers write it into the ferry's logbook. The journey home is a different story again. No one is ever lost overboard, and no ferry ever sinks. The story always brings its passengers home.
+However long the story feels, and some passengers swear they were at sea for a year and a day, a Ferry of Fable always arrives at the Port of Possibility (or, for learners bound for the Dev Archipelago, the Selvedge Strand) on the evening tide of the day it set sail. Its passengers step ashore with salt in their hair and a story they have lived, and the Tidetellers write it into the ferry's logbook. The journey home is a different story again. No one is ever lost overboard, and no ferry ever sinks. The story always brings its passengers home.
 
 > "You don't take a Ferry of Fable to get somewhere. You take it to have been somewhere." <br>
 -- Captain Maren CableKnit, Harbourmaster of the Hem Harbour
@@ -158,7 +158,7 @@ In the main narrative, the Sea of Sagas is the route to the Imagine Isles and th
 The Sea of Sagas is a playful, open setting for StoryQuests and LoreQuests alike, and every wave is an invitation. A few guidelines:
 
 - **Every wave is a story.** A quest set at sea can drop the StoryWeaver into the story of a single wave, and each wave type (Epic, Ballad, Fable, Limerick, Tall Tale, Cliffhanger, Riddle, Lullaby) suggests its own style of quest.
-- **Every crossing is a story.** A voyage aboard the Ferries of Fable is a ready-made StoryQuest: a self-contained adventure that begins at the Hem Harbour and ends at the Selvedge Strand. Sea monsters are outwitted or befriended, never harmed. Pirates steal endings, not treasure. Everyone arrives on the evening tide.
+- **Every crossing is a story.** A voyage aboard the Ferries of Fable is a ready-made StoryQuest: a self-contained adventure that begins at the Hem Harbour and ends at the Port of Possibility or the Selvedge Strand. Sea monsters are outwitted or befriended, never harmed. Pirates steal endings, not treasure. Everyone arrives on the evening tide.
 - **Stories from every shore.** Because the sea carries stories from one land to another, it is a natural home for sea stories and seafaring folklore from every culture of Earth, retold in *Threadbare*'s own voice.
 - **Creatures of the deep are gentle.** The sea's creatures may be enormous, mysterious, mischievous, or a little bit spooky in the fog, but they are never cruel, and they are never hurt. Nothing is hunted, netted, or harmed. See the [[Content Guidelines]].
 - **No one is ever lost at sea.** Boats may be becalmed in the Slack, spun round by a Riddle, or stranded at the top of a Cliffhanger, but the sea always brings its travellers home. Boats may be taken by the Void, gently and in the world's own language, but never wrecked, sunk, or drowned.
@@ -171,6 +171,7 @@ The Sea of Sagas is a playful, open setting for StoryQuests and LoreQuests alike
 - [[If]] - the FirstSpun of Imagination, the Spinner, whose Imagination the sea is woven from
 - [[Once]] - the FirstSpun of Memory, said to keep the Undercloth
 - [[Frays End]] - whose Hem Harbour and Last Lighthouse look out over the sea
+- [[The Port of Possibility]] - the harbour of the Imagine Isles, where the Ferries of Fable dock
 - [[The Imagine Isles]] - the drifting archipelago on the sea's far western edge, including the Dev Archipelago
 - [[Venture]] - Elder of the Imagine Isles, and the sea's most frequent Elder traveller
 - [[The Fraying]] - whose tattered hem runs out to sea as the Tattered Hem
