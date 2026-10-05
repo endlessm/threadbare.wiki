@@ -69,7 +69,7 @@ Null has hidden the None Loom in the Tacet Tower, in the one place no one would 
 
 ## In the Threadbare Plot
 
-The Memoir Mines lie on the road to the None Loom in the [[Threadbare Plot]]. Guided by the LoomWarden [[Echo]], the StoryWeaver enters through [[LinenVille]], and relights the tunnels by discovering and retelling the stories of the Threadlings of *Threadbare*, matching names to deeds and places. This restores the name of the Forgotten Village and opens its long-sealed gates. Inside, the StoryWeaver finds the None Loom in the Tacet Tower, guarded by swarms of MemoryMoths, and retreats to prepare, learning the pitches of the Humming Hem in [[The Song Sanctuaries]] and WardWords at the [[Performance Playa]], before returning to climb the Tower. A page of [[The Unbound Book]] also lies somewhere in the Mines.
+The Memoir Mines lie on the road to the None Loom in the [[Threadbare Plot]]. Guided by the LoomWarden [[Echo]], the StoryWeaver enters through [[LinenVille]], and relights the tunnels by discovering and retelling the stories of the Threadlings of *Threadbare*, matching names to deeds and places. This restores the name of the Forgotten Village and opens its long-sealed gates. Inside, the StoryWeaver finds the None Loom in the Tacet Tower, guarded by swarms of MemoryMoths, and retreats to prepare, learning the combinations of notes that deter MemoryMoths in [[The Song Sanctuaries]] and earning the ChimeStones at the [[Performance Playa]], before returning to climb the Tower. A page of [[The Unbound Book]] also lies somewhere in the Mines.
 
 ---
 
