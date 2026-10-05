@@ -67,7 +67,7 @@ See [[The Denial Looms]] for the full story of each Loom and its fortress.
 In the Summoning Square of [[WeaveWater]], a river town of weavers on the edge of the [[Fraying|The Fraying]], the StoryWeaver is sewn. The [[Void|The Void]] has taken almost all of WeaveWater, but not the Summoning Square. The town's last [[Threadlings]] hang a Calling Cloth, each stitching in a scrap of something they own, or donating old objects, among which are a button, a thimble, and a needle. The town's resident KnitWitch, [[Wist WishWeaver]], begins the long ritual on the Sacred Sewing Machine and keeps watch all night as it thrums through its creative process. The StoryWeaver is sewn from those last loose ends, and wakes to a world in peril. With the button, thimble and needle, they set out for [[Frays End]].
 
 Prologue Missions:
-- **Journey to Frays End** - The StoryWeaver must take the perilous path to Frays End, accompanied by a brave Threadling of WaterWeave.  
+- **Journey to Frays End** - The StoryWeaver must take the perilous path to Frays End, accompanied by [[Tess TreadleFoot]], a brave young Threadling of WeaveWater who knows every path out of town.  
 
 ### Act One: Frays End
 
@@ -127,6 +127,7 @@ For the first time since [[LoomLit]] was lost to the Void, the **[[LoomLight Fes
 
 - **The [[StoryWeaver]]** - the player; sewn on the [[Sacred Sewing Machine|WeaveWater#the-sacred-sewing-machine]] in the Summoning Square of [[WeaveWater]]
 - **[[Wist WishWeaver]]** - the KnitWitch of WeaveWater, who runs the ritual that sews the StoryWeaver and keeps watch through the night
+- **[[Tess TreadleFoot]]** - a young runner of WeaveWater, who guides the StoryWeaver on the perilous path to Frays End
 - **The LoomWardens** - [[Echo]] (Once), [[Whim]] (If), and [[Vigil]] (Ever), the Keepers of the Eternal Loom, from whom Null stole its elements, and who guide the three arcs
 - **[[Null]]** - the first Elder, woven as [[Knot|The Undoing of Knot]], maker of the three [[Denial Looms|The Denial Looms]], and the enduring antagonist
 - **[[The Obscurists]]** - Null's followers
