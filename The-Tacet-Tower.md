@@ -39,16 +39,9 @@ The StoryWeaver climbs it floor by floor, through sound-based challenges and bat
 
 ## The StoryWeaver's Sound Kit
 
-**ChimeStones.** In the temples of the Order of the Humming Hem, in [[The Song Sanctuaries]], the StoryWeaver learns the notes and pitches that MemoryMoths cannot bear, and seals them into **ChimeStones**: small stones, each tuned to a single note and coloured to match it. When thrown, a ChimeStone rings out a pocket of vibration that no moth can settle in. Thrown in sequence, they play a tune.
+**The combinations.** In **Pitch Perfect**, in the temples of the Order of the Humming Hem in [[The Song Sanctuaries]], [[Moss MothBane]] teaches the StoryWeaver the right combinations of notes and pitches for deterring MemoryMoths, in a music puzzle.
 
-**WardWords.** Some MemoryMoths can only be beaten with **WardWords**, powerful word magic known only to those in the theatrical arts. For a price, at the [[Performance Playa]], [[Rook RagRavel]] and the Tattered Troupe teach the StoryWeaver the WardWords they will need. The words below are working names:
-
-| WardWord | Taught by | Effect |
-|---|---|---|
-| **Exeunt** | The Troupe's barker | Drives a whole swarm out of a room |
-| **Hold** | The high-wire walkers | Holds the moths still for a few moments, long enough to grapple past |
-| **Curtain** | The whole Troupe | Drops a curtain of sound that shakes off a Pinner |
-| **Encore** | Rook himself | Repeats the last WardWord or ChimeStone, at no cost |
+**ChimeStones.** To play those combinations, the StoryWeaver needs **ChimeStones**: small stones, each tuned to a single note and coloured to match it. When thrown, a ChimeStone rings out a pocket of vibration that no moth can settle in. Thrown in sequence, they play a tune. The ChimeStones are found at the [[Performance Playa]], in the keeping of [[Rook RagRavel]] and the Tattered Troupe, and are earned in **A Dress Rehearsal**: the StoryWeaver takes the lead role in a play staged by the Troupe, sneaking, battling and acting their way past costumed actors playing InkDrinkers, Storyvores and other Fray, on a tiny stage of wooden props and painted backdrops.
 
 **Set pieces.** The StoryWeaver can place:
 
@@ -66,16 +59,16 @@ The None Loom weaves many kinds of MemoryMoth, and all of them are disturbed by 
 |---|---|---|
 | **Flitters** | The regular MemoryMoths. They strike and slash at the StoryWeaver | Any ChimeStone note scatters them |
 | **Dusters** | Sprinkle memory-dust across the ground as they fight. A StoryWeaver caught in a dust cloud forgets where they are, and finds themselves back at a random KnitWitch point | A planted HummingBell, whose steady hum clears the dust |
-| **Pinners** | Land on the StoryWeaver and pin them down for a set time. Pinned too many times, the StoryWeaver unravels | A WardWord, spoken in time, which shakes them off |
+| **Pinners** | Land on the StoryWeaver and pin them down for a set time. Pinned too many times, the StoryWeaver unravels | A ChimeStone combination, played in time, which shakes them off |
 
 ---
 
 ## Allies
 
-- **[[Moss MothBane]]** of the Order of the Humming Hem, met in LinenVille, who tells the StoryWeaver of the notes and pitches MemoryMoths cannot bear.
+- **[[Moss MothBane]]** of the Order of the Humming Hem, found in the Song Sanctuaries, who teaches the StoryWeaver the combinations of notes MemoryMoths cannot bear.
 - **[[Refrain RoundSong]]**, Cantor of the Order, who welcomes the StoryWeaver to the temples of the Humming Hem.
-- **Tamber ToneForge**, a SongSmith of the Song Sanctuaries, who helps the StoryWeaver forge their ChimeStones.
-- **[[Rook RagRavel]]** and the Tattered Troupe, who teach the StoryWeaver WardWords, for a price.
+- **[[Rook RagRavel]]** and the Tattered Troupe, who give the StoryWeaver the ChimeStones after A Dress Rehearsal.
+- **Tamber ToneForge**, a SongSmith who travels with the Tattered Troupe, and tunes the ChimeStones used in its shows.
 - **Pell PealKeeper**, the last bellringer of the Forgotten Village, found in the belfry. She has forgotten almost everything, even her own name, but she still remembers the order of the bells, and hums it.
 - **[[The Musician]]**, who turns up where least expected, with a cryptic hint.
 
@@ -97,7 +90,7 @@ With the bells ringing again, the StoryWeaver destroys the None Loom, which unra
 
 ## In the Threadbare Plot
 
-The Tacet Tower ends the arc for the None Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Echo]]. The StoryWeaver passes through [[LinenVille]] into the Memoir Mines, restores the name of the Forgotten Village, and finds the None Loom there. They retreat, learn the pitches of the Humming Hem in the Song Sanctuaries and seal them into ChimeStones, then learn WardWords from the Tattered Troupe at the Performance Playa, before returning to the village to climb the Tower.
+The Tacet Tower ends the arc for the None Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Echo]]. The StoryWeaver passes through [[LinenVille]] into the Memoir Mines, restores the name of the Forgotten Village, and finds the None Loom there. They retreat, learn the combinations of notes that deter MemoryMoths from Moss MothBane in the Song Sanctuaries, and earn the ChimeStones from the Tattered Troupe at the Performance Playa, before returning to the village to climb the Tower.
 
 ---
 
@@ -105,7 +98,7 @@ The Tacet Tower ends the arc for the None Loom in Act Two of the [[Threadbare Pl
 
 - **Silence is the enemy, sound is the tool.** Every challenge in the Tower should turn on noise and its absence.
 - **A working tower, forgotten.** The Tower was built for the Mines. Keep it in the language of the Delvers: pit-props, cages, rails, lamps and shift bells.
-- **Every moth has a counter.** New moth kinds need a colour, a behaviour, and a sound or WardWord that drives them off.
+- **Every moth has a counter.** New moth kinds need a colour, a behaviour, and a note or combination that drives them off.
 - **Remembering is the victory.** The Tower is won by ringing the peal that brings the Delvers home, not by force. See [[Content Guidelines]].
 
 ---
@@ -115,9 +108,9 @@ The Tacet Tower ends the arc for the None Loom in Act Two of the [[Threadbare Pl
 - [[The Memoir Mines]] - where the Forgotten Village and the Tower lie
 - [[The Denial Looms]] - Null's three looms, of which the None Loom is one
 - [[MemoryMoths]] - woven on the None Loom
-- [[The Song Sanctuaries]] and [[The Order of the Humming Hem]] - where the StoryWeaver learns the pitches for their ChimeStones
+- [[The Song Sanctuaries]] and [[The Order of the Humming Hem]] - where Moss MothBane teaches the StoryWeaver the combinations
 - [[Moss MothBane]] and [[Refrain RoundSong]] - allies of the Humming Hem
-- [[Rook RagRavel]] and [[Performance Playa]] - where the StoryWeaver learns WardWords
+- [[Rook RagRavel]] and [[Performance Playa]] - where the StoryWeaver earns the ChimeStones
 - [[Once]] - the FirstSpun of Memory, whose Warp Stones drive the None Loom
 - [[Null]] - who took the Tower for the None Loom
 - [[Threadbare Plot]] - the StoryWeaver's journey
