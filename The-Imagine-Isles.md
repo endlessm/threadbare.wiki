@@ -4,7 +4,7 @@
 **Location:** Adrift in the [[Sea of Sagas|The Sea of Sagas]], far to the West of Frays End, on the Tattered Hem, where the sea frays into the deep currents of the Void. <br>
 **Core Thread:** Imagination <br>
 **Patron:** If, the Spinner of What Might Be <br>
-**Notable Places:** The Dev Archipelago, the Selvedge Strand, Maybe, Cloudspun Keep, Turvy, Wishwalk, the Blank Bolts <br>
+**Notable Places:** The Dev Archipelago, the Selvedge Strand, the Port of Possibility, Maybe and Maybe Manor, Cloudspun Keep, Turvy, Wishwalk, the Blank Bolts <br>
 **Notable Inhabitants:** Venture (the Elder of the Isles), the Imaginary Islander, the String-Stealing Sheep <br>
 **Themes:** Imagination, Play, Wonder, Invention, Exploration <br>
 
@@ -36,9 +36,11 @@ The Isles do not keep still. They drift on the far western edge of the Sea of Sa
 
 Reaching the Isles is a voyage in itself. The Ferries of Fable set out from the Hem Harbour of Frays End and sail west across the Sea of Sagas, and the old sailors' rule still holds: the Isles can only be reached by a captain who can hold a single, unwavering thought in mind long enough to arrive. Captains who let their minds wander tend to find themselves somewhere else entirely, which on the Isles is not always a bad thing.
 
+The Ferries of Fable carry travellers, but the Isles keep their own ships too. They berth at the **Port of Possibility**, the great harbour of the Isles, where the Islanders' ships set out to trade with the mainland, and where the barrels of ink from the Ink Well are unloaded for the Isles' writers and dreamers. The Port is moored to no island in particular, and drifts with whichever islands need it most.
+
 The charted Isles include:
 
-- **Maybe** - An island that is only there if you are not quite sure it is. Sail towards it with great confidence and it vanishes. Wonder aloud whether it might be there, and it appears, looking pleased with itself.
+- **Maybe** - An island that is only there if you are not quite sure it is. Sail towards it with great confidence and it vanishes. Wonder aloud whether it might be there, and it appears, looking pleased with itself. At its heart stands **Maybe Manor**, a rambling house of might-have-beens, where every door opens onto a different room depending on who is wondering.
 - **Cloudspun Keep** - A tall, towering castle spun entirely from cloud, and home to the Isles' most ambitious dreamers. The castle has a different number of towers every morning, depending on how hard its residents imagined overnight.
 - **Turvy** - A steep, green island where the rivers flow uphill, the rain falls up, and the waterfalls spill into the sky. Visitors are advised to tie down their hats, and their tea.
 - **Wishwalk** - The island where wishes spoken aloud grow legs and walk away. Its hills are dotted with small, wandering wishes, grazing, dozing, or looking for the Threadlings who made them. Catching your own wish is harder than it sounds. They are very quick.
@@ -135,6 +137,14 @@ The Imagine Isles are a real place in *Threadbare*, and should be written as one
 **The Imagine Isles** as a whole are a region of the wider game and its lore. Like every other region, they hold stories, dangers and wonders to be explored and restored, and they are open to LoreQuests and StoryQuests alike. They carry If's temperament more than any other region, and the StoryWeaver's allies of Imagination feel most at home there. They are reached by sea, across the Sea of Sagas. In the [[Threadbare Plot]], the StoryWeaver sails to the Isles at the start of the arc for the Not Loom, where [[Venture]] shows them the Blank Bolts lying empty, because nothing new has drifted in for a year, and sets them on the trail to the Ink Well. The Dev Archipelago is not part of the main plot.
 
 **The Dev Archipelago** is a specific, separate group of islands within the Isles, with its own purpose: game development education. It is *Threadbare*'s practice ground, where players and contributors learn how the game is built, and are invited to build anything they can imagine with it. In the language of the world, the other regions are the cloth. The Dev Archipelago is the swatch. It sits outside the main narrative, as an optional destination reached aboard the Ferries of Fable from the Hem Harbour of Frays End: a place a StoryWeaver can visit at any time to learn, relearn, or simply play.
+
+---
+
+## In the Threadbare Plot
+
+The Imagine Isles open the arc for the Not Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Whim]]. When Whim hears nothing from [[Venture]] for some time, the StoryWeaver sails to the Isles and finds them fading. Venture and [[Rune]] have been defending the Isles from swarms of [[InkDrinkers]], but Maybe Manor and the Port of Possibility have fallen, and no ship can sail in or out. Creatures of every kind are camped on the beaches, waiting for passage to the mainland. Nothing new has appeared on the Isles for a long, long time, and the ink that the Isles use to write new stories has stopped arriving from [[The Ink Well]].
+
+In **Port in a Storm**, the StoryWeaver sneaks into the Port of Possibility, clears a ship of InkDrinkers, takes charge of it and ferries the refugees to safety. The last barrels of ink arrived months ago, and Venture sends the StoryWeaver on to the [[InkKeepers]] to find out why. When the Not Loom is destroyed, the refugees prepare to sail home, their ships filled with barrels of fresh ink.
 
 ---
 
