@@ -1,5 +1,5 @@
 > "No two alike, dear. Just like a good KnitWitch." <br>
--- Noria NeedleNest, High KnitWitch of the ClothBorn Coven
+-- Noria NeedleNest, High KnitWitch of the Clothborn Coven
 
 CrochetCaps are small white mushrooms whose caps are made of delicate, lacy crochet, like the doilies on a grandmother's table. They grow on the dark floors of [[The Forgotten Forests]], beneath the [[LoreLarches]].
 
