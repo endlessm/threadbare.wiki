@@ -4,7 +4,7 @@ MemoryMoths
 
 *Classification: Child of Null, one of [[The Fray]]. Primary range: the Memoir Mines. Diet: memory.*
 
-MemoryMoths are among the Children of [[Null]], the creatures Null wove to hasten the Void, the entropic force that consumes matter, meaning, and memory across *Threadbare*. Where the other Fray haunt the barren edges of the Fraying, and Dream Hunters strip metaphor from the walls of the Allegory Abyss, MemoryMoths are Null's answer to memory itself. They do not eat cloth or flesh. They eat what a memory is made of and what it means, the way a real moth eats the wool from a coat left too long in the dark.
+MemoryMoths are among the Children of [[Null]], the creatures Null wove to hasten the Void, the entropic force that consumes matter, meaning, and memory across *Threadbare*. Where the other Fray haunt the barren edges of the Fraying, MemoryMoths are Null's answer to memory itself. They do not eat cloth or flesh. They eat what a memory is made of and what it means, the way a real moth eats the wool from a coat left too long in the dark.
 
 ## Origin and Nature
 
