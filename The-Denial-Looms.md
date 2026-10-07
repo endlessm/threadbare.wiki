@@ -17,7 +17,7 @@ The Denial Looms are the three looms Null built from the elements they stole fro
 | Denial Loom | FirstSpun | Stolen Element | Creatures | Region Hidden | Fortress |
 |---|---|---|---|---|---|
 | **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] and [[Smudgers]] | [[The Ink Well]] | [[The BlotWorks]] |
-| **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Remnant Realms]] (the Memoir Mines) | [[The Tacet Tower]] |
+| **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Remnant Realms]] (the Memoir Mines) | [[The Keepsake]] |
 | **The Never Loom** | [[Ever]] | Ever's Shuttle | [[Storyvores]] | [[The Remnant Realms]] | [[The Lost Library]] |
 
 ## How the Looms Were Made
@@ -57,23 +57,23 @@ Null built the BlotWorks to drain the Ink Well and pull out its [[Inklings]], so
 
 **The guardian** is the **BlotQueen**, a huge, bloated InkDrinker coiled around the InkWheel, with many ink-spitting trunks. She fires single drops of ink or holds whole lines of ink across her chamber, and her ink stays in sticky puddles that slow the StoryWeaver down, so the grapple is the best way to keep moving. She cannot be beaten by force, only diluted. As she thins, she moves from the pool to the feed channels to the nib slit, changing her tactics each time. When she runs clear, all the stolen ink pours out of her and back into the swamp, the coloured springs at the swamp's edge run again, and she shrinks to an ordinary InkDrinker and whines away into the mist. The InkWheel slows and stops.
 
-## The None Loom: The Tacet Tower
+## The None Loom: The Keepsake
 
-*Main article: [[The Tacet Tower]]*
+*Main article: [[The Keepsake]]*
 
 *Element: Once's Warp Stones. Creatures: MemoryMoths. Region: the Remnant Realms (the Memoir Mines).*
 
-In music, *tacet* is the instruction for a part to fall silent. The Tacet Tower is a ruined bell tower at the heart of the Forgotten Village, deep in the Memoir Mines beneath the Remnant Realms. Its bells once rang through every tunnel, signalling the start and end of each shift, until the village was forgotten twice over and the bells fell silent. The village's gates stayed sealed for as long as its name was lost, and so Null hid the None Loom in the one place no one would ever think to look. Its stairs have fallen away, its floors are cracked open, its bell ropes hang broken, and the [[LanternLichen]] on the village walls has gone dark.
+The Keepsake is a ruined watchtower at the heart of the Forgotten Village, deep in the Memoir Mines beneath the Remnant Realms. Its great lantern once lit the village and sent its beam down every tunnel to guide the Delvers home, and its bell called the start and end of each shift. The Delvers called it the Keepsake because it kept them. When the village was forgotten twice over, the lantern went out and the bell fell silent. The village's gates stayed sealed for as long as its name was lost, and so Null hid the None Loom in the one place no one would ever think to look. Its stairs have fallen away, its floors are cracked open, and the [[LanternLichen]] on the village walls has gone dark.
 
-The None Loom stands in the belfry, its Warp Stones fixing every fibre into a forgetting, and the MemoryMoths that come from it swarm the village. Many kinds of moth are woven here, each with its own colour and habits (see [[MemoryMoths]]). All of them are disturbed by vibration, and cannot settle where a true note is ringing.
+The None Loom stands in the watch room, its Warp Stones fixing every fibre into a forgetting, and the MemoryMoths that come from it swarm the village. Many kinds of moth are woven here, each with its own colour and habits (see [[MemoryMoths]]). All of them are drawn to light, and all of them are scattered by the ring of a bell.
 
-**Finding the Tower.** The StoryWeaver restores the village's name by retelling the stories of its people, matching names to deeds and places, and its gates open. Finding the None Loom guarded by swarms of moths, they retreat, and return prepared to climb the Tower floor by floor, through sound-based challenges and battles.
+**Finding the Keepsake.** The StoryWeaver restores the village's name by retelling the stories of its people, matching names to deeds and places, and its gates open. They climb the Keepsake floor by floor, relighting its Glims to sneak past or fight the moths on each landing.
 
-**The StoryWeaver's sound kit.** In the temples of the Humming Hem, in the Song Sanctuaries, Moss MothBane teaches the StoryWeaver the combinations of notes that MemoryMoths cannot bear. To play them, the StoryWeaver earns **ChimeStones** from the Tattered Troupe at the [[Performance Playa]], by taking the lead in one of their plays. ChimeStones are small stones each tuned to one note and coloured to match it, which ring out a pocket of vibration when thrown. Thrown in sequence, they play a tune. The StoryWeaver can also place set pieces: planted [[HummingBells]] for a steady hum, Tuning Forks staked in the ground, and Wind Chimes to reveal hidden moths.
+**Light and bell.** Glims are the small lanterns of the Delvers. A moth circling a lit Glim is dazzled and weakened, so the StoryWeaver can slip past in the dark, or strike while the moths are weak. Glims burn out quickly and must be relit, so every route is a choice of which to light, and when. The Keepsake's bell scatters moths and weakens them for a time.
 
-**Allies.** [[Moss MothBane]] of the Order of the Humming Hem teaches the StoryWeaver the combinations of notes MemoryMoths cannot bear, and [[Refrain RoundSong]] welcomes them to the temples of the Humming Hem. [[Rook RagRavel]] and the Tattered Troupe give them the ChimeStones, tuned by the Troupe's SongSmith, Tamber ToneForge. In the belfry, Pell PealKeeper, the village's last bellringer, has forgotten almost everything, but she remembers the order of the bells, and hums it. The mysterious [[Musician|The Musician]] turns up where least expected, with a hint.
+**Allies.** Pell PealKeeper, the last keeper of the Keepsake, has forgotten almost everything, but she remembers the order in which its lights were lit, and hums the old shift peal. The mysterious [[Musician|The Musician]] turns up where least expected, with a hint.
 
-**The guardian** is **Murmur**, a swarm of thousands of small MemoryMoths moving as one, gathering into a whirlwind that throws the StoryWeaver, a hammer that squashes them, or a giant moth that slashes at them. The StoryWeaver must clear and mend the bells, then ring them in the right order and at the right time, playing the old peal that once called the Delvers home. Every phrase that rings true disperses and weakens the swarm, and when the last phrase rings out, Murmur can no longer hold together, and scatters into ordinary MemoryMoths that drift away into the tunnels. One by one, the LanternLichen on the village walls glows gold again.
+**The guardian** is **Murmur**, a swarm of thousands of small MemoryMoths moving as one, gathering into a whirlwind that throws the StoryWeaver, a hammer that squashes them, or a giant moth that slashes at them. In **Moth to a Flame**, each time the StoryWeaver relights the great lantern, Murmur is dazzled and weakened, and they can strike. The bell breaks her apart, and the Glims around the watch room draw parts of the swarm away, making her smaller and weaker. When every light burns at once and the old shift peal rings out, Murmur can no longer hold together, and scatters into ordinary MemoryMoths that drift away into the tunnels. One by one, the LanternLichen on the village walls glows gold again.
 
 ## The Never Loom: The Lost Library
 
@@ -95,9 +95,9 @@ In the [[Threadbare Plot]], each Denial Loom is the goal of one of the three arc
 
 ## For Contributors
 
-- **Each Loom is a Denial made into a place.** The BlotWorks is thirsty and mechanical, the Tacet Tower is silent and forgetting, and the Lost Library is all endings. Scenes set in or near a fortress should feel like the Denial it serves.
+- **Each Loom is a Denial made into a place.** The BlotWorks is thirsty and mechanical, the Keepsake is dark and forgetting, and the Lost Library is all endings. Scenes set in or near a fortress should feel like the Denial it serves.
 - **Each Loom weaves one kind of Fray.** InkDrinkers and Smudgers come from the Not Loom, MemoryMoths from the None Loom and Storyvores from the Never Loom. Other Fray, such as the [[Woeverns]], are said to be woven on them too.
-- **Each fortress has its own tools.** Ink, water and Inkling rescue in the BlotWorks, sound in the Tacet Tower, and precision grappling in the Lost Library.
+- **Each fortress has its own tools.** Ink, water and Inkling rescue in the BlotWorks, light and the bell in the Keepsake, and precision grappling in the Lost Library.
 - **A Loom can be destroyed. Null cannot.** Destroying a Denial Loom unravels it back to loose fibre and frees its element. The Fray it wove, guardians included, can be driven off and outwitted, but never cruelly harmed. See [[Content Guidelines]].
 
 ---
@@ -108,7 +108,7 @@ In the [[Threadbare Plot]], each Denial Loom is the goal of one of the three arc
 - [[The Eternal Loom]] - the loom their elements were stolen from
 - [[The Fray]] - the creatures woven on them
 - [[The Ink Well]] and [[The Remnant Realms]] - where they are hidden (the None Loom deep in [[The Memoir Mines]])
-- [[The BlotWorks]], [[The Tacet Tower]] and [[The Lost Library]] - the three fortresses
+- [[The BlotWorks]], [[The Keepsake]] and [[The Lost Library]] - the three fortresses
 - [[The Undoing of Knot]] - how Null came to steal the elements
 - [[Threadbare Plot]] - the StoryWeaver's journey to destroy them
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
