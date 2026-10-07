@@ -1,16 +1,16 @@
 **Contributor:** Stephen Reid, Creative Director of Threadbare
 
-**Summary:** This Threadbare Narrative Exemplar is designed to provide support for narrative creation through the medium of the historical account. The narrative example depicts the slow decay of culture, memory, and community caused by The Void, through the lens of Threadbare character - Noria NeedleNest, High KnitWitch of the ClothBorn Coven. Noria delivers a historical account. A story held in just one of the many ancient books in the archives of the EverLasting Library. Contributors can use this form of narrative delivery as a source of lore creation and story setting when creating game assets and making additional narrative contributions. 
+**Summary:** This Threadbare Narrative Exemplar is designed to provide support for narrative creation through the medium of the historical account. The narrative example depicts the slow decay of culture, memory, and community caused by The Void, through the lens of Threadbare character - Noria NeedleNest, High KnitWitch of the Clothborn Coven. Noria delivers a historical account. A story held in just one of the many ancient books in the archives of the EverLasting Library. Contributors can use this form of narrative delivery as a source of lore creation and story setting when creating game assets and making additional narrative contributions. 
 
 **Theme(s):** Memory, decay, community collapse, unseen threats
 
 ----
 
-## The Legacy of Bobbin Blench - The Historical Account of Noria NeedleNest, High KnitWitch of the ClothBorn Coven
+## The Legacy of Bobbin Blench - The Historical Account of Noria NeedleNest, High KnitWitch of the Clothborn Coven
 
 - **Type:** Historical
 - **Date/Location:** LoomLit, Lucent Lakes, Threadbare
-- **Source:** ‘The Legacy of Bobbin Blench’ by Noria NeedleNest, High KnitWitch of the ClothBorn Coven, Frays End
+- **Source:** ‘The Legacy of Bobbin Blench’ by Noria NeedleNest, High KnitWitch of the Clothborn Coven, Frays End
 
 It all began with a Festival of Light. Oh, the irony.
  
@@ -63,7 +63,7 @@ The lake turned black, the earth vanished in places, and the air became unbreath
 ## Connections
 
 - [[The Void]] - the existential threat to Threadbare
-- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven
+- [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
 - [[Bobbin Blench]] - the festival's last keeper
 - [[LoomLit]] - the lost island village of Lake Lucid
 - [[The Lucent Lakes]] - the lost lakes where the Void was born
