@@ -8,7 +8,7 @@ MemoryMoths are among the Children of [[Null]], the creatures Null wove to haste
 
 ## Origin and Nature
 
-For a long time no one in Frays End claimed to know where the first MemoryMoth came from, and many believed they were born of the Void. They are not. Nothing comes out of the Void. MemoryMoths are woven by Null on the None Loom, hidden in the Tacet Tower in the Forgotten Village, deep in the Memoir Mines beneath the Remnant Realms, using Once's Warp Stones, torn from the Eternal Loom. Like all the Fray they will take any of the three gifts, but they hunger for memory above all.
+For a long time no one in Frays End claimed to know where the first MemoryMoth came from, and many believed they were born of the Void. They are not. Nothing comes out of the Void. MemoryMoths are woven by Null on the None Loom, hidden in the Keepsake in the Forgotten Village, deep in the Memoir Mines beneath the Remnant Realms, using Once's Warp Stones, torn from the Eternal Loom. Like all the Fray they will take any of the three gifts, but they hunger for memory above all.
 
 Null wove an enemy for each of the gifts the FirstSpun gave the world, and MemoryMoths are the enemy of Once's gift, Memory. They are Null's second denial, *None*, given wings: *nothing remains*. The Void is drawn to absence, and a place that has lost its memories is the easiest place in *Threadbare* for it to take.
 
@@ -38,31 +38,31 @@ Threadbare's magic runs on the same logic as its threat: what the Void unravels,
 
 This is very likely the reason behind Moss MothBane's name and her long fascination with the Void. As a wandering monk of the Order of the Humming Hem, her Whole Hum, a song of Void-restoration, would be a natural and fitting ward against exactly this creature: memory made audible and kept alive faster than a Moth can strip it away. Any future page for her should make this connection explicit, since right now it lives only in the shape of her surname.
 
-## The Moths of the Tacet Tower
+## The Moths of the Keepsake
 
-The None Loom, hidden in the Tacet Tower in the Forgotten Village, weaves many kinds of MemoryMoth. All of them are disturbed by vibration, and cannot settle where a true note is ringing. Three kinds are known:
+The None Loom, hidden in [[The Keepsake]] in the Forgotten Village, weaves many kinds of MemoryMoth. All of them are drawn to light. When the StoryWeaver lights a Glim, one of the Delvers' small lanterns, every moth nearby gathers to circle it, dazzled and weakened, until the Glim goes out. All of them are also disturbed by vibration: the ring of a bell scatters them, and weakens them for a time. Three kinds are known:
 
 | Kind | What it does | How the StoryWeaver drives it off |
 |---|---|---|
-| **Flitters** | The regular MemoryMoths. They strike and slash at the StoryWeaver | Any ChimeStone note scatters them |
-| **Dusters** | Sprinkle memory-dust across the ground as they fight. A StoryWeaver caught in a dust cloud forgets where they are, and finds themselves back at a random KnitWitch point | A planted HummingBell, whose steady hum clears the dust |
-| **Pinners** | Land on the StoryWeaver and pin them down for a set time. Pinned too many times, the StoryWeaver unravels | A ChimeStone combination, played in time, which shakes them off |
+| **Flitters** | The regular MemoryMoths. They strike and slash at the StoryWeaver | Drawn to any lit Glim, where they circle, dazzled and weakened |
+| **Dusters** | Sprinkle memory-dust across the ground as they fight. Their dust smothers flames, so Glims gutter faster. A StoryWeaver caught in a dust cloud forgets where they are, and finds themselves back at a random KnitWitch point | Keep them away from lit Glims, or relight quickly; a bell scatters their dust |
+| **Pinners** | Land on the StoryWeaver and pin them down for a set time. Pinned too many times, the StoryWeaver unravels | A Glim lit close by draws them off, and they let go to chase the light |
 
 **KnitWitch points** are the places where the KnitWitches gather a StoryWeaver's thread and reweave them (see [[KnitWitches]]).
 
 ## Murmur
 
-The guardian of the Tacet Tower is **Murmur**: not one moth, but thousands of small MemoryMoths that move together as one, gathering into shapes and attacking in different ways:
+The guardian of the Keepsake is **Murmur**: not one moth, but thousands of small MemoryMoths that move together as one, gathering into shapes and attacking in different ways:
 
 - **The Whirlwind.** The swarm spins into a whirlwind that picks the StoryWeaver up and throws them.
 - **The Hammer.** The swarm packs itself into a great hammer that comes down to squash the StoryWeaver.
 - **The Giant Moth.** The swarm takes the shape of an enormous moth that slashes at the StoryWeaver.
 
-Murmur can only be beaten with the Tower's bells. Every bell rung in the right order and at the right time disperses part of the swarm and weakens it, and when the whole of the old shift peal rings out, Murmur can no longer hold together, and scatters into ordinary MemoryMoths that drift away into the tunnels. See [[The Tacet Tower]].
+Murmur is fought in **Moth to a Flame**, in the watch room of the Keepsake. Each time the StoryWeaver relights the great lantern, Murmur is drawn in and dazzled, and can be struck while she is weak. Ringing the bell breaks her shape apart and weakens her for a time, and lighting the Glims around the gallery draws parts of the swarm away, making her smaller and weaker. When every light burns at once and the old shift peal rings out, Murmur can no longer hold together, and scatters into ordinary MemoryMoths that drift away into the tunnels. See [[The Keepsake]].
 
 ## The Forgotten Village
 
-Among the half-remembered stories told in Frays End is one about a settlement whose name nobody can quite agree on anymore. Most now place it deep in the Memoir Mines beneath the Remnant Realms, the village of the first Delvers, where the None Loom is hidden in [[The Tacet Tower]]. The story goes that its people stopped gathering to tell their own history long before the Void ever reached them, and by the time anyone noticed the Moths circling, there was already too little memory left to defend. Within a season the village was gone from every account of it, its name absent even from the road signs that once pointed travellers there. In the [[Threadbare Plot]], the StoryWeaver restores its name by retelling the stories of its people, and its gates open at last.
+Among the half-remembered stories told in Frays End is one about a settlement whose name nobody can quite agree on anymore. Most now place it deep in the Memoir Mines beneath the Remnant Realms, the village of the first Delvers, where the None Loom is hidden in [[The Keepsake]]. The story goes that its people stopped gathering to tell their own history long before the Void ever reached them, and by the time anyone noticed the Moths circling, there was already too little memory left to defend. Within a season the village was gone from every account of it, its name absent even from the road signs that once pointed travellers there. In the [[Threadbare Plot]], the StoryWeaver restores its name by retelling the stories of its people, and its gates open at last.
 
 ---
 
