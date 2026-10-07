@@ -146,7 +146,7 @@ Then the StoryWeaver destroys the Not Loom, which unravels back to loose fibre, 
 
 ## In the Threadbare Plot
 
-The BlotWorks ends the arc for the Not Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Whim]]. The StoryWeaver sails the Ferries of Fable to [[The Imagine Isles]], where [[Venture]] shows them the empty Blank Bolts, then follows the trail to the Ink Well. There, with the help of the InkKeepers and the clue in [[Frith FrayWalker's Letter]], they make the long journey deep into the swamp to the BlotWorks.
+The BlotWorks ends the arc for the Not Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Whim]]. The StoryWeaver sails the Ferries of Fable to [[The Imagine Isles]], but the ferry cannot dock, for [[The Port of Possibility]] has fallen to InkDrinkers. They swim ashore, find [[Venture]] and [[Rune]] defending the fading Isles, take charge of a ship in the Port and carry the stranded creatures to safety on the mainland, then follow the trail of the missing ink to the Ink Well. There, with the help of the InkKeepers and the clue in [[Frith FrayWalker's Letter]], they make the long journey deep into the swamp to the BlotWorks.
 
 ---
 
