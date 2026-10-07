@@ -129,11 +129,9 @@ The last pages the Obscurists tear from books across the world, including the Ev
 
 ## In the Threadbare Plot
 
-The Remnant Realms hide two of the three Denial Looms, and two of the three arcs of Act Two of the [[Threadbare Plot]] take place here.
+The arc for the None Loom in Act Two of the [[Threadbare Plot]] takes place here.
 
 **The None Loom.** Guided by the LoomWarden [[Echo]], the StoryWeaver enters the Realms along the Ruined Road and descends into the Memoir Mines beneath the city. In **What's in a Name?**, they relight the tunnels by retelling the stories of the Remnant people, learning to use the Glims against the MemoryMoths, until the name of the Forgotten Village returns and its gates open. They climb [[The Keepsake]], and in **Moth to a Flame** drive off its guardian, Murmur.
-
-**The Never Loom.** Guided by the LoomWarden [[Vigil]], and armed with the PomPuff lure that [[Peg PomPocket]] used at the Battle of HemsHollow, the StoryWeaver enters the Realms along the Ruined Road and crosses them by precision grappling, while the Void eats the ground away and packs of Storyvores try to stop them. The ghosts of the city, the Bygones and the Unnamed, point the way through directional puzzles and locked doors. At the Lost Library, the StoryWeaver drives off its guardian, the three-headed Storyvore BookBelly, destroys the Never Loom, recovers the stolen last pages, and carries Ever's Shuttle home to the Eternal Loom.
 
 ---
 
@@ -152,14 +150,14 @@ The Remnant Realms hide two of the three Denial Looms, and two of the three arcs
 - [[The Lost Library]] - the city's ruined library, and the fortress of the Never Loom
 - [[The Memoir Mines]] and [[The Keepsake]] - the mines beneath the city, and the fortress of the None Loom
 - [[MemoryMoths]] - woven on the None Loom
-- [[Echo]] and [[Vigil]] - the LoomWardens who guide the StoryWeaver through the Realms
+- [[Echo]] - the LoomWarden who guides the StoryWeaver through the Realms
 - [[BookWorms]] - who wait beside every unfinished story
 - [[The Obscurists]] - who have made the Lost Library their stronghold
 - [[Storyvores]] - woven on the Never Loom
 - [[The Denial Looms]] - Null's three looms
 - [[The EverLasting Library]] - whose stolen last pages are piled in the Realms
 - [[Figment FarFetched]] - Curator of the Archive of the Unfinished
-- [[Threadbare Plot]] - in which the StoryWeaver crosses the Realms to the Never Loom
+- [[Threadbare Plot]] - in which the StoryWeaver descends through the Realms to the None Loom
 - [[The Void]] - the existential threat to Threadbare
 - [[The Fraying]] - the ever-encroaching borderland of the Void
 - [[Threadlings]] - the people of Threadbare
