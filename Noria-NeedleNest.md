@@ -4,7 +4,7 @@ Noria NeedleNest is the High KnitWitch of the Clothborn Coven, an iron-haired ma
 
 ## Connections
 
-- [[ClothBorn Coven]] - the house of the High KnitWitches
+- [[Clothborn Coven]] - the house of the High KnitWitches
 - [[Frays End]] - the last bastion of hope against the Void
 - [[The Legacy of Bobbin Blench]] - Noria NeedleNest's account of the Void's birth
 - [[Bobbin Blench]] - the festival's last keeper
