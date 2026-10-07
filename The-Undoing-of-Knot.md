@@ -13,7 +13,7 @@ At its heart is a question of perception: what perfection is, and who decides. K
 
 ## The First Thread
 
-Knot was the first life on the Great Weave. They were woven on the Eternal Loom, the loom of the FirstSpun, once called the First Loom, by If, Once and Ever together, each giving an equal thread of Imagination, Memory and Spirit, tied fast where the three threads met. Knot is the only Elder ever woven by all three FirstSpun together. Every Elder since has been woven on the Eternal Loom too, but as the child of one.
+Knot was the first life on the Great Weave. They were woven on the First Loom, the loom of the FirstSpun, later called the Eternal Loom, by If, Once and Ever together, each giving an equal thread of Imagination, Memory and Spirit, tied fast where the three threads met. Knot is the only Elder ever woven by all three FirstSpun together. Every Elder since has been woven on the Eternal Loom too, but as the child of one.
 
 Knot was a beloved child. And Knot opened their eyes on a blank canvas. The Great Weave was new and empty: quiet, dark and still. Nothing rippled. Nothing frayed. Nothing needed mending. That first memory was imprinted on Knot more deeply than any other, and it never left them. Many Elders now believe it explains everything that followed: all the light, colour, noise and difference of the life that came after was measured, in Knot's mind, against that first stillness.
 
