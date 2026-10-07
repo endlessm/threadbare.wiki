@@ -42,7 +42,7 @@ Among the Threadlings of Frays End it is widely believed that as long as Bree ke
 
 Notable Buttons (as told by Bree)
 **The Lantern Button**. A small brass button, still faintly warm, said to have come from the coat of the last lamplighter of [LoomLit](https://github.com/endlessm/threadbare/wiki/LoomLit) on the night the first lights failed.
-**The Starched Button**. A perfectly white button from [Linenville](https://github.com/endlessm/threadbare/wiki/Linenville), traded by a resident who asked Bree not to tell anyone where it came from. She hasn't. She has told everyone it came from Linenville, which she maintains is not the same thing.
+**The Starched Button**. A perfectly white button from [LinenVille](https://github.com/endlessm/threadbare/wiki/Linenville), traded by a resident who asked Bree not to tell anyone where it came from. She hasn't. She has told everyone it came from LinenVille, which she maintains is not the same thing.
 **The Wandering Button**. A toggle of pale bone, said by some to have come from the coat of one of Willomena WanderWeave's missing expedition crew in the Mythical Meadows. Bree will neither confirm nor deny this, and changes the subject to the weather.
 The Brown Button. The single four-hole button on the front of her own coat. Not for sale. Not for discussion.
 
@@ -67,7 +67,7 @@ Dr. Hester HookenEye, researcher at the [Observatory of the Unseen](https://gith
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "I'd rather not say what I traded. She'd rather not say either, which is why I trust her." <br >
--- Prue PleatPress, Threadling of Linenville, discreet customer. 
+-- Prue PleatPress, Threadling of LinenVille, discreet customer. 
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "Brought her a sack of forty buttons I'd found on the road. She asked where each one came from. I told her I'd found them, on the road.' She said that wasn't much of a story and walked away." <br >
