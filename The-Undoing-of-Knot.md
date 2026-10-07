@@ -157,7 +157,7 @@ They understand the Unweaving as a seamstress understands unpicking. When a seam
 
 Still in development:
 
-- Which KnitWitches met Not, and whether the ClothBorn Coven remembers it.
+- Which KnitWitches met Not, and whether the Clothborn Coven remembers it.
 - Where the most important pages of the Unbound Book lie, and how many there are.
 - How long the exile in the Interstice lasted, in the world's own measures.
 
