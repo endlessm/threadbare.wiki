@@ -52,7 +52,7 @@ Whichever telling is true, the InkKeepers honour it. When a new spring is opened
 ## The Tangled Temple
 
 > "Two things ye dinnae do at the Temple, yin is ask who built it, and the ither is wait for an answer." <br>
--- Fergus FenFilcher - Punter of the Deep Channels
+-- Fergus FenPole - Punter of the Deep Channels
 
 Deeper in the swamp, where the mangroves close overhead and the black water goes perfectly still, stands The Tangled Temple. It is ancient, older by most reckonings than the ring of stones, and so wrapped in roots and creeping reed that it is hard to say where the building ends and the swamp begins. No one agrees on who built it, or what it was for. Some say the ReedKin used it as a private place of study. Others say it was here before them, and that they came to the Ink Well because of it. A few whisper that the name of the Unsigned is kept somewhere inside.
 
@@ -62,7 +62,7 @@ The Temple is best known now for what was found near it. [[Frith FrayWalker's Le
 
 Few [[Threadlings]] make their homes in the swamp itself, and no one has lived at the heart of the Well since the ReedKin. It is a place of working now, not of living: every day, InkKeepers pole out through the mist to draw from the Well, and carry the ink back to their Keeps. Those who do make their homes in the swamp are among the most patient people in *Threadbare*. They build on stilts, travel by flat-bottomed punt, and measure their days by the tides of the ink, which rise and fall with no moon that anyone has ever seen.
 
-Chief among them are the InkKeepers, the direct descendants of the ReedKin and the ancient custodians of the world's ink supply. They draw ink from the Well and its many springs, refine it, bottle it, and carry it to every corner of *Threadbare*: to the [[EverLasting Library|The EverLasting Library]], to the KnitWitches of the ClothBorn Coven, to schoolrooms and scribes and anyone with a story worth setting down. They are miners, merchants, and hosts all at once. Their Keeps, part workshop, part shop, part inn, are warm, noisy places, always full of Yarnlings with half-finished stories and an InkKeeper willing to listen to every one. You can always tell an InkKeeper by their fingers, stained blue-black to the second knuckle, just as the ReedKin's were.
+Chief among them are the InkKeepers, the direct descendants of the ReedKin and the ancient custodians of the world's ink supply. They draw ink from the Well and its many springs, refine it, bottle it, and carry it to every corner of *Threadbare*: to the [[EverLasting Library|The EverLasting Library]], to the KnitWitches of the Clothborn Coven, to schoolrooms and scribes and anyone with a story worth setting down. They are miners, merchants, and hosts all at once. Their Keeps, part workshop, part shop, part inn, are warm, noisy places, always full of Yarnlings with half-finished stories and an InkKeeper willing to listen to every one. You can always tell an InkKeeper by their fingers, stained blue-black to the second knuckle, just as the ReedKin's were.
 
 The InkKeepers have a saying: *the Well is for writing, and the Keep is for telling.* Whatever cannot be said beside the stones gets said at the Keep instead, and usually twice as loud.
 
