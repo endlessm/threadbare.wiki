@@ -61,7 +61,7 @@ Venture is the resident Elder of the Imagine Isles, and the keeper of *Threadbar
 
 For contributors, Venture is the voice of every template, practice quest and learning module, and a model for how *Threadbare* teaches: learn it for real, then build a place where others can learn it safely. When a new mechanic or learning module arrives, it becomes a new island, and in the language of the world, it is one more of Venture's adventures brought home.
 
-In the Threadbare Plot, Venture has gone quiet when the arc for the Not Loom begins. The StoryWeaver finds her safe on the Imagine Isles with [[Rune]], defending the Isles from swarms of [[InkDrinkers]] as they fade. She sends the StoryWeaver into the fallen Port of Possibility in **Port in a Storm**, to free a ship and carry the Isles' refugees to safety, and then on to the [[InkKeepers]], to find out why the ink has stopped arriving from [[The Ink Well]] (see [[Threadbare Plot]]).
+In the Threadbare Plot, Venture has gone quiet when the arc for the Not Loom begins. The StoryWeaver finds her safe on the Imagine Isles with [[Rune]], defending the Isles from swarms of [[InkDrinkers]] as they fade. She sends the StoryWeaver into the fallen Port of Possibility in **Port in a Storm**, to free a ship and take charge of it, then in **Creature Comforts** to carry the Isles' refugees to safety, and then on to the [[InkKeepers]], to find out why the ink has stopped arriving from [[The Ink Well]] (see [[Threadbare Plot]]).
 
 Note on breaking the fourth wall - Venture is the Elder who invites learners from all worlds. The Dev Archipelago breaks the fourth wall as we acknowledge outsiders existing, or at least visiting Threadbare via these islands. 
 
