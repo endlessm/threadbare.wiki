@@ -131,7 +131,7 @@ InkDrinkers are often confused with [[MemoryMoths]], and the two are sometimes s
 | **What withers first** | Memory | Imagination |
 | **Nature** | Two natures: custodians in the Mines, a plague in swarms | One nature only: hunger |
 | **What they leave** | Fragments of stories carried on their wings | Blank pages, and bright splatters of hollow ink |
-| **Kept away by** | Song and remembering aloud | Sealed ink, fresh copies, and stories told aloud |
+| **Kept away by** | Light, the ring of a bell, and remembering aloud | Sealed ink, fresh copies, and stories told aloud |
 
 A MemoryMoth carries what it takes. An InkDrinker empties, and spoils what it cannot empty.
 
