@@ -8,7 +8,7 @@ MemoryMoths are among the Children of [[Null]], the creatures Null wove to haste
 
 ## Origin and Nature
 
-For a long time no one in Frays End claimed to know where the first MemoryMoth came from, and many believed they were born of the Void. They are not. Nothing comes out of the Void. MemoryMoths are woven by Null on the None Loom, hidden in the Tacet Tower in the Forgotten Village, deep in the Memoir Mines, using Once's Warp Stones, torn from the Eternal Loom. Like all the Fray they will take any of the three gifts, but they hunger for memory above all.
+For a long time no one in Frays End claimed to know where the first MemoryMoth came from, and many believed they were born of the Void. They are not. Nothing comes out of the Void. MemoryMoths are woven by Null on the None Loom, hidden in the Tacet Tower in the Forgotten Village, deep in the Memoir Mines beneath the Remnant Realms, using Once's Warp Stones, torn from the Eternal Loom. Like all the Fray they will take any of the three gifts, but they hunger for memory above all.
 
 Null wove an enemy for each of the gifts the FirstSpun gave the world, and MemoryMoths are the enemy of Once's gift, Memory. They are Null's second denial, *None*, given wings: *nothing remains*. The Void is drawn to absence, and a place that has lost its memories is the easiest place in *Threadbare* for it to take.
 
@@ -62,7 +62,7 @@ Murmur can only be beaten with the Tower's bells. Every bell rung in the right o
 
 ## The Forgotten Village
 
-Among the half-remembered stories told in Frays End is one about a settlement whose name nobody can quite agree on anymore. Most now place it deep in the Memoir Mines, the Delvers' own village, where the None Loom is hidden in [[The Tacet Tower]]. The story goes that its people stopped gathering to tell their own history long before the Void ever reached them, and by the time anyone noticed the Moths circling, there was already too little memory left to defend. Within a season the village was gone from every account of it, its name absent even from the road signs that once pointed travellers there. In the [[Threadbare Plot]], the StoryWeaver restores its name by retelling the stories of its people, and its gates open at last.
+Among the half-remembered stories told in Frays End is one about a settlement whose name nobody can quite agree on anymore. Most now place it deep in the Memoir Mines beneath the Remnant Realms, the village of the first Delvers, where the None Loom is hidden in [[The Tacet Tower]]. The story goes that its people stopped gathering to tell their own history long before the Void ever reached them, and by the time anyone noticed the Moths circling, there was already too little memory left to defend. Within a season the village was gone from every account of it, its name absent even from the road signs that once pointed travellers there. In the [[Threadbare Plot]], the StoryWeaver restores its name by retelling the stories of its people, and its gates open at last.
 
 ---
 
