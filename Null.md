@@ -26,9 +26,9 @@ Null is non-binary, and has never been spoken of as he or she.
 
 ## Knot
 
-Before there were any other Elders, the FirstSpun wove one. On the Eternal Loom, the loom of the FirstSpun, If, Once and Ever each gave an equal thread, Imagination, Memory and Spirit, and where the three threads met they tied them fast. They named the child **Knot**, for Knot was meant to bind the three together, and to hold the world together with them.
+Before there were any other Elders, the FirstSpun wove one. On the First Loom, the loom of the FirstSpun, If, Once and Ever each gave an equal thread, Imagination, Memory and Spirit, and where the three threads met they tied them fast. They named the child **Knot**, for Knot was meant to bind the three together, and to hold the world together with them.
 
-The FirstSpun sent Knot down to *Threadbare*, and with them the Eternal Loom, on which life would go on being woven from stories. Knot's charge was to make and manage a perfect world: a guide for all the peoples of the world, so that they might live in harmony, make their stories, and grow their cultures. For thousands of years Knot wandered *Threadbare* alone, its first guide and its lone governor. The oldest tellings remember those years as golden ages, and say that no one has ever been so complete.
+The FirstSpun sent Knot down to *Threadbare*, and with them the First Loom, from then on called the Eternal Loom, on which life would go on being woven from stories. Knot's charge was to make and manage a perfect world: a guide for all the peoples of the world, so that they might live in harmony, make their stories, and grow their cultures. For thousands of years Knot wandered *Threadbare* alone, its first guide and its lone governor. The oldest tellings remember those years as golden ages, and say that no one has ever been so complete.
 
 ## The Weight of the World
 
@@ -84,11 +84,11 @@ In a final confrontation with the other Elders at Frays End, Null implored them 
 
 > *"Gone is not the same as nothing."*
 
-Null left Frays End that day, and has not returned. But they did not leave empty-handed. They took with them the three elements of the Eternal Loom, If's Spindle, Once's Warp Stones and Ever's Shuttle, leaving the Loom able to mend, but never again to create. How Null took them from under the LoomWardens' hands is a wound the LoomWardens do not speak of. From the three elements Null built the three Denial Looms, and hid each in a fortress far from the others (see Children of Null).
+Null left Frays End that day, and has not returned. But they did not leave empty-handed. They took with them the three elements of the Eternal Loom, If's Spindle, Once's Warp Stones and Ever's Shuttle, leaving the Loom able to mend, but no longer to create. How Null took them from under the LoomWardens' hands is a wound the LoomWardens do not speak of. From the three elements Null built the three Denial Looms, and hid each in a fortress far from the others (see Children of Null).
 
 Then Null marched the Obscurists North into the WeaveWatch Wale and took the famed Observatory of the Unseen from the University of the Unseen. Null wanted it for one reason above all: it had been built at the very top of the Great Weave, high in the mountains, to have a full view of the whole world, and the University had filled it with lenses of every kind to watch and study it.
 
-The taking tore the mountains open. Around the Observatory, the Absurdity Abyss formed, and the Void poured in to fill it, consuming the deep valleys and leaving the mountain tops cut off, floating high above the Abyss and crusted with Void Creep. Null renamed the Observatory the Observatory of the Obscure. Here Null remains: watching the world disappear, waiting, and weaving the creatures that speed the Void's spread.
+The taking tore the mountains open. Around the Observatory, the Absurdity Abyss formed, and the Void poured in to fill it, consuming the deep valleys and leaving the mountain tops cut off, floating high above the Abyss and crusted with Void Creep. Null renamed the Observatory the Observatory of the Obscure. Here Null remains: watching the world disappear, waiting, and sending out the creatures that speed the Void's spread.
 
 This is where the StoryWeaver's story begins.
 
@@ -126,7 +126,7 @@ The Obscurists call them the Children of Null. Null has never been heard to call
 
 ## The Theft of the Elements
 
-The Eternal Loom was made with three elements, one gift from each FirstSpun: If's Spindle, Once's Warp Stones, and Ever's Shuttle. When Knot abandoned the Loom at the first Denial, they left it whole. It was only thousands of years later, when the birth of the Void woke them in the Interstice, that Null returned to Frays End and stole all three, so that the Loom could never weave anything new again, and built the three Denial Looms from them.
+The Eternal Loom was made with three elements, one gift from each FirstSpun: If's Spindle, Once's Warp Stones, and Ever's Shuttle. When Knot abandoned the Loom at the first Denial, they left it whole. It was only thousands of years later, when the birth of the Void woke them in the Interstice, that Null returned to Frays End and stole all three, so that the Loom could no longer weave anything new, and built the three Denial Looms from them.
 
 The Elders know why. Without its elements, the Eternal Loom can mend the Weave from old stories, but it cannot renew it, and the world can no longer grow. With the elements, Null does not have to wait for the world to forget itself: the Denial Looms weave the Fray that hasten the Unweaving (see Children of Null). See [[Threadbare Plot]].
 
