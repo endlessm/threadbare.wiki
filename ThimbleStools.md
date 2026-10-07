@@ -10,7 +10,7 @@ ThimbleStools are tiny toadstools whose caps are shaped exactly like thimbles, h
 | | |
 |---|---|
 | **Core Thread** | Memory |
-| **Found** | The gardens and cellars of the [[ClothBorn Coven]], [[Maud MendWell]]'s yard, and anywhere KnitWitches sew |
+| **Found** | The gardens and cellars of the [[Clothborn Coven]], [[Maud MendWell]]'s yard, and anywhere KnitWitches sew |
 | **Known for** | Catching raindrops for small creatures to drink |
 
 ---
@@ -38,7 +38,7 @@ Near the Void, a ThimbleStool's holes and dents smooth over and its cap turns du
 ## Connections
 
 - [[KnitWitches]] - in whose gardens they grow
-- [[ClothBorn Coven]] - the house of the High KnitWitches
+- [[Clothborn Coven]] - the house of the High KnitWitches
 - [[Maud MendWell]] - whose wren, Weft, drinks from them
 - [[Hushrooms]] - the sentient fungi of *Threadbare*, who are creatures rather than plants
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
