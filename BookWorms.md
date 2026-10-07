@@ -53,6 +53,8 @@ A WormHole is the tunnel a BookWorm leaves as it reads, running through the book
 
 **The way out.** There are only two ways out of a book. The first is back through the WormHole you came in by. The second is to **reach the ending**: when a story is finished, it sets its readers gently down on the last page, and the book closes softly around them. This is why BookWorms will only bore through a book that has an ending. A door with no way out is no door at all.
 
+**Book to book.** An ordinary WormHole leads into a book's world and back out again. A Grand BookWorm's can do more: it can join one book to another, so that a reader who climbs in through one book climbs out of a second book somewhere else entirely. Anywhere there is a book, a Grand BookWorm can make a door to it, whether that is a single volume on a shelf in a ruined observatory or a library full of them. Libraries are where BookWorms specialise, and their best-known roads run between them: from a small town library to the EverLasting Library, or from the Lost Library home to Frays End. For anyone a BookWorm is willing to help, there is no faster way across *Threadbare*.
+
 **Manners.** You do not climb through a stranger's WormHole without asking. The proper price is a story: read one aloud to the BookWorm, and it will happily hold the door open for you.
 
 ## Lost Between the Lines
@@ -76,7 +78,7 @@ The Threadbare keep a ledger of every reader known to be inside a book, and the 
 
 **BookWorms.** A BookWorm grows a little with every story it reads, and its holes grow with it. A grown BookWorm leaves a WormHole wide enough for a Threadling to climb through.
 
-**Grand BookWorms.** The eldest BookWorms are as long as a library shelf. Only a handful are known. It is said that a Grand BookWorm has read so much that it can read the greatest story of all, the Great Weave itself, and that its holes open not into books but from one place in the world to another. The greatest of them is said to lie coiled beneath the EverLasting Library, and to have read everything, except the endings that have not been written yet.
+**Grand BookWorms.** The eldest BookWorms are as long as a library shelf. Only a handful are known. It is said that a Grand BookWorm has read so much that it can read the greatest story of all, the Great Weave itself, and that its holes can run from one book to another, wherever in the world those books lie: climb into a book in one place, and climb out of another book far away. Any book will do, but libraries are where books are kept, so Grand BookWorms are famous above all for linking libraries. The greatest of them is said to lie coiled beneath the EverLasting Library, and to have read everything, except the endings that have not been written yet.
 
 ## Habitat
 
@@ -112,7 +114,7 @@ Open threads to settle as the entry firms up:
 
 - **Dotlings** replaces *Inklings* as the name for young BookWorms, because Inklings are already canon as the microbial creatures of the Ink Well. Alternatives: *Commas*, *Bookmites*.
 - **The Bookbound.** Confirm the name for Threadlings lost inside books (alternatives: *the Well-Read*, *the Shelved*), and whether the Listeners are the right order to send in after them, or a new order of the Threadbare is needed.
-- **Grand BookWorms and world travel.** The Plot relies on the Grand BookWorm beneath the EverLasting Library opening a WormHole that carries the StoryWeaver home from the Observatory of the Obscure to Frays End in Act Three. This page keeps that as a rare power of Grand BookWorms only (reading the Great Weave itself). Confirm.
+- **Grand BookWorms and world travel.** Grand BookWorms link book to book, anywhere there are books, and specialise in linking libraries. In the [[Threadbare Plot]], the Grand BookWorm of the Lost Library carries the StoryWeaver back to the EverLasting Library in Act Two, and in Act Three the Grand BookWorm beneath the EverLasting Library carries them home from the Observatory of the Obscure, whose shelves still hold the books of the University of the Unseen. Linking one place to another is a power of Grand BookWorms only.
 - **The Grand BookWorm beneath the EverLasting Library** needs a name. Candidates: *Marginalia*, *Errata*, *Quarto*.
 - **The StoryWeaver's companion BookWorm** needs a name. Candidates: *Spectacle*, *Dog-Ear*, *Pip* (for the full stop it hatched from).
 - **Sacred Element and patron.** Imagination is proposed, as every WormHole opens onto a world someone imagined. A link to [[If]] or to [[Muse]], Keeper of the StoryQuests, is worth considering.
