@@ -112,7 +112,7 @@ Open threads to settle as the entry firms up:
 
 - **Dotlings** replaces *Inklings* as the name for young BookWorms, because Inklings are already canon as the microbial creatures of the Ink Well. Alternatives: *Commas*, *Bookmites*.
 - **The Bookbound.** Confirm the name for Threadlings lost inside books (alternatives: *the Well-Read*, *the Shelved*), and whether the Listeners are the right order to send in after them, or a new order of the Threadbare is needed.
-- **Grand BookWorms and world travel.** The Remnant Realms and Plot pages rely on a Grand BookWorm's WormHole opening the way North. This page keeps that as a rare power of Grand BookWorms only (reading the Great Weave itself). Confirm, or move the Plot's route North elsewhere.
+- **Grand BookWorms and world travel.** The Plot relies on the Grand BookWorm beneath the EverLasting Library opening a WormHole that carries the StoryWeaver home from the Observatory of the Obscure to Frays End in Act Three. This page keeps that as a rare power of Grand BookWorms only (reading the Great Weave itself). Confirm.
 - **The Grand BookWorm beneath the EverLasting Library** needs a name. Candidates: *Marginalia*, *Errata*, *Quarto*.
 - **The StoryWeaver's companion BookWorm** needs a name. Candidates: *Spectacle*, *Dog-Ear*, *Pip* (for the full stop it hatched from).
 - **Sacred Element and patron.** Imagination is proposed, as every WormHole opens onto a world someone imagined. A link to [[If]] or to [[Muse]], Keeper of the StoryQuests, is worth considering.
