@@ -12,12 +12,12 @@
 
 ## Overview
 
-The Denial Looms are the three looms Null built from the elements they stole from the Eternal Loom. Each is a twisted copy of the Eternal Loom, built around a single stolen element, and each is named for one of Null's Three Denials: **the Not Loom**, **the None Loom** and **the Never Loom**. Each weaves one of the three great kinds of [[The Fray]], and Null hid each one in a fortress in a different corner of *Threadbare*, so that together they would spread the Void faster than it could ever spread by neglect alone.
+The Denial Looms are the three looms Null built from the elements they stole from the Eternal Loom. Each is a twisted copy of the Eternal Loom, built around a single stolen element, and each is named for one of Null's Three Denials: **the Not Loom**, **the None Loom** and **the Never Loom**. Each weaves one of the three great kinds of [[The Fray]], and Null hid each one in a fortress of its own, one in the Ink Well and two in the Remnant Realms, so that together they would spread the Void faster than it could ever spread by neglect alone.
 
 | Denial Loom | FirstSpun | Stolen Element | Creatures | Region Hidden | Fortress |
 |---|---|---|---|---|---|
 | **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] and [[Smudgers]] | [[The Ink Well]] | [[The BlotWorks]] |
-| **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Memoir Mines]] | [[The Tacet Tower]] |
+| **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Remnant Realms]] (the Memoir Mines) | [[The Tacet Tower]] |
 | **The Never Loom** | [[Ever]] | Ever's Shuttle | [[Storyvores]] | [[The Remnant Realms]] | [[The Lost Library]] |
 
 ## How the Looms Were Made
@@ -26,7 +26,7 @@ When Knot made the first Denial and became Not, they abandoned the Eternal Loom,
 
 On the Eternal Loom, the three elements had worked together, spinning new thread, setting it in place and binding it to last. Null split them apart. Each Denial Loom has only one element, and each does only one thing, turned against the gift it came from. The Spindle that once spun every new idea now spins only hunger for ideas. The Warp Stones that once held every memory in place now hold only forgetting. The Shuttle that once carried every thread onward now carries only endings. Null weaves from the last loose fibres that drift at the edge of the Fraying, the threads the world has almost let go.
 
-Each Loom is hidden where its Denial already feels at home. *Not* hides in the Ink Well, where every new word in *Threadbare* begins. *None* hides in the Forgotten Village, deep in the Memoir Mines, a place forgotten so completely that no one would think to look. *Never* hides in the Remnant Realms, the remains of a whole people who did not last.
+Each Loom is hidden where its Denial already feels at home. *Not* hides in the Ink Well, where every new word in *Threadbare* begins. *None* and *Never* both hide in the Remnant Realms, the remains of a whole people. *None* hides beneath the fallen city, in the Forgotten Village deep in the Memoir Mines, among a people forgotten so completely that no one would think to look. *Never* hides at the city's height, in the Lost Library, among the remains of a people who did not last.
 
 ## The Not Loom: The BlotWorks
 
@@ -61,9 +61,9 @@ Null built the BlotWorks to drain the Ink Well and pull out its [[Inklings]], so
 
 *Main article: [[The Tacet Tower]]*
 
-*Element: Once's Warp Stones. Creatures: MemoryMoths. Region: the Memoir Mines.*
+*Element: Once's Warp Stones. Creatures: MemoryMoths. Region: the Remnant Realms (the Memoir Mines).*
 
-In music, *tacet* is the instruction for a part to fall silent. The Tacet Tower is a ruined bell tower at the heart of the Forgotten Village, deep in the Memoir Mines. Its bells once rang through every tunnel, signalling the start and end of each shift, until the village was forgotten twice over and the bells fell silent. The village's gates stayed sealed for as long as its name was lost, and so Null hid the None Loom in the one place no one would ever think to look. Its stairs have fallen away, its floors are cracked open, its bell ropes hang broken, and the [[LanternLichen]] on the village walls has gone dark.
+In music, *tacet* is the instruction for a part to fall silent. The Tacet Tower is a ruined bell tower at the heart of the Forgotten Village, deep in the Memoir Mines beneath the Remnant Realms. Its bells once rang through every tunnel, signalling the start and end of each shift, until the village was forgotten twice over and the bells fell silent. The village's gates stayed sealed for as long as its name was lost, and so Null hid the None Loom in the one place no one would ever think to look. Its stairs have fallen away, its floors are cracked open, its bell ropes hang broken, and the [[LanternLichen]] on the village walls has gone dark.
 
 The None Loom stands in the belfry, its Warp Stones fixing every fibre into a forgetting, and the MemoryMoths that come from it swarm the village. Many kinds of moth are woven here, each with its own colour and habits (see [[MemoryMoths]]). All of them are disturbed by vibration, and cannot settle where a true note is ringing.
 
@@ -107,7 +107,7 @@ In the [[Threadbare Plot]], each Denial Loom is the goal of one of the three arc
 - [[Null]] - who built them
 - [[The Eternal Loom]] - the loom their elements were stolen from
 - [[The Fray]] - the creatures woven on them
-- [[The Ink Well]], [[The Memoir Mines]] and [[The Remnant Realms]] - where they are hidden
+- [[The Ink Well]] and [[The Remnant Realms]] - where they are hidden (the None Loom deep in [[The Memoir Mines]])
 - [[The BlotWorks]], [[The Tacet Tower]] and [[The Lost Library]] - the three fortresses
 - [[The Undoing of Knot]] - how Null came to steal the elements
 - [[Threadbare Plot]] - the StoryWeaver's journey to destroy them
