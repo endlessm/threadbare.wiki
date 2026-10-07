@@ -21,5 +21,5 @@ Maud is counted among the solitary KnitWitches - those bound to no circle. The C
 - [[Frays End]] - the last bastion of hope against the Void
 - [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
 - [[The Elders]] - the Elders of the Eternal Loom
-- [[ClothBorn Coven]] - the house of the High KnitWitches
-- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven
+- [[Clothborn Coven]] - the house of the High KnitWitches
+- [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
