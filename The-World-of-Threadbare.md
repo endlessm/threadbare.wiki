@@ -90,7 +90,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Parable Pass]] - A crossing point referenced in accounts of Void events.
 - [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now wholly consumed by The Void, and beyond reach.
 - [[The Remnant Realms]] A land of crumbling citadels, lost empires, and relics buried in dust. Ancient roads still lead through ruins, where odd remnants of old stories are scattered. Some say these are the stories that were never finished.
-- [[The Allegory Abyss]] A deep gouge in the landscape, filled with poetry and prose. Once home of the great Bards of Threadbare, this land is said to be riddled now with Dream Hunters.
+- [[The Allegory Abyss]] A deep gouge in the landscape, filled with poetry and prose. Once home of the great Bards of Threadbare, this land is said to be fading now, its poetry growing fainter every year.
 - [[The Memoir Mines]] A vast system of forgotten tunnels, each the result of memory mining. Each tunnel now echoes with the lost fragments of a life story - personal histories and biographical tales. Haunted by MemoryMoths, Children of Null, floating on wings made of books, on drafts of whispering voices.
 
 ### Towns and Cities
@@ -143,7 +143,6 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[Hushrooms]] - Sentient fungi that warn the StoryWeaver of danger nearby.
 - [[InkDrinkers]] - Mosquito-like creatures, woven by Null, that swarm in from the Fraying to drain the ink from books, leaving them blank and empty - starving the Imagination of the world.
 - [[Storyvores]] - Savage, goblin-like creatures, woven by Null, made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
-- [[Woeverns]] - Long, low, wyvern-like creatures of drooping grey felt, woven by Null, that breathe a grey mist of woe until nothing seems worth the bother.
 - [[MemoryMoths]] - Plush, moth-like creatures with pages for wings, woven by Null on the None Loom, that feed on memory. Enemies of the StoryWeaver.
 - [[Noddlings]] - Small, soft, sleepy creatures who live inside sleep itself, stitching the dreams they visit onto patches that are sewn into the Quiet Quilt of the Drowsy Downs.
 - [[Inklings]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
@@ -179,7 +178,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 ### Factions and Houses
 - [[The Elders]] - Ancient story keepers woven on the Eternal Loom by the FirstSpun, guardians of the Eternal Loom, bearing books that contain the last remaining stories of Threadbare.
 - [[The Fray]] - The Children of Null. Creatures woven by Null on the three Denial Looms, from the elements stolen from the Eternal Loom, and set loose along the Fraying to hasten the Void's work. Enemies of the StoryWeaver. 
-- [[ClothBorn Coven]] - The ancient and magical house of the High KnitWitches. Sanctuary of all manner of magical creatures. Led by the High KnitWitch Noria NeedleNest.  
+- [[Clothborn Coven]] - The ancient and magical house of the High KnitWitches. Sanctuary of all manner of magical creatures. Led by the High KnitWitch Noria NeedleNest.  
 - [[InkKeepers]] - The merchants, miners, and hosts of Threadbare. Ancient custodians of the world's ink supply, and the quiet, indispensable backbone of its creative culture.
 - [[The Observists]] - Threadbare's scientific community. Theorists and thinkers. Researchers and academics. Housed at The University of the Unseen. 
 - [[The Obscurists]] - The dark cult of Null. Followers of the Tenets of Null, dedicated to the Unweaving.
@@ -198,7 +197,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Musician]] - A mysterious musician wandering the Song Sanctuaries.
 - [[Bobbin Blench]] - Citizen of LoomLit. Overseer of the LoomLight Festival. Credited with the downfall of the festival...and the world. Also known as Wisp Bane.  
 - [[Bree ButtonBoon]] - The Button Collector. Wandering around Threadbare, trading collected buttons for various wares. 
-- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven. Grand Matriarch of Mend Magic. Revered Threadbare historian. 
+- [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven. Grand Matriarch of Mend Magic. Revered Threadbare historian. 
 - [[Lint ReWeaver]] - Frays End's gentlest field-physician, who tends those touched by the Void. Author of 'When Fabric Fades'.
 - [[Moss MothBane]] - Wandering monk of the Order of the Humming Hem.  
 - [[Willomena WanderWeave]] - Chief Cartographer at the University of the Unseen
