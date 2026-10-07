@@ -11,7 +11,7 @@ This Threadbare Narrative Exemplar is designed to provide support for narrative 
 
 - **Type:** Scientific Observations
 - **Date/Location:** Threadbare
-- **Source:** ‘Observing the Unseen’ by Professor Alfeus AllPatch of the Observatory of the Unseen, Frays End
+- **Source:** ‘Observing the Unseen’ by Professor Alfeus AllPatch of the Observatory of the Unseen, the WeaveWatch Wale
 
 ### Abstract:
 Recent field studies and eyewitness accounts suggest that the Void exhibits at least three primary modalities of movement and propagation. These forms, hereafter referred to as Void Creep, Void Blister, and Void Bloom, represent distinct yet interrelated stages in the progression of entropic incursion through the world-fabric. Observations indicate that while each modality manifests with unique morphology and behaviour, they are unified by a shared capacity to erode Memory, Imagination, and Spirit within affected regions.
