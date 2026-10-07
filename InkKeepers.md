@@ -8,7 +8,7 @@ See also: [[The Ink Well]] · [[ReedKin]] · [[Inklings]] · [[InkDrinkers]] · 
 **Home:** The Ink Well, with Keeps scattered across *Threadbare* <br>
 **Trade:** Inks, dyes, bottles, and the odd trinket <br>
 **Core Thread:** Memory <br>
-**Associated with:** The EverLasting Library, the KnitWitches of the ClothBorn Coven, the University of the Unseen <br>
+**Associated with:** The EverLasting Library, the KnitWitches of the Clothborn Coven, the University of the Unseen <br>
 
 ---
 
@@ -47,7 +47,7 @@ The heart of the Ink Well is a place of work now, not of living. Every day, InkK
 InkKeepers deal in three things.
 
 - **Inks.** Well-black is the deepest and rarest, drawn only from the Well itself, every colour held together and undivided. Spring inks come from the swamp's edges, each one a colour the ground has slowly woken, with its own shade and temperament.
-- **Dyes.** Most colour, though, comes from the Climb. In every Keep, long strips of felt hang from the rafters with their ends in pans of well-black, and overnight the colours climb the cloth and settle into bands. These are cut, steeped, and bottled one by one. On its own, a woken colour runs. Steeped with MordantMaple bark, it holds fast to thread for good, which is why the [[KnitWitches]] of the ClothBorn Coven, and every dyer in *Threadbare*, buy their colours from the InkKeepers. [[The EverLasting Library]] is their largest customer of all.
+- **Dyes.** Most colour, though, comes from the Climb. In every Keep, long strips of felt hang from the rafters with their ends in pans of well-black, and overnight the colours climb the cloth and settle into bands. These are cut, steeped, and bottled one by one. On its own, a woken colour runs. Steeped with MordantMaple bark, it holds fast to thread for good, which is why the [[KnitWitches]] of the Clothborn Coven, and every dyer in *Threadbare*, buy their colours from the InkKeepers. [[The EverLasting Library]] is their largest customer of all.
 - **The odd trinket.** Reed pens, stoppers, seals, blotting cloths, and the occasional thing no one can explain. Every InkKeeper has a drawer of oddments, and every one of them swears it came with the Keep.
 
 An InkKeeper will always ask what the ink is for. It is not nosiness, or not only. They like to match the ink to the story, and they have been known to refuse well-black to anyone who means to write a lie with it.
@@ -97,7 +97,7 @@ For the [[StoryWeaver]], the InkKeepers are allies of Memory: suppliers, hosts, 
 - [[Rune]] - Elder of the Eternal Loom, who learned to write at the Ink Well and encouraged the ink out into the world
 - [[Inklings]] - the tiny creatures of magic that live in every drop they bottle
 - [[InkDrinkers]] - the Void swarms they keep at bay
-- [[KnitWitches]] - of the ClothBorn Coven; old customers for dye and veil-cloth
+- [[KnitWitches]] - of the Clothborn Coven; old customers for dye and veil-cloth
 - [[The EverLasting Library]] - their largest customer
 - [[Frith FrayWalker's Letter]] - found near the Tangled Temple, in InkKeeper waters
 
