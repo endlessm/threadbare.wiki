@@ -1,13 +1,13 @@
 See also: [[KnitWitches]] · [[Noria NeedleNest]] · [[Maud MendWell]] · [[The Eternal Loom]] · [[Frays End]] · [[The Legacy of Bobbin Blench]]
 
 > "_A coven is not a building, dear. It is a promise that someone will always be awake when you knock._"  <br >
-- Noria NeedleNest - High KnitWitch of the ClothBorn Coven
+- Noria NeedleNest - High KnitWitch of the Clothborn Coven
 
 ---
 
 ## Overview
 
-The ClothBorn Coven is the ancient and magical house of the High KnitWitches, and the oldest continuous institution in *Threadbare* after the Eternal Loom itself. Where the [[KnitWitches]] are a people and a craft, the Coven is their home: the hearth they return to, the circle of circles that keeps their knowledge, and the door that has stayed open to the unwoven for longer than anyone has kept count.
+The Clothborn Coven is the ancient and magical house of the High KnitWitches, and the oldest continuous institution in *Threadbare* after the Eternal Loom itself. Where the [[KnitWitches]] are a people and a craft, the Coven is their home: the hearth they return to, the circle of circles that keeps their knowledge, and the door that has stayed open to the unwoven for longer than anyone has kept count.
 
 The name is a plain statement of belief. KnitWitches hold that they were not made, but born of cloth: spun into the world mid-stitch, already wrinkled, wise, and knitting, somewhere in the long ages of the Great Weave. How that came to be, the Coven does not say. Ask a KnitWitch where the first of them came from and she will only smile and count her rows.
 
@@ -50,7 +50,7 @@ The Coven is made up of close-knit circles, each a workshop, a family, and a war
 
 | Name | Role |
 |---|---|
-| [[Noria NeedleNest]] | High KnitWitch of the ClothBorn Coven |
+| [[Noria NeedleNest]] | High KnitWitch of the Clothborn Coven |
 | Elda EverPurl | Eldest of the Coven; keeper of Purl Power |
 | Marl MendMarrow | The finest living Mender |
 | Bram BackStitch | WeftWarden; keeper of the Coven's own wards |
@@ -82,7 +82,7 @@ Not every KnitWitch keeps a circle. Some, like [[Maud MendWell]], are solitary w
 ## Connections
 
 - [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
-- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven
+- [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
 - [[Maud MendWell]] - solitary KnitWitch
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
 - [[Frays End]] - the last bastion of hope against the Void
