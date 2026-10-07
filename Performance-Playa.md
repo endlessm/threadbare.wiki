@@ -56,7 +56,7 @@ The Playa is the loudest of the SunSpun Sands' gathering places, but not the onl
 
 ## Narrative Function
 
-- **The Show Must Go On.** In the arc for the Never Loom in the [[Threadbare Plot]], Storyvores following the Obscurists' trail of stolen pages storm the night's great show in [[The Canopy of Curiosity]], and its audience scatters across the Playa. The StoryWeaver herds the audience back inside and drives off the Storyvores with a ringmaster's whip from [[Rook RagRavel]], who gives them a map to [[The Lost Library]].
+- **The Show Must Go On.** In the arc for the Never Loom in the [[Threadbare Plot]], Storyvores following the Obscurists' trail of stolen pages storm the night's great show in [[The Canopy of Curiosity]], and its audience scatters across the Playa. The StoryWeaver herds the audience back inside and drives off the Storyvores with [[WhipStitch]], the ringmaster's whip of [[Rook RagRavel]], who gives them a map to [[The Lost Library]].
 - **A place to be found.** The Playa is where a StoryWeaver who has lost their way can always find the story they need. It is a natural place for encounters, side quests and allies.
 - **The Canopy and the StoryQuests.** The Playa itself is not a home for the StoryQuests, and its other venues do not host them. Only [[The Canopy of Curiosity]], at the Playa's heart, holds StoryQuests, as a second home alongside [[The EverLasting Library]] in Frays End.
 
