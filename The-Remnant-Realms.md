@@ -115,7 +115,7 @@ The Realms are crossed by **precision grappling**, from chunk to chunk, across g
 
 *Main article: [[BookWorms]]*
 
-A BookWorm cannot make a door from a story without an ending. So in the Remnant Realms, BookWorms sit patiently, glasses on, beside stories that were never finished, waiting, sometimes for centuries, for someone to come along and finish them. When someone does, the BookWorm reads the ending with enormous satisfaction, and leaves behind a WormHole that leads somewhere new. It is said that one of the Grand BookWorms lies coiled in the rock beneath the Lost Library, still waiting for the ending that will wake it.
+A BookWorm cannot make a door from a story without an ending. So in the Remnant Realms, BookWorms sit patiently, glasses on, beside stories that were never finished, waiting, sometimes for centuries, for someone to come along and finish them. When someone does, the BookWorm reads the ending with enormous satisfaction, and leaves behind a WormHole that leads somewhere new. It is said that one of the oldest BookWorms lies coiled in the rock beneath the Lost Library, still waiting for the ending that will wake it.
 
 ---
 
