@@ -47,7 +47,7 @@ In the wider world, his name has become a word. To do a Bobbin is to leave somet
 - PatchScale Perch - the fish he preferred to his duty
 - Benevola Blench - his great-great-grandmother; defender of ClothWall against the Wisp Traders
 - Searise SeamWhisper - the first Siren; said to have spoken through Bobbin's mother
-- [[Noria NeedleNest]], High KnitWitch of the [[ClothBorn Coven]] - his chronicler; without her account, his name might already be lost
+- [[Noria NeedleNest]], High KnitWitch of the [[Clothborn Coven]] - his chronicler; without her account, his name might already be lost
 - [[WishWisps]] - the Wisps of the Lucent Lakes, the companions he failed to consult; among the first to leave
 - [[The Legacy of Bobbin Blench]] - the telling of how the Void was born
 - [[The Void]] - the consequence
