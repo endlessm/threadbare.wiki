@@ -68,7 +68,7 @@ For a town on the very edge of the Fraying, HemsHollow sees a remarkable number 
 
 A town that never stops telling stories is a town that holds the Void at bay. It is also, to a Storyvore, a feast that never ends. HemsHollow is most famous for the night a pack of [[Storyvores]] came for its stories and its Library, and the PomPuff Collector [[Peg PomPocket]] lured them all into a cage of [[PomPuffs]], waited until they fell asleep, and then lowered them, cage and all, into the Void. All that came back up was the tattered end of the rope. Not a single story was lost. See [[The Battle of HemsHollow]].
 
-In the [[Threadbare Plot]], in **Hold the Fort**, the StoryWeaver helps to defend HemsHollow's constantly besieged walls, and in thanks, Peg teaches them her PomPuff lure for the arc of the Never Loom. In the chaos of the battle, [[The Obscurists]] break into the HemsHollow Lending Library, tear the endings from its books and flee, leaving a trail of stolen pages that the StoryWeaver follows east into [[The SunSpun Sands]].
+In the [[Threadbare Plot]], in **Hold the Fort**, the StoryWeaver helps to defend HemsHollow's constantly besieged walls, and in thanks, Peg teaches them her PomPuff lure for the arc of the Never Loom. In the chaos of the battle, [[The Obscurists]] break into the HemsHollow Lending Library, tear the endings from its books and flee, leaving a trail of stolen pages that the StoryWeaver follows east into [[The SunSpun Sands]]. When the Never Loom falls, every book BookBelly swallowed is returned to its rightful place in the Lending Library.
 
 ## Narrative Function
 
