@@ -98,7 +98,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[LoomLit]] - The lost island village of Lake Lucid, in the Lucent Lakes, and the origin of the Void itself. Consumed, and beyond reach.
 - [[HemsHollow]] - A small and shabby border town on the Fraying, its East Wall held against the Void by the EverAfters, travelling storytellers who stayed and have told stories in the town square, day and night, ever since.
 - [[LinenVille]] - A quiet, sun-bleached town of spinners and bleachers, where every history is folded neatly on the shelves of the Press, kept with great care and almost never told.
-- [[WeaveWater]] - A river town of weavers on the edge of the Fraying, whose looms once wove cloth for all of Threadbare. Home of the Summoning Square and the Sacred Sewing Machine, where every StoryWeaver is made. Now abandoned, with the Void closing in.
+- [[WeaveWater]] - A river town of weavers on the edge of the Fraying, whose looms once wove cloth for all of Threadbare. Home of the Summoning Square and the Sacred Sewing Machine, where every StoryWeaver is made. Now almost wholly taken by the Void, all but the Summoning Square, where the town's last Threadlings and its KnitWitch, Wist WishWeaver, remain.
 
 ### Oceans, Seas, and Rivers
 - [[The Odyssey Ocean]] - A vast ocean to the East, beyond and bordering the SunSpun Sands, stretching past the edge of every map. The Sea of Sagas will tell you a story. The Odyssey Ocean will make you one. It has never kept a traveller, only kept them waiting.
@@ -106,7 +106,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Sea of Stolen Dreams]] - A small, quiet sea within the Drowsy Downs, where every dream forgotten on waking rolls downhill to rest, glittering beneath the surface like stars.
 
 ### Key Locations
-- [[The Eternal Loom]] - The Eternal Loom is the beating heart of Threadbare. Considered its greatest structure and most ancient institution. The living mechanism through which the world's stories are woven into reality itself. It is at once a building, a philosophy, and a force. To stand inside it is to stand inside the world's will to continue existing. Charge of the Elders. 
+- [[The Eternal Loom]] - The Eternal Loom is the beating heart of Threadbare. Considered its greatest structure and most ancient institution. The living mechanism through which the world's stories are woven into reality itself. It is at once a building, a philosophy, and a force. To stand inside it is to stand inside the world's will to continue existing. Charge of the Elders. Since Null stole its three elements, it can still mend, but can no longer create anything new. 
 - [[The EverLasting Library]] - Eternal repository of ancient knowledge and stories from all times and places.
 - [[The University of the Unseen]] - The scientific and academic heart of Threadbare. Home of theorists, explorers, researchers, and philosophers. 
 - [[The Observatory of the Obscure]] - The dark heart of Threadbare. Set upon the floating peak of the highest of the WeaveWatch mountain range with a view of all of Threadbare. Once the primary campus of the University of the Unseen, now the ruined lair of Null and the Obscurists.
@@ -207,7 +207,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[Ruby RagRuffle]] - Journalist at the Daily Rag, Frays End's sensationalist daily newspaper. 
 - [[Maud MendWell]] - Mysterious KnitWitch who lives in a cottage that appears and disappears, and provides healing for those most in need.
 - [[Milly MinuteMender]] - Horologist of the Observatory of the Unseen. Professor of KnitWitch studies.
-- [[Rook RagRavel]] - His Tattered Majesty, the Rag King of the Performance Playa and the Carnival of Curiosity. The silver-tongued, sharp-eyed ringleader who gathers every castoff, stray and forgotten act the world has thrown away and stitches them into the greatest show in Threadbare, and one that never ends.
+- [[Rook RagRavel]] - His Tattered Majesty, the Rag King of the Performance Playa and the Canopy of Curiosity. The silver-tongued, sharp-eyed ringleader who gathers every castoff, stray and forgotten act the world has thrown away and stitches them into the greatest show in Threadbare, and one that never ends.
 - [[Figment FarFetched]] - Curator of the Archive of the Unfinished at the EverLasting Library, who keeps every idea no one ever finished and gives them away again.
 - [[Reverie RestWell]] - Keeper of the Quiet Quilt in the Drowsy Downs, who stitches unfinished dreams into its patchwork, usually while fast asleep.
 - [[Page PaperPleat]] - Chief Librarian of the EverLasting Library, keeper of every story ever written and every story yet to be written, and the latest of a long line of PaperPleat librarians.
