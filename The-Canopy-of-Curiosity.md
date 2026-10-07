@@ -104,7 +104,7 @@ StoryQuests are stories brought into *Threadbare* from all the other worlds, and
 
 ## In the Threadbare Plot
 
-In the arc for the Never Loom in the [[Threadbare Plot]], Storyvores following the Obscurists' trail of stolen pages storm the night's great show, and the Canopy's audience flees across the Playa. In **The Show Must Go On**, [[Rook RagRavel]] gives the StoryWeaver a ringmaster's whip, whose crack drives Storyvores back. The StoryWeaver herds the panicked audience back through the Canopy's doors and keeps the Storyvores out, so that the show can go on. In thanks, Rook gives them a map to [[The Lost Library]].
+In the arc for the Never Loom in the [[Threadbare Plot]], Storyvores following the Obscurists' trail of stolen pages storm the night's great show, and the Canopy's audience flees across the Playa. In **The Show Must Go On**, [[Rook RagRavel]] gives the StoryWeaver [[WhipStitch]], his ringmaster's whip of pure Spirit thread, whose crack drives Storyvores back. The StoryWeaver herds the panicked audience back through the Canopy's doors and keeps the Storyvores out, so that the show can go on. In thanks, Rook gives them a map to [[The Lost Library]].
 
 ---
 
