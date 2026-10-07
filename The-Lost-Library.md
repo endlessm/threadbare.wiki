@@ -44,7 +44,7 @@ The Library's roof has half fallen in, and its walls are cracked open to the sky
 
 **The piles of last pages.** The Obscurists have made the Library their stronghold. The last pages they tear from books across *Threadbare*, including the EverLasting Library, are carried here and heaped among the stacks: a library of endings no one is allowed to read. Wherever a last page is taken, a book loses its ending, and any reader still inside it is left [[lost between the lines|BookWorms]], with no way home.
 
-**The Grand BookWorm.** Beneath the Library, coiled in the rock of its island, lies a Grand BookWorm, still waiting for an ending.
+**The BookWorm.** Beneath the Library, coiled in the rock of its island, lies a BookWorm, still waiting for an ending.
 
 ---
 
@@ -83,7 +83,7 @@ Nippers harry the grapple routes in, Gobblers lie buried in the courtyards, Bloa
 
 The guardian of the Lost Library is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library, crouched beside the Never Loom. Its three heads are **Mash**, **Gnash** and **Lash**, and each hungers for a different kind of story: Mash for stories spoken, Gnash for stories written, and Lash for stories told in pictures. As the battle goes on, BookBelly chews through the shelves, and the Library breaks apart around the StoryWeaver, balcony by balcony, stack by stack. Grappling between what still stands, the StoryWeaver gathers last pages from the Obscurists' piles and turns each ending against the head that hungers for it: reading endings aloud to Mash, writing them out for Gnash, and piecing together the pictured endings in the Library's sketches and etchings for Lash. A Storyvore cannot bear a tale told all the way to its end, and every ending drives a head back. Last of all, the StoryWeaver pieces together the Remnant people's own story, scattered across the Library, and finishes it.
 
-BookBelly unravels, and every book it swallowed spills free across the Library. The StoryWeaver destroys the Never Loom, which unravels back to loose fibre, and takes Ever's Shuttle home to the Eternal Loom. The finished story wakes the Grand BookWorm beneath the Library, which opens a WormHole straight home to Frays End.
+BookBelly unravels, and every book it swallowed spills free across the Library. The StoryWeaver destroys the Never Loom, which unravels back to loose fibre, and takes Ever's Shuttle home to the Eternal Loom. The finished story wakes the BookWorm beneath the Library, which opens a WormHole straight home to Frays End.
 
 ---
 
