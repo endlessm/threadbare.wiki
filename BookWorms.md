@@ -91,7 +91,7 @@ The Threadbare keep a ledger of every reader known to be inside a book, and the 
 
 **Null cannot understand them.** To [[Null]], a hole is the perfect proof of nothing. A BookWorm's hole is always full of *somewhere*. It is said that Null once looked through a WormHole and saw a sunny kitchen with the kettle on, and has never forgiven the BookWorms for it.
 
-**The Obscurists' mischief.** [[The Obscurists]] tear the last pages out of books and carry them off to [[The Lost Library]] in [[The Remnant Realms]]. A book with no ending has no way out, so any reader inside it becomes Bookbound, and its BookWorms are left waiting, and very cross. No BookWorm is ever harmed by this, but every stolen ending leaves somebody, somewhere, waiting to come home.
+**The Obscurists' mischief.** [[The Obscurists]] tear the last pages out of books and carry them off to [[The Lost Library]] in [[The SunSpun Sands]]. A book with no ending has no way out, so any reader inside it becomes Bookbound, and its BookWorms are left waiting, and very cross. No BookWorm is ever harmed by this, but every stolen ending leaves somebody, somewhere, waiting to come home.
 
 **MemoryMoths** are no relation, and a BookWorm will be deeply offended if you suggest otherwise. A Moth, a BookWorm will tell you with a sniff, "skips straight to the end, and doesn't even taste it." (See [[MemoryMoths]].)
 
