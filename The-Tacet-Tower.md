@@ -1,5 +1,5 @@
 **Type:** Ruined bell tower, and fortress of the None Loom <br>
-**Region:** The Forgotten Village, in [[The Memoir Mines]] <br>
+**Region:** The Forgotten Village, deep in [[The Memoir Mines]], beneath [[The Remnant Realms]] <br>
 **Built by:** The Delvers of the Forgotten Village, long ago; taken by [[Null]] <br>
 **Holds:** The None Loom, one of [[The Denial Looms]], and the stolen element Once's Warp Stones <br>
 **Creatures:** [[MemoryMoths]]: Flitters, Dusters and Pinners <br>
@@ -13,7 +13,7 @@
 
 ## Overview
 
-In music, *tacet* is the instruction for a part to fall silent. The Tacet Tower is a ruined bell tower at the heart of the Forgotten Village, deep in [[The Memoir Mines]]. For generations its bells rang through every tunnel of the Mines, signalling the start and end of each shift, so that every Delver knew when to go down and when to come home. When the village was forgotten, the bells fell silent, and the Tower was forgotten with it.
+In music, *tacet* is the instruction for a part to fall silent. The Tacet Tower is a ruined bell tower at the heart of the Forgotten Village, deep in [[The Memoir Mines]] beneath the fallen city of [[The Remnant Realms]]. For generations its bells rang through every tunnel of the Mines, signalling the start and end of each shift, so that every Delver knew when to go down and when to come home. When the village was forgotten, the bells fell silent, and the Tower was forgotten with it.
 
 That is why Null chose it. A village forgotten twice over, by the people who lived there and by everyone who might have remembered them, is the one place in *Threadbare* where nobody would ever think to look. Somewhere in its belfry, the None Loom fixes every fibre into a forgetting. The Tacet Tower is *None* made into a place: nothing here remains.
 
@@ -21,7 +21,7 @@ That is why Null chose it. A village forgotten twice over, by the people who liv
 
 ## The Forgotten Village
 
-The Forgotten Village lies halfway between the Lantern Rows and the Deep Seams, behind gates that stayed sealed for as long as its name was lost. Its houses are cut into the rock of a great cavern, their doors still hung with Delvers' lamps, their tables still set. Nobody lives there now. Only the MemoryMoths move through its streets, and the [[LanternLichen]] on its walls has gone dark.
+The Forgotten Village was the home of the Remnant people, the first Delvers. It lies in the Deep Seams of the Mines, in the rock beneath the Remnant Realms, behind gates that stayed sealed for as long as its name was lost. Its houses are cut into the rock of a great cavern, their doors still hung with Delvers' lamps, their tables still set. Nobody lives there now. Only the MemoryMoths move through its streets, and the [[LanternLichen]] on its walls has gone dark.
 
 The StoryWeaver opens the village by restoring its name, retelling the stories of its people and matching names to deeds and places across the Mines (see [[The Memoir Mines]]). On first entering, they find the None Loom here, guarded by swarms of MemoryMoths, and must retreat to prepare.
 
@@ -90,7 +90,7 @@ With the bells ringing again, the StoryWeaver destroys the None Loom, which unra
 
 ## In the Threadbare Plot
 
-The Tacet Tower ends the arc for the None Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Echo]]. The StoryWeaver passes through [[LinenVille]] into the Memoir Mines, restores the name of the Forgotten Village, and finds the None Loom there. They retreat, learn the combinations of notes that deter MemoryMoths from Moss MothBane in the Song Sanctuaries, and earn the ChimeStones from the Tattered Troupe at the Performance Playa, before returning to the village to climb the Tower.
+The Tacet Tower ends the arc for the None Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Echo]]. The StoryWeaver follows the Ruined Road into the Remnant Realms and descends into the Memoir Mines, restores the name of the Forgotten Village, and finds the None Loom there. They retreat, learn the combinations of notes that deter MemoryMoths from Moss MothBane in the Song Sanctuaries, and earn the ChimeStones from the Tattered Troupe at the Performance Playa, before returning to the village to climb the Tower.
 
 ---
 
@@ -105,7 +105,7 @@ The Tacet Tower ends the arc for the None Loom in Act Two of the [[Threadbare Pl
 
 ## Connections
 
-- [[The Memoir Mines]] - where the Forgotten Village and the Tower lie
+- [[The Memoir Mines]] and [[The Remnant Realms]] - where the Forgotten Village and the Tower lie
 - [[The Denial Looms]] - Null's three looms, of which the None Loom is one
 - [[MemoryMoths]] - woven on the None Loom
 - [[The Song Sanctuaries]] and [[The Order of the Humming Hem]] - where Moss MothBane teaches the StoryWeaver the combinations
