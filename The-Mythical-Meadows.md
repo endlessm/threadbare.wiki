@@ -47,5 +47,5 @@ The Mythical Meadows awaits.
 - [[Willomena WanderWeave]] - Chief Cartographer of the University of the Unseen
 - [[The University of the Unseen]] - the scientific and academic heart of Threadbare
 - [[The Observatory of the Obscure]] - Null's lair, formerly the Observatory of the Unseen
-- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven
+- [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
 - [[FableFerns]] and [[ParchmentPines]] - the ferns and wandering trees of the Meadows
