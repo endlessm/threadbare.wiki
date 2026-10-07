@@ -6,9 +6,16 @@ To the East, the Sands run down to the Glass Coast, where the sun spins the sand
 
 ---
 
+## In the Threadbare Plot
+
+The SunSpun Sands are the road to the Never Loom in Act Two of the [[Threadbare Plot]]. In **Paper Trail**, the StoryWeaver follows the Obscurists' trail of stolen pages east from [[HemsHollow]] across the dunes, past packs of Storyvores and buried Gobblers. At the [[Performance Playa]], in **The Show Must Go On**, they save the great show in [[The Canopy of Curiosity]], and [[Rook RagRavel]] gives them a map to [[The Lost Library]], half-buried in the deep desert, where Null hid the Never Loom.
+
+---
+
 ## Connections
 
 - [[Performance Playa]] - the circus of all worlds
+- [[The Lost Library]] - half-buried in the deep desert, fortress of the Never Loom
 - [[The Diwan Dunes]] - a StoryQuest region of the SunSpun Sands
 - [[The Odyssey Ocean]] - the vast ocean that borders the Sands to the East
 - [[The Void]] - the existential threat to Threadbare
