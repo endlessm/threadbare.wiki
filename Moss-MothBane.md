@@ -35,10 +35,6 @@ Whether such a song is possible is a subject of much disagreement within the Ord
 > "I was quiet for such a long time because to me, silence was the first and most important step. To hear the world hum in the beating of a bees wings, the flapping of a sheet in the wind, the cry of a newly woven Patchling, or the breathy whisper of the Void, that is the key to learning how to hum back at it with any meaning or impact."  
 - Moss MothBane - Sister of the Order of the Humming Hem
 
-## In the Threadbare Plot
-
-In the arc for the None Loom, after the StoryWeaver finds the None Loom in the Forgotten Village and retreats, they visit Moss in the temples of the Humming Hem in the Song Sanctuaries. In **Pitch Perfect**, Moss teaches them the right combinations of notes and pitches for deterring MemoryMoths, which they play on ChimeStones earned at the Performance Playa. With them, the StoryWeaver climbs [[The Tacet Tower]] (see [[The Denial Looms]]).
-
 ---
 
 ## Connections
