@@ -8,7 +8,7 @@
 **Status:** Active <br>
 
 > *"Ye'll hear it before ye see it. Clank and hiss and that whine underneath, and the water gone still as a held breath. If ye can hear the Black Mill, love, ye've already come too far."* <br>
--- Fergus FenFilcher - Punter of the Deep Channels
+-- Fergus FenPole - Punter of the Deep Channels
 
 ---
 
