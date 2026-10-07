@@ -87,7 +87,7 @@ It is a ruin: its roof half fallen, its walls cracked open to the sky. Many of i
 
 The Never Loom stands in the great reading room. With every pass, Ever's Shuttle carries another ending across its warp, so that every story near it stops short. Storyvores of every kind, Gnashers, Nippers, Gulpers, Bloaters and Gobblers, spill from the Library's broken windows and out across the Realms, and defend the Library against all comers. Beneath it, coiled in the rock of the island, lies a Grand BookWorm, still waiting for an ending.
 
-**The guardian** is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library. Its three heads, Mash, Gnash and Lash, each hunger for a different kind of story: spoken, written and pictured. As the fight goes on it chews through the shelves, and the Library breaks apart around the StoryWeaver. Grappling between what still stands, the StoryWeaver gathers last pages from the Obscurists' piles and turns each ending against the head that hungers for it, because a Storyvore cannot bear a tale told all the way to its end. Last of all, they piece together the Remnant people's own story, and finish it. BookBelly flees into the drifting Realms. The finished story wakes the Grand BookWorm, which opens a WormHole straight home to Frays End.
+**The guardian** is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library. Its three heads, Mash, Gnash and Lash, each hunger for a different kind of story: spoken, written and pictured. As the fight goes on it chews through the shelves, and the Library breaks apart around the StoryWeaver. Grappling between what still stands, the StoryWeaver gathers last pages from the Obscurists' piles and turns each ending against the head that hungers for it, because a Storyvore cannot bear a tale told all the way to its end. Last of all, they piece together the Remnant people's own story, and finish it. BookBelly unravels, and every book it swallowed spills free across the Library. The finished story wakes the Grand BookWorm, which opens a WormHole straight home to Frays End.
 
 ## The Denial Looms and the StoryWeaver
 
@@ -96,7 +96,7 @@ In the [[Threadbare Plot]], each Denial Loom is the goal of one of the three arc
 ## For Contributors
 
 - **Each Loom is a Denial made into a place.** The BlotWorks is thirsty and mechanical, the Keepsake is dark and forgetting, and the Lost Library is all endings. Scenes set in or near a fortress should feel like the Denial it serves.
-- **Each Loom weaves one kind of Fray.** InkDrinkers and Smudgers come from the Not Loom, MemoryMoths from the None Loom and Storyvores from the Never Loom. Other Fray, such as the [[Woeverns]], are said to be woven on them too.
+- **Each Loom weaves one kind of Fray.** InkDrinkers and Smudgers come from the Not Loom, MemoryMoths from the None Loom and Storyvores from the Never Loom.
 - **Each fortress has its own tools.** Ink, water and Inkling rescue in the BlotWorks, light and the bell in the Keepsake, and precision grappling in the Lost Library.
 - **A Loom can be destroyed. Null cannot.** Destroying a Denial Loom unravels it back to loose fibre and frees its element. The Fray it wove, guardians included, can be driven off and outwitted, but never cruelly harmed. See [[Content Guidelines]].
 
