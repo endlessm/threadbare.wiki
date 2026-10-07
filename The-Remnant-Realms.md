@@ -10,7 +10,7 @@ The Remnant Realms are the remains of a fallen city, older than any record in *T
 | **Known as** | The Unfinished Country, the Fallen City |
 | **Core Thread** | Memory |
 | **Residents** | Bygones, the Unnamed, [[BookWorms]], and now [[The Obscurists]], [[Storyvores]] and [[MemoryMoths]] |
-| **Notable places** | The Ruined Road, the Schoolhouse Drift, the Last Bench, the Half-Built Citadels, the Deep Seams of [[The Memoir Mines]], the Forgotten Village and [[The Tacet Tower]], [[The Lost Library]] |
+| **Notable places** | The Ruined Road, the Schoolhouse Drift, the Last Bench, the Half-Built Citadels, the Deep Seams of [[The Memoir Mines]], the Forgotten Village and [[The Keepsake]], [[The Lost Library]] |
 | **Themes** | Lost Civilisations, Memory, Forgetting, Unfinished Stories, Endings |
 
 ---
@@ -88,9 +88,9 @@ The great fortresses of the city, each the beginning of a tale of kings, queens,
 
 ### The Memoir Mines and the Forgotten Village
 
-*Main articles: [[The Memoir Mines]], [[The Tacet Tower]]*
+*Main articles: [[The Memoir Mines]], [[The Keepsake]]*
 
-Beneath the largest islands, the Remnant people dug for memory, and their shafts are the oldest of [[The Memoir Mines]], the Deep Seams. Somewhere in them, behind gates that stay sealed for as long as its name is lost, lies the Forgotten Village, the Remnant people's own village. At its heart stands the Tacet Tower, the bell tower whose bells once called the miners down to work and home again. Null has hidden the None Loom in its belfry.
+Beneath the largest islands, the Remnant people dug for memory, and their shafts are the oldest of [[The Memoir Mines]], the Deep Seams. Somewhere in them, behind gates that stay sealed for as long as its name is lost, lies the Forgotten Village, the Remnant people's own village. At its heart stands the Keepsake, the watchtower whose lantern once lit the village and guided the miners home, and whose bell called them down to work and home again. Null has hidden the None Loom in its watch room.
 
 ### The Lost Library
 
@@ -121,7 +121,7 @@ A BookWorm cannot make a door from a story without an ending. So in the Remnant 
 
 ## The Realms and the Denial Looms
 
-The Realms make a natural home for [[The Obscurists]], who believe every story in *Threadbare* is flawed and must be unpicked so that Null can write it again, perfectly. Here, nothing is finished, so nothing needs undoing. The Obscurists have made the Lost Library their stronghold, and Null hid the Never Loom, one of the three [[Denial Looms|The Denial Looms]], in its great reading room, where it weaves Storyvores. The Realms are the perfect hiding place for a loom that makes nothing last: the remains of a whole people who did not. They hide a second loom too. Deep in the Memoir Mines beneath the city, in the Tacet Tower of the Forgotten Village, Null keeps the None Loom, which fixes every fibre into a forgetting and weaves [[MemoryMoths]]. A people forgotten so completely is the one place no one would think to look.
+The Realms make a natural home for [[The Obscurists]], who believe every story in *Threadbare* is flawed and must be unpicked so that Null can write it again, perfectly. Here, nothing is finished, so nothing needs undoing. The Obscurists have made the Lost Library their stronghold, and Null hid the Never Loom, one of the three [[Denial Looms|The Denial Looms]], in its great reading room, where it weaves Storyvores. The Realms are the perfect hiding place for a loom that makes nothing last: the remains of a whole people who did not. They hide a second loom too. Deep in the Memoir Mines beneath the city, in the Keepsake of the Forgotten Village, Null keeps the None Loom, which fixes every fibre into a forgetting and weaves [[MemoryMoths]]. A people forgotten so completely is the one place no one would think to look.
 
 The last pages the Obscurists tear from books across the world, including the EverLasting Library, are carried here and piled among the Library's stacks: a library of endings no one is allowed to read. Wherever a last page is taken, a book loses its ending, and any reader still inside it is left [[lost between the lines|BookWorms]], with no way home.
 
@@ -131,7 +131,7 @@ The last pages the Obscurists tear from books across the world, including the Ev
 
 The Remnant Realms hide two of the three Denial Looms, and two of the three arcs of Act Two of the [[Threadbare Plot]] take place here.
 
-**The None Loom.** Guided by the LoomWarden [[Echo]], the StoryWeaver enters the Realms along the Ruined Road and descends into the Memoir Mines beneath the city. In **What's in a Name?**, they relight the tunnels by retelling the stories of the Remnant people, until the name of the Forgotten Village returns and its gates open. Finding the None Loom guarded by MemoryMoths, they retreat to learn the combinations of notes that deter the moths in [[The Song Sanctuaries]] and to earn the ChimeStones at the [[Performance Playa]], then return to climb [[The Tacet Tower]] and drive off its guardian, Murmur.
+**The None Loom.** Guided by the LoomWarden [[Echo]], the StoryWeaver enters the Realms along the Ruined Road and descends into the Memoir Mines beneath the city. In **What's in a Name?**, they relight the tunnels by retelling the stories of the Remnant people, learning to use the Glims against the MemoryMoths, until the name of the Forgotten Village returns and its gates open. They climb [[The Keepsake]], and in **Moth to a Flame** drive off its guardian, Murmur.
 
 **The Never Loom.** Guided by the LoomWarden [[Vigil]], and armed with the PomPuff lure that [[Peg PomPocket]] used at the Battle of HemsHollow, the StoryWeaver enters the Realms along the Ruined Road and crosses them by precision grappling, while the Void eats the ground away and packs of Storyvores try to stop them. The ghosts of the city, the Bygones and the Unnamed, point the way through directional puzzles and locked doors. At the Lost Library, the StoryWeaver drives off its guardian, the three-headed Storyvore BookBelly, destroys the Never Loom, recovers the stolen last pages, and carries Ever's Shuttle home to the Eternal Loom.
 
@@ -150,7 +150,7 @@ The Remnant Realms hide two of the three Denial Looms, and two of the three arcs
 ## Connections
 
 - [[The Lost Library]] - the city's ruined library, and the fortress of the Never Loom
-- [[The Memoir Mines]] and [[The Tacet Tower]] - the mines beneath the city, and the fortress of the None Loom
+- [[The Memoir Mines]] and [[The Keepsake]] - the mines beneath the city, and the fortress of the None Loom
 - [[MemoryMoths]] - woven on the None Loom
 - [[Echo]] and [[Vigil]] - the LoomWardens who guide the StoryWeaver through the Realms
 - [[BookWorms]] - who wait beside every unfinished story
