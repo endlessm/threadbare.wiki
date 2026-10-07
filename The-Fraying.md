@@ -10,7 +10,7 @@ Cold, barren, and colourless, the Fraying is the ever-encroaching borderland of 
 | **Location** | The outer hem of the world, wherever the edge currently lies |
 | **Climate** | Cold, still, colourless |
 | **Core Threads** | All three present, all worn thin |
-| **Haunted by** | The Fray, the Children of Null (InkDrinkers, Storyvores, Dream Hunters, Woeverns), set loose along its edge |
+| **Haunted by** | The Fray, the Children of Null (InkDrinkers, MemoryMoths, Storyvores), set loose along its edge |
 | **Native to** | Hushrooms along its seams |
 | **Hazards** | Void Creep, Void Blisters, the Fray, drifting |
 | **Associated with** | Frith FrayWalker, the Order of the Humming Hem, the Imagine Isles |
@@ -36,8 +36,6 @@ Long believed to be the Fraying's own children, born of the Void at the edge of 
 **InkDrinkers.** Spindly, mosquito-like creatures that swarm in from the edge in long, whining clouds. They settle on anything written or printed and drain the ink with needled mouths, leaving pages blank and the Imagination of a place withered. Those who fight them carry sealed bottles, fresh quills, and a story ready to shout.
 
 **Storyvores.** Savage, goblin-like pack hunters, made almost entirely of mouth and belly, who roam the frayed roads in chattering, hungry packs. They devour stories in any form, spoken, sung, painted, half-remembered, and leave communities with only a vague sense of what they have lost. Dangerous in numbers, cowardly alone, they fear two things: a story told all the way to its end, and a StoryWeaver who refuses to be quiet.
-
-**Dream Hunters.** Stalkers of metaphor and imagination, most notorious in the Allegory Abyss, where they strip the poetry from the canyon walls stanza by stanza.
 
 ### Other Life at the Edge
 
