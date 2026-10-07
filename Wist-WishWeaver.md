@@ -1,6 +1,6 @@
 **Type:** KnitWitch <br>
 **Home:** [[WeaveWater]] <br>
-**Coven:** The ClothBorn Coven, [[KnitWitches]] <br>
+**Coven:** The Clothborn Coven, [[KnitWitches]] <br>
 **Role:** Keeper of the Sacred Sewing Machine <br>
 
 > *"StoryWeaver, I'm so glad you've come."* <br>
