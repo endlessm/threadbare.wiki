@@ -35,7 +35,7 @@ The Imagine Isles make new things, and new things are written in ink. The Isles 
 
 The Port of Possibility opens the arc for the Not Loom in Act Two of the [[Threadbare Plot]]. When the StoryWeaver's Ferry of Fable reaches the Isles, it cannot dock: the Port has fallen to swarms of [[InkDrinkers]], and its quays are blocked. The StoryWeaver swims ashore, and the Tideteller ferryman turns back for Frays End. With the Port blocked, no ship can sail in or out of the Isles, and creatures of every kind are camped on the beaches, waiting for passage to the mainland.
 
-In **Port in a Storm**, [[Venture]] asks the StoryWeaver to sneak into the Port, clear a ship of InkDrinkers, take charge of it, and ferry the refugees to safety. The last barrels of ink arrived at the Port months ago, and the trail leads on to the Ink Well and [[The BlotWorks]]. When the Not Loom is destroyed, the refugees prepare to sail home to the Isles, their ships filled with barrels of fresh ink.
+In **Port in a Storm**, [[Venture]] asks the StoryWeaver to sneak into the Port, clear a ship of InkDrinkers, and take charge of it. In **Creature Comforts**, the StoryWeaver ferries the refugees to safety on the mainland. The last barrels of ink arrived at the Port months ago, and the trail leads on to the Ink Well and [[The BlotWorks]]. When the Not Loom is destroyed, the refugees prepare to sail home to the Isles, their ships filled with barrels of fresh ink.
 
 ---
 
