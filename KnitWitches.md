@@ -6,7 +6,7 @@ The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven 
 
 Origins only guessed at, they are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. It is told that of all their magic, patience is the greatest of them.
 > "_The world is not saved with one great stitch, but by the willingness to keep stitching._" <br >
-- Pandora PinCushion - KnitWitch of the ClothBorn Coven
+- Pandora PinCushion - KnitWitch of the Clothborn Coven
 
 There is many a saying about what it means to meet a KnitWitch, passed down through the generations of Threadlings - <br >
 > "_To see a KnitWitch is to be mended in ways you did not know you were torn._" <br >
@@ -22,20 +22,20 @@ KnitWitches craft magic from the three Sacred Threads - Memory, Imagination, and
 
 **Memory** <br >
 > "_A memory wants knitting just so, love! Too tight and it stops being the day you had and starts being the day you wish you'd had. That's how truth turns into a tale, and a tale into a lie you've grown fond of. But knit it too loose and it sags - drops a name here, a face there, till you go looking for the detail in the day and find you recall only the weather, and usually rain at that. No...a good memory holds its shape and still has give. Snug enough to keep the warmth of it, slack enough that you can turn it over of an evening and find some small thing in it you hadn't noticed before. A good memory, girl, is a memory still growing - one you can climb back into and find it has grown to fit you._" <br >
-- Rosa RememberRight - KnitWitch of the ClothBorn Coven. <br >
+- Rosa RememberRight - KnitWitch of the Clothborn Coven. <br >
 From a rare interview found in Ella InkleWell's column of 'The Common Thread' newspaper.
 
 Memory is the first yarn on every KnitWitch's needles, the long, steady thread a mend hangs from. It is Once's thread, laid down as warp at the beginning of the Great Weave, and it asks for Once's patience. A witch knitting with Memory is not recording what happened so much as holding it in shape, so that a Threadling can return to it and find it still true. Pull it too tight and the memory sets hard, fixed in a shape it never really had. Leave it too slack and the details drop through the stitches one by one, until only the weather is left. Every mend the coven makes begins here, because a thing cannot be made whole again until someone remembers what whole looked like. Of the four disciplines, Seam Sight draws on Memory most deeply, and every apprentice's first lesson is a Memory lesson: knit back a single ordinary afternoon, and knit it so it stays.
 
 **Imagination** <br >
 > "_Oh, anyone can dream up a stitch, petal. Dreaming's the easy bit. That's just the fluff off the dandelion. The trick is the twist. You take a lovely wild idea and you give it just enough turn to hold, and not a hair more, or you've wrung all the wonder out of it and knitted yourself a very sensible sock. Too little twist, mind, and it looks grand on the needles and falls to fluff the first time anyone leans on it. I've knitted bridges like that. Pretty as a promise, and about as safe to stand on. No...a good imagining is one you can put your whole weight on and still be surprised by._" <br >
-- Fliss FancyFloss - KnitWitch of the ClothBorn Coven
+- Fliss FancyFloss - KnitWitch of the Clothborn Coven
 
 Imagination is the thread the KnitWitches cast on with. It is If's thread, spun out of nothing but the question *what if?*, and it is the only yarn that can make something where there was nothing: a future cast on where none was coming, a door knitted into a wall, a way out of a story that had closed. Where Memory holds a thing to what it was, Imagination lets it become what it might be, and no mend can be made without it, for a Mender must picture the whole before she can coax the broken back towards it. It is also the most wayward thread in the basket. Knitted without enough twist, an imagining looks splendid and holds nothing, and apprentices learn early that a mend made of pure wishing will come undone the first time it is truly needed. The eldest witches say the art is to imagine the way If spins: freely at first, then with just enough twist to hold, and knowing when to stop turning.
 
 **Spirit** <br >
 > "_You can't knit Spirit on your own, child. Folk try. They sit up all night with it, pulling and pulling, and wonder why it won't come. Spirit's a weft thread. It only holds once it's passed across to somebody. Let it have its own way, mind, and it'll run off with the pattern. I once saw a warming charm grow so fond of a house it wouldn't let the family leave. So you keep a hand on it, gentle, and you let it go where it's going. Towards someone else. It always goes towards someone else._" <br >
-- Elda EverPurl - Eldest of the ClothBorn Coven
+- Elda EverPurl - Eldest of the Clothborn Coven
 
 Spirit is the thread that binds, and the only one a KnitWitch cannot knit alone. It is Ever's thread, the weft that crosses from one life to another, and it lives not in any single stitch but in what passes between them: care given, company kept, a seat by the fire offered to someone who has come apart at the seams. The coven works it into every ward and every parting gift, which is why a KnitWitch's scarf is never only a scarf. It carries the warmth of the one who knitted it to the one who wears it. Spirit is the most alive of the three threads, and so the most wilful. Worked too hard, it takes on a will of its own: a comfort that will not let go, a loyalty that has forgotten what it was loyal to, a ward so devoted that it keeps friends out along with the cold. For this reason WeftWards and Purl Power lean on it most, and the eldest witches teach that Spirit must be held lightly, kept moving, and always passed on.
 
@@ -82,12 +82,12 @@ The KnitWitches and the Eternal Loom are often spoken of as rivals, and they are
 ## Connections
 
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
-- [[ClothBorn Coven]] - the house of the High KnitWitches
+- [[Clothborn Coven]] - the house of the High KnitWitches
 - [[Threadlings]] - the people of Threadbare
 - [[Once]] - the FirstSpun of Memory, the Weaver
 - [[If]] - the FirstSpun of Imagination, the Spinner
 - [[Ever]] - the FirstSpun of Spirit, the Binder
-- [[Noria NeedleNest]] - High KnitWitch of the ClothBorn Coven
+- [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
 
 ---
 
