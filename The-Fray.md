@@ -22,7 +22,7 @@ Of all the Fray, three were woven with a purpose beyond hunger. Null made an ene
 | [[If]] | Imagination | **Not** | [[InkDrinkers]] | The ink, and the Inklings in it, so that no new idea ever reaches the page |
 | [[Ever]] | Spirit | **Never** | [[Storyvores]] | The stories that already exist, so that no one can read them and be inspired to a better life and a better future |
 
-The Void is drawn to absence: wherever Memory, Imagination or Spirit go missing, wherever culture, stories, connection, community and care are no longer passed on. These three were woven to make that absence faster. The rest of the Fray, the Dream Hunters, the Woeverns and their kind, each serve the same end in their own way.
+The Void is drawn to absence: wherever Memory, Imagination or Spirit go missing, wherever culture, stories, connection, community and care are no longer passed on. These three were woven to make that absence faster.
 
 For contributors, this explains why Null made them. It does not change where, why or how they are met in the game.
 
@@ -45,10 +45,6 @@ They share a few habits:
 **[Storyvores](Storyvores).** Savage, goblin-like pack hunters, made almost entirely of mouth and belly, who roam the frayed roads in chattering, hungry packs. They devour stories in any form, spoken, sung, painted, half-remembered, briefly imagined. Dangerous in numbers, cowardly alone. Five kinds are known: Gnashers, Nippers, Gulpers, Bloaters and Gobblers. *Favourite hunger: Spirit.*
 
 **[Smudgers](Smudgers).** Oily, slug-like creatures of the BlotWorks, woven on the Not Loom, that leap at travellers to smudge them out and smear writing past reading. Driven off by water. *Favourite hunger: Imagination, in the form of clarity.*
-
-**Dream Hunters.** Stalkers of metaphor and imagination, most notorious in [the Allegory Abyss](The-Allegory-Abyss), where they strip the poetry from the canyon walls stanza by stanza. *Favourite hunger: Imagination, in the form of dream and metaphor.*
-
-**[Woeverns](Woeverns).** Long, low, wyvern-like creatures of drooping grey felt, first named in the tellings of [HemsHollow](HemsHollow), who breathe a grey mist of woe until nothing seems worth the bother. *Favourite hunger: Spirit.*
 
 ## Standing Against the Fray
 
@@ -82,7 +78,6 @@ Follow the [Naming Conventions](Naming-Conventions): Fray names should be compou
 - [[MemoryMoths]] - Null's creatures that eat memory
 - [[InkDrinkers]] - Null's creatures that drain ink
 - [[Storyvores]] - Null's creatures that devour stories
-- [[Woeverns]] - Null's creatures that breathe woe
 - [[The Allegory Abyss]] - the canyon of poetry and prose
 - [[Frays End]] - the last bastion of hope against the Void
 - [[Hushrooms]] - watchful fungi that warn of danger
