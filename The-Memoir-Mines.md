@@ -7,11 +7,11 @@ The Memoir Mines burrow deep beneath the bones of Threadbare - a labyrinth of tu
 | | |
 |---|---|
 | **Type** | Region (underground) |
-| **Location** | Deep beneath the world, its main entrance below [[LinenVille]] |
+| **Location** | Deep beneath the world, its main entrance below [[LinenVille]], its oldest shafts in the rock of [[The Remnant Realms]] |
 | **Core Thread** | Memory |
 | **Patron** | [[Once]] |
 | **Residents** | The Delvers, miners of memory; [[MemoryMoths]] |
-| **Fortress** | [[The Tacet Tower]], in the Forgotten Village, home of the None Loom |
+| **Fortress** | [[The Tacet Tower]], in the Forgotten Village beneath the Remnant Realms, home of the None Loom |
 | **Notable places** | The Upper Galleries, the Lantern Rows, the Forgotten Village, the Deep Seams |
 | **Themes** | Memory, Loss, Remembrance, Neglect, Recovery |
 
@@ -31,7 +31,7 @@ Long, straight tunnels where the old Delvers hung a lantern for every life they 
 
 ### The Deep Seams
 
-The oldest shafts in the Mines, which no Delver has entered in living memory. The veins down here hold the memories of the very first Threadlings, so old that they hum faintly in the rock. Few have seen them. Fewer still have come back up with anything to say about them, except that it is very quiet, and that something down there remembers them.
+The oldest shafts in the Mines, which no Delver has entered in living memory. They were dug by the people of [[The Remnant Realms]], the first Delvers, and run deep into the rock of the Realms' largest floating islands. The veins down here hold the memories of the very first Threadlings, so old that they hum faintly in the rock. Few have seen them. Fewer still have come back up with anything to say about them, except that it is very quiet, and that something down there remembers them.
 
 ---
 
@@ -61,7 +61,7 @@ In the Mines, the MemoryMoths are something close to custodians, thinning out me
 
 ## The Forgotten Village
 
-Somewhere in the Mines, halfway between the Lantern Rows and the Deep Seams, lies a village that has been forgotten twice over: by the people who lived there, and by everyone who might have remembered them. It was the Delvers' own village, and the bells of its tower, [[The Tacet Tower]], once rang through every tunnel to signal the start and end of each shift. Its name has vanished from every road sign and every account, and its gates have stayed sealed for as long as its name has been lost. The Delvers say its stories are still down there, scattered through the tunnels, and that if anyone ever told them all again, matching every name to its deeds and places, the village's name could be spoken aloud, and its gates would open.
+Deep in the Deep Seams, beneath the fallen city of [[The Remnant Realms]], lies a village that has been forgotten twice over: by the people who lived there, and by everyone who might have remembered them. It was the village of the first Delvers, the Remnant people, and the bells of its tower, [[The Tacet Tower]], once rang through every tunnel to signal the start and end of each shift. Its name has vanished from every road sign and every account, and its gates have stayed sealed for as long as its name has been lost. The Delvers say its stories are still down there, scattered through the tunnels, and that if anyone ever told them all again, matching every name to its deeds and places, the village's name could be spoken aloud, and its gates would open.
 
 Null has hidden the None Loom in the Tacet Tower, in the one place no one would think to look (see [[The Denial Looms]]).
 
@@ -69,7 +69,7 @@ Null has hidden the None Loom in the Tacet Tower, in the one place no one would 
 
 ## In the Threadbare Plot
 
-The Memoir Mines lie on the road to the None Loom in the [[Threadbare Plot]]. Guided by the LoomWarden [[Echo]], the StoryWeaver enters through [[LinenVille]], and relights the tunnels by discovering and retelling the stories of the Threadlings of *Threadbare*, matching names to deeds and places. This restores the name of the Forgotten Village and opens its long-sealed gates. Inside, the StoryWeaver finds the None Loom in the Tacet Tower, guarded by swarms of MemoryMoths, and retreats to prepare, learning the combinations of notes that deter MemoryMoths in [[The Song Sanctuaries]] and earning the ChimeStones at the [[Performance Playa]], before returning to climb the Tower. A page of [[The Unbound Book]] also lies somewhere in the Mines.
+The Memoir Mines lie on the road to the None Loom in the [[Threadbare Plot]]. Guided by the LoomWarden [[Echo]], the StoryWeaver follows the Ruined Road into [[The Remnant Realms]] and descends into the Deep Seams, relighting the tunnels by discovering and retelling the stories of the Remnant people, matching names to deeds and places. This restores the name of the Forgotten Village and opens its long-sealed gates. Inside, the StoryWeaver finds the None Loom in the Tacet Tower, guarded by swarms of MemoryMoths, and retreats to prepare, learning the combinations of notes that deter MemoryMoths in [[The Song Sanctuaries]] and earning the ChimeStones at the [[Performance Playa]], before returning to climb the Tower. A page of [[The Unbound Book]] also lies somewhere in the Mines.
 
 ---
 
@@ -86,7 +86,8 @@ The Memoir Mines lie on the road to the None Loom in the [[Threadbare Plot]]. Gu
 
 - [[MemoryMoths]] - Null's creatures that feed on memory
 - [[LanternLichen]] - the glowing lichen that lights the tunnels
-- [[LinenVille]] - the town above the Mines, whose folded histories began down here
+- [[LinenVille]] - the town above the Mines' main entrance, whose folded histories began down here
+- [[The Remnant Realms]] - the fallen city whose people dug the Deep Seams
 - [[Echo]] - LoomWarden of Memory, who guides the StoryWeaver through the Mines
 - [[Rune]] - Keeper of the LoreQuests and Carver of Memory, child of Once
 - [[Once]] - the FirstSpun of Memory, the Weaver
