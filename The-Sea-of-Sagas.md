@@ -71,7 +71,7 @@ When a Weft Wind suddenly turns about without warning, sailors call it a *Plot T
 
 The [[Imagine Isles|The Imagine Isles]] are the Sea of Sagas' most famous and most mysterious passengers. Sailors call them *If's Scraps*, the offcuts of a world If is still deciding on, and say they must have been washed out to the Tattered Hem on some great tide at the very beginning of the Great Weaving.
 
-The Isles can only be reached by sea, and the only passage there is aboard the Ferries of Fable (see below), whose Tideteller captains will take a StoryWeaver out and back, though most will warn them to hold on tight when crossing a Cliffhanger, and never, ever to wish for anything out loud on the way. The ferries dock at [[The Port of Possibility]], the great harbour of the Isles. The Dev Archipelago, a small, separate group of islands within the Isles dedicated to game development education, is no exception to the rule of the sea, but its ferries land at the Selvedge Strand, the one shore of the Isles that never drifts.
+The Isles can only be reached by sea, and the only passage there is aboard the Ferries of Fable (see below), whose Tideteller captains will take a StoryWeaver out and back, though most will warn them to hold on tight when crossing a Cliffhanger, and never, ever to wish for anything out loud on the way. The ferries dock at [[The Port of Possibility]], the great harbour of the Isles, though since the Port fell to swarms of [[InkDrinkers]] no ferry has been able to dock there (see [[Threadbare Plot]]). The Dev Archipelago, a small, separate group of islands within the Isles dedicated to game development education, is no exception to the rule of the sea, but its ferries land at the Selvedge Strand, the one shore of the Isles that never drifts.
 
 The Dev Archipelago is the reason many young Threadlings first set eyes on the Isles. [[Venture]] herself, the Elder of the Isles, crosses the Sea of Sagas more often than any other Elder, and it is said she has ridden every kind of wave there is, including one Tall Tale that she swears was taller than the WeaveWatch Wale.
 
@@ -151,7 +151,7 @@ The Tidetellers have learned the only cure there is. When a boat drifts into the
 
 The Sea of Sagas is the great western sea of *Threadbare*, and the water that lies between Frays End and the Imagine Isles. It gives the world a sense of scale and adventure: the feeling that beyond the harbour wall there is always another story waiting to break.
 
-In the main narrative, the Sea of Sagas is the route to the Imagine Isles and the Dev Archipelago, and a natural setting for voyages, crossings aboard the Ferries of Fable, set pieces on the water, and encounters with the creatures of the deep. The Slack offers a gentle, sea-going form of Void threat, in which the answer is always to tell a story together.
+In the main narrative, the Sea of Sagas is the route to the Imagine Isles, and a natural setting for voyages, crossings aboard the Ferries of Fable, set pieces on the water, and encounters with the creatures of the deep. The Slack offers a gentle, sea-going form of Void threat, in which the answer is always to tell a story together.
 
 ## For Contributors
 
