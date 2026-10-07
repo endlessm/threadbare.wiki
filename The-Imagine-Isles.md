@@ -4,7 +4,7 @@
 **Location:** Adrift in the [[Sea of Sagas|The Sea of Sagas]], far to the West of Frays End, on the Tattered Hem, where the sea frays into the deep currents of the Void. <br>
 **Core Thread:** Imagination <br>
 **Patron:** If, the Spinner of What Might Be <br>
-**Notable Places:** The Dev Archipelago, the Selvedge Strand, [[The Port of Possibility]], Maybe and Maybe Manor, Cloudspun Keep, Turvy, Wishwalk, the Blank Bolts <br>
+**Notable Places:** The Dev Archipelago, the Selvedge Strand, [[The Port of Possibility]], Maybe and Maybe Manor, Cloudspun Keep, Turvy, Wishwalk <br>
 **Notable Inhabitants:** Venture (the Elder of the Isles), the Imaginary Islander, the String-Stealing Sheep <br>
 **Themes:** Imagination, Play, Wonder, Invention, Exploration <br>
 
@@ -44,7 +44,6 @@ The charted Isles include:
 - **Cloudspun Keep** - A tall, towering castle spun entirely from cloud, and home to the Isles' most ambitious dreamers. The castle has a different number of towers every morning, depending on how hard its residents imagined overnight.
 - **Turvy** - A steep, green island where the rivers flow uphill, the rain falls up, and the waterfalls spill into the sky. Visitors are advised to tie down their hats, and their tea.
 - **Wishwalk** - The island where wishes spoken aloud grow legs and walk away. Its hills are dotted with small, wandering wishes, grazing, dozing, or looking for the Threadlings who made them. Catching your own wish is harder than it sounds. They are very quick.
-- **The Blank Bolts** - Out past the charted isles, where the Void's current runs slow, drift islands that are only bare, uncut cloth. Nothing is on them yet. Venture says these are the islands no one has imagined, and that each new StoryWeaver who comes to the Isles with a new idea gives one of them its first shape.
 
 The charted Isles are not a complete list, and are not meant to be. When something new is imagined, a new island tends to drift in with it.
 
@@ -82,7 +81,7 @@ The Isles are not beyond the Void's reach, and their creatures feel it first. Wh
 
 It surprises many Threadlings that anything survives so close to the Void at all. The Observatory of the Unseen has a theory. Professor Alfeus AllPatch holds that the Void feeds on what is abandoned and forgotten, and that the Isles are almost never either. Every idea tried, every island given its first shape, and every StoryWeaver who comes to learn or play adds a fresh thread to the drift. The Isles last because they are always being imagined again.
 
-That also means the Isles are only as safe as the imagination that keeps them. An island no one imagines any more begins to fade at the edges, its colours thinning like old cloth, until it drifts out past the Blank Bolts and is gone. The Islanders say the saddest sight on the Isles is an island that everyone has simply stopped thinking about.
+That also means the Isles are only as safe as the imagination that keeps them. An island no one imagines any more begins to fade at the edges, its colours thinning like old cloth, until it drifts out past the charted isles and is gone. The Islanders say the saddest sight on the Isles is an island that everyone has simply stopped thinking about.
 
 ---
 
@@ -114,7 +113,7 @@ From the Strand, rope bridges and stepping-stone shoals lead out to the islands 
 - **Wrangler's Shoal** - Kept by the Enemy Interaction Keeper. Here the StoryWeaver learns how *Threadbare*'s creatures move and behave, including the Storyvore, the InkDrinker and the MemoryMoth, and how to slip past what cannot be befriended. Creatures from harder regions of *Threadbare* are kept here so that StoryWeavers can learn their ways somewhere safe before meeting them somewhere that isn't.
 - **The Tangle** - A small, windswept isle where the lessons of the others are knotted together, and a StoryWeaver learns to grapple and repel at once.
 
-When a new thread of *Threadbare*'s making is discovered, a new island tends to drift in from the Blank Bolts to join the Archipelago.
+When a new thread of *Threadbare*'s making is discovered, a new island tends to drift in from beyond the charted isles to join the Archipelago.
 
 ### Learning on the Archipelago
 
@@ -164,7 +163,7 @@ The Dev Archipelago is the in-world home of *Threadbare*'s game design templates
 - **The Archipelago is the home scene of the StoryQuest Kit.** In the stripped-back kit, Frays End is not present. Contributors begin and end on the Selvedge Strand, and the StoryQuest Elder greets them when they return from their own quests.
 - **Learning guides draw on the Archipelago directly.** For example, the [Teleporter Challenge](https://endlessm.github.io/learning-guides/teleporter-challenge/#s-play) asks learners to open `teleporter_test_2`, one of Firstknot's teleporter practice scenes, copy its working teleporter into a scene of their own, and give it original art. That is the Archipelago's purpose in miniature: play it, turn the cloth, then make it yours.
 - **"Turning the cloth" is literal.** From the options menu, the debug settings include *Open Current Scene in Editor*, so any scene that catches a learner's eye can be opened and studied in Godot. *Abandon Quest* in the game menu returns the player to the Archipelago.
-- **New learning islands are welcome.** When a new mechanic, template or learning module is added to *Threadbare*, it should find a home on the Dev Archipelago, as a new quest on an existing island or as a new island drifting in from the Blank Bolts. New islands should follow the pattern of the others: a keeper with a clear voice, a storybook of practice quests, and a small bit of island character (a creature, a joke, a mystery) that makes it feel like part of *Threadbare* and not like a menu.
+- **New learning islands are welcome.** When a new mechanic, template or learning module is added to *Threadbare*, it should find a home on the Dev Archipelago, as a new quest on an existing island or as a new island drifting in from beyond the charted isles. New islands should follow the pattern of the others: a keeper with a clear voice, a storybook of practice quests, and a small bit of island character (a creature, a joke, a mystery) that makes it feel like part of *Threadbare* and not like a menu.
 
 ---
 
