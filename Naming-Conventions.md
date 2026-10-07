@@ -6,7 +6,7 @@ Threadbare names lean on the vocabulary of fabric, thread, and craft, layered ov
 
 ## Characters
 
-**KnitWitches** follow the tightest convention, established across the ClothBorn Coven:
+**KnitWitches** follow the tightest convention, established across the Clothborn Coven:
 - First names: two syllables at most, quirky, cosy, and slightly antiquated (Maud, Noria, Elda, Bram, Wick, Rosa, Marl).
 - Surnames: two joined, capitalised words drawn from haberdashery and fabric (NeedleNest, MendWell, Everpurl, Backstitch, Woolgather, RememberRight, MendMarrow), ideally alliterative or assonant with the first name.
 
@@ -20,7 +20,7 @@ Region and location names typically pair a sensory or emotional adjective with a
 
 ## Factions and Orders
 
-Faction names are usually a single evocative compound or epithet that states the group's belief or function plainly: the Observists observe, the Obscurists obscure, the WeftBorn are born to the weft, the ClothBorn Coven is born of cloth. Orders and disciplines favour a "The Order/Discipline of the ___" structure built on a sound or texture: The Order of the Humming Hem, Mend Magic, Purl Power, WeftWards, Seam Sight.
+Faction names are usually a single evocative compound or epithet that states the group's belief or function plainly: the Observists observe, the Obscurists obscure, the WeftBorn are born to the weft, the Clothborn Coven is born of cloth. Orders and disciplines favour a "The Order/Discipline of the ___" structure built on a sound or texture: The Order of the Humming Hem, Mend Magic, Purl Power, WeftWards, Seam Sight.
 
 ## Creatures and Species
 
