@@ -26,7 +26,7 @@ She is the first Elder lost to the Void in living memory. She may not be the las
 ---
 
 ## Narrative function
-Frith is not met. She is read. Her letter is the player's first deep encounter with what the Void is, and what it is not - the thesis statement of the game's worldview, delivered by someone who paid for its truth with her life. Later artifacts - Noria's historical account, AllPatch's observations, ReWeaver's case reports - are all in dialogue with what Frith wrote first.
+Frith is not met. She is read. Her letter is the player's first deep encounter with what the Void is, and what it is not - the thesis statement of the game's worldview, delivered by someone who was lost to the Void to learn its truth. Later artifacts - Noria's historical account, AllPatch's observations, ReWeaver's case reports - are all in dialogue with what Frith wrote first.
 She may surface elsewhere as a felt absence: a page from her satchel found in a derelict camp; a Wisp who once travelled with her, dimming in a corner of an inn; a villager at Parable Pass who remembers a quiet, grey-clad Elder who asked one question and left.
 
 ---
