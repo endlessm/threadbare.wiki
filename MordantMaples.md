@@ -13,7 +13,7 @@ MordantMaples are among the most useful trees in [[The Ink Well]]. Their bark ma
 
 ## Fast Colour
 
-The MordantMaple takes its name from the dyer's word: a mordant is what makes a colour bite into thread and hold. Steeped into ink, its bark makes the colour hold fast for good, which is why the KnitWitches of the [[ClothBorn Coven]], and every dyer in *Threadbare*, buy their colours from the [[InkKeepers]].
+The MordantMaple takes its name from the dyer's word: a mordant is what makes a colour bite into thread and hold. Steeped into ink, its bark makes the colour hold fast for good, which is why the KnitWitches of the [[Clothborn Coven]], and every dyer in *Threadbare*, buy their colours from the [[InkKeepers]].
 
 ## Maple-Smoke
 
