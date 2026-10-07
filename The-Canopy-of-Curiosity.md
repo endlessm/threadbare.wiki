@@ -102,6 +102,12 @@ StoryQuests are stories brought into *Threadbare* from all the other worlds, and
 - **Frays End remains the hub.** The Canopy is a destination at the Performance Playa, not a replacement for Frays End.
 - **Muse keeps the StoryQuests. Rook stages some of them.** Muse remains the StoryQuest Elder and the face of every StoryQuest submission. At the Canopy, Rook is the host who opens the curtain.
 
+## In the Threadbare Plot
+
+In the arc for the Never Loom in the [[Threadbare Plot]], Storyvores following the Obscurists' trail of stolen pages storm the night's great show, and the Canopy's audience flees across the Playa. In **The Show Must Go On**, [[Rook RagRavel]] gives the StoryWeaver a ringmaster's whip, whose crack drives Storyvores back. The StoryWeaver herds the panicked audience back through the Canopy's doors and keeps the Storyvores out, so that the show can go on. In thanks, Rook gives them a map to [[The Lost Library]].
+
+---
+
 ## For Contributors
 
 The Canopy is an open invitation to bring the stories of your own culture, community and family into *Threadbare*.
