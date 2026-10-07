@@ -18,7 +18,7 @@ The Denial Looms are the three looms Null built from the elements they stole fro
 |---|---|---|---|---|---|
 | **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] and [[Smudgers]] | [[The Ink Well]] | [[The BlotWorks]] |
 | **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Remnant Realms]] (the Memoir Mines) | [[The Keepsake]] |
-| **The Never Loom** | [[Ever]] | Ever's Shuttle | [[Storyvores]] | [[The Remnant Realms]] | [[The Lost Library]] |
+| **The Never Loom** | [[Ever]] | Ever's Shuttle | [[Storyvores]] | [[The SunSpun Sands]] | [[The Lost Library]] |
 
 ## How the Looms Were Made
 
@@ -26,7 +26,7 @@ When Knot made the first Denial and became Not, they abandoned the Eternal Loom,
 
 On the Eternal Loom, the three elements had worked together, spinning new thread, setting it in place and binding it to last. Null split them apart. Each Denial Loom has only one element, and each does only one thing, turned against the gift it came from. The Spindle that once spun every new idea now spins only hunger for ideas. The Warp Stones that once held every memory in place now hold only forgetting. The Shuttle that once carried every thread onward now carries only endings. Null weaves from the last loose fibres that drift at the edge of the Fraying, the threads the world has almost let go.
 
-Each Loom is hidden where its Denial already feels at home. *Not* hides in the Ink Well, where every new word in *Threadbare* begins. *None* and *Never* both hide in the Remnant Realms, the remains of a whole people. *None* hides beneath the fallen city, in the Forgotten Village deep in the Memoir Mines, among a people forgotten so completely that no one would think to look. *Never* hides at the city's height, in the Lost Library, among the remains of a people who did not last.
+Each Loom is hidden where its Denial already feels at home. *Not* hides in the Ink Well, where every new word in *Threadbare* begins. *None* hides in the Remnant Realms, the remains of a whole people, beneath the fallen city in the Forgotten Village deep in the Memoir Mines, among a people forgotten so completely that no one would think to look. *Never* hides in the deep desert of the SunSpun Sands, in the Lost Library, a library of endings that the shifting dunes bury and uncover, where nothing is allowed to last.
 
 ## The Not Loom: The BlotWorks
 
@@ -79,15 +79,15 @@ The None Loom stands in the watch room, its Warp Stones fixing every fibre into 
 
 *Main article: [[The Lost Library]]*
 
-*Element: Ever's Shuttle. Creatures: Storyvores. Region: the Remnant Realms.*
+*Element: Ever's Shuttle. Creatures: Storyvores. Region: the SunSpun Sands.*
 
-[[The Lost Library]] stands on the last and highest island of the Remnant Realms. It is anchored to nothing, and drifts slowly around the edge of the Realms, so that it can be reached only by the hardest chain of grapples in the region, timed for the moment the islands line up. Shelves and reading rooms broken from it drift across the sky nearby, and the StoryWeaver follows them inward, as you might follow pages blown from a book.
+[[The Lost Library]] lies half-buried in the deep desert of the SunSpun Sands, far beyond the Performance Playa, where no road runs. The dunes shift around it, burying one wing and uncovering another, so that almost no one who goes looking for it ever finds it. Only the Obscurists know the way, and their caravans, loaded with stolen endings, cross the desert and vanish into it. The StoryWeaver finds it with a map from [[Rook RagRavel]], and fights their way through it, room by room and level by level.
 
-It is a ruin: its roof half fallen, its walls cracked open to the sky. Many of its shelves hold only empty covers, spines with nothing inside, eaten hollow by Storyvores. The books that remain are written in the Remnant hand, which no one can read. Bygones drift between the stacks, and one of the Unnamed stands at the door. Inside, the Obscurists have piled the last pages they tear from books across *Threadbare*: a library of endings no one is allowed to read.
+It is a ruin: its great dome half fallen in, its halls filled with drifted sand. Many of its shelves hold only empty covers, spines with nothing inside, eaten hollow by Storyvores. The books that remain are written in a script no one can read. Inside, the Obscurists have piled the last pages they tear from books across *Threadbare*: a library of endings no one is allowed to read.
 
-The Never Loom stands in the great reading room. With every pass, Ever's Shuttle carries another ending across its warp, so that every story near it stops short. Storyvores of every kind, Gnashers, Nippers, Gulpers, Bloaters and Gobblers, spill from the Library's broken windows and out across the Realms, and defend the Library against all comers. Beneath it, coiled in the rock of the island, lies a BookWorm, still waiting for an ending.
+The Never Loom stands in the great reading room. With every pass, Ever's Shuttle carries another ending across its warp, so that every story near it stops short. Storyvores of every kind, Gnashers, Nippers, Gulpers, Bloaters and Gobblers, spill from the Library's broken windows and out across the Sands, and defend the Library against all comers. Beneath it, coiled in the bedrock under the sand, lies a BookWorm, still waiting for an ending.
 
-**The guardian** is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library. Its three heads, Mash, Gnash and Lash, each hunger for a different kind of story: spoken, written and pictured. As the fight goes on it chews through the shelves, and the Library breaks apart around the StoryWeaver. Grappling between what still stands, the StoryWeaver gathers last pages from the Obscurists' piles and turns each ending against the head that hungers for it, because a Storyvore cannot bear a tale told all the way to its end. Last of all, they piece together the Remnant people's own story, and finish it. BookBelly unravels, and every book it swallowed spills free across the Library. The finished story wakes the BookWorm, which opens a WormHole straight home to Frays End.
+**The guardian** is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library. Its three heads, Mash, Gnash and Lash, each hunger for a different kind of story: spoken, written and pictured. As the fight goes on it chews through the shelves, and the Library breaks apart around the StoryWeaver. Grappling between what still stands, the StoryWeaver gathers last pages from the Obscurists' piles and turns each ending against the head that hungers for it, because a Storyvore cannot bear a tale told all the way to its end. Last of all, they piece together the Library's own story, and finish it. BookBelly unravels, and every book it swallowed spills free across the Library. The finished story wakes the BookWorm, which opens a WormHole straight home to the EverLasting Library in Frays End.
 
 ## The Denial Looms and the StoryWeaver
 
@@ -107,7 +107,7 @@ In the [[Threadbare Plot]], each Denial Loom is the goal of one of the three arc
 - [[Null]] - who built them
 - [[The Eternal Loom]] - the loom their elements were stolen from
 - [[The Fray]] - the creatures woven on them
-- [[The Ink Well]] and [[The Remnant Realms]] - where they are hidden (the None Loom deep in [[The Memoir Mines]])
+- [[The Ink Well]], [[The Remnant Realms]] and [[The SunSpun Sands]] - where they are hidden (the None Loom deep in [[The Memoir Mines]])
 - [[The BlotWorks]], [[The Keepsake]] and [[The Lost Library]] - the three fortresses
 - [[The Undoing of Knot]] - how Null came to steal the elements
 - [[Threadbare Plot]] - the StoryWeaver's journey to destroy them
