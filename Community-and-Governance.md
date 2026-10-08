@@ -99,6 +99,9 @@ All pull requests are merged using **Squash and merge**. The PR title and descri
 - Use [[Reviewing a StoryQuest submission]] to check PRs before escalating to maintainers
 - See [[Making a StoryQuest|Creating a StoryQuest]] for the full learner journey
 
+### Releasing, updating addons, etc
+- [[Maintainers Hub]]
+
 ---
 
 ## Contributed Work
