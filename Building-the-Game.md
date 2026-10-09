@@ -38,7 +38,7 @@ Before contributing, read these essential documents:
 ### Coding Style
 - GDScript source code follows the [GDScript style guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)
 - Style is enforced via `gdlint` and `gdformat` from [godot-gdscript-toolkit](https://github.com/Scony/godot-gdscript-toolkit) on every PR
-- Use [pre-commit](https://pre-commit.com/) to run these checks locally before submitting
+- Use [[prek|Contributing#coding-style]] to run these checks locally before submitting
 
 ### Godot Conventions
 Key conventions used in the Threadbare project (full details in [[Contributing]]):
