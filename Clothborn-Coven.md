@@ -1,7 +1,7 @@
 See also: [[KnitWitches]] · [[Noria NeedleNest]] · [[Maud MendWell]] · [[The Eternal Loom]] · [[Frays End]] · [[The Legacy of Bobbin Blench]]
 
 > "_A coven is not a building, dear. It is a promise that someone will always be awake when you knock._"  <br >
-—-Noria NeedleNest - High KnitWitch of the Clothborn Coven
+—Noria NeedleNest - High KnitWitch of the Clothborn Coven
 
 ---
 
