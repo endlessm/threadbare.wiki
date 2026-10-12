@@ -63,7 +63,7 @@ The Dyers are a family trade as old as the mills. They mix their colours from pl
 
 The rinse water runs off the walls in little stone channels and down into the Long Warp, so that for a stretch below the town the river runs in ribbons of colour. Threadlings call it the Rainbow Reach, and say you can tell what the Dyers are working on that week just by looking at the water.
 
-Only once a bolt has been dyed, rinsed and dried on the Drying Lines is it ready for Bolt Day, and for the market towns beyond.
+Only once a bolt has been dyed, rinsed and dried on the Drying Lines is it ready for First Fold, and for the market towns beyond.
 
 > "The weavers give it strength. The river gives it patience. We give it something to say." <br>
 -- Maddie MadderMoss - Master Dyer of the Walls
@@ -88,7 +88,7 @@ You hear WeaveWater long before you see it. From dawn to dusk the looms clatter,
 
 Every WeaveWater family weaves its own pattern, a signature in cloth passed down from one generation to the next. Patchlings learn to weave their own name into their family pattern before they can write it. A WeaveWater blanket in any home in *Threadbare* will tell you exactly which family made it, if you know how to read it.
 
-### Bolt Day
+### First Fold
 
 Once a season, the finished, dyed cloth of WeaveWater is rolled into bolts, loaded onto barges and sent down the Long Warp to Frays End and beyond. The whole town turns out on the banks to wave it off, and there is singing, and there are far too many pies. Most of the cloth in *Threadbare* began its life as a WeaveWater bolt.
 
@@ -124,7 +124,7 @@ A StoryWeaver cannot be called by one Threadling alone, however great their need
 
 A StoryWeaver wakes carrying a little of everyone who called for them. This is why no two StoryWeavers are ever alike, and why every one of them feels, without quite knowing why, that they owe something to people they have never met.
 
-So every [[StoryWeaver]] in history was made in WeaveWater, and not one of them has ever stayed. They are sewn in the Summoning Square and sent out to wherever they were called from, and the town waves them off from the banks of the Long Warp, as it waves off the cloth on Bolt Day. WeaveWater makes heroes for everyone else, and says goodbye at the door.
+So every [[StoryWeaver]] in history was made in WeaveWater, and not one of them has ever stayed. They are sewn in the Summoning Square and sent out to wherever they were called from, and the town waves them off from the banks of the Long Warp, as it waves off the cloth on First Fold. WeaveWater makes heroes for everyone else, and says goodbye at the door.
 
 ---
 
@@ -138,7 +138,7 @@ As the Fraying crept closer, the towns downriver fell quiet one by one, and the 
 
 The Void took almost all of WeaveWater, but not the Summoning Square. Before they left, the last Threadlings of WeaveWater remembered the oldest custom they had. For the first time in its history, WeaveWater hung a Calling Cloth for itself.
 
-Each of them stitched in a scrap of something they owned, or donated an old object: a half-woven house pattern, a Patchling's name only half learned, a Bolt Day song with no last verse, and among them a button, a thimble and a needle. Tibb TwillTwist carried the cloth across the Summoning Square to the Sacred Sewing Machine. Wist WishWeaver, the town's resident KnitWitch, began the long ritual, and kept watch all night as the machine thrummed through its work.
+Each of them stitched in a scrap of something they owned, or donated an old object: a half-woven house pattern, a Patchling's name only half learned, a First Fold song with no last verse, and among them a button, a thimble and a needle. Tibb TwillTwist carried the cloth across the Summoning Square to the Sacred Sewing Machine. Wist WishWeaver, the town's resident KnitWitch, began the long ritual, and kept watch all night as the machine thrummed through its work.
 
 The StoryWeaver of this story was sewn from WeaveWater's last loose ends, and woke to a world in peril. With the button, the thimble and the needle, they set out for Frays End, guided by [[Tess TreadleFoot]], the town's young runner, who knows every path out of WeaveWater. Wist stayed behind with the Sacred Sewing Machine. See [[Threadbare Plot]].
 
@@ -151,7 +151,7 @@ The StoryWeaver of this story was sewn from WeaveWater's last loose ends, and wo
 
 - **[[Wist WishWeaver]]** - The resident KnitWitch of WeaveWater, who tends the Sacred Sewing Machine. She ran the ritual that sewed the StoryWeaver, and kept watch through the night.
 - **Mabel MillRace** - Keeper of the Summoning Square, who knew the story behind every Calling Cloth on its walls. Her family kept the Mill Race clear for generations before her.
-- **Ossie OverShot** - Bargemaster of Bolt Day, who has steered more cloth down the Long Warp than anyone alive, and says so. Born in the Overshot Mills, and named for them.
+- **Ossie OverShot** - Bargemaster of First Fold, who has steered more cloth down the Long Warp than anyone alive, and says so. Born in the Overshot Mills, and named for them.
 - **Maddie MadderMoss** - Master Dyer of the Walls, whose hands have been stained a different colour every day of her life. She knows every pattern the Dyers have ever made, and has never written one down.
 - **Tibb TwillTwist** - The Patchling who carried the last Calling Cloth through the square.
 - **[[Tess TreadleFoot]]** - The town's young runner and errand-weaver, named for the loom's foot pedal, who knows every path out of WeaveWater. She guides the StoryWeaver on the perilous path to Frays End.
@@ -188,7 +188,7 @@ Open threads to settle as the entry firms up:
 - [[StoryWeaver]] - sewn in the Summoning Square, every one of them
 - [[Threadbare Plot]] - which begins in WeaveWater
 - [[LinenVille]] - upriver neighbours and fond rivals, who spin what WeaveWater weaves
-- [[Frays End]] - where WeaveWater's bolts were carried on Bolt Day
+- [[Frays End]] - where WeaveWater's bolts were carried on First Fold
 - [[The EverLasting Library]] - where the Sacred Sewing Machine rests after the Summons for a StoryWeaver
 - [[The Fraying]] - the frayed edge of the world where WeaveWater stands
 - [[The Void]] - which came to WeaveWater by neglect
