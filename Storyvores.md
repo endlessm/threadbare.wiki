@@ -79,7 +79,7 @@ Larger Storyvores that get about by bouncing, round and heavy as a full sack. A 
 
 ### Bloaters
 
-Bloaters cannot stop eating. They gorge on story after story until they swell up like balloons, then drift, wobbling, towards anyone with more stories to give. When a Bloater gets too close to an unwary StoryWeaver, it explodes with a great bang, in a shower of half-eaten words and scraps of story. A StoryWeaver caught in the blast unravels, and is rewoven by the KnitWitches to try again. The Bloater is left a small, sheepish, deflated thing that scurries off to start eating again. A careful StoryWeaver keeps their distance, and a clever one lures a Bloater into exploding where the blast will do some good, such as knocking down a stuck bridge or blowing open a jammed door.
+Bloaters cannot stop eating. They gorge on story after story until they swell up like balloons, then drift, wobbling, towards anyone with more stories to give. When a Bloater gets too close to an unwary StoryWeaver, it explodes with a great bang and is unwoven, bursting into fragments of cloth and a flurry of scattered pages: every book it has swallowed and every page it has consumed, along with half-eaten words and scraps of story, flung far and wide around the blast. A StoryWeaver caught in the blast unravels, and is rewoven by the KnitWitches to try again. A careful StoryWeaver keeps their distance, and a clever one lures a Bloater into exploding where the blast will do some good, such as knocking down a stuck bridge or blowing open a jammed door.
 
 ### Gobblers
 
