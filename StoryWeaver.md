@@ -12,7 +12,7 @@ Every StoryWeaver is made in the Summoning Square of [[WeaveWater]], on the Sacr
 
 Every other being in *Threadbare* was woven. A StoryWeaver is sewn, pieced together from the world as it already is, and carries a little of everyone who called for them. This is why no two StoryWeavers are ever alike, and why every one of them feels, without quite knowing why, that they owe something to people they have never met. Every StoryWeaver is sewn in WeaveWater, and not one of them stays.
 
-The StoryWeaver of the [[Threadbare Plot]] was sewn from the last loose ends of WeaveWater itself, in the Summons for a StoryWeaver, while the KnitWitch [[Wist WishWeaver]] kept watch, and woke to a world in peril.
+The StoryWeaver of the [[Threadbare Plot]] was sewn from one great Calling Cloth, stitched together in WeaveWater from Calling Cloths sent by towns all across *Threadbare*, in the Summons for a StoryWeaver, while the KnitWitch [[Wist WishWeaver]] kept watch, and woke to a world in peril.
 
 The Elders remember every StoryWeaver there has ever been, and keep their stories. They are careful never to tell a new StoryWeaver that they are like any of the others, because they never are.
 
