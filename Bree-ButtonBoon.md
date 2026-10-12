@@ -41,11 +41,12 @@ Bree calls her collection the Archive, though never within earshot of the EverLa
 Among the Threadlings of Frays End it is widely believed that as long as Bree keeps a button, its story cannot be fully lost to the Void. Whether this is true, or simply a comfort people tell each other, no one has proven. The Observatory of the Unseen has noted, without drawing conclusions, that Void Creep seems reluctant to follow her.
 
 Notable Buttons (as told by Bree)
-**The Lantern Button**. A small brass button, still faintly warm, said to have come from the coat of the last lamplighter of [LoomLit](https://github.com/endlessm/threadbare/wiki/LoomLit) on the night the first lights failed.
-**The Starched Button**. A perfectly white button from [LinenVille](https://github.com/endlessm/threadbare/wiki/LinenVille), traded by a resident who asked Bree not to tell anyone where it came from. She hasn't. She has told everyone it came from LinenVille, which she maintains is not the same thing.
-**The Wandering Button**. A toggle of pale bone, said by some to have come from the coat of one of Willomena WanderWeave's missing expedition crew in the Mythical Meadows. Bree will neither confirm nor deny this, and changes the subject to the weather.
-**The Chimney Button**. A small azure button, left on [[Maud MendWell]]'s doorstep by a caller, taken by a RagPie before Maud could fetch it in, and recovered from a nest by a Patchling who refuses to say whose chimney it was. Bree considers it the only button in the Archive to have been paid, stolen and traded in a single week.
-The Brown Button. The single four-hole button on the front of her own coat. Not for sale. Not for discussion.
+
+- **The Lantern Button**. A small brass button, still faintly warm, said to have come from the coat of the last lamplighter of [LoomLit](https://github.com/endlessm/threadbare/wiki/LoomLit) on the night the first lights failed.
+- **The Starched Button**. A perfectly white button from [LinenVille](https://github.com/endlessm/threadbare/wiki/LinenVille), traded by a resident who asked Bree not to tell anyone where it came from. She hasn't. She has told everyone it came from LinenVille, which she maintains is not the same thing.
+- **The Wandering Button**. A toggle of pale bone, said by some to have come from the coat of one of Willomena WanderWeave's missing expedition crew in the Mythical Meadows. Bree will neither confirm nor deny this, and changes the subject to the weather.
+- **The Chimney Button**. A small azure button, left on [[Maud MendWell]]'s doorstep by a caller, taken by a RagPie before Maud could fetch it in, and recovered from a nest by a Patchling who refuses to say whose chimney it was. Bree considers it the only button in the Archive to have been paid, stolen and traded in a single week.
+- **The Brown Button**. The single four-hole button on the front of her own coat. Not for sale. Not for discussion.
 
 ### RagPie Buttons
 
