@@ -1,5 +1,7 @@
 Frays End is the last bastion of hope against the ever-encroaching Void - the final vigil at the centre of what remains, where every street, rooftop, and chimney leans gently inward, as if the place itself is holding its breath. Here the Elders keep watch over the Eternal Loom, the KnitWitches stitch the days back together, and weather still passes like a proper, decent thing. For the StoryWeaver, Frays End is home base and heartbeat: the recurring hub where time moves on, where allies gather, and where every quest both begins and ends. So long as Frays End holds, the story is not yet over.
 
+[[RagPies]] are everywhere in Frays End, and no washing line in the city is entirely safe from them. When a mischief of RagPies settles on the rooftops of a quiet lane, the Threadlings know to put the kettle on, because [[Maud MendWell]]'s cottage is usually not far behind.
+
 ---
 
 ## Connections
@@ -12,5 +14,6 @@ Frays End is the last bastion of hope against the ever-encroaching Void - the fi
 - [[Maud MendWell]] - solitary KnitWitch
 - [[Yearn]] - Keeper of What Is Missed, child of Once
 - [[Woal WickWeaver]] - Lamplighter of Frays End
+- [[RagPies]] - the mischievous rag birds of its rooftops and washing lines
 - [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[Threadbare Plot]] - the main story of the game
