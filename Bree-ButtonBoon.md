@@ -42,9 +42,17 @@ Among the Threadlings of Frays End it is widely believed that as long as Bree ke
 
 Notable Buttons (as told by Bree)
 **The Lantern Button**. A small brass button, still faintly warm, said to have come from the coat of the last lamplighter of [LoomLit](https://github.com/endlessm/threadbare/wiki/LoomLit) on the night the first lights failed.
-**The Starched Button**. A perfectly white button from [LinenVille](https://github.com/endlessm/threadbare/wiki/Linenville), traded by a resident who asked Bree not to tell anyone where it came from. She hasn't. She has told everyone it came from LinenVille, which she maintains is not the same thing.
+**The Starched Button**. A perfectly white button from [LinenVille](https://github.com/endlessm/threadbare/wiki/LinenVille), traded by a resident who asked Bree not to tell anyone where it came from. She hasn't. She has told everyone it came from LinenVille, which she maintains is not the same thing.
 **The Wandering Button**. A toggle of pale bone, said by some to have come from the coat of one of Willomena WanderWeave's missing expedition crew in the Mythical Meadows. Bree will neither confirm nor deny this, and changes the subject to the weather.
+**The Chimney Button**. A small azure button, left on [[Maud MendWell]]'s doorstep by a caller, taken by a RagPie before Maud could fetch it in, and recovered from a nest by a Patchling who refuses to say whose chimney it was. Bree considers it the only button in the Archive to have been paid, stolen and traded in a single week.
 The Brown Button. The single four-hole button on the front of her own coat. Not for sale. Not for discussion.
+
+### RagPie Buttons
+
+> "A button nobody misses is just a small round thing. A RagPie button, now, somebody went looking for that." <br>
+-- Bree ButtonBoon
+
+Bree is fond of [[RagPies]], which most of Frays End finds very suspicious in a button trader. To Bree, a button taken by a RagPie is the most storied button there is, because somebody missed it and somebody went looking. She keeps such buttons in a pocket of their own, deep in the lining of her coat, which she calls the Mischief, and she pays handsomely for any button brought back down from a RagPie nest, as long as the climber tells her what else they found up there. She points out, often, that she will never take the last button holding someone together, and that a RagPie will take it without a second thought, which is exactly why she likes them.
 
 ## The Scholar
 
@@ -116,6 +124,8 @@ Dr. Hester HookenEye, researcher at the [Observatory of the Unseen](https://gith
 - [[The Mythical Meadows]] - home of the myths and folklore of other worlds
 - [[The Lucent Lakes]] - the lost lakes where the Void was born
 - [[The Memoir Mines]] - the deep tunnels of memory
+- [[RagPies]] - the mischievous rag birds whose stolen buttons fill the Mischief
+- [[Maud MendWell]] - the KnitWitch whose doorstep buttons the RagPies covet
 
 ---
 
