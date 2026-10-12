@@ -15,7 +15,7 @@ Tess TreadleFoot is the young runner of WeaveWater: the Threadling who carried m
 
 ## In the Threadbare Plot
 
-When the StoryWeaver is sewn in the Summoning Square, Tess is one of the last Threadlings left in WeaveWater. In **Journey to Frays End**, she guides the newly sewn StoryWeaver along the perilous path to Frays End, through a world already fraying at the edges (see [[Threadbare Plot]]). [[Wist WishWeaver]] stays behind in WeaveWater, keeping watch over the Sacred Sewing Machine.
+When the StoryWeaver is sewn in the Summoning Square, Tess is the obvious choice to show them the way. In **Journey to Frays End**, she guides the newly sewn StoryWeaver along the perilous path to Frays End, through a world already fraying at the edges (see [[Threadbare Plot]]). [[Wist WishWeaver]] stays behind in WeaveWater, keeping watch over the Sacred Sewing Machine.
 
 ---
 
