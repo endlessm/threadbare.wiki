@@ -51,7 +51,7 @@ The Coven is made up of close-knit circles, each a workshop, a family, and a war
 | Name | Role |
 |---|---|
 | [[Noria NeedleNest]] | High KnitWitch of the Clothborn Coven |
-| Elda EverPurl | Eldest of the Coven; keeper of Purl Power |
+| Elsa EverPurl | Eldest of the Coven; keeper of Purl Power |
 | Marl MendMarrow | The finest living Mender |
 | Bram BackStitch | WeftWarden; keeper of the Coven's own wards |
 | Wick WoolGather | The Coven's foremost Seam-seer |
