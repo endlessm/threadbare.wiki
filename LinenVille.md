@@ -26,6 +26,8 @@ The town is laid out like a well-kept linen cupboard. Streets run straight, corn
 
 Beyond the last houses lie the Bleaching Greens, wide pressed-flat fields where freshly woven linen is laid out on the grass to whiten in the sun. From a distance the Greens look like a patchwork with every patch the same colour. Further out still, the FoldFlax fields ripple blue in flower season, the only real colour for miles, and the Linenvillians rather wish they didn't.
 
+Acres of white linen left out on the grass make the Bleaching Greens the favourite haunt of the [[RagPies]], and no town in *Threadbare* loses more pillowcases to them. The Linenvillians keep a careful tally of every one, which only makes it worse.
+
 ---
 
 ## The Linenvillians
@@ -111,3 +113,4 @@ LinenVille is a Memory settlement with a Spirit problem. Where [LoomLit](LoomLit
 - [LoomLit](LoomLit) - the other settlement that stopped passing things on
 - [Naming Conventions](Naming-Conventions) - LinenVille as a settlement name
 - [[FoldFlax]] - the blue-flowering flax of the fields
+- [[RagPies]] - the rag birds who raid the Bleaching Greens
