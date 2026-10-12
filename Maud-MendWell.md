@@ -11,6 +11,8 @@ Knock twice on the door and leave a single, shiny button of indigo or azure. By 
 
 Maud is counted among the solitary KnitWitches - those bound to no circle. The Clothborn Coven neither claims nor disowns its wanderers; the High KnitWitch, Noria NeedleNest, is said only to believe that "_some threads are meant to run loose_."
 
+Weft may chase the [[RagPies]] off the washing line, but she has never managed to keep them off the roof. Wherever Maud's cottage is about to appear, a mischief of RagPies gets there first, gathering on the rooftops the evening before, drawn by the shiny buttons that callers leave on her step. By morning there is usually a single RagPie sitting on her chimney pot, as if it had been there all along. Maud has never minded. She says a RagPie on the chimney is the cottage's way of telling the neighbours it has arrived, and the Threadlings who know her have learned that when a mischief settles on the rooftops of a quiet lane, it is worth putting the kettle on.
+
 <img width="512" height="512" alt="pixel-art-2x-1784291082938" src="https://github.com/user-attachments/assets/52978430-81a2-43cb-b1b4-d2c8b67e1f38" />
 
 ---
@@ -23,3 +25,4 @@ Maud is counted among the solitary KnitWitches - those bound to no circle. The C
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[Clothborn Coven]] - the house of the High KnitWitches
 - [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
+- [[RagPies]] - the mischievous rag birds who herald Maud's cottage
