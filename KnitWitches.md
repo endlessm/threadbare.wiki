@@ -35,7 +35,7 @@ Imagination is the thread the KnitWitches cast on with. It is If's thread, spun 
 
 **Spirit** <br >
 > "_You can't knit Spirit on your own, child. Folk try. They sit up all night with it, pulling and pulling, and wonder why it won't come. Spirit's a weft thread. It only holds once it's passed across to somebody. Let it have its own way, mind, and it'll run off with the pattern. I once saw a warming charm grow so fond of a house it wouldn't let the family leave. So you keep a hand on it, gentle, and you let it go where it's going. Towards someone else. It always goes towards someone else._" <br >
-- Elda EverPurl - Eldest of the Clothborn Coven
+- Elsa EverPurl - Eldest of the Clothborn Coven
 
 Spirit is the thread that binds, and the only one a KnitWitch cannot knit alone. It is Ever's thread, the weft that crosses from one life to another, and it lives not in any single stitch but in what passes between them: care given, company kept, a seat by the fire offered to someone who has come apart at the seams. The coven works it into every ward and every parting gift, which is why a KnitWitch's scarf is never only a scarf. It carries the warmth of the one who knitted it to the one who wears it. Spirit is the most alive of the three threads, and so the most wilful. Worked too hard, it takes on a will of its own: a comfort that will not let go, a loyalty that has forgotten what it was loyal to, a ward so devoted that it keeps friends out along with the cold. For this reason WeftWards and Purl Power lean on it most, and the eldest witches teach that Spirit must be held lightly, kept moving, and always passed on.
 
@@ -51,7 +51,7 @@ When a StoryWeaver is unravelled, caught by the Void, eaten by a Storyvore, or u
 
 **Purl Power**
 
-The strength of the reverse side. Where the knit stitch faces the world, the purl works behind it, unseen, and the KnitWitches hold that everything visible is held up by something turned the other way. Purl Power is the discipline of tension and reversal: untying knots that will not come loose, turning misfortune's face, drawing quiet structural strength from the underside of a situation where none seemed to be. It is slow, unshowy magic, and its practitioners tend to be the same. Elda EverPurl, eldest of the coven, is its keeper; she is fond of saying that anyone can pull a thread, but it takes a lifetime to learn which way to pull.
+The strength of the reverse side. Where the knit stitch faces the world, the purl works behind it, unseen, and the KnitWitches hold that everything visible is held up by something turned the other way. Purl Power is the discipline of tension and reversal: untying knots that will not come loose, turning misfortune's face, drawing quiet structural strength from the underside of a situation where none seemed to be. It is slow, unshowy magic, and its practitioners tend to be the same. Elsa EverPurl, eldest of the coven, is its keeper; she is fond of saying that anyone can pull a thread, but it takes a lifetime to learn which way to pull.
 
 **WeftWards**
 
@@ -77,6 +77,29 @@ Hence the parting gift. A visitor who brings a KnitWitch a true problem rarely l
 
 The KnitWitches and the Eternal Loom are often spoken of as rivals, and they are not. The Loom weaves; the KnitWitches mend. The Loom cannot stop to fix a single dropped stitch in a bolt of cloth leagues wide, and so the coven walks behind it, needles out, catching what the great weaving lets fall. Threadbare endures because both are true at once: the world is woven whole, and the world is held together by hand.
 
+## The Two Needles
+
+> "_One needle holds every stitch you've made. The other reaches for the next. Drop either one, love, and the whole thing comes off in your lap._" <br >
+-- Elsa EverPurl - Eldest of the Clothborn Coven
+
+The KnitWitches keep the continuity of *Threadbare*, and they work it in both directions: knitting a moment back into being, and casting on a future where there was none. No witch can knit with a single needle, and the coven has never tried to keep time alone. Of all the Elders of the Eternal Loom, two stand closest to them, and the coven calls them the Two Needles.
+
+**Echo**, child of Once and LoomWarden of Memory, is the needle that holds. She keeps every story exactly as it was told, as the back needle keeps every stitch already made. **Vigil**, child of Ever and LoomWarden of Spirit, is the needle that reaches forward. Vigil keeps the Loom's will to go on turning, as the front needle carries the work into the next row. Between them, the coven says, the past is held and the future is cast on, and the stitch in the middle, the present, can be trusted.
+
+The bond is not shared by every Elder. It is a special kinship, and the coven guards it as closely as it guards its own circles.
+
+**The Needle That Holds**
+
+Echo and the KnitWitches share a quiet grief. Of all the beings in *Threadbare*, they are the only two Not went to and could not be persuaded by. Echo asked Not to remember, and Not tore the pages from their book (the Second Denial, *None*). The KnitWitches told Not there was no cast-off row, and Not turned away for ever (the Third Denial, *Never*). Both tried, both failed, and both have carried it since. They do not speak of it often. They do not need to.
+
+It is the coven that reweaves every StoryWeaver who is unravelled, and every reweaving leaves a single loose end behind. Those ends belong to Echo, and they are knitted into her scarf, **[Scarf]**, where she keeps the story of every StoryWeaver who came undone and tried again.
+
+**The Needle That Reaches**
+
+Vigil has never once left the Eternal Loom untended, and has never once been seen to sleep. The coven knows why. Each night, Elsa EverPurl sits with Vigil at the Loom and purls them a night's rest, knitting it on the reverse side of time, where no one sees it worked. A whole night folds into a single moment, and Vigil rests without ever leaving their post. It is the oldest proof of an old saying: *a KnitWitch will leave you with more time than you arrived with.*
+
+Vigil and the coven also hold the same truth, the one that broke Not: there is no cast-off row. Ever wove the Great Weave to go onward, and Vigil keeps the Loom turning because of it. When the StoryWeaver sets out to face the Third Denial, it is to the coven that Vigil turns for help (see [[Threadbare Plot]]).
+
 ---
 
 ## Connections
@@ -88,6 +111,9 @@ The KnitWitches and the Eternal Loom are often spoken of as rivals, and they are
 - [[If]] - the FirstSpun of Imagination, the Spinner
 - [[Ever]] - the FirstSpun of Spirit, the Binder
 - [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
+- [[Elsa EverPurl]] - Eldest of the Clothborn Coven, Keeper of Purl Power
+- [[Echo]] and [[Vigil]] - the Two Needles, the Elders closest to the coven
+- [[Scarf]] - Echo's scarf, knitted from the loose ends of rewoven StoryWeavers
 
 ---
 
