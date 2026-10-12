@@ -1,9 +1,9 @@
 > "Half of *Threadbare* is wearing WeaveWater, and most of it doesn't know." <br>
 -- A WeaveWater saying
 
-WeaveWater is a river town of weavers on the edge of [[The Fraying]], the town that wove cloth for all of *Threadbare*. For as long as anyone can remember, its looms have clattered from dawn to dusk along the banks of the Long Warp, and its finished bolts have travelled downriver to [[Frays End]] and beyond. It is also home to the Summoning Square, where the Sacred Sewing Machine rests, and where every StoryWeaver in history has been made.
+WeaveWater is a small, busy river town of weavers and dyers, a few days' walk from [[Frays End]], and the town that weaves cloth for all of *Threadbare*. For as long as anyone can remember, its looms have clattered from dawn to dusk along the banks of the Long Warp, and its finished bolts have travelled downriver to Frays End and beyond. It is also home to the Summoning Square, where the Sacred Sewing Machine rests, and where every StoryWeaver in history has been made.
 
-WeaveWater wove for everyone. In the end, it forgot to weave for itself.
+WeaveWater weaves for everyone. And when the world needs a hero, it sews one too.
 
 ---
 
@@ -11,16 +11,16 @@ WeaveWater wove for everyone. In the end, it forgot to weave for itself.
 
 | | |
 |---|---|
-| **Known as** | The Town That Wove for Everyone |
+| **Known as** | The Town That Weaves for Everyone |
 | **Type** | Settlement |
-| **Region** | [[The Fraying]], a few days' walk from [[Frays End]], downriver of [[LinenVille]] |
+| **Location** | On the Long Warp, downriver of [[LinenVille]], a few days' walk from [[Frays End]] |
 | **Residents** | Weavers, dyers, bargefolk and their families |
 | **Notable residents** | Wist WishWeaver, Tess TreadleFoot, Maddie MadderMoss, Mabel MillRace, Ossie OverShot, Tibb TwillTwist |
 | **Trades in** | Woven and dyed cloth of every kind, sold in market towns across *Threadbare* |
 | **Core Thread** | Spirit |
 | **Famous for** | Its water mills and the finest weaves in *Threadbare*, the Summoning Square, and the Sacred Sewing Machine |
-| **Status** | Abandoned, with the Void closing in |
-| **Themes** | Community, Craft, Calling for Help, Giving, Neglect |
+| **Status** | Thriving |
+| **Themes** | Community, Craft, Giving, Calling for Help |
 
 ---
 
@@ -76,7 +76,7 @@ WeaveWater's bridges are not ordinary bridges. Each one is an enormous loom, and
 
 Endless lengths of freshly dyed cloth hang on lines strung between the rooftops to dry, in every colour that came off the walls that morning. From the hills above, WeaveWater looks like a town dressed in bunting for a party that never ends.
 
-The drying lines were the [[RagPies]]' favourite larder. In WeaveWater's busiest years a mischief of them nested on top of every mill wheel, and no weaver ever hung out a bolt without counting it twice, once when it went up and once when it came down.
+The drying lines are the [[RagPies]]' favourite larder. A mischief of them nests on top of every mill wheel, and no weaver ever hangs out a bolt without counting it twice, once when it goes up and once when it comes down.
 
 ### The Clack
 
@@ -130,21 +130,13 @@ So every [[StoryWeaver]] in history was made in WeaveWater, and not one of them 
 
 ---
 
-## The Silence
+## Summons for a StoryWeaver
 
-The [[Void|The Void]] did not take WeaveWater all at once. It came the way it always comes, by neglect.
+News reaches WeaveWater before almost anywhere else. Every barge that comes back up the Long Warp brings word from the market towns, and for a long while the word had been worrying: Void Creep on the walls of the border towns, grey edges on cloth sent home for mending, and orders from the Fraying that simply stopped arriving. Then the Calling Cloths began to come, by barge, by caravan and in Patchlings' satchels, from towns all across *Threadbare*, more of them in a single season than Mabel MillRace had seen in her whole life.
 
-As the Fraying crept closer, the towns downriver fell quiet one by one, and the orders stopped coming. With no one to weave for, the looms stopped too, one at a time. The wheels were lifted from the water, mill by mill, until only the Great Wheel still turned, and the Clack grew thinner, until one morning there was none at all. WeaveWater had spent so long weaving for everyone else that it had woven very little for itself, and when the silence came, there were too few of its own stories left to hold it back. Void Creep crept across the Loom Bridges, the dye vats on the walls dried to grey crusts, the Rainbow Reach ran clear, and the colour drained out of the Drying Lines. Most of the town packed what it could carry and left.
+So WeaveWater did what it does best. The weavers stitched every Calling Cloth that had come into one great cloth, and hung it across the Summoning Square. Then the whole town turned out, and every Threadling in WeaveWater added a stitch of their own and pinned on a scrap or an old keepsake: a corner of a house pattern, a First Fold song with no last verse, and among them a button, a thimble and a needle. Tibb TwillTwist carried the great cloth across the square to the Sacred Sewing Machine. Wist WishWeaver, the town's resident KnitWitch, began the long ritual, and kept watch all night as the machine thrummed through its work, while the Clack carried on around her as it always does.
 
-Even the [[RagPies]] went quiet. The few that stayed sit grey and still on the idle mill wheels, and the lines that once lost a ribbon every hour now lose nothing at all, which the last Threadlings to leave said was the worst sign of all.
-
-### Summons for a StoryWeaver
-
-The Void took almost all of WeaveWater, but not the Summoning Square. Before they left, the last Threadlings of WeaveWater remembered the oldest custom they had. For the first time in its history, WeaveWater hung a Calling Cloth for itself.
-
-Each of them stitched in a scrap of something they owned, or donated an old object: a half-woven house pattern, a Patchling's name only half learned, a First Fold song with no last verse, and among them a button, a thimble and a needle. Tibb TwillTwist carried the cloth across the Summoning Square to the Sacred Sewing Machine. Wist WishWeaver, the town's resident KnitWitch, began the long ritual, and kept watch all night as the machine thrummed through its work.
-
-The StoryWeaver of this story was sewn from WeaveWater's last loose ends, and woke to a world in peril. With the button, the thimble and the needle, they set out for Frays End, guided by [[Tess TreadleFoot]], the town's young runner, who knows every path out of WeaveWater. Wist stayed behind with the Sacred Sewing Machine. See [[Threadbare Plot]].
+By morning, the StoryWeaver of this story had been sewn, carrying a little of WeaveWater and a little of everyone who had called, and woke to a world in peril. With the button, the thimble and the needle, they set out for Frays End, guided by [[Tess TreadleFoot]], the town's young runner, who knows every path out of WeaveWater. Wist stayed behind with the Sacred Sewing Machine, ready for the next Calling. See [[Threadbare Plot]].
 
 > "StoryWeaver, I'm so glad you've come." <br>
 -- Wist WishWeaver - KnitWitch of WeaveWater
@@ -154,17 +146,17 @@ The StoryWeaver of this story was sewn from WeaveWater's last loose ends, and wo
 ## Notable Residents
 
 - **[[Wist WishWeaver]]** - The resident KnitWitch of WeaveWater, who tends the Sacred Sewing Machine. She ran the ritual that sewed the StoryWeaver, and kept watch through the night.
-- **Mabel MillRace** - Keeper of the Summoning Square, who knew the story behind every Calling Cloth on its walls. Her family kept the Mill Race clear for generations before her.
+- **Mabel MillRace** - Keeper of the Summoning Square, who knows the story behind every Calling Cloth on its lines. Her family kept the Mill Race clear for generations before her.
 - **Ossie OverShot** - Bargemaster of First Fold, who has steered more cloth down the Long Warp than anyone alive, and says so. Born in the Overshot Mills, and named for them.
 - **Maddie MadderMoss** - Master Dyer of the Walls, whose hands have been stained a different colour every day of her life. She knows every pattern the Dyers have ever made, and has never written one down.
-- **Tibb TwillTwist** - The Patchling who carried the last Calling Cloth through the square.
+- **Tibb TwillTwist** - The Patchling who carried the great Calling Cloth across the Summoning Square to the Sacred Sewing Machine.
 - **[[Tess TreadleFoot]]** - The town's young runner and errand-weaver, named for the loom's foot pedal, who knows every path out of WeaveWater. She guides the StoryWeaver on the perilous path to Frays End.
 
 ---
 
 ## Narrative Function
 
-WeaveWater is where the StoryWeaver's story begins, and the place that shows most plainly what the Void costs: not a single great catastrophe, but a busy, generous town that slowly fell silent. It establishes from the very first scene that a StoryWeaver is made by a community calling for help, and that every StoryWeaver carries a debt of love to people they have never met. Though the Void has taken almost all of WeaveWater, the Summoning Square still stands, and the town is not beyond saving.
+WeaveWater is where the StoryWeaver's story begins: a bright, busy, ordinary town, full of colour and the Clack, that happens to keep the one machine in *Threadbare* that can sew a hero. It establishes from the very first scene that a StoryWeaver is made by many hands calling for help, and that every StoryWeaver carries a debt of love to people they have never met. It also shows the StoryWeaver what they are setting out to protect, before they walk into a world that is fraying at its edges.
 
 ## For Contributors
 
@@ -173,7 +165,7 @@ WeaveWater is where the StoryWeaver's story begins, and the place that shows mos
 - **Weave with the river.** Every famous WeaveWater weave depends on the river's pace and the season. New weaves should follow the same rule, and be named in the joined style of RiverTwill and WheelCheck.
 - **Everything is woven.** Bridges, blankets, banners and bunting. Every family has its own house pattern.
 - **Many hands.** WeaveWater's stories are about people doing things together. The Sacred Sewing Machine was built by many hands, and a Calling can only be made by many voices.
-- **No one is lost for good.** The townsfolk who left WeaveWater are scattered across *Threadbare*, not gone. See [[Content Guidelines]].
+- **Bright and busy.** WeaveWater is thriving. Its scenes are full of colour, bunting, mischief and work. The Void is news that arrives on the barges, not something in the streets.
 
 ---
 
@@ -183,7 +175,6 @@ Open threads to settle as the entry firms up:
 
 - **The society of the Calling.** The Threadlings who keep the custom of the Calling need a name. Candidates: *the Sewing Circle*, *the Common Thread*, *the Calling Circle*.
 - **The Sacred Sewing Machine** may need a page of its own.
-- **After the Summons.** The Sacred Sewing Machine leaves WeaveWater with the StoryWeaver and rests in [[The EverLasting Library]] until their story is finished. Whether WeaveWater can be rewoven, and its first loom turned again, is still to be decided.
 
 ---
 
@@ -192,11 +183,10 @@ Open threads to settle as the entry firms up:
 - [[StoryWeaver]] - sewn in the Summoning Square, every one of them
 - [[Threadbare Plot]] - which begins in WeaveWater
 - [[LinenVille]] - upriver neighbours and fond rivals, who spin what WeaveWater weaves
-- [[RagPies]] - who once nested on every mill wheel, and have since gone grey
-- [[Frays End]] - where WeaveWater's bolts were carried on First Fold
-- [[The EverLasting Library]] - where the Sacred Sewing Machine rests after the Summons for a StoryWeaver
-- [[The Fraying]] - the frayed edge of the world where WeaveWater stands
-- [[The Void]] - which came to WeaveWater by neglect
+- [[RagPies]] - who nest on every mill wheel and raid the Drying Lines
+- [[Frays End]] - where WeaveWater's bolts are carried on First Fold
+- [[The Fraying]] - from whose border towns Calling Cloths reach WeaveWater
+- [[The Void]] - the danger every StoryWeaver is sewn to stand against
 - [[BobbleBleats]] - whose wool fills WeaveWater's looms
 - [[FoldFlax]] - spun in LinenVille, woven in WeaveWater
 - [[MordantMaples]] - whose bark makes WeaveWater's colours hold fast
