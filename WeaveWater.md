@@ -76,6 +76,8 @@ WeaveWater's bridges are not ordinary bridges. Each one is an enormous loom, and
 
 Endless lengths of freshly dyed cloth hang on lines strung between the rooftops to dry, in every colour that came off the walls that morning. From the hills above, WeaveWater looks like a town dressed in bunting for a party that never ends.
 
+The drying lines were the [[RagPies]]' favourite larder. In WeaveWater's busiest years a mischief of them nested on top of every mill wheel, and no weaver ever hung out a bolt without counting it twice, once when it went up and once when it came down.
+
 ### The Clack
 
 You hear WeaveWater long before you see it. From dawn to dusk the looms clatter, and the Threadlings say the town has a heartbeat. When one loom falls quiet, the neighbours knock on the weaver's door to check that all is well.
@@ -134,6 +136,8 @@ The [[Void|The Void]] did not take WeaveWater all at once. It came the way it al
 
 As the Fraying crept closer, the towns downriver fell quiet one by one, and the orders stopped coming. With no one to weave for, the looms stopped too, one at a time. The wheels were lifted from the water, mill by mill, until only the Great Wheel still turned, and the Clack grew thinner, until one morning there was none at all. WeaveWater had spent so long weaving for everyone else that it had woven very little for itself, and when the silence came, there were too few of its own stories left to hold it back. Void Creep crept across the Loom Bridges, the dye vats on the walls dried to grey crusts, the Rainbow Reach ran clear, and the colour drained out of the Drying Lines. Most of the town packed what it could carry and left.
 
+Even the [[RagPies]] went quiet. The few that stayed sit grey and still on the idle mill wheels, and the lines that once lost a ribbon every hour now lose nothing at all, which the last Threadlings to leave said was the worst sign of all.
+
 ### Summons for a StoryWeaver
 
 The Void took almost all of WeaveWater, but not the Summoning Square. Before they left, the last Threadlings of WeaveWater remembered the oldest custom they had. For the first time in its history, WeaveWater hung a Calling Cloth for itself.
@@ -188,6 +192,7 @@ Open threads to settle as the entry firms up:
 - [[StoryWeaver]] - sewn in the Summoning Square, every one of them
 - [[Threadbare Plot]] - which begins in WeaveWater
 - [[LinenVille]] - upriver neighbours and fond rivals, who spin what WeaveWater weaves
+- [[RagPies]] - who once nested on every mill wheel, and have since gone grey
 - [[Frays End]] - where WeaveWater's bolts were carried on First Fold
 - [[The EverLasting Library]] - where the Sacred Sewing Machine rests after the Summons for a StoryWeaver
 - [[The Fraying]] - the frayed edge of the world where WeaveWater stands
