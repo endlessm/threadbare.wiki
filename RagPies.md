@@ -10,7 +10,7 @@ RagPies are mischievous birds made entirely of rags. They are found all over *Th
 | | |
 |---|---|
 | **Core Thread** | Imagination, Memory and Spirit |
-| **Found** | All over *Threadbare*, most of all in [[Frays End]] and [[LinenVille]], and once in [[WeaveWater]] |
+| **Found** | All over *Threadbare*, most of all in [[Frays End]], [[LinenVille]] and [[WeaveWater]] |
 | **A group is called** | A mischief |
 | **Known for** | Stealing buttons and washing, and heralding the arrival of [[Maud MendWell]]'s cottage |
 
@@ -34,7 +34,7 @@ A gathering of RagPies is called a mischief, and a mischief on the rooftops is s
 
 ## RagPie Nests
 
-RagPies build their nests high up, in chimney pots, bell towers and the rigging of the ships in Hem Harbour, and in its busiest years [[WeaveWater]] had a nest on top of every mill wheel. Each nest is woven from stolen washing (stockings, tea towels, ribbons and the occasional pair of long johns) and studded all over with buttons, so that on a sunny day it glitters like a crown.
+RagPies build their nests high up, in chimney pots, bell towers, the tops of the mill wheels in [[WeaveWater]] and the rigging of the ships in Hem Harbour. Each nest is woven from stolen washing (stockings, tea towels, ribbons and the occasional pair of long johns) and studded all over with buttons, so that on a sunny day it glitters like a crown.
 
 Most Threadlings who lose something to a RagPie end up sending a Patchling up after it, and most Patchlings come back down with more than they went up for. A RagPie nest never holds only your things. Tucked between your sock and your button there might be a key that opens nothing in town, a letter addressed to someone no one has heard of, or a scrap of map with a cross on it. More than one grand adventure in *Threadbare* began with a Patchling climbing a chimney to fetch back a tea towel.
 
@@ -58,7 +58,7 @@ No one knows how RagPies know where the cottage will turn up next, but they alwa
 
 ## RagPies and the Void
 
-Near the Void, RagPies lose interest in shiny things. Their feathers fade to grey, their button eyes go dull, and the chatter stops. They sit on the rooftops of the border towns without stealing a single thing. In [[WeaveWater]], abandoned to the Fraying, the few that stayed sit grey and still on the idle mill wheels.
+Near the Void, RagPies lose interest in shiny things. Their feathers fade to grey, their button eyes go dull, and the chatter stops. They sit on the rooftops of the border towns without stealing a single thing.
 
 That is why a town with no RagPies stealing its washing is a bad sign, not a good one. The Threadlings of the Fraying count their socks every morning, and are glad to find one missing. A single bright button left out on a windowsill is said to be enough to bring a grey RagPie back to its colours, and back to its mischief.
 
@@ -70,7 +70,7 @@ That is why a town with no RagPies stealing its washing is a bad sign, not a goo
 - [[Bree ButtonBoon]] - who keeps RagPie buttons in the Mischief
 - [[Frays End]] - where the RagPies are most at home
 - [[LinenVille]] - whose washing lines are never safe
-- [[WeaveWater]] - where RagPies once nested on every mill wheel
+- [[WeaveWater]] - where RagPies nest on the mill wheels
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 
 ---
