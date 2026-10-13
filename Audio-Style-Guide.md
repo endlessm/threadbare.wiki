@@ -12,7 +12,7 @@ Each sound effect should be short - typically 1-2 seconds at most.
 
 To reduce the file size of WAV files:
 - If they are stereo but both channels have the same data, use mono.
-- Remove silence or almost inaudible or silent parts from the beginning or end of tracks.
+- Remove silence or almost inaudible parts from the beginning or end of tracks.
 
 ### Music
 
