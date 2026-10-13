@@ -10,6 +10,10 @@ Sound effects should be submitted in WAV format. WAV is an uncompressed lossless
 
 Each sound effect should be short - typically 1-2 seconds at most.
 
+To reduce the file size of WAV files:
+- If they are stereo but both channels have the same data, use mono.
+- Remove silence or almost inaudible or silent parts from the beginning or end of tracks.
+
 ### Music
 
 Please use Ogg Vorbis if available, or MP3 otherwise. The bitrate should average roughly 128kbps – in Ogg Vorbis, this corresponds to quality level 3 or 4.
