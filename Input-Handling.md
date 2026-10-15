@@ -17,4 +17,4 @@ Threadbare is primarily tested with Xbox-style joypads. It should work with any 
 
 ## Touch
 
-Mobile touch support is experimental since v0.2.4, as an easy way to showcase the game using a mobile phone in conferences and workshops.
+Mobile touch support is experimental since v0.2.4, as an easy way to showcase the game using a mobile phone in conferences and workshops. The main target of the game continues to be desktop.
