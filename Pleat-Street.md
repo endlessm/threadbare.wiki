@@ -45,8 +45,8 @@ At the weekend, the Press also turns out *The Tapestry*, a magazine of longer st
 *The Daily Yarn* is not the only paper pressed on Pleat Street, only the most reliable.
 
 - ***The Loose Thread*** - a scandal sheet pressed after dark, full of rumours that are never quite finished.
-- ***The Hemline*** - a gossip sheet, short and always a little too revealing.
-- ***The MangleWorks Gazette*** - *The Daily Yarn*'s great rival, pressed through rollers so hard that its stories sometimes come out mangled.
+- ***The Weekly Weave*** - a sensible round-up of the week's news. Thanks to KnitWitch Standard Time, it arrives every morning, and nobody on Pleat Street can explain that either.
+- ***The Snagged Stitch*** - a paper of complaints, mishaps and grumbles, where every story is about something that has gone wrong. Its letters page is the longest in *Threadbare*.
 
 ---
 
