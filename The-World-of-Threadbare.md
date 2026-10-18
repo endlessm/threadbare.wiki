@@ -120,6 +120,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Lost Library]] - A ruined library of unknown builders, half-buried in the deep desert of the SunSpun Sands. Not the EverLasting Library. Fortress of the Never Loom.
 - [[The Dev Archipelago|The Imagine Isles]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Reached only aboard the Ferries of Fable across the Sea of Sagas, like the rest of the Isles, living through an entire story on the way. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 - [[The Port of Possibility]] - The great harbour of the Imagine Isles, drifting with whichever islands need it most, where the Ferries of Fable dock and the barrels of ink from the Ink Well are unloaded.
+- [[Pleat Street]] - The heart of news, printing and journalism in *Threadbare*. A steam-wreathed, folded lane of presses in Frays End, where *The Daily Yarn*, the broadsheet of record, and a good many lesser rags are pressed, starched and folded, hot off the iron.
 
 ### Key Events
 *In order, from the Great Weaving to the present. For the full timeline, see [[Threadbare Plot]].*
