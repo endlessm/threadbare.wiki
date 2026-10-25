@@ -134,7 +134,7 @@ Rook has given a stage to every castoff who has found their way to the Playa, ev
 
 ## Connections
 
-- [[Pleat Street]] - where *The Daily Yarn* covers the Playa, and the Daily Rag covers it louder
+- [[Pleat Street]] - where *The Daily Yarn*, which covers the Playa, is pressed
 - [[Performance Playa]] - his kingdom of patches
 - [[The Canopy of Curiosity]] - the great big top at its heart, and home of the Tattered Troupe
 - [[The SunSpun Sands]] - the region around the Playa
