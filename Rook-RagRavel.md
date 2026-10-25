@@ -88,7 +88,7 @@ The Tattered Troupe, from the high-wire walkers to the ticket-takers, lives by a
 
 - **Nobody is finished.** Whatever you were told, wherever you were left, there is a place for you on the Playa.
 - **Nobody asks.** Your story is yours to tell, when you are ready, and not before.
-- **Nobody goes hungry.** The stew pot is always on.
+- **Nobody goes hungry.** The stew pot is always on, and it is always Sequin Stew: a thick, glittering broth that nobody can quite name the ingredients of, with a bowl for every Threadling who wanders in.
 - **The show goes on.** When one act falters, the next one steps up, and nobody is left alone in the ring.
 - **Lend the stage, not the voice.** Every story in the Canopy of Curiosity is told by the people it belongs to. Rook holds the curtain. He never tells another people's story for them.
 
@@ -134,6 +134,7 @@ Rook has given a stage to every castoff who has found their way to the Playa, ev
 
 ## Connections
 
+- [[Pleat Street]] - where *The Daily Yarn* covers the Playa, and the Daily Rag covers it louder
 - [[Performance Playa]] - his kingdom of patches
 - [[The Canopy of Curiosity]] - the great big top at its heart, and home of the Tattered Troupe
 - [[The SunSpun Sands]] - the region around the Playa
