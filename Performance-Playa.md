@@ -50,6 +50,30 @@ Most of the Playa's tents appear for a single night and are gone by morning. But
 - **The Motley Mile** - The Playa's main avenue, crowded day and night with street performers, stilt-walkers, ribbon-dancers, living statues and musicians. Every other venue on the Playa can be reached from it, and every visitor walks it first.
 - **The Rag Yards** - Behind the scenes, and never on any map, the sprawling workshops where the Tattered Troupe build every set, costume and chandelier on the Playa from salvaged scraps.
 
+## Troupes of the Playa
+
+Hundreds of troupes pass through the Playa every season, many of them from other times altogether, and every one of them is fed on Sequin Stew from [[Rook RagRavel]]'s pot. A few are known to every regular.
+
+### The Origami Orchestra
+
+The Playa's resident orchestra, who play the main tent whatever the bill. Their instruments are folded from paper, and they refold them as they play, so that a trumpet becomes a harp, then a drum, then a paper crane, and their folded notes flitter above the audience. When something displeases them, they fold their trumpets up in a huff.
+
+### The Silhouette Society
+
+A lantern-and-shadow puppet company, most at home in the Shadow Loom and anywhere else there is a lamp and a sheet of linen. Their puppets are cut from lantern paper and lit from within, and their shadows have been known to play across the lining of an entire big top.
+
+### The Clockwork Cloth
+
+A clockwork ballet whose dancers are wound, not woken. Each is a figure of brass and cloth turning on a mainspring, and each winds down at the end of the performance, or, now and then, in protest.
+
+### The Moonlight Menagerie
+
+A gentle travelling circus of stitched fantastical beasts: tasselled tigers, knitted elephants and lions with manes of yarn, each as soft as a pillow and very nearly as brave.
+
+### The Greatest Muddle on the Weave
+
+One Thursday, the Silhouette Society, the Clockwork Cloth and the Moonlight Menagerie all arrived at the same tent, at the same hour, each with a genuine signed bill, dated a hundred years apart. Rook RagRavel had a whispered word with each troupe leader, and by curtain-up the three shows had been stitched into one, with the Origami Orchestra playing all three overtures at once. The box office still cannot explain it. Reported in *The Daily Yarn* by Simi StageSeam, Playa Correspondent (see [[Pleat Street]]).
+
 ## The Playa and its Neighbours
 
 The Playa is the loudest of the SunSpun Sands' gathering places, but not the only one. Songs sung in reverence belong to the [[Song Sanctuaries|The Song Sanctuaries]] and the [[Order of the Humming Hem|The Order of the Humming Hem]], and the tales of the [[Diwan Dunes|The Diwan Dunes]] have their own home nearby. Performers from both are honoured guests on the Playa's stages, but the Playa does not replace them.
@@ -74,3 +98,4 @@ The Playa is the loudest of the SunSpun Sands' gathering places, but not the onl
 - [[If]] - in whose honour the tents change shape each night
 - [[Ever]] - "Ever Onward"
 - [[Muse]] - often found among the audience
+- [[Pleat Street]] - where *The Daily Yarn* reports on the Playa
