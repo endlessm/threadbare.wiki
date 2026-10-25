@@ -35,6 +35,7 @@ The largest press on the street is the Pleat Street Press, home of *The Daily Ya
 - **Inga InkleWell** - Senior Journalist
 - **Tibby TattleTwill** - Town Correspondent, who knows every lane in Frays End, including the ones that were not there yesterday
 - **Rufus RagRibbon** - who covers WonderWings, WonderBlooms and other curiosities
+- **Simi StageSeam** - Playa Correspondent, who covers the [[Performance Playa]] and every show on it, from the best seat in the house or, more often, from backstage
 
 At the weekend, the Press also turns out *The Tapestry*, a magazine of longer stories.
 
@@ -67,6 +68,7 @@ At the weekend, the Press also turns out *The Tapestry*, a magazine of longer st
 - [[MordantMaples]] - whose bark keeps the news from fading
 - [[The University of the Unseen]] - whose Forecast Division issues the Void Forecast
 - [[RagPies]] - persistent thieves of fresh headlines
+- [[Performance Playa]] - covered by Simi StageSeam, Playa Correspondent
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 
 ---
