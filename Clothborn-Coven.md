@@ -1,7 +1,7 @@
 See also: [[KnitWitches]] · [[Noria NeedleNest]] · [[Maud MendWell]] · [[The Eternal Loom]] · [[Frays End]] · [[The Legacy of Bobbin Blench]]
 
 > "_A coven is not a building, dear. It is a promise that someone will always be awake when you knock._"  <br >
-— Noria NeedleNest - High KnitWitch of the Clothborn Coven
+-- Noria NeedleNest - High KnitWitch of the Clothborn Coven
 
 ---
 
@@ -39,7 +39,7 @@ The shawl's earliest rows are too worn to read. The first High KnitWitch is reme
 
 - **Tilda TuckStitch** - who first opened the hearth to the unwoven, and set the rule that no one who knocks is ever turned away.
 - **Greta GrosGrain** - who knitted the Coven's oldest wards, many of which still hold.
-- **Bess BiasBind** - High KnitWitch in the years before the LoomLight Festival, who is said to have seen the first frayed edge coming, and to have been ignored.
+- **Bess BiasBind** - High KnitWitch in the years before the LoomLight Festival was lost, who is said to have seen the first frayed edge coming, and to have been ignored.
 - **Noria NeedleNest** - the present High KnitWitch. Grand Matriarch of Mend Magic, revered historian, and author of [[The Legacy of Bobbin Blench]].
 
 ---
