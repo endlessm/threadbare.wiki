@@ -36,15 +36,15 @@ If's gift is the oldest and most powerful gift a Threadling has - The first shel
 
 ## If, Once, and Ever
 
-If spins. Once takes what If has been spun and sets it long and taut as warp, so that it will be remembered. Ever carries the weft across it, binding thread to thread, so that it will last. Without the other two, If's threads would drift off like smoke on the wind, temporary and lost. Imagination without Memory is creativity without canvas.
+If spins. Once takes what If has spun and sets it long and taut as warp, so that it will be remembered. Ever carries the weft across it, binding thread to thread, so that it will last. Without the other two, If's threads would drift off like smoke on the wind, temporary and lost. Imagination without Memory is creativity without canvas.
 
 There is an old nursery rhyme, sung in the Song Sanctuaries, about the three of them at work:
 
 > If spun a thread from nothing, thin as air,
 Once laid it out so it would always be there,
 Ever wove across it, added knots, to and fro,
-And together the wove Threadbare, a long time ago. <br>
--- Childrens nursery rhyme 
+And together they wove *Threadbare*, a long time ago. <br>
+-- Children's nursery rhyme 
 
 ## If and Threadlings
 
