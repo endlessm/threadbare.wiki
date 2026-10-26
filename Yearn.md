@@ -21,7 +21,7 @@ They are quiet, tender, and very still, with a gaze that always seems to rest a 
 > "I miss everything. Places, people, songs, the second slice of cake I didn't have in the year of the long winter. Especially the cake." <br>
 -- Yearn  
 
-Hidden in the emotion of loss, Yearn also sews the threads of hope. All yearning is both an acknowledgment of what is lost, and a glimmer of hope that we will find it once more.  
+Hidden in the emotion of loss, Yearn also sews the threads of hope. All yearning is both an acknowledgement of what is lost, and a glimmer of hope that we will find it once more.  
 
 Yearn is bowed like all Elders, and is most often pictured standing at water's edge, a lantern in their hands. Portrait depictions show their head raised to the sky, tears on each cheek. They wear a black shawl adorned with stars that seem all too real, and even slowly move across the fabric as time passes, as though they really are shrouded in the night sky. Their book is more a ribbon-wrapped pile of letters, every one addressed to someone or somewhere lost, and none of them ever sent. They read them aloud to the lake.
 
