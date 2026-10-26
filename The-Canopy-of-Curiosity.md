@@ -38,7 +38,7 @@ The *curiosity* in its name belongs to the audience. It is the curiosity of a St
 
 Every people, in every world, has a cloth of its own: a weave, a pattern, a dye or a stitch that is theirs and no one else's. The Canopy's canvas is made of them.
 
-Whenever a new story comes to the Canopy, its tellers bring a piece of their own cloth with them. the Tattered Troupe stitches it into the big top, and it becomes the curtain that leads to that story. Each patch is still threaded to the people and the place it came from, and so each one has become a door back.
+Whenever a new story comes to the Canopy, its tellers bring a piece of their own cloth with them. The Tattered Troupe stitches it into the big top, and it becomes the curtain that leads to that story. Each patch is still threaded to the people and the place it came from, and so each one has become a door back.
 
 The big top has been patched so many times that none of the first canvas remains. It is less a tent now than a map of every people who ever came to share a story, a single great cloth woven from every cloth there is. Threadlings say that if you could stand far enough away to see it whole, it would look like the Great Weave itself.
 
