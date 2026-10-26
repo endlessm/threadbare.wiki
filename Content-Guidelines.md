@@ -51,7 +51,7 @@ LoreQuests are the heart of Threadbare. Because they tell the shared story of on
 * The tone is **cute, cosy, warm, imaginative, and often whimsical**, with real emotional weight. Think of a story told around a fire: mildly scary in places, never bleak, horror, or terror.
 * Characters speak in a slightly heightened, literary register: thoughtful and considered, but not archaic.
 * Humour is gentle and character-driven, not sarcastic.
-* The weaving metaphor shapes the world: breaking is "unravelling", building is "weaving", the world is the Fabric, and destruction is the Void. Use it naturally; don't force it.
+* The weaving metaphor shapes the world: breaking is "unravelling", building is "weaving", the world is the Great Weave, and destruction is the Void. Use it naturally; don't force it.
 * Leave room for imagination. Hint and suggest rather than over-explain.
 * Connect lore to the Core Threads of Memory, Imagination, and Spirit wherever possible. See [[Core Threads]].
 * Names draw on textile vocabulary (bobbin, needle, loom, thread, fray, seam, hem). Avoid modern references and anachronisms.
@@ -74,7 +74,7 @@ LoreQuests are the heart of Threadbare. Because they tell the shared story of on
 
 #### Atmosphere and ambience
 
-* Each region of the world should have its own mood, while still feeling part of one Fabric. See [[The World of Threadbare]].
+* Each region of the world should have its own mood, while still feeling part of one Great Weave. See [[The World of Threadbare]].
 * The world has been damaged by the Fraying and the Void, so faded, frayed, or ruined places are part of the story. Even so, there should always be signs of hope: something to mend, someone to help, a light to follow.
 * _To be developed:_ ambience notes per region (time of day, weather, lighting, ambient sound). See [[Time and Weather]].
 
@@ -142,7 +142,7 @@ But loss sits at the very heart of *Threadbare*. The Void is the existential thr
 
 #### Harm to animals
 
-We do not accept, and will not publish, any depiction of harm to animals, whether in visuals, text, or sound. This covers the real animals of our world and the creatures of *Threadbare*, from the BobbleBleats and SpindleHops to the Wisps and the Noddlings. Animals are not to be hurt, hunted, trapped, mistreated, or used as targets, and they are never the object of a joke at their own expense.
+We do not accept, and will not publish, any depiction of harm to animals, whether in visuals, text, or sound. This covers the real animals of our world and the creatures of *Threadbare*, from the BobbleBleats and SpindleHops to the WishWisps and the Noddlings. Animals are not to be hurt, hunted, trapped, mistreated, or used as targets, and they are never the object of a joke at their own expense.
 
 This sits alongside our stance on death and loss. Like people, animals and creatures may be taken by the Void, or lost to it, as part of a story, told gently and in the world's own language (see *Death, loss, and the Void*). But direct harm is never acceptable.
 
