@@ -76,7 +76,7 @@ One Thursday, the Silhouette Society, the Clockwork Cloth and the Moonlight Mena
 
 ## The Playa and its Neighbours
 
-The Playa is the loudest of the SunSpun Sands' gathering places, but not the only one. Songs sung in reverence belong to the [[Song Sanctuaries|The Song Sanctuaries]] and the [[Order of the Humming Hem|The Order of the Humming Hem]], and the tales of the [[Diwan Dunes|The Diwan Dunes]] have their own home nearby. Performers from both are honoured guests on the Playa's stages, but the Playa does not replace them.
+The Playa is the loudest of the SunSpun Sands' gathering places, but not the only one. The tales of the [[Diwan Dunes|The Diwan Dunes]] have their own home nearby, and songs sung in reverence belong further afield, to the [[Song Sanctuaries|The Song Sanctuaries]] and the [[Order of the Humming Hem|The Order of the Humming Hem]]. Performers from all of them are honoured guests on the Playa's stages, but the Playa does not replace them.
 
 ## Narrative Function
 
