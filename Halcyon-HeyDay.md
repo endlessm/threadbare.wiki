@@ -26,7 +26,7 @@ A heyday is a time at its very best, and it is the only kind of time she has eve
 
 ## Through the Looking-Back Glass
 
-Before the arrival of Null and the Obscurists, Halcyon kept her study high in the Observatory of the Unseen, the University's crowning campus in the WeaveWatch Wale. While the Observists around her aimed their telescopes at the soft blank places where stories used to be, Halcyon built one that looked the other way: backwards. Named the 
+Before the arrival of Null and the Obscurists, Halcyon kept her study high in the Observatory of the Unseen, the University's crowning campus in the WeaveWatch Wale. While the Observists around her aimed their telescopes at the soft blank places where stories used to be, Halcyon built one that looked the other way: backwards. 
 
 The Looking-Back Glass was her life's great work, and the most famous instrument ever made at the Observatory. Through its eyepiece, a patient historian could watch the past as it happened: a coronation, a harvest dance, the first lantern of a festival long gone. Scholars travelled from every corner of *Threadbare* to take a turn at it, and came away with tears in their eyes.
 
@@ -51,7 +51,7 @@ The Obscurists have a denial for every one of her gifts. Null's *None* teaches t
 
 ## Depictions
 
-Halcyon is almost always pictured in her rose-tinted spectacles, or looking through a telescope with a bulbous punk lens. She wears a white academic gown trimmed with pink ribbons and bunting, adorned with a pattern of pink clocks. She carries a scrapbook of history's good days, crammed with pressed flowers, ribbons, invitations and ticket stubs, and every entry is written in the present tense, as though it were still happening.
+Halcyon is almost always pictured in her rose-tinted spectacles, or looking through a telescope with a bulbous pink lens. She wears a white academic gown trimmed with pink ribbons and bunting, adorned with a pattern of pink clocks. She carries a scrapbook of history's good days, crammed with pressed flowers, ribbons, invitations and ticket stubs, and every entry is written in the present tense, as though it were still happening.
 
 ## Narrative Function
 
