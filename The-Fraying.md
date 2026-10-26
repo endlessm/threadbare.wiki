@@ -43,7 +43,7 @@ Long believed to be the Fraying's own children, born of the Void at the edge of 
 
 ## Those Who Walk the Edge
 
-No one lives in the Fraying. A few choose to walk it.
+Almost no one lives in the Fraying, save the stubborn townsfolk of [[HemsHollow]], always under threat. A few more choose to walk it.
 
 **Frith FrayWalker**, Elder of the Eternal Loom, spent more of her life at the world's edges than any Elder before her, gathering the small stories no one else stopped for: half-remembered melodies, the names of the unmade, the last words of failing villages. Her journals remain the closest thing to a record of the Fraying's slow advance.
 
