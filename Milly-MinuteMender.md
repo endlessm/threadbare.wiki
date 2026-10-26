@@ -159,4 +159,4 @@ In conversation she also uses homelier measures: a kettle, a yawn, a sigh, a lon
 - [[The Void]] - the existential threat to Threadbare
 - [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[The Obscurists]] - Null's followers
-- [[The World of Threadbare]] - the three Creators of the Great Weave
+- [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
