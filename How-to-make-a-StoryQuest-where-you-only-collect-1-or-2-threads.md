@@ -12,7 +12,7 @@ Now remove the challenge(s) you don't want and relink the scenes around them.
 
 ## Step-by-step for a 2-thread quest
 
-As an example, let's assume that you've duplicated our template, which has 3 challenges – stealth, combat, sequence_puzzle – each of which has a thread to collect when you complete the quest.
+As an example, let's assume that you've duplicated our template, which has 3 challenges (stealth, combat, sequence_puzzle), each of which has a thread to collect when you complete the quest.
 
 Suppose that you want to remove the sequence puzzle, so that your quest only has 2 challenges.
 
