@@ -14,7 +14,7 @@ Elders
 <img width="50%" src="https://github.com/user-attachments/assets/7af1447b-7009-4341-8dc8-2d162ca55c8c" alt="Concept art of elderly person, bent over with books on their back and a staff in their hand.">
 
 The ancient story keepers, children of the FirstSpun and guardians of the Eternal
-Loom. Woven on the Eternal Loom and guardians of the Eternal Loom at Frays End, though never bound to it, they bear books
+Loom. Woven on the Eternal Loom and keeping it at Frays End, though never bound to it, they bear books
 that hold the last remaining stories of Threadbare.
 
 InkKeepers
@@ -23,7 +23,7 @@ InkKeepers
 <img width="50%" src="https://github.com/user-attachments/assets/1351fae7-0fad-48a2-a798-abc5f1071f50" alt="Concept art of wizard-like figure standing atop a desk beside ink pots.">
 
 Threadbare's scattered purveyors of the finest quality Inks and dyes for story
-weaving binding… and the odd weapon upgrade too.
+weaving and binding… and the odd weapon upgrade too.
 
 Creatures
 =========
