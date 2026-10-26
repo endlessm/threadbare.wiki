@@ -12,7 +12,7 @@
 
 ## Overview
 
-The Denial Looms are the three looms Null built from the elements they stole from the Eternal Loom. Each is a twisted copy of the Eternal Loom, built around a single stolen element, and each is named for one of Null's Three Denials: **the Not Loom**, **the None Loom** and **the Never Loom**. Each weaves one of the three great kinds of [[The Fray]], and Null hid each one in a fortress of its own, one in the Ink Well and two in the Remnant Realms, so that together they would spread the Void faster than it could ever spread by neglect alone.
+The Denial Looms are the three looms Null built from the elements they stole from the Eternal Loom. Each is a twisted copy of the Eternal Loom, built around a single stolen element, and each is named for one of Null's Three Denials: **the Not Loom**, **the None Loom** and **the Never Loom**. Each weaves one of the three great kinds of [[The Fray]], and Null hid each one in a fortress of its own, one in the Ink Well, one beneath the Remnant Realms and one in the SunSpun Sands, so that together they would spread the Void faster than it could ever spread by neglect alone.
 
 | Denial Loom | FirstSpun | Stolen Element | Creatures | Region Hidden | Fortress |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@ When Knot made the first Denial and became Not, they abandoned the Eternal Loom,
 
 On the Eternal Loom, the three elements had worked together, spinning new thread, setting it in place and binding it to last. Null split them apart. Each Denial Loom has only one element, and each does only one thing, turned against the gift it came from. The Spindle that once spun every new idea now spins only hunger for ideas. The Warp Stones that once held every memory in place now hold only forgetting. The Shuttle that once carried every thread onward now carries only endings. Null weaves from the last loose fibres that drift at the edge of the Fraying, the threads the world has almost let go.
 
-Each Loom is hidden where its Denial already feels at home. *Not* hides in the Ink Well, where every new word in *Threadbare* begins. *None* hides in the Remnant Realms, the remains of a whole people, beneath the fallen city in the Forgotten Village deep in the Memoir Mines, among a people forgotten so completely that no one would think to look. *Never* hides in the deep desert of the SunSpun Sands, in the Lost Library, a library of endings that the shifting dunes bury and uncover, where nothing is allowed to last.
+Each Loom is hidden where its Denial already feels at home. *Not* hides in the Ink Well, where every new word in *Threadbare* begins. *None* hides beneath the Remnant Realms, the remains of a whole people, in the Forgotten Village deep in the Memoir Mines below the fallen city, among a people forgotten so completely that no one would think to look. *Never* hides in the deep desert of the SunSpun Sands, in the Lost Library, a library of endings that the shifting dunes bury and uncover, where nothing is allowed to last.
 
 ## The Not Loom: The BlotWorks
 
