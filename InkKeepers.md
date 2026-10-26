@@ -62,7 +62,7 @@ An InkKeeper will always ask what the ink is for. It is not nosiness, or not onl
 - **The toast to the Unsigned.** Spoken whenever a new spring is opened: *"To the Unsigned, who wrote it first, and left the rest of the page for us."*
 - **The Evening Stopper.** At dusk, every spring is corked, every bottle sealed, and every lantern lit. Then the Keeps fill with stories told aloud, and *The Stopper Song* is sung, usually badly, always loudly.
 - **Copy-nights.** When the InkDrinkers have taken a line from the old walls, the Keeps fill with Yarnlings, fresh quills in hand, recopying what is fading onto new cloth.
-- **Reading the splash.** An old InkKeeper can look at a splatter of hollow ink and tell you where the swarm last fed, from its colour alone: the gold of a Library binding, the rose of a [[Linenville|LinenVille]] ledger, the red of KnitWitch dye.
+- **Reading the splash.** An old InkKeeper can look at a splatter of hollow ink and tell you where the swarm last fed, from its colour alone: the gold of a Library binding, the rose of a [[LinenVille]] ledger, the red of KnitWitch dye.
 
 ---
 
