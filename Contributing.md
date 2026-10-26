@@ -34,8 +34,9 @@ API), but “dialog” if referring to a dialog box.
 ## Coding style
 
 GDScript source code should follow the [GDScript style guide][]. This is
-enforced using `gdlint` and `gdformat` from [godot-gdscript-toolkit][] when
-changes are submitted to the project.
+enforced when changes are submitted to the project, by formatting the code with
+[GDScript Formatter][] and checking it with `gdlint` from
+[godot-gdscript-toolkit][].
 
 You can use [prek][] to run the same checks locally.
 
@@ -53,9 +54,24 @@ git hook:
 prek install
 ```
 
-Now, coding style checks will be enforced when you run `git commit`.
+Now, coding style checks will be enforced when you run `git commit`. The
+first time, `prek` downloads the tools it needs, so it may take a moment.
+
+### Fix "Definition out of order" errors
+
+`gdlint` reports `class-definitions-order` errors when the definitions in a
+script are not in the order of the style guide, for example a signal declared
+after a variable. To reorder a script automatically, run:
+
+```
+prek run --hook-stage manual gdscript-reorder --files path/to/script.gd
+```
+
+This also moves functions around to match the style guide, so check the result
+before committing.
 
 [GDScript style guide]: https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html
+[GDScript Formatter]: https://github.com/GDQuest/GDScript-formatter
 [godot-gdscript-toolkit]: https://github.com/Scony/godot-gdscript-toolkit
 [prek]: https://prek.j178.dev/
 [prek-installation]: https://prek.j178.dev/installation/
