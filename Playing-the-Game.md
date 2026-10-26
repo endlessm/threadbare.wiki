@@ -11,10 +11,10 @@ This section covers everything you need to know to play and navigate the game.
 
 ## What is Threadbare?
 
-Threadbare is a web-based, open-source RPG with a range of mini-game mechanics that shape each level. You step into the role of a StoryWeaver: a keeper of forgotten stories in a world made entirely of fabric that is slowly, irreversibly coming apart. The cause is a dark power called The Void, a collective amnesia borne from distraction and a lack of care, the result of which is a loss of history, culture, and language. Your task is to recover them.
+Threadbare is a web-based, open-source RPG with a range of mini-game mechanics that shape each level. You step into the role of a StoryWeaver: a keeper of forgotten stories in a world made entirely of fabric that is slowly coming apart. The cause is a dark power called The Void, a collective amnesia born from distraction and a lack of care, the result of which is a loss of history, culture, and language. Your task is to recover them.
 
 You do this through Quests - LoreQuests and StoryQuests - story-driven adventures made up of shifting mini-game mechanics like combat, stealth, puzzle, and more, each woven into a living narrative. 
-Throughout every Quest, you gather the three life threads that hold the world together - Memory, Imagination, and Spirit. Threads that exist in eery story ever told. Return these threads to the Eternal Loom to reweave what has been lost and heal this dying world.
+Throughout every Quest, you gather the three life threads that hold the world together - Memory, Imagination, and Spirit. Threads that exist in every story ever told. Return these threads to the Eternal Loom to reweave what has been lost and heal this dying world.
 
 ---
 
@@ -23,7 +23,7 @@ Throughout every Quest, you gather the three life threads that hold the world to
 Threadbare has two types of quest:
 
 ### LoreQuests
-The main narrative of Threadbare. LoreQuests are crafted by the Threadbare development team and form the canonical heart of the world. LoreQuests form the core canon story of the StoryWeaver's journey through the unravelling world. While LoreQusts are created and maintained by the core team, anyone is welcome to offer a contribution that could become a part of the Lore of Threadbare.
+The main narrative of Threadbare. LoreQuests are crafted by the Threadbare development team and form the canonical heart of the world. LoreQuests form the core canon story of the StoryWeaver's journey through the unravelling world. While LoreQuests are created and maintained by the core team, anyone is welcome to offer a contribution that could become a part of the Lore of Threadbare.
 
 ➡️ [[LoreQuests]]
 
