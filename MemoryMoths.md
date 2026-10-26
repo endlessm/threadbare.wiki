@@ -12,7 +12,7 @@ For a long time no one in Frays End claimed to know where the first MemoryMoth c
 
 Null wove an enemy for each of the gifts the FirstSpun gave the world, and MemoryMoths are the enemy of Once's gift, Memory. They are Null's second denial, *None*, given wings: *nothing remains*. The Void is drawn to absence, and a place that has lost its memories is the easiest place in *Threadbare* for it to take.
 
-MemoryMoths gather wherever memory has gone thin. The Observatory of the Unseen has logged a strong correlation between cultural neglect and Void growth, and MemoryMoths are the clearest expression of that finding: they do not simply appear near forgetting, they seem to be drawn to it, hatching (or arriving, the Observatory's notes are careful not to claim which) in places where a memory has already started to fray at the edges. This is why their heartland is the Memoir Mines, that vast underground country where each shaft was once a life, each chamber a year, each glittering vein a remembered face. The Mines are dim now and largely forgotten, which is precisely why the Moths thrive there.
+MemoryMoths gather wherever memory has gone thin. The University of the Unseen has logged a strong correlation between cultural neglect and Void growth, and MemoryMoths are the clearest expression of that finding: they do not simply appear near forgetting, they seem to be drawn to it, hatching (or arriving, the Observatory's notes are careful not to claim which) in places where a memory has already started to fray at the edges. This is why their heartland is the Memoir Mines, that vast underground country where each shaft was once a life, each chamber a year, each glittering vein a remembered face. The Mines are dim now and largely forgotten, which is precisely why the Moths thrive there.
 
 ## Appearance
 
@@ -34,9 +34,9 @@ Swarms are far more dangerous, not because any single Moth grows stronger, but b
 
 ## Wards and Countermeasures
 
-Threadbare's magic runs on the same logic as its threat: what the Void unravels, story, song, and communal memory can reweave. MemoryMoths are no exception. The Observatory's research notes that storytelling and communal weaving can produce localised reversals of Void growth, and travellers who work the Memoir Mines swear by the same principle at a smaller scale: told stories, sung names, and shared memory are the only things a MemoryMoth reliably avoids.
+Threadbare's magic runs on the same logic as its threat: what the Void unravels, story, song, and communal memory can reweave. MemoryMoths are no exception. The Observatory's research notes that storytelling and communal weaving can produce localised reversals of Void growth, and travellers who work the Memoir Mines swear by the same principle at a smaller scale: told stories, sung names and shared memory are among the few things a MemoryMoth reliably avoids.
 
-This is very likely the reason behind Moss MothBane's name and her long fascination with the Void. As a wandering monk of the Order of the Humming Hem, her Whole Hum, a song of Void-restoration, would be a natural and fitting ward against exactly this creature: memory made audible and kept alive faster than a Moth can strip it away. Any future page for her should make this connection explicit, since right now it lives only in the shape of her surname.
+This is the reason behind Moss MothBane's Hem-name. A Sister of the Order of the Humming Hem, she once stood between a swarm of MemoryMoths and a small Sanctuary village and held them back by humming alone, with a set of rare, exact pitches the moths are said to find unbearable (see [[Moss MothBane]]). Moss is not part of the central plot, but her moth-deterring hum remains part of the lore.
 
 ## The Moths of the Keepsake
 
@@ -80,7 +80,7 @@ Among the half-remembered stories told in Frays End is one about a settlement wh
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[Moss MothBane]] - Sister of the Order of the Humming Hem
 - [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
-- [[The Remnant Realms]] - the country of broken kingdoms
+- [[The Remnant Realms]] - the floating remains of a forgotten people
 
 ---
 
