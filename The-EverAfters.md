@@ -42,7 +42,7 @@ HemsHollow looks after them in return. Someone always brings them hot soup and b
 
 To a Storyvore, a town that never stops telling stories is a feast that never ends, and it was the EverAfters' telling that drew a pack of [[Storyvores]] to HemsHollow in the first place. During [[The Battle of HemsHollow]], the troupe could not stop to help, because if their stories faltered for even a moment, the Void would come over the Wall. So they did the only thing they could: they kept telling, all night long, louder than ever, so that the Void would hear them over the Storyvores' snoring.
 
-Every year on the anniversary of the battle, the EverAfters tell the story of the that night, highly embellished, of course. 
+Every year on the anniversary of the battle, the EverAfters tell the story of that night, highly embellished, of course. 
 
 ## The EverAfters and the WonderWings
 
