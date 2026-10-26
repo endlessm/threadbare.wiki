@@ -39,7 +39,7 @@ The world's central metaphor is weaving and fabric. This should be woven (!) int
 |---|---|
 | Breaking/falling apart | Unraveling, fraying |
 | Repairing/building | Weaving, stitching, mending |
-| The world / reality | The Fabric |
+| The world / reality | The Great Weave |
 | Destruction / loss | The Void; being unmade |
 | Cultural memory | Threads of Memory, Imagination, Spirit |
 | Community / connection | The weave; the stitching of things together |
