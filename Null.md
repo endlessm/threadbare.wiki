@@ -22,7 +22,7 @@ Null is the Dark Elder, the one who gives the Obscurists their name and their pu
 
 Where the other Elders hold that forgetting is a wound to be mended, Null teaches that it is simply the truth of things, and that the Great Weave's insistence on meaning is its own kind of cruelty. Null rarely leaves the Observatory of the Obscure, preferring to send the Obscurists out in service of the Unweaving, and is said to speak, on the rare occasion of a direct encounter, not in anger but in something closer to pity, for anyone still bothering to hold their thread together.
 
-Null is non-binary, and has never been spoken of as he or she.
+Null's gender is unknown, and Null has never been spoken of as he or she.
 
 ## Knot
 
@@ -48,7 +48,7 @@ Threadlings say the K was If's part of the name: the small, bright flourish at t
 
 With the K went the wonder in If's question. In Not's mouth, *what if?* stopped being a door and became a warning. *What if we plant this seed, and it grows into a giant tree that blooms with magic fruit?* became *what if the sky falls on us?* Every possibility became a danger, and every danger became a reason to stay still. If asks what might be. Not answers: *nothing new*. This is the First Denial, and it is still the first of the Tenets of Null.
 
-Not was not yet Null. They were still an Elder, still woven of all three threads, and for a long, long time Not was the only name they answered to. Not abandoned the Eternal Loom, which had been weaving the very chaos they could not bear, and for thousands of years wandered the Great Weave looking for ways to slow its growth, while the world grew, and grew threadbare. At last, seeing that Knot no longer kept the world, the FirstSpun wove the nine other Elders and sent them into the world, so the Elders knew Not, and remember them. Three, the LoomWardens, were set apart to keep the Eternal Loom in Knot's place.
+Not was not yet Null. They were still an Elder, still woven of all three threads, and for a long, long time Not was the only name they answered to. Not abandoned the Eternal Loom, which had been weaving the very chaos they could not bear, and for thousands of years wandered the Great Weave looking for ways to slow its growth, while the world grew, and grew threadbare. At last, seeing that Knot no longer kept the world, the FirstSpun wove the nine other Elders and sent them into the world. The Elders knew Not, and remember them still. Three, the LoomWardens, were set apart to keep the Eternal Loom in Knot's place.
 
 That is why, Threadlings say, the K in *knot* is still silent today. The letter is still written, in memory of what the word once meant, but no one has sounded it since.
 
