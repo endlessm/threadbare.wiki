@@ -57,7 +57,7 @@ Venture sees this as Null's second denial, *None*, turned against learning: *not
 
 ## Narrative Function
 
-Venture is the resident Elder of the Imagine Isles, and the keeper of *Threadbare*'s templates and learning curriculum, including the Dev Archipelago. She is the Elder StoryWeavers meet when they sail aboard the Ferries of Fable from Frays End to learn, practice, and play, and she is the living reason the Isles exist - every island is an adventure turned into a lesson.
+Venture is the resident Elder of the Imagine Isles, and the keeper of *Threadbare*'s templates and learning curriculum, including the Dev Archipelago. She is the Elder StoryWeavers meet when they sail aboard the Ferries of Fable from Frays End to learn, practise, and play, and she is the living reason the Isles exist - every island is an adventure turned into a lesson.
 
 For contributors, Venture is the voice of every template, practice quest and learning module, and a model for how *Threadbare* teaches: learn it for real, then build a place where others can learn it safely. When a new mechanic or learning module arrives, it becomes a new island, and in the language of the world, it is one more of Venture's adventures brought home.
 
