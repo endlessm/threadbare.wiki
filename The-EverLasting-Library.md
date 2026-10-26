@@ -2,7 +2,7 @@
 
 *"What is remembered lives. What is imagined waits. What is dreamed only sleeps."* - inscription over the Threshold of Unbinding
 
-The EverLasting Library is the eternal repository of story, standing at the heart of **Frays End**, the settlement that exists at the fraying edge of the map where the world runs out of certainty. It is not merely a building that holds books. It is a living archive of every tale that has ever been told, every tale that was half-told and abandoned mid-breath, every tale that has not yet been told, every tale imagined in idle daydream, and every tale ever stolen from someone else's sleep. The Library does not simply store these stories - it keeps them alive, tended and re-woven by the librarians and archivists known collectively as the **Threadbare**.
+The EverLasting Library is the eternal repository of story, standing at the heart of **Frays End**, the last bastion of refuge from the Void, at the centre of what remains of the world. It is not merely a building that holds books. It is a living archive of every tale that has ever been told, every tale that was half-told and abandoned mid-breath, every tale that has not yet been told, every tale imagined in idle daydream, and every tale ever stolen from someone else's sleep. The Library does not simply store these stories - it keeps them alive, tended and re-woven by the librarians and archivists known collectively as the **Threadbare**.
 
 ## Overview
 
@@ -31,7 +31,7 @@ The entrance hall, where the very first sentence of every story ever told is etc
 
 ### The Stackwood
 
-A forest of shelving so vast that it behaves like a wilderness, with weather, seasons, and things that move between the rows after dark. The Stackwood holds finished tales - novels, epics, fables, and the stories told around ten thousand long-dead fires. Archivists who patrol it carry lanterns lit with captured Spirit-thread, since ordinary flame will not hold in a place built from narrative.
+A forest of shelving so vast that it behaves like a wilderness, with weather, seasons, and things that move between the rows after dark. The Stackwood holds finished tales - novels, epics, fables, and the stories told around ten thousand long-cold fires. Archivists who patrol it carry lanterns lit with captured Spirit-thread, since ordinary flame will not hold in a place built from narrative.
 
 ### The Hall of Half-Told Things
 A gallery of unfinished stories: sentences that trail into nothing, characters abandoned mid-thought, plots that lost their tellers. The air here is thin and restless, and the pages are known to reach toward visitors, hoping to be finished. Wandering too long in the Hall without purpose is discouraged, as some tales will try to borrow an ending from whoever passes by.
@@ -40,7 +40,7 @@ A gallery of unfinished stories: sentences that trail into nothing, characters a
 A sunken chamber where the Threadbare do their true work - a vast loom, older than the Library's visible walls, upon which loose threads of Memory, Imagination, and Spirit are spun back together and woven into new binding for fraying tales. It is said the Loom Beneath has never stopped moving since the Library's founding, and never will, because a story is always somewhere coming undone.
 
 ### The Not-Yet Wing
-A quiet, dim annex of blank spines and empty pages, reserved for stories that have not yet been told. Some archivists claim the shelves rearrange themselves according to which stories are closest to being spoken into existence out in the world. Entry is restricted; disturbing an unwritten tale before its time is considered one of the Library's few unforgivable offenses.
+A quiet, dim annex of blank spines and empty pages, reserved for stories that have not yet been told. Some archivists claim the shelves rearrange themselves according to which stories are closest to being spoken into existence out in the world. Entry is restricted; disturbing an unwritten tale before its time is considered one of the Library's few unforgivable offences.
 
 ### The Gallery of Stolen Sleep
 A glittering, uneasy corridor holding tales stolen from dreams - visions plucked from sleeping minds before the dreamer could claim them as their own. The Gallery is kept apart from the rest of the collection, watched closely, since dream-tales are prone to slipping from their shelves and wandering back out into the waking world uninvited.
