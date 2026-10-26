@@ -9,7 +9,7 @@ There are three core threads - Memory, Imagination, and Spirit. These threads fo
 ### 🧠 Memory
 > *"What is forgotten is lost forever...unless someone remembers."* - Ulbus the Unburdened, The Meadows of Memory's End
 
-Memory is not nostalgia. It is infrastructure, built upon an ageless map. Before cities, before roads, before agriculture, and before even writing, there was memory. It is the oldest and most essential technology we has ever possessed.
+Memory is not nostalgia. It is infrastructure, built upon an ageless map. Before cities, before roads, before agriculture, and before even writing, there was memory. It is the oldest and most essential technology we have ever possessed.
 
 **Memory is Survival**
 
@@ -52,7 +52,7 @@ Imagination is the spark that resists The Void. Where The Void is absence and em
 ---
 
 ### ❤️ Spirit
-*"To connect, to care, to create - these are the tenets of rebellion."*
+*"To care, to connect, to create - these are the tenets of rebellion."* -- Frith FrayWalker
 
 Spirit is community, connection, and care. The Void is not just the absence of memory or imagination - it is the absence of Spirit: the slow erosion of community, the retreat into indifference, the replacement of care with convenience.
 
@@ -82,7 +82,7 @@ The Three Core Threads reflect values shared across cultures all over the world.
 
 | Pillar | Threadbare | The Real World |
 |---|---|---|
-| **Memory** | The discovery and recovery of unique, [perhaps even lost stories | Learning about culture, history, and knowledge |
+| **Memory** | The discovery and recovery of unique, perhaps even lost, stories | Learning about culture, history, and knowledge |
 | **Imagination** | Creating StoryQuests | Developing creative and technical skills |
 | **Spirit** | Building community | Collaboration, contribution, and shared ownership |
 
@@ -132,4 +132,4 @@ To keep standing when standing serves no purpose but its own is the purest form 
 - [[Bobbin Blench]] - the festival's last keeper
 - [[Frith FrayWalker]] - Elder lost to the Void
 - [[Frith FrayWalker's Letter]] - the letter sent back from the Void
-- [[The World of Threadbare]] - the three Creators of the Great Weave
+- [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
