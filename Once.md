@@ -39,7 +39,7 @@ Once's gift to the world is what makes and sustains all cultures as unique and d
 
 ## Once, If, and Ever
 
-While If brings the childish excitement of wonder, and Ever brings the flush of glory, Once is felt in the quiet moment before a story begins, when a room of listeners settles and leans in. Once is felt in the Memoir Mines, where each shaft echoes with the tales of lives once lived, and in the Ink Well, where the worlds first stories were given shape.
+While If brings the childish excitement of wonder, and Ever brings the flush of glory, Once is felt in the quiet moment before a story begins, when a room of listeners settles and leans in. Once is felt in the Memoir Mines, where each shaft echoes with the tales of lives once lived, and in the Ink Well, where the world's first stories were given shape.
 
 Most of all, Once is felt in the Eternal Loom. The Elders say that its warp has never been restrung. The long threads running the length of its frame are the very threads If made and Once laid at the beginning, and every story rewoven in Frays End is woven across them. This is why the Elders lay a hand flat against the warp before they begin, the way a Threadling might touch the shoulder of an old friend. They are not checking the tension. They are greeting their creator.
 
