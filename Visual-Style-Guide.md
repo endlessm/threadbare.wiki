@@ -124,7 +124,7 @@ Existing character animations need a specific amount of frames. For example, the
 
 Threadbare's base resolution is [720p](https://en.wikipedia.org/wiki/720p) which has an aspect ratio of 16:9. And it's configured to expand to cover the available space. This means that in wider monitors there won't be [letterboxing](https://en.wikipedia.org/wiki/Letterboxing_(filming)) (black bars at the left and right sides) in fullscreen. Same in web, the available space can be wider depending on how much of the browser space is taken by the user interface (address bar, tabs row, etc). Also when windowed, the user could resize the window to their liking.
 
-So Treadbare supports a range of aspect ratios between:
+So *Threadbare* supports a range of aspect ratios between:
 - Minimum: 1.25 or 5:4 . The ratio of 1280×1024, 1024×768, and other pre-widescreen monitors.
 - Maximum: 2.2 An arbitrary wide ratio, lower than 21:9 ("ultrawide").
 
