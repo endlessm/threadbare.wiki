@@ -1,6 +1,6 @@
 <p align="center"><img width="288" height="96" alt="skin_tones_test" src="https://github.com/user-attachments/assets/62fbfe90-063a-4c35-90fc-8de2ac98fea2" /></p>
 
-##Threadlings
+## Threadlings
 
 See also: <br>
 [The Great Weave](https://github.com/endlessm/threadbare/wiki/The-Great-Weaving) <br>
