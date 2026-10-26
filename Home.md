@@ -72,4 +72,4 @@ Licensing, our code of conduct, the review process, and guidance for maintainers
 
 ---
 
-*Threadbare is open source and currently in pre-alpha. New releases are published every 2–3 weeks. Join our [Discord](https://discord.gg/threadbare) to discuss the project with the team.*
+*Threadbare is open source and currently in pre-alpha. New releases are published every 2 to 3 weeks. Join our [Discord](https://discord.gg/threadbare) to discuss the project with the team.*
