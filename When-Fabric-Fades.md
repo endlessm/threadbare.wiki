@@ -1,7 +1,7 @@
 **Contributor:** Stephen Reid, Creative Director of Threadbare
 
 **Summary:**
-This Threadbare Narrative Exemplar is designed to provide support for narrative creation through the medium of scientific observations. The narrative example depicts the impact of The Void on the populace of Threadbare through direct contact, , through the lens of Threadbare character - Dr. Lint ReWeaver of The Institute of Material Integrity, Frays End University, Frays End. Contributors can use this form of narrative delivery as a source of lore creation and story setting when creating game assets and making additional narrative contributions. 
+This Threadbare Narrative Exemplar is designed to provide support for narrative creation through the medium of scientific observations. The narrative example depicts the impact of The Void on the populace of Threadbare through direct contact, through the lens of Threadbare character - Dr. Lint ReWeaver of The Institute of Material Integrity, Frays End University, Frays End. Contributors can use this form of narrative delivery as a source of lore creation and story setting when creating game assets and making additional narrative contributions. 
 
 **Theme(s):** Memory, decay, community collapse, unseen threats
 
@@ -14,9 +14,9 @@ This Threadbare Narrative Exemplar is designed to provide support for narrative 
 - **Source:** ‘When Fabric Fades - Weaveologies of Void Contact’ by Dr. Lint ReWeaver of The Institute of Material Integrity, Frays End University, Frays End.
 
 ### Division of Weaveological Studies
-- **Medical Report:** Weaveologies of Void Contact (Case Series #44A–C)
+- **Medical Report:** Weaveologies of Void Contact (Case Series #44A to C)
 - **Compiled by:** Dr. Lint ReWeaver, Chief Weaveologist
-- **Classification:** Restricted – Void Contagion (VCON) 3
+- **Classification:** Restricted - Void Contagion (VCON) 3
 
 ### Abstract
 Recent Void incursions rising from the southern regions of Threadbare have resulted in an alarming rise in contact weaveologies. Subjects exposed to active strains of Void Creep, Blister, or Bloom present with progressive symptoms suggesting not infection in the biological sense, but a kind of ‘unmaking’, a systemic unravelling of corporeal and metaphysical thread.
@@ -26,7 +26,7 @@ Recent Void incursions rising from the southern regions of Threadbare have resul
 - **Location:** Medical Camp - Song Sanctuaries 
 - **Exposure:** Contact with creeping fissure at the edge of the Song Sanctuaries.
 - **Initial Presentation:** Localised discoloration, clothes and skin appeared desaturated, losing all hue within hours. Texture of the affected area shifted from solid to hazy, with visible fading under magnification. Transparency increased with time and exposure.
-- **Progression:** Subject reported numbness, followed by “a pulling from within. Fabric samples reveal structural breakdown of connective fibres, replaced by a “dark air” with the tar-like void residue around the edges, spreading - non-organic, non-reactive to heat or light, empty yet not. Observe what look like stars within.
+- **Progression:** Subject reported numbness, followed by “a pulling from within.” Fabric samples reveal structural breakdown of connective fibres, replaced by a “dark air” with the tar-like void residue around the edges, spreading - non-organic, non-reactive to heat or light, empty yet not. Observe what look like stars within.
 - **Outcome:** Subject appears to have fully unravelled within 72 hours. 
 
 Note - My team cannot remember who the subject was or what they looked like. Furniture in the room is also gone, and there appears to be blistering on the wall. Containment protocols failed. Medical camp abandoned.
@@ -37,12 +37,12 @@ Note - My team cannot remember who the subject was or what they looked like. Fur
 - **Location:** Medical Camp - Parable Pass. 
 - **Exposure:** Inhalation of vapour from ruptured Void Blister.
 - **Initial Presentation:** Immediate vertigo and loss of temporal orientation. Subject described “trying to remember something important, but then it was gone”. 
-- **Neurological Findings:** Rhythmic brain activity fading, replaced by irregular blank intervals. Memory recall tests failed progressively until the subject ceased responding to stimuli altogether. Even books, as ward storytelling sessions seemed to be slowing progression of deterioration.
+- **Neurological Findings:** Rhythmic brain activity fading, replaced by irregular blank intervals. Memory recall tests failed progressively until the subject ceased responding to stimuli altogether. Even so, ward storytelling sessions seemed to slow the progression of deterioration.
 - **Outcome:** Patient gone when we returned from lunch, along with half the room. Containment protocols enacted and failed. Medical Camp abandoned.
 
 ### Case 44C: Prolonged Proximity (Void Bloom Event)
 
-- **Patient:** Quinn Quiltpatcher - Baker. 
+- **Patient:** Quinn QuiltPatcher - Baker. 
 - **Location:** Found near the fringes of Bloom eruption at Forgotten Forests.
 - **Condition on Discovery:** Form entirely transparent, as though made of night. Skin translucent, faintly glowing threads visible beneath the surface, oscillating before fading completely.
 - **Observations:** Systematic unweaving observed, patient diminished. Instruments recorded a gradual loss of mass without material breakdown. Instruments lost, location unknown.
@@ -56,7 +56,7 @@ Containment protocols failed. Medical Camp abandoned.
 
 ### Conclusions
 
-The Void appears to unravel people and creatures, disassembles matter one stitch at a time, memory, and meaning alike become void.
+The Void appears to unravel people and creatures, disassembling matter, memory and meaning alike, one stitch at a time.
 
 While it appears to act as an organism, or toxin, it presents more as a curse, or as absence given form.
 
