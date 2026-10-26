@@ -8,9 +8,9 @@ Threadbare names lean on the vocabulary of fabric, thread, and craft, layered ov
 
 **KnitWitches** follow the tightest convention, established across the Clothborn Coven:
 - First names: two syllables at most, quirky, cosy, and slightly antiquated (Maud, Noria, Elsa, Bram, Wick, Rosa, Marl).
-- Surnames: two joined, capitalised words drawn from haberdashery and fabric (NeedleNest, MendWell, Everpurl, Backstitch, Woolgather, RememberRight, MendMarrow), ideally alliterative or assonant with the first name.
+- Surnames: two joined, capitalised words drawn from haberdashery and fabric (NeedleNest, MendWell, EverPurl, BackStitch, WoolGather, RememberRight, MendMarrow), ideally alliterative or assonant with the first name.
 
-**Other Threadlings** follow a looser version of the same pattern - a plain, ordinary first name paired with a two-word compound surname that hints at the character's trade, temperament, or role (Bobbin Blench, Bree ButtonBoon, Alfeus AllPatch, Pippa PatchWork, Perrin PageSpun, Moss MothBane). Journalists and record-keepers lean toward ink and paper (Etta InkleWell, Cyrus RagRibbon, Tibby TattleTwill); scholars and cartographers lean toward measuring and observing (Willomena WanderWeave).
+**Other Threadlings** follow a looser version of the same pattern - a plain, ordinary first name paired with a two-word compound surname that hints at the character's trade, temperament, or role (Bobbin Blench, Bree ButtonBoon, Alfeus AllPatch, Pippa PatchWork, Perrin PageSpun, Moss MothBane). Journalists and record-keepers lean toward ink and paper (Inga InkleWell, Rufus RagRibbon, Tibby TattleTwill); scholars and cartographers lean toward measuring and observing (Willomena WanderWeave).
 
 **Dark or fallen figures** break the pattern deliberately. Null takes a single, stark, uncapitalised-feeling word rather than a compound surname - the absence of a "proper" Threadbare name is itself the point.
 
