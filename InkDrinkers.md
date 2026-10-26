@@ -3,7 +3,7 @@
 See also: [[Null]] · [[The Fray]] · [[The Void]] · [[The Ink Well]] · [[InkKeepers]] · [[Inklings]] · [[MemoryMoths]]
 
 > "Ye'll hear them afore ye see them. Sounds like a pen scratchin' wi' nothin' left in it." <br>
-- Fergus FenPole - Punter of the Deep Channels
+-- Fergus FenPole - Punter of the Deep Channels
 
 *Classification: Child of Null, one of [[The Fray]]. Primary range: the edges of the Fraying, the Ink Well, and anywhere something has been written. Diet: ink, and everything living in it.*
 
@@ -27,7 +27,7 @@ InkDrinkers are among the Children of [[Null]]. On the Not Loom, hidden in the B
 
 An InkDrinker is no ordinary insect. Most are the size of a songbird, and the oldest and hungriest grow as long as a [[Threadling|Threadlings]]'s forearm. Their bodies are long and jointed, grey as Void Creep, with glassy, rattling wings and legs that dangle beneath them like loose threads. At the front of the head is the needle: a long, hollow mouth, sharp as a nib, that it drives into the page to drink.
 
-A hungry InkDrinker is lean and pale. Once it has fed, it changes. Its body swells until it hangs heavy and glistening, and it takes on the colour of whatever it last drank: blue-black from the Well, red from a KnitWitch dye-house, gold from a Library binding, rose from a [[Linenville|LinenVille]] ledger. No two swarms look quite alike, and a swarm that has fed in many places crosses the dusk sky like a scatter of coloured beads.
+A hungry InkDrinker is lean and pale. Once it has fed, it changes. Its body swells until it hangs heavy and glistening, and it takes on the colour of whatever it last drank: blue-black from the Well, red from a KnitWitch dye-house, gold from a Library binding, rose from a [[LinenVille]] ledger. No two swarms look quite alike, and a swarm that has fed in many places crosses the dusk sky like a scatter of coloured beads.
 
 Then there is the sound. Every InkDrinker whines, high and thin and constant, and those who know them say it is exactly the sound of a pen scratching across a page with no ink left in it. A whole swarm, heard across open water, is enough to set an InkKeeper's teeth on edge.
 
@@ -54,7 +54,7 @@ But the ink that comes out is not the ink that went in. The Inklings are gone fr
 A blob can be dodged, but a swarm has far more blobs than anyone has room to dodge. That is why those who know the Ink Well never go near a feeding swarm if they can help it, and why every open page is covered long before dusk.
 
 > "Never leave yer book open, pet. Not at dusk, not ever." <br>
-- Elspeth EbonDrop - Keepmistress of the Ferry Keep
+-- Elspeth EbonDrop - Keepmistress of the Ferry Keep
 
 ---
 
@@ -117,7 +117,7 @@ An InkDrinker can be driven off, but a swarm is always bigger than it looks, and
 The InkKeepers of the Ink Well have turned this into a whole way of life, with WardWort, maple-smoke lanterns, reed-chimes, stoppered springs, and Keeps so loud with stories that the swarms never come near.
 
 > "They're not clever, and they're not cruel. They're only hungry. That's what makes them so hard to stop." <br>
-- Ossian OakGall - InkKeeper of the Lower Keep
+-- Ossian OakGall - InkKeeper of the Lower Keep
 
 ---
 
@@ -131,7 +131,7 @@ InkDrinkers are often confused with [[MemoryMoths]], and the two are sometimes s
 | **What withers first** | Memory | Imagination |
 | **Nature** | Two natures: custodians in the Mines, a plague in swarms | One nature only: hunger |
 | **What they leave** | Fragments of stories carried on their wings | Blank pages, and bright splatters of hollow ink |
-| **Kept away by** | Light, the ring of a bell, and remembering aloud | Sealed ink, fresh copies, and stories told aloud |
+| **Kept at bay by** | Light that lures and dazzles them, the ring of a bell, and remembering aloud | Sealed ink, fresh copies, and stories told aloud |
 
 A MemoryMoth carries what it takes. An InkDrinker empties, and spoils what it cannot empty.
 
@@ -229,4 +229,4 @@ For contributors, InkDrinkers show one of *Threadbare's* quieter truths: that st
 
 ### Audio and source files
 
-- [[InkDrinkers-audio-and-source-files.zip](https://github.com/user-attachments/files/32623056/InkDrinkers-audio-and-source-files.zip)](https://github.com/user-attachments/files/32623056/InkDrinkers-audio-and-source-files.zip) - Door.ogg, InkDrinker.aseprite, Ring.ogg, Wings.ogg
+- [InkDrinkers-audio-and-source-files.zip](https://github.com/user-attachments/files/32623056/InkDrinkers-audio-and-source-files.zip) - Door.ogg, InkDrinker.aseprite, Ring.ogg, Wings.ogg
