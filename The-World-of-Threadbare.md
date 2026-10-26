@@ -33,7 +33,7 @@ What remains is the world of Threadbare.
 
 A worn and tattered world of scattered settlements and frayed ruins, the last remnant of the once-glorious Weave. Its landscape is divided into regions, each shaped by the elemental fabric of its nature - some woven from dense, ancient fibres that hold memory like stone holds heat; others gossamer-thin, near-translucent places where imagination bleeds through the world like light through silk; still others rough and raw, bound together by sheer stubborn spirit. These regions do not end cleanly, neatly sewn to the next, and the next again. Their borders are frayed. Torn, shredded, shifting and drifting. No map has ever fully captured them. No cartographer ever will.
 
-At the centre of what remains stands Frays End: the last bastion of hope against the ever-encroaching Void. Here, the Elders, ancient keepers of the worlds history and knowledge, keep watch over the Eternal Loom - the eternal engine at the heart of all creation, still turning, reweaving what has been lost. But the Elders grow few as the Void consumes ever more land. The Loom requires more than hands. It requires stories. And stories require StoryWeavers.
+At the centre of what remains stands Frays End: the last bastion of hope against the ever-encroaching Void. Here, the Elders, ancient keepers of the world's history and knowledge, keep watch over the Eternal Loom - the eternal engine at the heart of all creation, still turning, reweaving what has been lost. But the Elders grow few as the Void consumes ever more land. The Loom requires more than hands. It requires stories. And stories require StoryWeavers.
 
 The Void does not rest. In the outer regions, whole settlements have gone quiet without warning - not destroyed, not abandoned, simply unremembered and disappeared, as though they never existed at all. The frayed ruins that dot the landscape are its monuments: the hollow settings of great stories that no one can now recall, standing like empty frames where paintings once hung.
 
@@ -77,7 +77,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 ## Geography of Threadbare
 
 ### Regions
-- [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the void creeps across the landscape this is all that remains. The frayed fabric and fibres of the world drifting into the nothing. Where Null sets loose the Fray, the creatures woven to hasten the Void's spread. 
+- [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the Void creeps across the landscape this is all that remains. The frayed fabric and fibres of the world drifting into the nothing. Where Null sets loose the Fray, the creatures woven to hasten the Void's spread. 
 - [[The Ink Well]] - A damp, dark region of Threadbare. At the centre of this glistening, oily swampland is the Ink Well, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
 - [[The Song Sanctuaries]] - Beautiful and fertile land where almost everything communicates in song. Plants, animals, and of course, people. Their earliest tribal stories told through rhyme and lyric.
 - [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Frays End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.
@@ -89,12 +89,12 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Forgotten Forests]] - Dark woodland regions on the fringes of Void influence.
 - [[The Parable Pass]] - A crossing point referenced in accounts of Void events.
 - [[The Lucent Lakes]] - Ancient home of the Wisps. Once a place of light, festivals, and community. Now wholly consumed by The Void, and beyond reach.
-- [[The Remnant Realms]] A land of crumbling citadels, lost empires, and relics buried in dust. Ancient roads still lead through ruins, where odd remnants of old stories are scattered. Some say these are the stories that were never finished.
-- [[The Allegory Abyss]] A deep gouge in the landscape, filled with poetry and prose. Once home of the great Bards of Threadbare, this land is said to be fading now, its poetry growing fainter every year.
-- [[The Memoir Mines]] A vast system of forgotten tunnels, each the result of memory mining. Each tunnel now echoes with the lost fragments of a life story - personal histories and biographical tales. Haunted by MemoryMoths, Children of Null, floating on wings made of books, on drafts of whispering voices.
+- [[The Remnant Realms]] - The floating remains of a forgotten people, older than any record in *Threadbare*. The Ruined Road still runs between the drifting fragments, where the Bygones and the Unnamed linger beside stories that were never finished. The oldest shafts of the Memoir Mines, the Deep Seams, run beneath them.
+- [[The Allegory Abyss]] - A deep gouge in the landscape, filled with poetry and prose. Once home of the great Bards of Threadbare, this land is said to be fading now, its poetry growing fainter every year.
+- [[The Memoir Mines]] - A vast system of forgotten tunnels, each the result of memory mining. Each tunnel now echoes with the lost fragments of a life story - personal histories and biographical tales. Haunted by MemoryMoths, Children of Null, floating on wings made of books, on drafts of whispering voices.
 
 ### Towns and Cities
-- [[Frays End]] - The starting point of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
+- [[Frays End]] - The last bastion of refuge from the Void, at the centre of the Great Weave, and the home hub of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
 - [[LoomLit]] - The lost island village of Lake Lucid, in the Lucent Lakes, and the origin of the Void itself. Consumed, and beyond reach.
 - [[HemsHollow]] - A small and shabby border town on the Fraying, its East Wall held against the Void by the EverAfters, travelling storytellers who stayed and have told stories in the town square, day and night, ever since.
 - [[LinenVille]] - A quiet, sun-bleached town of spinners and bleachers, where every history is folded neatly on the shelves of the Press, kept with great care and almost never told.
@@ -109,7 +109,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Eternal Loom]] - The Eternal Loom is the beating heart of Threadbare. Considered its greatest structure and most ancient institution. The living mechanism through which the world's stories are woven into reality itself. It is at once a building, a philosophy, and a force. To stand inside it is to stand inside the world's will to continue existing. Charge of the Elders. Since Null stole its three elements, it can still mend, but can no longer create anything new. 
 - [[The EverLasting Library]] - Eternal repository of ancient knowledge and stories from all times and places.
 - [[The University of the Unseen]] - The scientific and academic heart of Threadbare. Home of theorists, explorers, researchers, and philosophers. 
-- [[The Observatory of the Obscure]] - The dark heart of Threadbare. Set upon the floating peak of the highest of the WeaveWatch mountain range with a view of all of Threadbare. Once the primary campus of the University of the Unseen, now the ruined lair of Null and the Obscurists.
+- [[The Observatory of the Obscure]] - The dark heart of Threadbare. Set upon the floating peak of the highest of the WeaveWatch mountain range with a view of all of Threadbare. Once the crowning campus of the University of the Unseen, now the ruined lair of Null and the Obscurists.
 - [[Performance Playa]] - The stage of all worlds, and the beating heart of the SunSpun Sands. An opulent city of stages that reinvents itself every night, held together with string by Rook RagRavel and the Tattered Troupe, with the Canopy of Curiosity at its heart. 
 - [[The Canopy of Curiosity]] - The circus of the Performance Playa, and the one tent there that never changes shape. Behind each curtain around its ring waits a story from a different culture, and a home for StoryQuests alongside the EverLasting Library. 
 - [[The Diwan Dunes]] - A StoryQuest region dedicated to stories of Arabic culture from the world of Earth.
@@ -126,7 +126,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 *In order, from the Great Weaving to the present. For the full timeline, see [[Threadbare Plot]].*
 - [[The Great Weaving]] - The founding act of all things, when Memory, Imagination, and Spirit were first drawn together into the Great Weave.
 - [[The Undoing of Knot]] - How Knot, the first Elder, made to bind the world, became Not and then Null, through the Three Denials.
-- [[The LoomLight Festival]] - The Threadbare-wide festival of light. A celebration of the worlds diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
+- [[The LoomLight Festival]] - The Threadbare-wide festival of light. A celebration of the world's diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
 - [[Void Birth]] - The first frayed edge. The night the LoomLight Festival went dark and the Void became a presence in the world.
 - [[The Fraying]] - The slow, spreading unravelling of the world's edges as the Void advances.
 - [[The Unweaving]] - The doctrine of Null and the Obscurists, who believe they are unpicking a flawed world so that Null can weave it again, perfectly.
@@ -138,12 +138,12 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 ## Denizens of Threadbare
 
 ### Species
-- [[Threadlings]] - The most populous species in the world of Threadbare. Citizens of the worlds major towns and cities. Storytellers. The StoryWeaver is a Threadling.
+- [[Threadlings]] - The most populous species in the world of Threadbare. Citizens of the world's major towns and cities. Storytellers. The StoryWeaver is a Threadling.
 - [[KnitWitches]] - Keepers of the continuity of Threadbare. Ancient practitioners of Magic, including Mend Magic, Purl Power, WeftWards, and Seam Sight - a discipline devoted to binding moments, memories, and living things into the fabric of the world so that they cannot be forgotten.
 - [[WishWisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
 - [[Hushrooms]] - Sentient fungi that warn the StoryWeaver of danger nearby.
 - [[InkDrinkers]] - Mosquito-like creatures, woven by Null, that swarm in from the Fraying to drain the ink from books, leaving them blank and empty - starving the Imagination of the world.
-- [[Storyvores]] - Savage, goblin-like creatures, woven by Null, made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories, and StoryWeavers, in any form.
+- [[Storyvores]] - Savage, goblin-like creatures, woven by Null, made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories in any form, and unravelling any StoryWeaver they catch.
 - [[MemoryMoths]] - Plush, moth-like creatures with pages for wings, woven by Null on the None Loom, that feed on memory. Enemies of the StoryWeaver.
 - [[Noddlings]] - Small, soft, sleepy creatures who live inside sleep itself, stitching the dreams they visit onto patches that are sewn into the Quiet Quilt of the Drowsy Downs.
 - [[Inklings]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
