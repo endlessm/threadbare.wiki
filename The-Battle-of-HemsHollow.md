@@ -36,7 +36,7 @@ Peg collected every PomPuff she could, from her garden, and every patch she knew
 
 ## The Night of the Battle
 
-The Storyvores came out at dusk, as always, and began to patrol the walls. Tasting the EverAfters stories on the night air, they began to try to find a way in to the town. Here they found the PomPuff trail. They gobbled the first PomPuff, and the next, and the next, *puff...pom! puff...pom!*, all the way from the Library steps to the edge of the world, where they found the cage, heaped and glowing with more PomPuffs than they had ever seen. Every last one of them squeezed inside.
+The Storyvores came out at dusk, as always, and began to patrol the walls. Tasting the EverAfters' stories on the night air, they began to try to find a way into the town. Here they found the PomPuff trail. They gobbled the first PomPuff, and the next, and the next, *puff...pom! puff...pom!*, all the way from the edge of the world, back through the gate in the East Wall, to the town square, where they found the cage, heaped and glowing with more PomPuffs than they had ever seen. Every last one of them squeezed inside.
 
 Peg pulled the door shut behind them, and tied it with her scarf.
 
@@ -44,9 +44,9 @@ By midnight, the Storyvores had eaten so many PomPuffs that they could not keep 
 
 ## Lowering the Cage
 
-Once the last Storyvore was asleep, the whole of HemsHollow came out through the East Wall, carrying every rope they owned. Washing lines, skipping ropes, bell ropes, kite strings, apron strings and the bunting from the summer fair were all knotted end to end into one enormous line, and tied to the top of the cage.
+Once the last Storyvore was asleep, the whole of HemsHollow gathered in the square, carrying every rope they owned. Washing lines, skipping ropes, bell ropes, kite strings, apron strings and the bunting from the summer fair were all knotted end to end into one enormous line, and tied to the top of the cage.
 
-Then, together, with Peg at the front, the townsfolk dragged and pushed the cage through the town and out to the very edge of the fraying landscape. They lowered it, hand over hand, down into the emptiness of the Void. They lowered it until the ropes ran out and the snoring faded away to nothing. When at last they hauled the ropes back up, there was no cage on the end of them. There was only the rope itself, tattered and grey where it had touched the Void, its last few knots worn to wisps. The cage, and every Storyvore inside it, had faded into the Void, as everything in *Threadbare* does in the end. Nothing is beyond the Void's reach: not Elders, not Threadlings, not trees or towns or hills, and not the Children of Null either. Peg had known it all along, and that was the genius of her plan. Not one Storyvore has troubled HemsHollow since.
+Then, together, with Peg at the front, the townsfolk dragged and pushed the cage through the town and out to the very edge of the fraying landscape. They lowered it, hand over hand, down into the emptiness of the Void. They lowered it until the ropes ran out and the snoring faded away to nothing. When at last they hauled the ropes back up, there was no cage on the end of them. There was only the rope itself, tattered and grey where it had touched the Void, its last few knots worn to wisps. The cage, and every Storyvore inside it, had faded into the Void, as everything in *Threadbare* does in the end. Nothing is beyond the Void's reach: not Elders, not Threadlings, not trees or towns or hills, and not the Children of Null either. Peg had known it all along, and that was the genius of her plan. That pack never troubled HemsHollow again, though others have come to its walls since.
 
 Not a single book in the Library had been lost.
 
