@@ -113,7 +113,7 @@ Between them, they carry out an old idea of Ever's: a story lasts by being passe
 
 ## The One Act He Hasn't Taken In
 
-Rook has given a stage to every castoff who has found their way to the Playa, every one except himself. He tells everyone's story but his own. The Troupe knows it, the KnitWitches know it, and Muse most certainly knows it. Whether the StoryWeaver is the one who finally gets Rook RagRavel to step into his own spotlight is a story still being written.
+Rook has given a stage to every castoff who has found their way to the Playa, every one except himself. He gives a stage to everyone's story but his own. The Troupe knows it, the KnitWitches know it, and Muse most certainly knows it. Whether the StoryWeaver is the one who finally gets Rook RagRavel to step into his own spotlight is a story still being written.
 
 ---
 
