@@ -57,13 +57,13 @@ The ghosts never speak. But they are not idle, and they are not hostile. They no
 
 Most of the ghosts are **Bygones**: tattered, ethereal Threadlings, thin as worn cloth held up to the light, their edges fraying into the air. They are not the people who once lived in the city, but the memory of their lives, so strong it stayed behind. Threadlings call them Bygones, for they belong to days long gone by. Each one still keeps to the habits of a life: one sweeps a doorstep that has no house behind it; one sits forever writing a letter that never ends; one stands in the ruined schoolhouse with a hand raised to a slate.
 
-When the StoryWeaver comes near, an Bygone stops what it is doing, turns, and points: at a torn half of a letter, at a symbol over a door, at the next chunk across the gap, at the place in a sketchbook where a missing street should be. Sometimes it leads the way, drifting ahead and waiting. When the StoryWeaver finds what it was pointing at, the Bygone nods, and fades a little, and goes back to its sweeping.
+When the StoryWeaver comes near, a Bygone stops what it is doing, turns, and points: at a torn half of a letter, at a symbol over a door, at the next chunk across the gap, at the place in a sketchbook where a missing street should be. Sometimes it leads the way, drifting ahead and waiting. When the StoryWeaver finds what it was pointing at, the Bygone nods, and fades a little, and goes back to its sweeping.
 
 Not every Bygone remembers truly. Some point to where a road used to run, or a bridge used to stand, long before the city broke apart. Learning to tell a true memory from a stale one is part of crossing the Realms.
 
 ### The Unnamed
 
-Among the Bygones walk the **Unnamed**: taller and stranger, of a shape that matches nothing else in *Threadbare*. No one knows what they are, or were. Some believe they were the city's builders; others, its guardians; others, something that came after. They are rare, and found only at the city's great thresholds: at the foot of the Half-Built Citadels, on the Last Bench, at the gates of the Forgotten Village. Where an Bygone points to the next step, an Unnamed points to the next mystery, and its clues open the biggest doors in the Realms.
+Among the Bygones walk the **Unnamed**: taller and stranger, of a shape that matches nothing else in *Threadbare*. No one knows what they are, or were. Some believe they were the city's builders; others, its guardians; others, something that came after. They are rare, and found only at the city's great thresholds: at the foot of the Half-Built Citadels, on the Last Bench, at the gates of the Forgotten Village. Where a Bygone points to the next step, an Unnamed points to the next mystery, and its clues open the biggest doors in the Realms.
 
 ---
 
@@ -75,7 +75,7 @@ The great road that once wound through the whole city, now broken into pieces th
 
 ### The Schoolhouse Drift
 
-The ruined schoolhouse, spread across a cluster of slowly turning chunks. Its slates still hold picture lessons in the Remnant hand, and an Bygone still stands at the front of the class.
+The ruined schoolhouse, spread across a cluster of slowly turning chunks. Its slates still hold picture lessons in the Remnant hand, and a Bygone still stands at the front of the class.
 
 ### The Last Bench
 
@@ -142,7 +142,7 @@ The arc for the None Loom in Act Two of the [[Threadbare Plot]] takes place here
 - [[Echo]] - the LoomWarden who guides the StoryWeaver through the Realms
 - [[BookWorms]] - who wait beside every unfinished story
 - [[The Denial Looms]] - Null's three looms
-- [[The EverLasting Library]] - whose stolen last pages are piled in the Realms
+- [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[Figment FarFetched]] - Curator of the Archive of the Unfinished
 - [[Threadbare Plot]] - in which the StoryWeaver descends through the Realms to the None Loom
 - [[The Void]] - the existential threat to Threadbare
