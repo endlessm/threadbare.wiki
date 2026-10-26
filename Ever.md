@@ -12,7 +12,7 @@ Ever is the last of the FirstSpun to awaken, the three ultimate beings from whom
 >"A song, a story, a poem ends. Yet the singing, the telling, the reciting, that doesn't. That is Ever." <br>
 -- Melody MadeWell - Sister of the Order of the Humming Hem
 
-## Origins
+## The Weft
 
 Weavers call the thread that crosses the warp the weft, and they will tell you it is the humblest thread on the loom. It is never the longest or the strongest. It is only ever one short pass, from one side to the other. But no pass stands alone. Each one is held in place by the pass before it, and by the threads on either side, and it holds the next one in turn. Pull a single weft thread and the cloth barely notices. Stop passing the shuttle, and there is no cloth at all.
 
@@ -23,7 +23,7 @@ This is Ever's work, and Ever's nature. Spirit is not any single thread. It is w
 Ever is never pictured at rest. While the most popular imagery shows a woman in flight above a vibrant landscape or at the top of a map of the Great Weave, Ever is often glimpsed only in motion - a blur, a swoosh, a beam of light, or a flicker between two Threadlings in conversation. The tellings say that Ever exists in the warmth that stays in a room after the last guest leaves, the hum of a crowd after the song has ended, or the changing skyline on every horizon. Others say Ever has no form at all, only a direction, which is always forward, no matter which way you are facing. Where Ever is given hands, they carry Ever's Shuttle: the shuttle of the Eternal Loom, that first carried the weft across Once's warp. Null stole it from the Loom on their return to Frays End, and Null built the Never Loom around it (see [[The Denial Looms]]). 
 
 >"Ever Onward".
--- Travellers collective cry before the wagons are spurred to move. The last words of the Rag King before a performance begins. 
+-- The travellers' collective cry before the wagons are spurred to move. The last words of the Rag King before a performance begins. 
 
 ## Ever and the Elders
 
@@ -39,15 +39,15 @@ The EverLasting Library bears Ever's name for the same reason. Every tale kept t
 
 When the first Threadlings were woven into the world, each of the FirstSpun gave them a thread of their own. Ever's gift was spirit: Hope, the desire to keep going, and to do so together.
 
-Spirit is endurance: what remains when a Threadling has lost the map, faces overwhelming odds, or . Spirit is communion: a song sung together, a hand on a shoulder, a crowd that will not disperse. And spirit is defiance: the refusal to let a story, a people, or a friend be quietly unpicked. It is the gift a Threadling cannot keep by holding it. Spirit only lasts by being passed on.
+Spirit is endurance: what remains when a Threadling has lost the map, or faces overwhelming odds. Spirit is communion: a song sung together, a hand on a shoulder, a crowd that will not disperse. And spirit is defiance: the refusal to let a story, a people, or a friend be quietly unpicked. It is the gift a Threadling cannot keep by holding it. Spirit only lasts by being passed on.
 
-Ever and the LoomLight
+## Ever and the LoomLight
 
 For generations, the LoomLight Festival of LoomLit opened with the Hand Binding ceremony: an ancient luminous string, unwound from the hands of one keeper of the festival and rewound on the hands of the next. Noria NeedleNest records the tradition in The Legacy of Bobbin Blench. The Elders record something older. The Hand Binding was a remembrance of Ever, the passing of the shuttle from hand to hand, so that no light would ever be left untended.
 
 When Bobbin Blench tore the knot from his wrist and stuffed it in his fishing sack, he did not only fail a festival. Threadlings tell it as a kind of legend that he made the first refusal of Ever: the first by any Threadling, though never in the way that Null refused. The Void was born not from something done, but from something no longer passed on.
 
-Ever and Null
+## Ever and Null
 
 Of all the FirstSpun, it is Ever whom Null most truly opposes, and the Obscurists know it. Take away Ever, and what remains is never.
 
@@ -55,7 +55,7 @@ Null teaches that nothing lasts, and so to hold anything together is a kind of c
 
 "Lasting is not holding still. <br> Lasting is passing on."
 
-Narrative Function
+## Narrative Function
 
 Ever is not encountered as a character. Ever is felt in every act of community the StoryWeaver helps restore, and contributors should treat Ever as the reason the StoryWeaver's journey is never walked alone.
 
