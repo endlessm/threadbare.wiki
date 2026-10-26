@@ -108,7 +108,7 @@ Full Set: Adding the hat variation.
 
 ## Write five snippets of lore that players can find in the game
 
-By @edwardvilcamonje-max
+By [@edwardvilcamonje-max](https://github.com/edwardvilcamonje-max)
 
 https://github.com/endlessm/threadbare/issues/1054#issuecomment-5427167171
 
@@ -183,7 +183,7 @@ beneath its ruins."
 
 ## Design game-over transition
 
-By @tef1cita
+By [@tef1cita](https://github.com/tef1cita)
 
 https://github.com/endlessm/threadbare/issues/1390
 
@@ -191,25 +191,25 @@ https://github.com/user-attachments/assets/e32b3078-1288-4483-bd73-41e52633b5b2
 
 ## Design of a New Stealth Minigame Variant
 
-By @ElMatixpe
+By [@ElMatixpe](https://github.com/ElMatixpe)
 
 https://github.com/endlessm/threadbare/issues/1031#issuecomment-5641816848
 
 ## Write five snippets of lore a player could find in the game
 
-By @edwardvilcamonje-max
+By [@edwardvilcamonje-max](https://github.com/edwardvilcamonje-max)
 
 https://github.com/endlessm/threadbare/issues/1055#issuecomment-5593251942
 
 ## Guide on how to design, create, and upload pixel art assets into the game
 
-By @Nox871
+By [@Nox871](https://github.com/Nox871)
 
 https://github.com/endlessm/threadbare/issues/1042#issuecomment-5807200123
 
 ## Design HUD for lives / health
 
-By @xXLeopoldoXx, @Litraxx, @kevinKVN00
+By [@xXLeopoldoXx](https://github.com/xXLeopoldoXx), [@Litraxx](https://github.com/Litraxx), [@kevinKVN00](https://github.com/kevinKVN00)
 
 https://github.com/endlessm/threadbare/issues/1387
 
