@@ -29,7 +29,7 @@ Every WonderWing carries an entire library of fiction on its wings. Tiny kingdom
 
 The stories never stop. As a WonderWing flies, it gathers new chapters from whatever it passes. Flutter past a storyteller and new scenes appear. Rest near a choir and a musical kingdom springs up on one wing. Spend an afternoon by a bakery and an entire civilisation of bread will be thriving by sunset. Every WonderWing is a flying scrapbook of everything it has ever imagined.
 
-Scholars at [[The University of the Unseen]] have tried, many times, to read a whole wing from beginning to end. None has finished. The WonderWing always flies off at the best part. This is not least of all because Wonderwings cannot be caught, and so the scholars have to rely on following them in the field and hoping for a long enough rest to take place. which of course never happens.
+Scholars at [[The University of the Unseen]] have tried, many times, to read a whole wing from beginning to end. None has finished. The WonderWing always flies off at the best part. WonderWings cannot be caught, so the scholars must follow them in the field and hope for a rest long enough to read a whole wing, which of course never happens.
 
 ## Life Cycle
 
@@ -41,7 +41,7 @@ Scholars at [[The University of the Unseen]] have tried, many times, to read a w
 
 ## WonderBlooms
 
-Wherever a WonderWing lands, tiny embroidered flowers stitch themselves into the fabric beneath it - Daisies of every colour. These are WonderBlooms. One landing makes one flower. A whole Bolt of WonderWings settling on a hillside leaves a meadow behind.
+Wherever a WonderWing lands, tiny embroidered flowers stitch themselves into the fabric beneath it: daisies of every colour. These are WonderBlooms. One landing makes one flower. A whole Bolt of WonderWings settling on a hillside leaves a meadow behind.
 
 A WonderBloom lasts only as long as someone remembers seeing it. Point one out to a friend, and it will last a little longer. Tell someone else about it, and longer still. Some WonderBlooms in Frays End are said to be centuries old, kept alive by nothing more than being talked about.
 
@@ -105,7 +105,7 @@ Many in HemsHollow believe this is where the troupe's never-ending supply of fre
 
 ## Connections
 
-- [[If]] - FirstSpun, Creator of the Great Weave, Keeper of Imagination
+- [[If]] - the FirstSpun of Imagination, the Spinner
 - [[The Mythical Meadows]] - where WonderWings are most often found
 - [[KnitWitches]] - who stitch WonderWing patterns into their mends
 - [[Bree ButtonBoon]] - who trades with them on Wing Day
