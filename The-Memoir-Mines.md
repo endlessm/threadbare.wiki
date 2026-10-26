@@ -45,7 +45,7 @@ There are few Delvers left. As the world forgot to visit the Mines, the Mines gr
 
 ## Light and Telling
 
-The Mines answer to the same law as the rest of *Threadbare*: what the Void unravels, story, song and shared memory can reweave. Telling a story aloud in a tunnel makes the LanternLichen around the teller brighten, a small, local reversal of the kind the [[Observists|The Observists]] have recorded wherever stories are shared. A tunnel full of voices is a tunnel full of light, and a lit tunnel is one the MemoryMoths will not enter.
+The Mines answer to the same law as the rest of *Threadbare*: what the Void unravels, story, song and shared memory can reweave. Telling a story aloud in a tunnel makes the LanternLichen around the teller brighten, a small, local reversal of the kind the [[Observists|The Observists]] have recorded wherever stories are shared. A tunnel full of voices is a tunnel full of light, and in a lit tunnel the MemoryMoths are dazzled and weakened.
 
 [[Moss MothBane]], monk of the Order of the Humming Hem, is said to have walked the Lantern Rows humming the Whole Hum, and to have left every lantern she passed burning behind her.
 
