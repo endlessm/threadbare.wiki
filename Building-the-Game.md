@@ -37,7 +37,7 @@ Before contributing, read these essential documents:
 
 ### Coding Style
 - GDScript source code follows the [GDScript style guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)
-- Style is enforced via `gdlint` and `gdformat` from [godot-gdscript-toolkit](https://github.com/Scony/godot-gdscript-toolkit) on every PR
+- Style is enforced on every PR, with [GDScript Formatter](https://github.com/GDQuest/GDScript-formatter) and `gdlint` from [godot-gdscript-toolkit](https://github.com/Scony/godot-gdscript-toolkit)
 - Use [[prek|Contributing#coding-style]] to run these checks locally before submitting
 
 ### Godot Conventions
