@@ -96,7 +96,7 @@ Once a season, the finished, dyed cloth of WeaveWater is rolled into bolts, load
 
 ### Neighbours and Trade
 
-WeaveWater weaves, and [[LinenVille]] spins and bleaches, and the two towns have bickered fondly for centuries over whose work matters more. Flax comes upriver from LinenVille's [[FoldFlax]] fields, and wool from the [[BobbleBleats]] grazing the hills above the town. Dyes come from the [[InkKeepers]] of [[The Ink Well]], whose [[MordantMaples]] bark makes WeaveWater's colours hold fast. [[SpindleHops]] nest in the soft heaps of offcuts behind the weaving sheds, and nobody has the heart to move them.
+WeaveWater weaves, and [[LinenVille]] spins and bleaches, and the two towns have bickered fondly for centuries over whose work matters more. Flax comes downriver from LinenVille's [[FoldFlax]] fields, and wool from the [[BobbleBleats]] grazing the hills above the town. Dyes come from the [[InkKeepers]] of [[The Ink Well]], whose [[MordantMaples]] bark makes WeaveWater's colours hold fast. [[SpindleHops]] nest in the soft heaps of offcuts behind the weaving sheds, and nobody has the heart to move them.
 
 ---
 
