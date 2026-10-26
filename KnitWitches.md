@@ -2,9 +2,9 @@
 
 ## Overview
 
-The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven of needle-and-purl practitioners who can knit a moment back into being, restitch an entire timeline, and cast on a future event where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches fix  its small everyday tears: mend a memory, sooth a spirit, heal a heart.
+The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven of needle-and-purl practitioners who can knit a moment back into being, restitch an entire timeline, and cast on a future event where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches fix its small everyday tears: mend a memory, soothe a spirit, heal a heart.
 
-Origins only guessed at, they are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. It is told that of all their magic, patience is the greatest of them.
+Origins only guessed at, they are counted among the most ancient beings in Threadbare, said to have been practising their craft since the first thread was cast in the Great Weave. It is told that of all their magic, patience is the greatest of them.
 > "_The world is not saved with one great stitch, but by the willingness to keep stitching._" <br >
 - Pandora PinCushion - KnitWitch of the Clothborn Coven
 
@@ -47,7 +47,7 @@ The first and gentlest of the arts, and the one every apprentice learns before a
 
 **Reweaving the StoryWeaver**
 
-When a StoryWeaver is unravelled, caught by the Void, eaten by a Storyvore, or undone in any other way, it is the KnitWitches who gather up the loose thread and reweave them, so that they can try again. No StoryWeaver is ever unravelled for good while the coven's needles are moving.
+When a StoryWeaver is unravelled, caught by the Void, unravelled by a Storyvore, or undone in any other way, it is the KnitWitches who gather up the loose thread and reweave them, so that they can try again. No StoryWeaver is ever unravelled for good while the coven's needles are moving.
 
 **Purl Power**
 
@@ -90,7 +90,7 @@ The bond is not shared by every Elder. It is a special kinship, and the coven gu
 
 **The Needle That Holds**
 
-Echo and the KnitWitches share a quiet grief. Of all the beings in *Threadbare*, they are the only two Not went to and could not be persuaded by. Echo asked Not to remember, and Not tore the pages from their book (the Second Denial, *None*). The KnitWitches told Not there was no cast-off row, and Not turned away for ever (the Third Denial, *Never*). Both tried, both failed, and both have carried it since. They do not speak of it often. They do not need to.
+Echo and the KnitWitches share a quiet grief. Of all the beings in *Threadbare*, they are the only two who faced Not and could not turn them back. Echo asked Not to remember, and Not tore the pages from their book (the Second Denial, *None*). The KnitWitches told Not there was no cast-off row, and Not turned away for ever (the Third Denial, *Never*). Both tried, both failed, and both have carried it since. They do not speak of it often. They do not need to.
 
 It is the coven that reweaves every StoryWeaver who is unravelled, and every reweaving leaves a single loose end behind. Those ends belong to Echo, and they are knitted into her scarf, **[Scarf]**, where she keeps the story of every StoryWeaver who came undone and tried again.
 
