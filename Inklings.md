@@ -17,7 +17,7 @@ Inklings swim in their billions through the depths of [[The Ink Well]], and in e
 
 ## Nature
 
-An Inkling is far too small to see. Scholars at the [[The University of the Unseen]] have tried with their finest lenses and seen only ink. What they have learned instead comes from watching the Well itself.
+An Inkling is far too small to see. Scholars at [[The University of the Unseen]] have tried with their finest lenses and seen only ink. What they have learned instead comes from watching the Well itself.
 
 On still nights, the surface of the Well carries a faint, restless shimmer, like breath on a cold window, and it is brightest when someone nearby is thinking hard. A freshly opened bottle sometimes seems to glint just before the first word is written. And ink that has sat corked and unused for too long goes dull and sluggish, as if whatever lives in it has fallen asleep.
 
@@ -37,7 +37,7 @@ This, the InkKeepers say, explains a great deal:
 
 - **Why a blank page is so hard to start.** The Inklings are waiting. They cannot give anything until they have been given something first.
 - **Why ideas come faster once you begin.** Every word written wakes a few more Inklings, and they wake their neighbours.
-- **Why a stuck story sometimes needs a rest.** Sleepy ink needs time. An InkKeeper will tell a frustrated [[Yarnlings|Threadlings]] to leave the bottle open by the fire for an evening, and tell it a story or two before trying again.
+- **Why a stuck story sometimes needs a rest.** Sleepy ink needs time. An InkKeeper will tell a frustrated [[Yarnling|Threadlings]] to leave the bottle open by the fire for an evening, and tell it a story or two before trying again.
 
 ---
 
@@ -55,7 +55,7 @@ The oldest Inklings of all are said to live in the stitch-script of the [[ReedKi
 
 When the [[Void|The Void]] reaches the Ink Well and a pool thins to grey and then runs clear, it is not only the colour that has gone. A clear pool holds no Inklings, and nothing written with its water will ever quite take.
 
-The [[InkDrinkers]] are worse. When they sink their needled mouths into a page and drain a sentence from the inside out, the Inklings go with the ink. Whether they are destroyed, or carried off, or simply lost somewhere in the Void, no one knows. The InkKeepers do not like to talk about it. Whatever becomes of them, they are not in the blobs the InkDrinkers squirt. That ink keeps its colour and not one Inkling, which is why a splatter of hollow ink, however bright, will never make a word.
+The [[InkDrinkers]] are worse. When they sink their needled mouths into a page and drain a sentence from the inside out, the Inklings go with the ink. For years, no one knew whether they were unwoven, carried off, or simply lost somewhere in the Void. The InkKeepers do not like to talk about it. Whatever becomes of them, they are not in the blobs the InkDrinkers squirt. That ink keeps its colour and not one Inkling, which is why a splatter of hollow ink, however bright, will never make a word.
 
 What the InkKeepers do know is that copying helps. When Yarnlings on copy-nights recopy a fading line onto new cloth, the fresh Inklings in the new ink take up the old idea and hold it again. A story copied is a story given new lives to carry it.
 
