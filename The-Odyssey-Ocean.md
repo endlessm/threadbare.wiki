@@ -1,6 +1,6 @@
 **Name:** The Odyssey Ocean <br>
 **Type:** Ocean <br>
-**Also Known As:** The Long Way Round, the Wide Wander <br>
+**Also Known As:** The Wide Wander <br>
 **Location:** East of Frays End, beyond and bordering the [[SunSpun Sands|The SunSpun Sands]], and stretching past the edge of every map <br>
 **Core Thread:** Spirit, with Imagination on every horizon <br>
 **Patron:** [[Ever]], the Binder, Patron of Hope and Endurance <br>
