@@ -16,7 +16,7 @@
 
 Whim is a child of If, and one of the three LoomWardens: the Elders committed to the care of the Eternal Loom at Frays End. Where his fellow LoomWardens keep the Loom's memory and its will to endure, Whim keeps its imagination - the possibility in every thread for something no one expected.
 
-He laughs easily and often, asks more questions than he answers, and hums half-finished tunes while he works. Younger Threadlings are sometimes surprised to find a LoomWarden so light of heart. The other Elders are not quite so easy going. Weavelings know Whim's lightness is a discipline, practised through long ages of watching the Void take more than any Elder can mend.
+He laughs easily and often, asks more questions than he answers, and hums half-finished tunes while he works. Younger Threadlings are sometimes surprised to find a LoomWarden so light of heart. The other Elders are not quite so easy-going. Weavelings know Whim's lightness is a discipline, practised through long ages of watching the Void take more than any Elder can mend.
 
 Whim is bowed like all Elders, but less than most; he is said to stand up straighter whenever something delights him. His eyes are filled with light. He wears purples and lilacs, patched with small, bright, mismatched scraps gathered from every corner of *Threadbare*. His book is the lightest of the LoomWardens' - a slim, much-folded volume of possibilities, full of pages that some say you can jump into and visit, entirely new worlds held within. There is a certain story of a book thief who is still lost in there somewhere.
 
@@ -26,7 +26,7 @@ The Elders tell this story of how Whim came to be.
 
 When the FirstSpun wove the first Elders on the Eternal Loom, every thread was measured and meant. Each had its place in the warp before it was spun. But partway through the weaving, If stopped, laughed at something none of the others could see, and spun one more thread that no one had asked for.
 
-Once manifested, there was no place set for it in the warp, and a thread with no place, Once said, would only drift. Ever said nothing at all, took the shuttle, and wove the thread in anyway, right where it had fallen. When the cloth was cut free, there stood an Elder no one had planned for, blinking in delight at everything around it.
+Once objected. There was no place set for it in the warp, and a thread with no place, Once said, would only drift. Ever said nothing at all, took the shuttle, and wove the thread in anyway, right where it had fallen. When the cloth was cut free, there stood an Elder no one had planned for, blinking in delight at everything around it.
 
 If named him Whim, for he had been woven on one. Once frowned and then laughed, and Ever was the first to embrace him.
 
@@ -35,7 +35,7 @@ If named him Whim, for he had been woven on one. Once frowned and then laughed, 
 
 ## The Loss of the Spindle
 
-As the ages wheeled and passed, the LoomWardens kept the Eternal Loom turning, until Null returned and stole its three elements, the Gifts of the FirstSpun. Of the three, it is If's Spindle whose loss Whim feels most: the spindle with which If spun the first thread from nothing, all things thereafter, and the very thread Whim himself had come from.
+As the ages wheeled and passed, the LoomWardens kept the Eternal Loom turning, until Null returned and stole its three elements, the Gifts of the FirstSpun. Of the three, it is If's Spindle whose loss Whim feels most: the spindle with which If spun the first thread from nothing, and every thread thereafter, including the very thread Whim himself had come from.
 
 ## Whim and the Void
 
