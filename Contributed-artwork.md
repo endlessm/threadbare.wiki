@@ -206,3 +206,14 @@ https://github.com/endlessm/threadbare/issues/1055#issuecomment-5593251942
 By @Nox871
 
 https://github.com/endlessm/threadbare/issues/1042#issuecomment-5807200123
+
+## Design HUD for lives / health
+
+By @xXLeopoldoXx, @Litraxx, @kevinKVN00
+
+https://github.com/endlessm/threadbare/issues/1387
+
+https://github.com/endlessm/threadbare/issues/1741
+
+<img width="1000" height="3593" alt="Image" src="https://github.com/user-attachments/assets/86f60af7-d14e-44ac-922c-45d2cbebed01" />
+
