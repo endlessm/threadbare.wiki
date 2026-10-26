@@ -17,7 +17,7 @@ FableFerns tell a new fable every day. Each morning a young frond begins to unfu
 
 ## Appearance
 
-A young FableFern begins as a fiddlehead, curled up tight as a rolled scroll. Its fronds are stitched in crewel-work green, and a patient reader can follow the story in the tiny embroidered scenes along each leaflet: the beginning at the base, the trouble in the middle, and the moral at the tip. By morning the frond has curled up again, and a new fable begins.
+A young FableFern begins as a fiddlehead, curled up tight as a rolled scroll. Its fronds are stitched in crewel-work green, and a patient reader can follow the story in the tiny embroidered scenes along each leaflet: the beginning at the base, the trouble in the middle, and the moral at the tip. By morning a fresh fiddlehead has begun to unfurl, and a new fable begins.
 
 ## The Fables They Tell
 
