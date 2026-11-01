@@ -45,9 +45,9 @@ The Downs are gentle, and they are generous. A night's sleep here is said to be 
 
 ## The Downs and the Void
 
-Where the Void touches the Downs, a thin, silver frost settles over the sleepers. It is beautiful, in its way: it glitters in the moonlight, and it makes no sound at all. But under it, dreams stop. Colours fade to the pale of moonlight, and the Noddlings find the dreams they were stitching gone still and cold around them. The sleeper wakes having dreamed nothing, and rested not at all. The Noddlings call it **Dreamfrost**, and it is spreading.
+Where the Void touches the Downs, a thin, pale veil settles over the sleepers. It is beautiful, in its way: it shimmers in the moonlight like gauze. But beneath it, dreams fade, and reshape themselves into a chorus of whispers. Colours fade to the pale of moonlight, and the Noddlings find the dreams they were stitching gone pale and murmuring around them. The sleeper wakes having dreamed nothing, and rested not at all. The Noddlings call it **Whispering Wane**, and it is spreading.
 
-A people who no longer dream have stopped imagining anything new. It is no surprise that the Obscurists find the Dreamfrost so useful, or that the Downs are where Null's first denial, *Not*, is felt most keenly.
+A people who no longer dream have stopped imagining anything new. It is no surprise that the Obscurists find the Whispering Wane so useful, or that the Downs are where Null's first denial, *Not*, is felt most keenly.
 
 ## Narrative Function
 
@@ -73,5 +73,5 @@ In gameplay, the Downs suit a waking and dreaming mechanic: the same space shift
 - [[The Mythical Meadows]] - the Downs' waking neighbour in spirit, home to the myths of other worlds
 - [[Noddlings]] - who live inside sleep, and stitch the Quiet Quilt's patches
 - [[The Sea of Stolen Dreams]] - the small sea of forgotten dreams at the heart of the Downs
-- [[Null]] - and the denial *Not*, felt in the Dreamfrost
+- [[Null]] - and the denial *Not*, felt in the Whispering Wane
 - [[GinghamGrass]] - the soft, checked grass of the Downs
