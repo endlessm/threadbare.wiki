@@ -5,11 +5,11 @@ See also: [[ReedKin]] · [[Inklings]] · [[InkKeepers]] · [[InkDrinkers]] · [[
 
 ## A Land of Memory
 
-The Ink Well is a damp, dark, and glistening region of *Threadbare*, a vast swampland where the water runs black and slow and the mist hangs low enough to write your name in. The RiffleReeds grow straight and hollow as quills, the mangrove roots knot themselves into tangles no [[KnitWitch|KnitWitches]] could unpick, and the mud shines with an oily, blue-black sheen, as though the whole land has been dipped and left to dry. Travellers say the air tastes faintly of iron and old paper. Everything here leaves a mark: on your boots, on your hands, on your memory.
+The InkWell is a damp, dark, and glistening region of *Threadbare*, a vast swampland where the water runs black and slow and the mist hangs low enough to write your name in. The RiffleReeds grow straight and hollow as quills, the mangrove roots knot themselves into tangles no [[KnitWitch|KnitWitches]] could unpick, and the mud shines with an oily, blue-black sheen, as though the whole land has been dipped and left to dry. Travellers say the air tastes faintly of iron and old paper. Everything here leaves a mark: on your boots, on your hands, on your memory.
 
 At the centre of this swamp lies the Well itself, a deep, still pool of the purest ink in all of *Threadbare*, and the place where it is said written language was born. Long before the first book, before the first letter, a quiet people called the [[ReedKin]] came to the edge of the Well and dipped their reeds in. What they drew out was not just ink. It was a way to make a thought outlast the one who thought it.
 
-Of the three [[Core Threads]], Memory runs richest through the Ink Well. Imagination and Spirit thread every region of the world, and they are here too, but Memory runs here at a depth found nowhere else. Memory here is the stain that will not wash out, the word that stays put, the promise written down so that it cannot be quietly forgotten. The [[Song Sanctuaries|The Song Sanctuaries]] keep their stories in the air. The Ink Well keeps them in the ink, and the ink keeps everything.
+Of the three [[Core Threads]], Memory runs richest through the InkWell. Imagination and Spirit thread every region of the world, and they are here too, but Memory runs here at a depth found nowhere else. Memory here is the stain that will not wash out, the word that stays put, the promise written down so that it cannot be quietly forgotten. The [[Song Sanctuaries|The Song Sanctuaries]] keep their stories in the air. The InkWell keeps them in the ink, and the ink keeps everything.
 
 ## The Well and the ReedKin
 
@@ -17,7 +17,7 @@ No one knows how deep the Well goes. [[InkKeepers]] who have lowered their longe
 
 The ink of the Well is blue-black, but the InkKeepers will tell you that is only because it holds every colour at once. *Every colour sleeps in the black,* they say. Out at the swamp's edges, where the ink has seeped for centuries through reed-bed and moss and felted peat, the colours have begun to wake: small, hidden springs that run red, gold, violet, or green, each one guarded as closely as the Well itself.
 
-The ReedKin are remembered only in fragments. The most widely held theory is that they were a reed people, who settled from swamp to swamp for as long as each one's reeds lasted, raising and carving standing stones wherever they lived, and moving on when the reeds ran out. Those older stones still stand, scattered across *Threadbare*, some of them beside the waymarks of [[Rune]]. The Ink Well was the last swamp the ReedKin settled, and the only one they never left, for here was a resource that would never run dry. The oldest accounts describe them as a patient people who came to the Well to make a sanctuary, not a city: a place where anyone who wished to set down a thought could come, cut a reed, dip it, and be left in peace to write. They took their name from the reeds that grew at the water's edge, which gave them their first pens, and some say their first pipes as well. That is why the Song Sanctuaries still call the Ink Well their quiet sister.
+The ReedKin are remembered only in fragments. The most widely held theory is that they were a reed people, who settled from swamp to swamp for as long as each one's reeds lasted, raising and carving standing stones wherever they lived, and moving on when the reeds ran out. Those older stones still stand, scattered across *Threadbare*, some of them beside the waymarks of [[Rune]]. The InkWell was the last swamp the ReedKin settled, and the only one they never left, for here was a resource that would never run dry. The oldest accounts describe them as a patient people who came to the Well to make a sanctuary, not a city: a place where anyone who wished to set down a thought could come, cut a reed, dip it, and be left in peace to write. They took their name from the reeds that grew at the water's edge, which gave them their first pens, and some say their first pipes as well. That is why the Song Sanctuaries still call the InkWell their quiet sister.
 
 ## The First Canvas
 
@@ -54,11 +54,11 @@ Whichever telling is true, the InkKeepers honour it. When a new spring is opened
 > "Two things ye dinnae do at the Temple, yin is ask who built it, and the ither is wait for an answer." <br>
 -- Fergus FenPole - Punter of the Deep Channels
 
-Deeper in the swamp, where the mangroves close overhead and the black water goes perfectly still, stands The Tangled Temple. It is ancient, older by most reckonings than the ring of stones, and so wrapped in roots and creeping reed that it is hard to say where the building ends and the swamp begins. No one agrees on who built it, or what it was for. Some say the ReedKin used it as a private place of study. Others say it was here before them, and that they came to the Ink Well because of it. A few whisper that the name of the Unsigned is kept somewhere inside.
+Deeper in the swamp, where the mangroves close overhead and the black water goes perfectly still, stands The Tangled Temple. It is ancient, older by most reckonings than the ring of stones, and so wrapped in roots and creeping reed that it is hard to say where the building ends and the swamp begins. No one agrees on who built it, or what it was for. Some say the ReedKin used it as a private place of study. Others say it was here before them, and that they came to the InkWell because of it. A few whisper that the name of the Unsigned is kept somewhere inside.
 
-The Temple is best known now for what was found near it. [[Frith FrayWalker's Letter]] was discovered floating in the still water beside the Tangled Temple, weeks after [[Frith|Frith FrayWalker]], Elder of the [[Eternal Loom|The Eternal Loom]], failed to return from the [[Void|The Void]]. How it came to be there, so far from where Frith was last seen, remains one of the Ink Well's most troubling mysteries.
+The Temple is best known now for what was found near it. [[Frith FrayWalker's Letter]] was discovered floating in the still water beside the Tangled Temple, weeks after [[Frith|Frith FrayWalker]], Elder of the [[Eternal Loom|The Eternal Loom]], failed to return from the [[Void|The Void]]. How it came to be there, so far from where Frith was last seen, remains one of the InkWell's most troubling mysteries.
 
-## The People of the Ink Well
+## The People of the InkWell
 
 Few [[Threadlings]] make their homes in the swamp itself, and no one has lived at the heart of the Well since the ReedKin. It is a place of working now, not of living: every day, InkKeepers pole out through the mist to draw from the Well, and carry the ink back to their Keeps. Those who do make their homes in the swamp are among the most patient people in *Threadbare*. They build on stilts, travel by flat-bottomed punt, and measure their days by the tides of the ink, which rise and fall with no moon that anyone has ever seen.
 
@@ -73,11 +73,11 @@ Living within the ink itself are the [[Inklings]]: tiny, microbial creatures of 
 > "A Drinker can empty a page in a night. It cannae empty a room full of folk who remember what the page said." <br>
 - Elspeth EbonDrop - Keepmistress of the Ferry Keep
 
-The Void does not attack the Ink Well. It has no hunger and no aim. It simply spreads, the way forgetting spreads, and where it reaches the swamp, the ink begins to thin. The black water fades to grey, then to a pale and watery blue, and finally, most terribly of all, it runs clear. A clear pool in the Ink Well is not a clean one. It is a pool with nothing left to remember.
+The Void does not attack the InkWell. It has no hunger and no aim. It simply spreads, the way forgetting spreads, and where it reaches the swamp, the ink begins to thin. The black water fades to grey, then to a pale and watery blue, and finally, most terribly of all, it runs clear. A clear pool in the InkWell is not a clean one. It is a pool with nothing left to remember.
 
 The Void does not come alone. Swarms of [[InkDrinkers]] rise from its edges in long, whining clouds, drawn to the Well and to anything written. Where they feed, the springs run low and the words on the old stone walls begin to fade, line by line, from the most recent backwards. Where a swarm has been roused, the swamp is left splattered with colour: bright blotches of hollow ink on the reeds, the stilts, and the black water. Across the blue-black of the open swamp, they are the brightest colours you will see, and the surest sign InkDrinkers have passed.
 
-The InkKeepers are no fighters. A swarm is always bigger than it looks, and there are always more behind it, so those who know the Ink Well never go near a feeding swarm if they can help it, and every open page is covered long before dusk. They keep the Well the way a beekeeper keeps a hive, with patience, routine, and care:
+The InkKeepers are no fighters. A swarm is always bigger than it looks, and there are always more behind it, so those who know the InkWell never go near a feeding swarm if they can help it, and every open page is covered long before dusk. They keep the Well the way a beekeeper keeps a hive, with patience, routine, and care:
 
 - **WardWort** grows in pots along every stilt and railing, and InkKeepers rub the pungent leaves on corks and page edges to hide the scent of ink.
 - **Maple-smoke lanterns**, burning the bark of the MordantMaple, hang along the punt routes. The InkDrinkers cannot abide the smell.
@@ -91,7 +91,7 @@ Every night, the Keeps fill with stories told aloud: tall tales, old ballads, ha
 
 ### The Stopper Song
 
-*Sung in every Keep in the Ink Well at the close of the Evening Stopper, usually badly, always loudly. The chorus is shouted, and the last line is stamped.*
+*Sung in every Keep in the InkWell at the close of the Evening Stopper, usually badly, always loudly. The chorus is shouted, and the last line is stamped.*
 
 > O the gloamin's creepin' ower the moss, <br>
 > The mist is lyin' low, <br>
@@ -158,21 +158,21 @@ Every night, the Keeps fill with stories told aloud: tall tales, old ballads, ha
 
 What the InkDrinkers do take, the InkKeepers write again. On copy-nights the Keeps fill with Yarnlings, fresh quills in hand, recopying the fading walls onto new cloth by lantern light, so that no line of the ReedKin is ever lost for good. Still, every season there are fewer springs to guard.
 
-The [[StoryWeaver]] who comes to the Ink Well must look carefully: every word still dark upon the stone is a memory holding on, and every word written anew is a memory the Void will have to work that much harder to take.
+The [[StoryWeaver]] who comes to the InkWell must look carefully: every word still dark upon the stone is a memory holding on, and every word written anew is a memory the Void will have to work that much harder to take.
 
 ---
 
 ## In the Threadbare Plot
 
-The Ink Well hides the Not Loom, one of Null's three [[Denial Looms|The Denial Looms]], in **[[The BlotWorks]]**: a vast ink extraction rig of pipes, pumps and levers, built deep in the swamp, far beyond the punt routes, where few ordinary Threadlings would ever go. The InkKeepers call it the Black Mill. Null built it to drain the swamp and pull out its [[Inklings]], so that no new idea could ever reach a page. The drained ink is carried to the top of the **Blotted Spire**, the rig's derrick, shaped like a giant fountain pen, where it turns the InkWheel that drives the Not Loom, which weaves [[InkDrinkers]] and [[Smudgers]]. This is why the springs of ink are running dry, and why writers across *Threadbare* have begun copying old books instead of writing new ones. In the [[Threadbare Plot]], the StoryWeaver reaches the Well on the trail from [[The Imagine Isles]], guided by the LoomWarden [[Whim]]. With the help of the [[InkKeepers]], who give them ink to write and draw things into existence and water to drive off the Smudgers, and the clue in Frith FrayWalker's Letter, they journey deep into the swamp to the BlotWorks, rescue the captured Inklings, climb the Blotted Spire, drive off its guardian, destroy the Not Loom, and carry If's Spindle home to the Eternal Loom.
+The InkWell hides the Not Loom, one of Null's three [[Denial Looms|The Denial Looms]], in **[[The BlotWorks]]**: a vast ink extraction rig of pipes, pumps and levers, built deep in the swamp, far beyond the punt routes, where few ordinary Threadlings would ever go. The InkKeepers call it the Black Mill. Null built it to drain the swamp and pull out its [[Inklings]], so that no new idea could ever reach a page. The drained ink is carried to the top of the **Blotted Spire**, the rig's derrick, shaped like a giant fountain pen, where it turns the InkWheel that drives the Not Loom, which weaves [[InkDrinkers]] and [[Smudgers]]. This is why the springs of ink are running dry, and why writers across *Threadbare* have begun copying old books instead of writing new ones. In the [[Threadbare Plot]], the StoryWeaver reaches the Well on the trail from [[The Imagine Isles]], guided by the LoomWarden [[Whim]]. With the help of the [[InkKeepers]], who give them ink to write and draw things into existence and water to drive off the Smudgers, and the clue in Frith FrayWalker's Letter, they journey deep into the swamp to the BlotWorks, rescue the captured Inklings, climb the Blotted Spire, drive off its guardian, destroy the Not Loom, and carry If's Spindle home to the Eternal Loom.
 
 ---
 
 ## Connections
 
 - [[ReedKin]] - the ancient reed people who first wrote with the Well's ink
-- [[Rune]] - Keeper of the LoreQuests, whose waymarks came before the ReedKin's stones, and who first learned to write at the Ink Well
-- [[Inklings]] - tiny creatures of the Ink Well
+- [[Rune]] - Keeper of the LoreQuests, whose waymarks came before the ReedKin's stones, and who first learned to write at the InkWell
+- [[Inklings]] - tiny creatures of the InkWell
 - [[InkKeepers]] - keepers and traders of ink
 - [[InkDrinkers]] - Null's creatures that drain ink
 - [[Frith FrayWalker]] - Elder lost to the Void
@@ -182,6 +182,6 @@ The Ink Well hides the Not Loom, one of Null's three [[Denial Looms|The Denial L
 - [[Core Threads]] - Memory, Imagination and Spirit
 - [[The Song Sanctuaries]] - the land where everything sings
 - [[The University of the Unseen]] - the scientific and academic heart of Threadbare
-- [[RiffleReeds]], [[MordantMaples]] and [[WardWort]] - the plants of the Ink Well
+- [[RiffleReeds]], [[MordantMaples]] and [[WardWort]] - the plants of the InkWell
 
 ← [[The World of Threadbare]] | Region
