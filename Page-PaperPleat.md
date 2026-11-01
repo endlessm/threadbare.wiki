@@ -36,7 +36,7 @@ A paper pleat is the fold at the heart of every book: a sheet folded once, then 
 - **Primer PaperPleat**, her younger brother, taught half the Patchlings of Frays End their letters before becoming a Listener, who walks out into the world gathering stories before they are lost. He can tell you where every story in *Threadbare* was first told, and has never once known where he left his hat.
 - **Posy PaperPleat**, her niece, is the youngest of the family, and the smallest. She writes tiny verses inside everything she can find, from thimbles to teapot lids, and she asks the best questions in the Library.
 
-Page was named for the smallest part of a book. Her mother said it was the most important, because every story, however long, is made of them. There is an old saying in the family that their naming began with the first page ever written, which the Elder [[Rune]] wrote on a pressed leaf at the Ink Well. Rune has never confirmed it, and never denied it, and he keeps a careful record of every PaperPleat who has ever held the post.
+Page was named for the smallest part of a book. Her mother said it was the most important, because every story, however long, is made of them. There is an old saying in the family that their naming began with the first page ever written, which the Elder [[Rune]] wrote on a pressed leaf at the InkWell. Rune has never confirmed it, and never denied it, and he keeps a careful record of every PaperPleat who has ever held the post.
 
 ## The Catalogue of Everything
 
