@@ -20,7 +20,7 @@ Her back was arched low, like all Elders, bowed by the weight of the journals sh
 Frith believed the stories at the edges were the most important ones to save. Not the great chronicles of Threadbare's height, nor the songs of the LoomLight Festival in its prime, but the small, quiet things: half-remembered melodies, the names of the unmade, the last words spoken in villages already three-quarters frayed. She walked the Fraying for decades, transcribing what she found in a hand made small by economy of ink, and brought what she could back to the EverLasting Library at Frays End.
 What she could not transcribe - what no Elder had ever transcribed - was what the Void felt like from inside. Whether it was a place at all, or a not-place. Whether the unmade still knew themselves as they were unmade. Whether memory persisted in the dark.
 She stepped in deliberately. Her Wisp went with her, though it did not have to. She told no one she was going.
-What returned was a single letter, in a hand she had never used before, sealed with a knot of thread pulled from her own collar. It was found floating in the still water near the Tangled Temple, at the Ink Well, weeks after she had not come back. Her staff was never recovered. Her crate of journals was never recovered. Even her name has begun, in some villages, to fade.
+What returned was a single letter, in a hand she had never used before, sealed with a knot of thread pulled from her own collar. It was found floating in the still water near the Tangled Temple, at the InkWell, weeks after she had not come back. Her staff was never recovered. Her crate of journals was never recovered. Even her name has begun, in some villages, to fade.
 She is the first Elder lost to the Void in living memory. She may not be the last.
 
 ---
@@ -35,8 +35,8 @@ She may surface elsewhere as a felt absence: a page from one of her journals fou
 - [[The Elders]] - the Elders of the Eternal Loom, Frith's order
 - [[Ever]] - the FirstSpun of Spirit, of whom Frith is a child
 - [[The EverLasting Library]] - at Frays End, where her transcribed work is held
-- The Tangled Temple - an ancient temple found deep in the Ink Well
-- [[The Ink Well]] - the region of *Threadbare* where Frith's final letter was found
+- The Tangled Temple - an ancient temple found deep in the InkWell
+- [[The InkWell]] - the region of *Threadbare* where Frith's final letter was found
 - [[Frith FrayWalker's Letter]] - her final words, written from within the Void
 - Last of Nine (Last for short) - Frith's loyal Wisp, lost in the Void with her
 - [[The Eternal Loom]] - Frith's origin and the home of her order
