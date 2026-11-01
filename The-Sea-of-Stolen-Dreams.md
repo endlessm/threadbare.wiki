@@ -74,11 +74,11 @@ The Noddlings help, in their own way. They sail out across the sea in **Dreamboa
 
 ## The Sea and the Void
 
-Where [[The Void]] touches the Drowsy Downs, the Dreamfrost follows, and the Sea of Stolen Dreams feels it too. On the far side of the sea, a thin sheet of silver ice has begun to creep across the water. It glitters in the moonlight and makes no sound at all. Beneath it, the dreams stop shining, and the Nightlights grow dim and still.
+Where [[The Void]] touches the Drowsy Downs, the Whispering Wane follows, and the Sea of Stolen Dreams feels it too. On the far side of the sea, a thin, pale veil of mist has begun to creep across the water, murmuring as it comes. Beneath it, the dreams stop shining, and the Nightlights grow dim and still.
 
-A dream trapped under the Dreamfrost cannot drift back up to the Waking Edge, and can never be dreamed again. The Noddlings are very worried about it.
+A dream trapped beneath the Whispering Wane cannot drift back up to the Waking Edge, and can never be dreamed again. The Noddlings are very worried about it.
 
-Reverie believes there is a cure, and it is a simple one. When a Threadling remembers a dream and tells it out loud to someone else, a tiny crack appears in the ice, and one dream slips free. He has asked every Threadling in the Downs to tell each other their dreams over breakfast. It has become a Drowsy Downs tradition, and the ice has not grown for a whole season.
+Reverie believes there is a cure, and it is a simple one. When a Threadling remembers a dream and tells it out loud to someone else, a tiny gap opens in the veil, and one dream slips free. He has asked every Threadling in the Downs to tell each other their dreams over breakfast. It has become a Drowsy Downs tradition, and the Wane has not grown for a whole season.
 
 ---
 
@@ -86,7 +86,7 @@ Reverie believes there is a cure, and it is a simple one. When a Threadling reme
 
 The Sea of Stolen Dreams is the small, quiet sea at the heart of the Drowsy Downs, and the place where every forgotten dream in *Threadbare* comes to rest. It turns a feeling everyone knows, the dream lost on waking, into a place a StoryWeaver can visit.
 
-In gameplay, the sea suits gentle, exploratory quests: wading the Shallows of Almost to recover a lost dream, chasing the Forty Winks, helping Reverie and the Noddlings recover dreams for the Quiet Quilt, or thawing the Dreamfrost by gathering dreams to be told aloud. It builds naturally on the Downs' waking and dreaming layers.
+In gameplay, the sea suits gentle, exploratory quests: wading the Shallows of Almost to recover a lost dream, chasing the Forty Winks, helping Reverie and the Noddlings recover dreams for the Quiet Quilt, or lifting the Whispering Wane by gathering dreams to be told aloud. It builds naturally on the Downs' waking and dreaming layers.
 
 ## For Contributors
 
@@ -107,5 +107,5 @@ In gameplay, the sea suits gentle, exploratory quests: wading the Shallows of Al
 - [[The Mythical Meadows]] - where the oldest dreams in the Deep End go when they become myths
 - [[The Sea of Sagas]] - the great western sea of *Threadbare*
 - [[The Odyssey Ocean]] - the vast ocean to the East
-- [[The Void]] - and the Dreamfrost that creeps across the sea
+- [[The Void]] - and the Whispering Wane that creeps across the sea
 - [[Content Guidelines]] - including the rule on sleep and death
