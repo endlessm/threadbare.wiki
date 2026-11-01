@@ -15,10 +15,10 @@ Ruby could never bring herself to pulp a scrap without first wondering whose it 
 
 Every morning, whatever the weather, the Daily Rag lands on the doorsteps of Frays End, still warm from the press. In a world where so much has come unstuck from time, the city's Threadlings take a certain comfort in this. The KnitWitches may stitch the days back together, but it is the Rag that proves, in smudged ink, that there really was a yesterday.
 
-Its rival, The Common Thread, is widely regarded as the more respectable paper, and its columnist Ella InkleWell is known for rare interviews, careful sourcing, and never once using the word SHOCKING. Ruby considers The Common Thread "a very fine paper for lining a drawer," and Ella considers the Rag "a very fine paper for lighting a fire." The two have not agreed on a single thing in print for years, though both have been seen, more than once, sharing a pot of tea at the back of the same café, comparing notes.
+Its rival, The Daily Yarn, is widely regarded as the more respectable paper, and its senior journalist Inga InkleWell is known for rare interviews, careful sourcing, and never once using the word SHOCKING. Ruby considers The Daily Yarn "a very fine paper for lining a drawer," and Inga considers the Rag "a very fine paper for lighting a fire." The two have not agreed on a single thing in print for years, though both have been seen, more than once, sharing a pot of tea at the back of the same café, comparing notes.
 
 > "Ruby RagRuffle has never let a fact stand in the way of a good headline. Unfortunately, she has also never let a good headline stand in the way of a fact. It is terribly inconvenient for the rest of us." <br >
--- Ella InkleWell - Columnist, The Common Thread
+-- Inga InkleWell - Senior Journalist, The Daily Yarn
 
 ## The Headlines That Came True
 
