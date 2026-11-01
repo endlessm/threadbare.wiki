@@ -1,11 +1,11 @@
 <p align="center"><img width="800" height="100" alt="inkdrinker_attack_purple" src="https://github.com/user-attachments/assets/1d761300-445a-408a-b97b-d90fe28ee307" /></p>
 
-See also: [[Null]] · [[The Fray]] · [[The Void]] · [[The Ink Well]] · [[InkKeepers]] · [[Inklings]] · [[MemoryMoths]]
+See also: [[Null]] · [[The Fray]] · [[The Void]] · [[The InkWell]] · [[InkKeepers]] · [[Inklings]] · [[MemoryMoths]]
 
 > "Ye'll hear them afore ye see them. Sounds like a pen scratchin' wi' nothin' left in it." <br>
 -- Fergus FenPole - Punter of the Deep Channels
 
-*Classification: Child of Null, one of [[The Fray]]. Primary range: the edges of the Fraying, the Ink Well, and anywhere something has been written. Diet: ink, and everything living in it.*
+*Classification: Child of Null, one of [[The Fray]]. Primary range: the edges of the Fraying, the InkWell, and anywhere something has been written. Diet: ink, and everything living in it.*
 
 ---
 
@@ -19,7 +19,7 @@ InkDrinkers are spindly, mosquito-like creatures that swarm in from the edges of
 
 The old records of the Observatory of the Unseen called InkDrinkers Void-feeders, and for a long time Threadlings believed they were born of the Void itself. They are not. Nothing comes out of the Void: it makes nothing, and anything that passes into it is unravelled forever.
 
-InkDrinkers are among the Children of [[Null]]. On the Not Loom, hidden in the BlotWorks deep in the Ink Well, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using If's Spindle, torn from the Eternal Loom. Each InkDrinker is spun to a hunger for writing, and like all the Fray will take any of the three gifts, but it favours Imagination above all. Null wove an enemy for each of the gifts the FirstSpun gave the world, and InkDrinkers are the enemy of If's gift, Imagination. They drink the ink, and the [[Inklings]] living in it, so that no new idea can ever reach the page. They are Null's first denial, *Not*, given a needle: *nothing new*. The Void is drawn to absence, and a place that has stopped imagining anything new is the easiest place in *Threadbare* for it to take. Null sets them loose along the Fraying, and the swarms find their own way inward from there.
+InkDrinkers are among the Children of [[Null]]. On the Not Loom, hidden in the BlotWorks deep in the InkWell, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using If's Spindle, torn from the Eternal Loom. Each InkDrinker is spun to a hunger for writing, and like all the Fray will take any of the three gifts, but it favours Imagination above all. Null wove an enemy for each of the gifts the FirstSpun gave the world, and InkDrinkers are the enemy of If's gift, Imagination. They drink the ink, and the [[Inklings]] living in it, so that no new idea can ever reach the page. They are Null's first denial, *Not*, given a needle: *nothing new*. The Void is drawn to absence, and a place that has stopped imagining anything new is the easiest place in *Threadbare* for it to take. Null sets them loose along the Fraying, and the swarms find their own way inward from there.
 
 ---
 
@@ -39,9 +39,9 @@ InkDrinkers do not tear pages or chew bindings. They leave the page itself perfe
 
 They drink from the most recent words backwards, which is why a letter so often loses its signature first, and a record loses its latest entries before its oldest. A songbook keeps its notes but loses its words, so it can still be played but never sung. A ledger keeps its columns but loses its figures. What remains looks tidy, polite, and completely empty.
 
-Not even the oldest writing is safe. At the Ink Well, InkDrinkers drink the ink from the stitch-script of the [[ReedKin]]'s standing stones, leaving the notches pale. The carved notches themselves hold on far longer than any page, but without their ink, and with so few left who can read them, they are harder than ever to understand.
+Not even the oldest writing is safe. At the InkWell, InkDrinkers drink the ink from the stitch-script of the [[ReedKin]]'s standing stones, leaving the notches pale. The carved notches themselves hold on far longer than any page, but without their ink, and with so few left who can read them, they are harder than ever to understand.
 
-With the ink go the [[Inklings]] that lived in it. Whether they are destroyed, carried off into the Void, or lost somewhere in between, no one in Frays End knows. The truth is worse and better: the InkDrinkers carry them back to Null's BlotWorks, deep in the Ink Well, where they are locked away in vats (see [[The Denial Looms]]). What is certain is that a drained page is cold to the touch, and nothing written on it again ever feels quite as alive.
+With the ink go the [[Inklings]] that lived in it. Whether they are destroyed, carried off into the Void, or lost somewhere in between, no one in Frays End knows. The truth is worse and better: the InkDrinkers carry them back to Null's BlotWorks, deep in the InkWell, where they are locked away in vats (see [[The Denial Looms]]). What is certain is that a drained page is cold to the touch, and nothing written on it again ever feels quite as alive.
 
 ---
 
@@ -51,7 +51,7 @@ InkDrinkers guard what they feed on. When anyone comes near a swarm at its meal,
 
 But the ink that comes out is not the ink that went in. The Inklings are gone from it, and so are the words. InkKeepers call it hollow ink: all the colour of a story, and none of the story. It cannot be written with, and it will not wash out. Wherever a blob lands it leaves a bright splatter, and a splatter across an open book turns every line it touches into a smear no one can read.
 
-A blob can be dodged, but a swarm has far more blobs than anyone has room to dodge. That is why those who know the Ink Well never go near a feeding swarm if they can help it, and why every open page is covered long before dusk.
+A blob can be dodged, but a swarm has far more blobs than anyone has room to dodge. That is why those who know the InkWell never go near a feeding swarm if they can help it, and why every open page is covered long before dusk.
 
 > "Never leave yer book open, pet. Not at dusk, not ever." <br>
 -- Elspeth EbonDrop - Keepmistress of the Ferry Keep
@@ -70,7 +70,7 @@ Ink is where the [[Inklings]] live, and Inklings are the oldest bargain in *Thre
 
 InkDrinkers are drawn to open ink, still air, and quiet. They rise thickest at dusk, when the air settles and the light goes grey, which is why the [[InkKeepers]] cork every spring and seal every bottle before dark in the Evening Stopper. They swarm hardest where writing has been left unread and unattended, and they avoid moving air, strong smoke, and noise.
 
-Each season they come a little further from the Fraying, and a little deeper into [[The Ink Well]].
+Each season they come a little further from the Fraying, and a little deeper into [[The InkWell]].
 
 ---
 
@@ -114,7 +114,7 @@ An InkDrinker can be driven off, but a swarm is always bigger than it looks, and
 - **Fresh quills.** What is drained can be written again. Copying a fading page onto new cloth gives its words new ink and new Inklings to carry them.
 - **Stories worth shouting aloud.** A spoken story has no ink to drink. A room full of people telling stories is the one place an InkDrinker will never settle.
 
-The InkKeepers of the Ink Well have turned this into a whole way of life, with WardWort, maple-smoke lanterns, reed-chimes, stoppered springs, and Keeps so loud with stories that the swarms never come near.
+The InkKeepers of the InkWell have turned this into a whole way of life, with WardWort, maple-smoke lanterns, reed-chimes, stoppered springs, and Keeps so loud with stories that the swarms never come near.
 
 > "They're not clever, and they're not cruel. They're only hungry. That's what makes them so hard to stop." <br>
 -- Ossian OakGall - InkKeeper of the Lower Keep
@@ -152,7 +152,7 @@ For contributors, InkDrinkers show one of *Threadbare's* quieter truths: that st
 - [[Null]] - who weaves them on the Not Loom
 - [[The Fray]] - the Children of Null, of whom they are one
 - [[The Void]] - whose work they were woven to hasten
-- [[The Ink Well]] - their richest feeding ground
+- [[The InkWell]] - their richest feeding ground
 - [[InkKeepers]] - who keep them at bay without fighting
 - [[Inklings]] - drained from the page along with the ink
 - [[ReedKin]] - whose inked stitch-script the InkDrinkers drain
