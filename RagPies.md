@@ -34,7 +34,7 @@ A gathering of RagPies is called a mischief, and a mischief on the rooftops is s
 
 ## RagPie Nests
 
-RagPies build their nests high up, in chimney pots, bell towers, the tops of the mill wheels in [[WeaveWater]] and the rigging of the ships in Hem Harbour. Each nest is woven from stolen washing (stockings, tea towels, ribbons and the occasional pair of long johns) and studded all over with buttons, so that on a sunny day it glitters like a crown.
+RagPies build their nests high up, in chimney pots, bell towers, the tops of the mill wheels in [[WeaveWater]] and the rigging of the ships in the Hemline Harbour. Each nest is woven from stolen washing (stockings, tea towels, ribbons and the occasional pair of long johns) and studded all over with buttons, so that on a sunny day it glitters like a crown.
 
 Most Threadlings who lose something to a RagPie end up sending a Patchling up after it, and most Patchlings come back down with more than they went up for. A RagPie nest never holds only your things. Tucked between your sock and your button there might be a key that opens nothing in town, a letter addressed to someone no one has heard of, or a scrap of map with a cross on it. More than one grand adventure in *Threadbare* began with a Patchling climbing a chimney to fetch back a tea towel.
 
