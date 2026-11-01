@@ -1,1 +1,1 @@
-**The Blotted Spire** is the great derrick of [[The BlotWorks]], Null's ink extraction rig in the Ink Well, built like a giant fountain pen of layered ink, and the StoryWeaver's final climb to the Not Loom. See [[The BlotWorks]].
+**The Blotted Spire** is the great derrick of [[The BlotWorks]], Null's ink extraction rig in the InkWell, built like a giant fountain pen of layered ink, and the StoryWeaver's final climb to the Not Loom. See [[The BlotWorks]].
