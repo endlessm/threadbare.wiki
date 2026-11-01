@@ -16,7 +16,7 @@ Threadbare names lean on the vocabulary of fabric, thread, and craft, layered ov
 
 ## Places and Regions
 
-Region and location names typically pair a sensory or emotional adjective with a fabric, geographic, or story-word noun: The Fraying, The Lucent Lakes, The SunSpun Sands, The WeaveWatch Wale, The Mythical Meadows, The Allegory Abyss, The Memoir Mines, The Ink Well. Settlements favour a single compound word ending in a place-suffix: Frays End, LoomLit, LinenVille. When in doubt, ask whether the name could describe both a physical landscape and a state of Memory, Imagination, or Spirit, the best Threadbare place names do both.
+Region and location names typically pair a sensory or emotional adjective with a fabric, geographic, or story-word noun: The Fraying, The Lucent Lakes, The SunSpun Sands, The WeaveWatch Wale, The Mythical Meadows, The Allegory Abyss, The Memoir Mines, The InkWell. Settlements favour a single compound word ending in a place-suffix: Frays End, LoomLit, LinenVille. When in doubt, ask whether the name could describe both a physical landscape and a state of Memory, Imagination, or Spirit, the best Threadbare place names do both.
 
 ## Factions and Orders
 
