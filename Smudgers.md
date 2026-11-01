@@ -1,4 +1,4 @@
-*Classification: Child of Null, one of [[The Fray]]. Primary range: the BlotWorks, in the Ink Well. Diet: clarity, in writing and in those who write.*
+*Classification: Child of Null, one of [[The Fray]]. Primary range: the BlotWorks, in the InkWell. Diet: clarity, in writing and in those who write.*
 
 > *"If it leaps, throw. If it lands, scrub. If it's already on you, don't panic, love, just don't let it get a second go."* <br>
 -- InkKeepers' advice to travellers bound for the Spire
@@ -27,7 +27,7 @@ Smudgers cannot abide water. A bottle of clean water, carried from the InkKeeper
 ## Connections
 
 - [[The Denial Looms]] - Smudgers are woven on the Not Loom, in the BlotWorks
-- [[The Ink Well]] - the region where they are found
+- [[The InkWell]] - the region where they are found
 - [[InkDrinkers]] - the other Fray of the Not Loom
 - [[InkKeepers]] - who supply the water that drives them off
 - [[The Fray]] - the Children of Null
