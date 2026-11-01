@@ -27,7 +27,7 @@ Unlike [[GatherGrass]], GinghamGrass makes no sound at all. The Noddlings say it
 
 ## GinghamGrass and the Void
 
-Where the Void touches the Downs and the silver frost settles, the checks of the GinghamGrass begin to run together, light into dark, until the pattern is gone and the grass is a single flat grey. A dream told aloud on that spot brings the squares back, one at a time.
+Where the Void touches the Downs and the Whispering Wane settles, the checks of the GinghamGrass begin to run together, light into dark, until the pattern is gone and the grass is a single flat grey. A dream told aloud on that spot brings the squares back, one at a time.
 
 ## Gameplay Notes
 
