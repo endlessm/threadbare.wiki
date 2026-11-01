@@ -22,7 +22,7 @@ On Pleat Street, news is not printed. It is pressed. The great presses are enorm
 
 The people who work the presses are known as Pressers. New apprentices are called Wrinkles, until they can press a page perfectly flat.
 
-Pages are pressed onto fine linen spun from [[FoldFlax]] in [[LinenVille]], and inked with ink from [[The Ink Well]], bought from the [[InkKeepers]] and steeped with [[MordantMaples]] bark so that the news holds fast and never fades. Freshly pressed pages are hung on lines strung across the street to dry, like washing, which the [[RagPies]] of Frays End find impossible to resist. More than one headline has gone missing from Pleat Street in a RagPie's beak.
+Pages are pressed onto fine linen spun from [[FoldFlax]] in [[LinenVille]], and inked with ink from [[The InkWell]], bought from the [[InkKeepers]] and steeped with [[MordantMaples]] bark so that the news holds fast and never fades. Freshly pressed pages are hung on lines strung across the street to dry, like washing, which the [[RagPies]] of Frays End find impossible to resist. More than one headline has gone missing from Pleat Street in a RagPie's beak.
 
 ---
 
@@ -64,7 +64,7 @@ At the weekend, the Press also turns out *The Tapestry*, a magazine of longer st
 
 - [[Frays End]] - the city Pleat Street winds through
 - [[LinenVille]] and [[FoldFlax]] - where the linen for its pages is spun
-- [[The Ink Well]] and [[InkKeepers]] - where its ink comes from
+- [[The InkWell]] and [[InkKeepers]] - where its ink comes from
 - [[MordantMaples]] - whose bark keeps the news from fading
 - [[The University of the Unseen]] - whose Forecast Division issues the Void Forecast
 - [[RagPies]] - persistent thieves of fresh headlines
