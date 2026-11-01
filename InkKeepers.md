@@ -1,11 +1,11 @@
-See also: [[The Ink Well]] · [[ReedKin]] · [[Inklings]] · [[InkDrinkers]] · [[KnitWitches]] · [[The EverLasting Library]]
+See also: [[The InkWell]] · [[ReedKin]] · [[Inklings]] · [[InkDrinkers]] · [[KnitWitches]] · [[The EverLasting Library]]
 
 > "Folk think we sell ink. We don't. We sell the chance that someone, someday, will read what you meant." <br>
 - Ossian OakGall - InkKeeper of the Lower Keep
 
 **Known as:** The InkKeepers <br>
 **Descended from:** The ReedKin <br>
-**Home:** The Ink Well, with Keeps scattered across *Threadbare* <br>
+**Home:** The InkWell, with Keeps scattered across *Threadbare* <br>
 **Trade:** Inks, dyes, bottles, and the odd trinket <br>
 **Core Thread:** Memory <br>
 **Associated with:** The EverLasting Library, the KnitWitches of the Clothborn Coven, the University of the Unseen <br>
@@ -18,9 +18,9 @@ See also: [[The Ink Well]] · [[ReedKin]] · [[Inklings]] · [[InkDrinkers]] · 
 
 <img width="1000" height="566" alt="image" src="https://github.com/user-attachments/assets/3785e966-9258-4259-a86d-894b1af44e67" />
 
-The InkKeepers are the ancient custodians of the world's ink supply, and the direct descendants of the [[ReedKin]], the patient people who first wrote in ink upon the standing stones of [[The Ink Well]]. Where the ReedKin wrote, the InkKeepers keep. They draw ink from the Well and its many springs, refine it, bottle it, and carry it to every corner of *Threadbare*, so that anyone with a story worth setting down has something to set it down with.
+The InkKeepers are the ancient custodians of the world's ink supply, and the direct descendants of the [[ReedKin]], the patient people who first wrote in ink upon the standing stones of [[The InkWell]]. Where the ReedKin wrote, the InkKeepers keep. They draw ink from the Well and its many springs, refine it, bottle it, and carry it to every corner of *Threadbare*, so that anyone with a story worth setting down has something to set it down with.
 
-They are miners, merchants, and hosts all at once. Many still live in the Ink Well, in Keeps strung out along its waterways, though no one has made a home at the heart of the Well since the ReedKin. Wherever there is a library, a schoolroom, or a scribe, there is usually an InkKeeper not far off, with a satchel of clinking bottles and blue-black fingers to prove it.
+They are miners, merchants, and hosts all at once. Many still live in the InkWell, in Keeps strung out along its waterways, though no one has made a home at the heart of the Well since the ReedKin. Wherever there is a library, a schoolroom, or a scribe, there is usually an InkKeeper not far off, with a satchel of clinking bottles and blue-black fingers to prove it.
 
 ---
 
@@ -38,7 +38,7 @@ An InkKeeper's Keep is part workshop, part shop, and part inn, and it is never, 
 
 Each Keep has its own character and its own springs. The **Lower Keep**, kept by Ossian OakGall, sits closest to the Well and draws the deepest, oldest black. The **Ferry Keep**, kept by Elspeth EbonDrop, stands where the punt routes meet, and is said to have heard more stories than any library. Smaller Keeps and outposts are scattered well beyond the swamp, wherever the ink is needed.
 
-The heart of the Ink Well is a place of work now, not of living. Every day, InkKeepers pole out through the mist to draw from the Well, past the ruins of the old ReedKin houses, and they work there quietly, in honour of the people who came before them. The InkKeepers have a saying: *the Well is for writing, and the Keep is for telling.* By the stones, they whisper. At the Keep, they roar.
+The heart of the InkWell is a place of work now, not of living. Every day, InkKeepers pole out through the mist to draw from the Well, past the ruins of the old ReedKin houses, and they work there quietly, in honour of the people who came before them. The InkKeepers have a saying: *the Well is for writing, and the Keep is for telling.* By the stones, they whisper. At the Keep, they roar.
 
 ---
 
@@ -86,15 +86,15 @@ Their greatest defence, though, is the loudest one. A spoken story has no ink to
 
 ## Narrative Function
 
-For the [[StoryWeaver]], the InkKeepers are allies of Memory: suppliers, hosts, and keepers of local knowledge. Their Keeps make natural hubs in the Ink Well, places to rest, trade, hear rumours, and pick up [[LoreQuests]]. For contributors, the InkKeepers are a way into any part of *Threadbare* where something is written down, since wherever there is ink, an InkKeeper was probably there first.
+For the [[StoryWeaver]], the InkKeepers are allies of Memory: suppliers, hosts, and keepers of local knowledge. Their Keeps make natural hubs in the InkWell, places to rest, trade, hear rumours, and pick up [[LoreQuests]]. For contributors, the InkKeepers are a way into any part of *Threadbare* where something is written down, since wherever there is ink, an InkKeeper was probably there first.
 
 ---
 
 ## Connections
 
-- [[The Ink Well]] - their home, and the source of all ink
+- [[The InkWell]] - their home, and the source of all ink
 - [[ReedKin]] - their ancestors, the first to write in ink
-- [[Rune]] - Elder of the Eternal Loom, who learned to write at the Ink Well and encouraged the ink out into the world
+- [[Rune]] - Elder of the Eternal Loom, who learned to write at the InkWell and encouraged the ink out into the world
 - [[Inklings]] - the tiny creatures of magic that live in every drop they bottle
 - [[InkDrinkers]] - the Void swarms they keep at bay
 - [[KnitWitches]] - of the Clothborn Coven; old customers for dye and veil-cloth
