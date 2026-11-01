@@ -28,13 +28,13 @@ Noddlings are rarely in any danger, but they are sometimes caught out. When a sl
 
 ## Noddlings and the Void
 
-Where the Void touches the Downs, the Dreamfrost falls: a thin, silver frost under which dreams go still and pale. A Noddling caught inside a frosted dream finds nothing left to stitch, and the patches that come out of the Dreamfrost are blank. For a creature whose whole life is recording what others dream, there is no sadder thing than an empty patch, and the Noddlings have begun, very quietly, to leave the frosted places behind.
+Where the Void touches the Downs, the Whispering Wane falls: a thin, pale veil under which dreams fade into a chorus of whispers. A Noddling caught inside a waning dream finds nothing left to stitch but murmurs, and the patches that come out of the Whispering Wane are blank. For a creature whose whole life is recording what others dream, there is no sadder thing than an empty patch, and the Noddlings have begun, very quietly, to leave the waning places behind.
 
 ## Narrative Function
 
 Noddlings are the gentle, whimsical heart of the Drowsy Downs. They suit a waking and dreaming mechanic: they appear only in the dream layer, and their patches can be found, followed, or recovered as a way of piecing a dream, or a region, back together.
 
-For contributors, Noddlings are a charming, harmless presence for any dream-set quest or StoryQuest, and a natural way to show what the Dreamfrost takes. As with everything in the Downs, sleep must always mean rest and renewal, never death (see the note for contributors on [[The Drowsy Downs]]).
+For contributors, Noddlings are a charming, harmless presence for any dream-set quest or StoryQuest, and a natural way to show what the Whispering Wane takes. As with everything in the Downs, sleep must always mean rest and renewal, never death (see the note for contributors on [[The Drowsy Downs]]).
 
 ---
 
@@ -44,4 +44,4 @@ For contributors, Noddlings are a charming, harmless presence for any dream-set 
 - [[Reverie RestWell]] - Keeper of the Quiet Quilt, who sews their patches in
 - [[If]] - patron of dreams and imagination
 - [[Hushrooms]] - their watchful neighbours in the Downs
-- [[The Void]] - and the Dreamfrost it brings
+- [[The Void]] - and the Whispering Wane it brings
