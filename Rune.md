@@ -34,7 +34,7 @@ Rune's waymarks are older than any writing in *Threadbare*. The [[ReedKin]], the
 
 Rune taught the ReedKin to carve, and in the end they taught him to write. In the earliest days, every story in *Threadbare* lived only in the voice, or in the slow cut of a chisel. Each time a teller forgot a line, the line was gone. Each time a village scattered, its stories scattered with it. And stone, for all that it lasts, cannot travel.
 
-When Rune came to [[The Ink Well]], he found writing already waiting for him on the ReedKin's stones and walls. He learned it. Then he pressed a broad leaf flat beneath a stone, cut a reed of his own, dipped it into the ink, and wrote down the first story he could remember: how a small river came to be called by its name. It took him a whole day. When he held it up, the ink still wet, it was the first page in *Threadbare*.
+When Rune came to [[The InkWell]], he found writing already waiting for him on the ReedKin's stones and walls. He learned it. Then he pressed a broad leaf flat beneath a stone, cut a reed of his own, dipped it into the ink, and wrote down the first story he could remember: how a small river came to be called by its name. It took him a whole day. When he held it up, the ink still wet, it was the first page in *Threadbare*.
 
 It was a small thing, and it changed everything. A stone could not leave the swamp. A leaf could. Rune encouraged the ReedKin's children to carry their writing, and the ink that made it, out into the world, and in doing so helped turn the ReedKin's discovery into something every Threadling could share. He has never put down the chisel for the pen, or the pen for the chisel. Ink is quick, and it travels. Stone lasts. He holds that *Threadbare* needs both.
 
@@ -91,7 +91,7 @@ In the [[Threadbare Plot]], the StoryWeaver finds Rune on the Imagine Isles at t
 - [[LoreQuests]] - the main narrative, dominion of Once
 - [[The EverLasting Library]] - where he keeps his stone desk
 - [[Page PaperPleat]] - Chief Librarian of the EverLasting Library
-- [[The Ink Well]] - where he wrote the first page
+- [[The InkWell]] - where he wrote the first page
 - [[ReedKin]] - who carved in his tradition, and taught him to write
 - [[The WeaveWatch Wale]] - where his oldest waymarks are found
 - [[The Memoir Mines]] - where he still carves
