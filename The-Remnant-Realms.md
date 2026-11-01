@@ -17,7 +17,7 @@ The Remnant Realms are the remains of a fallen city, older than any record in *T
 
 ## The Fallen City
 
-The Remnant Realms precede all written record. The histories of *Threadbare* say that written language was born at [[The Ink Well]], and that [[Rune]] cut the first marks in stone, and the histories may well be right, for no one remembers the Realms at all. Whoever built the city, they were gone long before the Loom Theft, and long before anyone thought to write their story down.
+The Remnant Realms precede all written record. The histories of *Threadbare* say that written language was born at [[The InkWell]], and that [[Rune]] cut the first marks in stone, and the histories may well be right, for no one remembers the Realms at all. Whoever built the city, they were gone long before the Loom Theft, and long before anyone thought to write their story down.
 
 What is left is a city in pieces. Its streets, squares, homes and halls have broken apart and drifted up into the sky, so that the Realms are now dozens upon dozens of floating chunks of land, some as large as a town square, some barely big enough to stand on. Each one holds a fragment of ordinary life, stopped mid-moment:
 
