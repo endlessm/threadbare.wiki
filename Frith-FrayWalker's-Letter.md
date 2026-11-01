@@ -10,7 +10,7 @@ This Threadbare Narrative Exemplar is designed to provide support for narrative 
 ## Letter from Frith FrayWalker - Elder of the Eternal Loom, Frays End
 
 - **Type:** Personal
-- **Date/Location:** Found floating near the Tangled Temple, Ink Well 
+- **Date/Location:** Found floating near the Tangled Temple, InkWell 
 - **Source:** Frith FrayWalker’s final letter to the StoryWeaver
 
 StoryWeaver, 
@@ -47,5 +47,5 @@ Until my dying light is dimmed,
 - [[Frith FrayWalker]] - Elder lost to the Void
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
 - [[Frays End]] - the last bastion of hope against the Void
-- [[The Ink Well]] - where written language was born
+- [[The InkWell]] - where written language was born
 - [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
