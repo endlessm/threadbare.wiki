@@ -1,6 +1,6 @@
 **Also known as:** The Black Mill (among the InkKeepers) <br>
 **Type:** Ink extraction rig, and fortress of the Not Loom <br>
-**Region:** [[The Ink Well]] <br>
+**Region:** [[The InkWell]] <br>
 **Built by:** [[Null]] <br>
 **Holds:** The Not Loom, one of [[The Denial Looms]], and the stolen element If's Spindle <br>
 **Creatures:** [[InkDrinkers]] (Splugs, Sploads and Splats) and [[Smudgers]] <br>
@@ -14,7 +14,7 @@
 
 ## Overview
 
-The BlotWorks is a vast ink extraction rig, built by Null deep in the swamp of the Ink Well to drain it dry. It stands far beyond the punt routes and the InkKeepers' Keeps, where the mangroves close overhead and the black water goes perfectly still, and the journey there is long and arduous: few ordinary Threadlings would ever attempt it, and fewer would come back with their nerve intact. The InkKeepers call it the Black Mill, and do not like to say even that too loudly.
+The BlotWorks is a vast ink extraction rig, built by Null deep in the swamp of the InkWell to drain it dry. It stands far beyond the punt routes and the InkKeepers' Keeps, where the mangroves close overhead and the black water goes perfectly still, and the journey there is long and arduous: few ordinary Threadlings would ever attempt it, and fewer would come back with their nerve intact. The InkKeepers call it the Black Mill, and do not like to say even that too loudly.
 
 The BlotWorks is *Not* made into machinery. Its purpose is to pump the ink out of the swamp, spin out the [[Inklings]] that live in it, and lock them away where no idea can ever reach them, so that nothing new can be written anywhere in *Threadbare*. Above it all rises **the Blotted Spire**, the rig's great derrick, shaped like a giant fountain pen. At its summit, the drained ink turns the **InkWheel**, which drives the Not Loom.
 
@@ -118,7 +118,7 @@ The rescue is built around a piping puzzle that runs through the whole rig, grow
 
 **Design reference: the Mudokon rescues of *Oddworld: Abe's Oddysee*.** The rescue loop borrows several proven ideas from Abe's rescues of the enslaved Mudokons, adapted to *Threadbare*:
 
-- **The rescue tally.** Abe's Oddysee counts every Mudokon saved, and the total shapes the ending. The BlotWorks shows Inklings rescued out of the total at every stage. A high tally brings a richer reward, such as stronger ink for the rest of the game and the Ink Well's colours fully restored in the Finale. A low tally never blocks the way forward.
+- **The rescue tally.** Abe's Oddysee counts every Mudokon saved, and the total shapes the ending. The BlotWorks shows Inklings rescued out of the total at every stage. A high tally brings a richer reward, such as stronger ink for the rest of the game and the InkWell's colours fully restored in the Finale. A low tally never blocks the way forward.
 - **Simple commands.** Abe leads Mudokons with a few words of GameSpeak, such as *hello*, *follow me* and *wait*. The StoryWeaver guides loose Inklings the same way, by writing simple marks in ink on a nearby surface: *come*, *wait* and *go*.
 - **Portals in batches.** Abe opens bird portals with a chant and sends Mudokons through in groups. A BookWorm Portal opens when the StoryWeaver writes the story's ending, and stays open long enough to send each batch home.
 - **Hidden rescues.** Abe's Oddysee hides Mudokons in secret areas. The BlotWorks hides vats behind redaction bars that only water will wash away, for players who look closely.
@@ -146,13 +146,13 @@ Then the StoryWeaver destroys the Not Loom, which unravels back to loose fibre, 
 
 ## In the Threadbare Plot
 
-The BlotWorks ends the arc for the Not Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Whim]]. The StoryWeaver sails the Ferries of Fable to [[The Imagine Isles]], but the ferry cannot dock, for [[The Port of Possibility]] has fallen to InkDrinkers. They swim ashore, find [[Venture]] and [[Rune]] defending the fading Isles, take charge of a ship in the Port and carry the stranded creatures to safety on the mainland, then follow the trail of the missing ink to the Ink Well. There, with the help of the InkKeepers and the clue in [[Frith FrayWalker's Letter]], they make the long journey deep into the swamp to the BlotWorks.
+The BlotWorks ends the arc for the Not Loom in Act Two of the [[Threadbare Plot]], guided by the LoomWarden [[Whim]]. The StoryWeaver sails the Ferries of Fable to [[The Imagine Isles]], but the ferry cannot dock, for [[The Port of Possibility]] has fallen to InkDrinkers. They swim ashore, find [[Venture]] and [[Rune]] defending the fading Isles, take charge of a ship in the Port and carry the stranded creatures to safety on the mainland, then follow the trail of the missing ink to the InkWell. There, with the help of the InkKeepers and the clue in [[Frith FrayWalker's Letter]], they make the long journey deep into the swamp to the BlotWorks.
 
 ---
 
 ## For Contributors
 
-- **An industrial nightmare in a quiet place.** The Ink Well is hushed, patient and old. The BlotWorks is loud, mechanical and new. The contrast is the point.
+- **An industrial nightmare in a quiet place.** The InkWell is hushed, patient and old. The BlotWorks is loud, mechanical and new. The contrast is the point.
 - **Blues, purples and oil.** Keep the palette to indigo, violet and blue-black, with oily sheens. The only bright colours are the splashes of hollow ink.
 - **Every puzzle is a rescue.** Wherever possible, a puzzle in the BlotWorks should free Inklings and send them home through a BookWorm Portal, so the player always knows what they are fighting for.
 - **The Fray are driven off, never harmed.** InkDrinkers, Smudgers and the guardian are diluted, outwitted and sent away. See [[Content Guidelines]].
@@ -161,7 +161,7 @@ The BlotWorks ends the arc for the Not Loom in Act Two of the [[Threadbare Plot]
 
 ## Connections
 
-- [[The Ink Well]] - the swamp of ink where the BlotWorks stands
+- [[The InkWell]] - the swamp of ink where the BlotWorks stands
 - [[The Denial Looms]] - Null's three looms, of which the Not Loom is one
 - [[Inklings]] - the tiny creatures of magic the BlotWorks holds captive
 - [[BookWorms]] - whose WormHoles carry the rescued Inklings home
