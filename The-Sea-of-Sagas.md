@@ -5,7 +5,7 @@
 **Core Thread:** Imagination, with Memory in its depths <br>
 **Patron:** If, the Spinner of What Might Be, though Once is said to keep the seabed <br>
 **Notable Inhabitants:** The Tidetellers, the Tomewhales, ThimbleCrabs, Blurbfish <br>
-**Notable Places:** The Last Lighthouse, the Hem Harbour, the Port of Possibility, the Riddle Reef, the Cliffhangers, the Undercloth, the Tattered Hem, the Imagine Isles <br>
+**Notable Places:** The Last Lighthouse, the Hemline Harbour, the Port of Possibility, the Riddle Reef, the Cliffhangers, the Undercloth, the Tattered Hem, the Imagine Isles <br>
 **Themes:** Adventure, Epic, Voyage, Retelling, Wonder <br>
 
 ---
@@ -53,9 +53,9 @@ When a Weft Wind suddenly turns about without warning, sailors call it a *Plot T
 
 ## Geography
 
-**The Hem Harbour** - The western waterfront of Frays End, where the city's streets run down to the sea. Its quays are lined with sail-menders, rope-knitters, story-sellers, and a small, very busy shop that sells nothing but bottles for messages. Most voyages on the Sea of Sagas begin and end here, and it is the home port of the Ferries of Fable.
+**The Hemline Harbour** - The western waterfront of Frays End, where the city's streets run down to the sea. Its quays are lined with sail-menders, rope-knitters, story-sellers, and a small, very busy shop that sells nothing but bottles for messages. Most voyages on the Sea of Sagas begin and end here, and it is the home port of the Ferries of Fable.
 
-**The Last Lighthouse** - A tall, stitched tower on the headland above the Hem Harbour, and the last light a ship sees as it leaves Frays End behind. Its keepers shine a single line of story out across the water every night, a different one each time, so that sailors far out at sea can always find their way home by following the thread of it. Travellers bound for the [[Mythical Meadows|The Mythical Meadows]] say that everything beyond the Last Lighthouse is a different kind of story altogether.
+**The Last Lighthouse** - A tall, stitched tower on the headland above the Hemline Harbour, and the last light a ship sees as it leaves Frays End behind. Its keepers shine a single line of story out across the water every night, a different one each time, so that sailors far out at sea can always find their way home by following the thread of it. Travellers bound for the [[Mythical Meadows|The Mythical Meadows]] say that everything beyond the Last Lighthouse is a different kind of story altogether.
 
 **The Riddle Reef** - A shallow, glittering reef not far from shore, full of whirlpools, questions, and shortcuts that are only shortcuts if you know the answer. Young Tidetellers learn their craft here.
 
@@ -79,7 +79,7 @@ The Dev Archipelago is the reason many young Threadlings first set eyes on the I
 
 ## The Ferries of Fable
 
-The only way to the Imagine Isles is aboard the **Ferries of Fable**, the small fleet of Tideteller ferries that sail from the Hem Harbour of Frays End. And no one aboard a Ferry of Fable simply crosses the sea. On the way, they live through an entire story.
+The only way to the Imagine Isles is aboard the **Ferries of Fable**, the small fleet of Tideteller ferries that sail from the Hemline Harbour of Frays End. And no one aboard a Ferry of Fable simply crosses the sea. On the way, they live through an entire story.
 
 A Ferry of Fable does not steer around the waves. It sails straight into them. As soon as the Last Lighthouse drops below the horizon, the ferry rides out onto a wave, and its passengers find themselves inside that wave's story, from the first line to the last. One crossing might be a voyage to the edge of every map in search of a fallen star. The next might be a race against a storm with a hold full of runaway wishes, or a long, slow drift through a Ballad that rhymes all the way to shore. No two crossings are ever the same story, and no passenger is ever told in advance which story they will get.
 
@@ -98,13 +98,13 @@ Between the monsters and the pirates there is always an adventure: a treasure ma
 However long the story feels, and some passengers swear they were at sea for a year and a day, a Ferry of Fable always arrives at the Port of Possibility (or, for learners bound for the Dev Archipelago, the Selvedge Strand) on the evening tide of the day it set sail. Its passengers step ashore with salt in their hair and a story they have lived, and the Tidetellers write it into the ferry's logbook. The journey home is a different story again. No one is ever lost overboard, and no ferry ever sinks. The story always brings its passengers home.
 
 > "You don't take a Ferry of Fable to get somewhere. You take it to have been somewhere." <br>
--- Captain Maren CableKnit, Harbourmaster of the Hem Harbour
+-- Captain Maren CableKnit, Harbourmaster of the Hemline Harbour
 
 ---
 
 ## Swimmers
 
-Swimming in the Sea of Sagas is not like swimming anywhere else. To swim in a wave is to swim through its story, and a swimmer who comes back to shore always comes back knowing it. Children of the Hem Harbour hop from wave to wave on summer afternoons, collecting stories the way other children collect shells, and arrive home a little wiser and very, very wet.
+Swimming in the Sea of Sagas is not like swimming anywhere else. To swim in a wave is to swim through its story, and a swimmer who comes back to shore always comes back knowing it. Children of the Hemline Harbour hop from wave to wave on summer afternoons, collecting stories the way other children collect shells, and arrive home a little wiser and very, very wet.
 
 Swimmers learn three rules as soon as they can paddle:
 
@@ -118,9 +118,9 @@ Swimmers learn three rules as soon as they can paddle:
 
 The Tidetellers are the sailors, pilots, and ferry captains of the Sea of Sagas, and the only Threadlings who can read a wave at a glance. They keep their logbooks not as records of wind and weather, but as collections of the stories they have sailed through, and a Tideteller's logbook is worth more in Frays End than their ship.
 
-Every Tideteller boat is sewn, not built. Hulls are quilted from layered canvas and patched with old book covers, sails are stitched from the flags of forgotten kingdoms, and every rope is cable-knitted by hand. By tradition, a boat is named after the first wave it ever rode, which is why the Hem Harbour is full of boats called things like *The Wolf Who Wasn't*, *Three Wishes and a Spoon*, and *That Time With the Goat*.
+Every Tideteller boat is sewn, not built. Hulls are quilted from layered canvas and patched with old book covers, sails are stitched from the flags of forgotten kingdoms, and every rope is cable-knitted by hand. By tradition, a boat is named after the first wave it ever rode, which is why the Hemline Harbour is full of boats called things like *The Wolf Who Wasn't*, *Three Wishes and a Spoon*, and *That Time With the Goat*.
 
-The most famous of them is **Captain Maren CableKnit**, harbourmaster of the Hem Harbour, who claims to have sailed through more stories than the EverLasting Library holds, and who has never once been known to tell the same one twice.
+The most famous of them is **Captain Maren CableKnit**, harbourmaster of the Hemline Harbour, who claims to have sailed through more stories than the EverLasting Library holds, and who has never once been known to tell the same one twice.
 
 ---
 
@@ -130,7 +130,7 @@ The Sea of Sagas is full of life, and much of it is full of stories. Its creatur
 
 **The Tomewhales** - Vast, slow, ancient whales whose hides are covered in barnacles shaped like letters. A Tomewhale's song is a single saga that takes a whole year to sing, and pods sing to one another across the sea, passing the oldest stories in *Threadbare* from one end of the water to the other. They are the only creatures who dive all the way to the Undercloth, and when they surface, they bring the old stories up with them.
 
-**ThimbleCrabs** - Tiny hermit crabs who make their homes in lost thimbles, washed-up buttons, and the occasional abandoned inkwell. They are fussy about their houses and will trade up whenever something better washes ashore. [[Bree ButtonBoon]] is known to visit the beaches of the Hem Harbour, and is thought to be the only trader in *Threadbare* who has ever done business with a ThimbleCrab and come out even.
+**ThimbleCrabs** - Tiny hermit crabs who make their homes in lost thimbles, washed-up buttons, and the occasional abandoned inkwell. They are fussy about their houses and will trade up whenever something better washes ashore. [[Bree ButtonBoon]] is known to visit the beaches of the Hemline Harbour, and is thought to be the only trader in *Threadbare* who has ever done business with a ThimbleCrab and come out even.
 
 **Blurbfish** - Small, round fish that puff themselves up when startled and, while puffed, recite the most exciting parts of whatever story they swam through last, with none of the boring bits. Fishermen say you should never trust a Blurbfish's review.
 
@@ -140,7 +140,7 @@ The Sea of Sagas is full of life, and much of it is full of stories. Its creatur
 
 The Void reaches even here. Far out, towards the Tattered Hem, sailors have begun to find patches of water they call **the Slack**: flat, grey stretches of sea where the waves have stopped telling anything at all. In the Slack, the water lies still and colourless, like a thread with no tension in it. A boat that drifts into the Slack loses its wind, and its crew begin to forget why they set sail in the first place.
 
-The Tidetellers have learned the only cure there is. When a boat drifts into the Slack, the whole crew gathers on deck and tells a story out loud, together, as loudly as they can. More often than not, the water begins to ripple again, a small wave rises beneath the hull, and carries them home. Professor [[Alfeus AllPatch]] has noted that the Slack spreads fastest where the fewest ships now sail, which is why Captain CableKnit insists that the Hem Harbour must never, ever stop sending boats out to sea.
+The Tidetellers have learned the only cure there is. When a boat drifts into the Slack, the whole crew gathers on deck and tells a story out loud, together, as loudly as they can. More often than not, the water begins to ripple again, a small wave rises beneath the hull, and carries them home. Professor [[Alfeus AllPatch]] has noted that the Slack spreads fastest where the fewest ships now sail, which is why Captain CableKnit insists that the Hemline Harbour must never, ever stop sending boats out to sea.
 
 > "A calm sea never made a good saga. But a silent one never made anything at all." <br>
 -- Old Tideteller saying
@@ -158,7 +158,7 @@ In the main narrative, the Sea of Sagas is the route to the Imagine Isles, and a
 The Sea of Sagas is a playful, open setting for StoryQuests and LoreQuests alike, and every wave is an invitation. A few guidelines:
 
 - **Every wave is a story.** A quest set at sea can drop the StoryWeaver into the story of a single wave, and each wave type (Epic, Ballad, Fable, Limerick, Tall Tale, Cliffhanger, Riddle, Lullaby) suggests its own style of quest.
-- **Every crossing is a story.** A voyage aboard the Ferries of Fable is a ready-made StoryQuest: a self-contained adventure that begins at the Hem Harbour and ends at the Port of Possibility or the Selvedge Strand. Sea monsters are outwitted or befriended, never harmed. Pirates steal endings, not treasure. Everyone arrives on the evening tide.
+- **Every crossing is a story.** A voyage aboard the Ferries of Fable is a ready-made StoryQuest: a self-contained adventure that begins at the Hemline Harbour and ends at the Port of Possibility or the Selvedge Strand. Sea monsters are outwitted or befriended, never harmed. Pirates steal endings, not treasure. Everyone arrives on the evening tide.
 - **Stories from every shore.** Because the sea carries stories from one land to another, it is a natural home for sea stories and seafaring folklore from every culture of Earth, retold in *Threadbare*'s own voice.
 - **Creatures of the deep are gentle.** The sea's creatures may be enormous, mysterious, mischievous, or a little bit spooky in the fog, but they are never cruel, and they are never hurt. Nothing is hunted, netted, or harmed. See the [[Content Guidelines]].
 - **No one is ever lost at sea.** Boats may be becalmed in the Slack, spun round by a Riddle, or stranded at the top of a Cliffhanger, but the sea always brings its travellers home. Boats may be taken by the Void, gently and in the world's own language, but never wrecked, sunk, or drowned.
@@ -170,7 +170,7 @@ The Sea of Sagas is a playful, open setting for StoryQuests and LoreQuests alike
 
 - [[If]] - the FirstSpun of Imagination, the Spinner, whose Imagination the sea is woven from
 - [[Once]] - the FirstSpun of Memory, said to keep the Undercloth
-- [[Frays End]] - whose Hem Harbour and Last Lighthouse look out over the sea
+- [[Frays End]] - whose Hemline Harbour and Last Lighthouse look out over the sea
 - [[The Port of Possibility]] - the harbour of the Imagine Isles, where the Ferries of Fable dock
 - [[The Imagine Isles]] - the drifting archipelago on the sea's far western edge, including the Dev Archipelago
 - [[Venture]] - Elder of the Imagine Isles, and the sea's most frequent Elder traveller
