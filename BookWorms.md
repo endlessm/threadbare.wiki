@@ -112,7 +112,7 @@ The Threadbare keep a ledger of every reader known to be inside a book, and the 
 
 Open threads to settle as the entry firms up:
 
-- **Dotlings** replaces *Inklings* as the name for young BookWorms, because Inklings are already canon as the microbial creatures of the Ink Well. Alternatives: *Commas*, *Bookmites*.
+- **Dotlings** replaces *Inklings* as the name for young BookWorms, because Inklings are already canon as the microbial creatures of the InkWell. Alternatives: *Commas*, *Bookmites*.
 - **The Bookbound.** Confirm the name for Threadlings lost inside books (alternatives: *the Well-Read*, *the Shelved*), and whether the Listeners are the right order to send in after them, or a new order of the Threadbare is needed.
 - **BookWorms and world travel.** BookWorms link book to book, anywhere there are books, and specialise in linking libraries. In the [[Threadbare Plot]], the BookWorm of the Lost Library carries the StoryWeaver back to the EverLasting Library in Act Two, and in Act Three the BookWorm beneath the EverLasting Library carries them home from the Observatory of the Obscure, whose shelves still hold the books of the University of the Unseen. There are no Grand BookWorms: every grown BookWorm can do this.
 - **The BookWorm beneath the EverLasting Library** needs a name. Candidates: *Marginalia*, *Errata*, *Quarto*.
