@@ -1,7 +1,7 @@
 > "Listen to the reeds. They are still turning the pages." <br>
 -- An InkKeeper saying
 
-RiffleReeds are the reeds of [[The Ink Well]]. They grow straight and hollow as quills. They gave the [[ReedKin]] their roofs, their boats, their first pens and, some say, their first pipes, and every word ever written in *Threadbare* can trace its way back to them.
+RiffleReeds are the reeds of [[The InkWell]]. They grow straight and hollow as quills. They gave the [[ReedKin]] their roofs, their boats, their first pens and, some say, their first pipes, and every word ever written in *Threadbare* can trace its way back to them.
 
 ---
 
@@ -10,14 +10,14 @@ RiffleReeds are the reeds of [[The Ink Well]]. They grow straight and hollow as 
 | | |
 |---|---|
 | **Core Thread** | Memory |
-| **Found** | [[The Ink Well]] |
+| **Found** | [[The InkWell]] |
 | **Known for** | The world's first pens, and the sound of turning pages |
 
 ---
 
 ## Appearance
 
-RiffleReeds grow in tall, close-packed beds along the black water, each stem thin and hollow, its tip tapering to a fine point like the nib of a pen. When the wind moves through a reed bed, the stems brush against one another with a soft, quick, papery sound, exactly like someone flicking through the pages of a book. That sound gives the reeds their name, and on a breezy evening the whole Ink Well sounds like a library full of readers.
+RiffleReeds grow in tall, close-packed beds along the black water, each stem thin and hollow, its tip tapering to a fine point like the nib of a pen. When the wind moves through a reed bed, the stems brush against one another with a soft, quick, papery sound, exactly like someone flicking through the pages of a book. That sound gives the reeds their name, and on a breezy evening the whole InkWell sounds like a library full of readers.
 
 ## The First Pens
 
@@ -29,13 +29,13 @@ Every [[InkKeepers]] apprentice still begins their training at the Well, in sile
 
 ## RiffleReeds and the Void
 
-Where the Void creeps close to the Ink Well, the reed beds stop riffling. The stems still sway, but they make no sound, like a book whose pages have all gone blank. The InkKeepers say the surest way to bring the sound back is to sit among the reeds and write.
+Where the Void creeps close to the InkWell, the reed beds stop riffling. The stems still sway, but they make no sound, like a book whose pages have all gone blank. The InkKeepers say the surest way to bring the sound back is to sit among the reeds and write.
 
 ---
 
 ## Connections
 
-- [[The Ink Well]] - the swamp where they grow
+- [[The InkWell]] - the swamp where they grow
 - [[ReedKin]] - the reed people who first wrote with them
 - [[InkKeepers]] - who still cut their first reed here
 - [[Rune]] - who wrote the first story with one
