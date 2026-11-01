@@ -1,17 +1,17 @@
-See also: [[The Ink Well]] · [[InkKeepers]] · [[ReedKin]] · [[InkDrinkers]] · [[The Void]]
+See also: [[The InkWell]] · [[InkKeepers]] · [[ReedKin]] · [[InkDrinkers]] · [[The Void]]
 
 > "Every bottle's full of wee lives, love. Treat the ink kindly and it'll treat your story kindly back." <br>
 -- Ossian OakGall - InkKeeper of the Lower Keep
 
-*Classification: Creature of magic. Primary range: the Ink Well, and every written page in Threadbare. Diet: ideas.*
+*Classification: Creature of magic. Primary range: the InkWell, and every written page in Threadbare. Diet: ideas.*
 
 ---
 
 ## Overview
 
-Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.
+Tiny, microbial creatures of magic that live in the ink, deep in the InkWell. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.
 
-Inklings swim in their billions through the depths of [[The Ink Well]], and in every spring, bottle, and drop the [[InkKeepers]] carry out into *Threadbare*. No one has ever seen a single Inkling. Everyone who has ever written something has felt one.
+Inklings swim in their billions through the depths of [[The InkWell]], and in every spring, bottle, and drop the [[InkKeepers]] carry out into *Threadbare*. No one has ever seen a single Inkling. Everyone who has ever written something has felt one.
 
 ---
 
@@ -53,7 +53,7 @@ The oldest Inklings of all are said to live in the stitch-script of the [[ReedKi
 
 ## Inklings and the Void
 
-When the [[Void|The Void]] reaches the Ink Well and a pool thins to grey and then runs clear, it is not only the colour that has gone. A clear pool holds no Inklings, and nothing written with its water will ever quite take.
+When the [[Void|The Void]] reaches the InkWell and a pool thins to grey and then runs clear, it is not only the colour that has gone. A clear pool holds no Inklings, and nothing written with its water will ever quite take.
 
 The [[InkDrinkers]] are worse. When they sink their needled mouths into a page and drain a sentence from the inside out, the Inklings go with the ink. For years, no one knew whether they were unwoven, carried off, or simply lost somewhere in the Void. The InkKeepers do not like to talk about it. Whatever becomes of them, they are not in the blobs the InkDrinkers squirt. That ink keeps its colour and not one Inkling, which is why a splatter of hollow ink, however bright, will never make a word.
 
@@ -66,7 +66,7 @@ What the InkKeepers do know is that copying helps. When Yarnlings on copy-nights
 
 ## Inklings and the BlotWorks
 
-The Inklings drained from pages across *Threadbare* do not vanish. The InkDrinkers carry them back to the **BlotWorks**, the ink extraction rig Null built deep in the swamp of the Ink Well, where separators spin them out of the ink and lock them away in holding vats. With no ideas to feed them, they slowly grow dull and fall asleep. In the [[Threadbare Plot]], rescuing them is threaded all through the StoryWeaver's journey across the rig: waking sleepers with a word or a story, guiding them through the rig's pipes, valves, separators and filters, and sending them home through BookWorm Portals, the WormHoles a BookWorm opens when its story is given an ending. Every Inkling freed joins the StoryWeaver's ink and makes it stronger. See [[The Denial Looms]].
+The Inklings drained from pages across *Threadbare* do not vanish. The InkDrinkers carry them back to the **BlotWorks**, the ink extraction rig Null built deep in the swamp of the InkWell, where separators spin them out of the ink and lock them away in holding vats. With no ideas to feed them, they slowly grow dull and fall asleep. In the [[Threadbare Plot]], rescuing them is threaded all through the StoryWeaver's journey across the rig: waking sleepers with a word or a story, guiding them through the rig's pipes, valves, separators and filters, and sending them home through BookWorm Portals, the WormHoles a BookWorm opens when its story is given an ending. Every Inkling freed joins the StoryWeaver's ink and makes it stronger. See [[The Denial Looms]].
 
 ## Narrative Function
 
@@ -78,7 +78,7 @@ For contributors, Inklings are a way of talking about the creative process itsel
 
 ## Connections
 
-- [[The Ink Well]] - their home, and the source of all ink
+- [[The InkWell]] - their home, and the source of all ink
 - [[InkKeepers]] - who draw, bottle, and carry them across Threadbare
 - [[ReedKin]] - whose stitch-script holds the oldest Inklings of all
 - [[InkDrinkers]] - Null's creatures that drain them from the page
