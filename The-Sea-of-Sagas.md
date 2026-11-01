@@ -17,7 +17,7 @@ West of Frays End, past the rooftops that lean inward and the last cobbled stree
 The sea carries boats, bottles, driftwood, and the occasional swimmer. It is home to the mysterious [[Imagine Isles|The Imagine Isles]], and the Dev Archipelago within them, which drift on its far western edge. Most of all, it carries stories, rolling them from one shore to another, so that a tale told in one corner of *Threadbare* may wash up, a little changed, in another.
 
 > "Everyone thinks the sea is made of water. It is made of *and then*." <br>
--- Captain Maren CableKnit, Tideteller
+-- Captain Careb CableKnit, Tideteller
 
 ---
 
@@ -98,7 +98,7 @@ Between the monsters and the pirates there is always an adventure: a treasure ma
 However long the story feels, and some passengers swear they were at sea for a year and a day, a Ferry of Fable always arrives at the Port of Possibility (or, for learners bound for the Dev Archipelago, the Selvedge Strand) on the evening tide of the day it set sail. Its passengers step ashore with salt in their hair and a story they have lived, and the Tidetellers write it into the ferry's logbook. The journey home is a different story again. No one is ever lost overboard, and no ferry ever sinks. The story always brings its passengers home.
 
 > "You don't take a Ferry of Fable to get somewhere. You take it to have been somewhere." <br>
--- Captain Maren CableKnit, Harbourmaster of the Hemline Harbour
+-- Captain Careb CableKnit, Harbourmaster of the Hemline Harbour
 
 ---
 
@@ -120,7 +120,7 @@ The Tidetellers are the sailors, pilots, and ferry captains of the Sea of Sagas,
 
 Every Tideteller boat is sewn, not built. Hulls are quilted from layered canvas and patched with old book covers, sails are stitched from the flags of forgotten kingdoms, and every rope is cable-knitted by hand. By tradition, a boat is named after the first wave it ever rode, which is why the Hemline Harbour is full of boats called things like *The Wolf Who Wasn't*, *Three Wishes and a Spoon*, and *That Time With the Goat*.
 
-The most famous of them is **Captain Maren CableKnit**, harbourmaster of the Hemline Harbour, who claims to have sailed through more stories than the EverLasting Library holds, and who has never once been known to tell the same one twice.
+The most famous of them is **Captain Careb CableKnit**, harbourmaster of the Hemline Harbour, who claims to have sailed through more stories than the EverLasting Library holds, and who has never once been known to tell the same one twice.
 
 ---
 
