@@ -12,11 +12,11 @@
 
 ## Overview
 
-The Denial Looms are the three looms Null built from the elements they stole from the Eternal Loom. Each is a twisted copy of the Eternal Loom, built around a single stolen element, and each is named for one of Null's Three Denials: **the Not Loom**, **the None Loom** and **the Never Loom**. Each weaves one of the three great kinds of [[The Fray]], and Null hid each one in a fortress of its own, one in the Ink Well, one beneath the Remnant Realms and one in the SunSpun Sands, so that together they would spread the Void faster than it could ever spread by neglect alone.
+The Denial Looms are the three looms Null built from the elements they stole from the Eternal Loom. Each is a twisted copy of the Eternal Loom, built around a single stolen element, and each is named for one of Null's Three Denials: **the Not Loom**, **the None Loom** and **the Never Loom**. Each weaves one of the three great kinds of [[The Fray]], and Null hid each one in a fortress of its own, one in the InkWell, one beneath the Remnant Realms and one in the SunSpun Sands, so that together they would spread the Void faster than it could ever spread by neglect alone.
 
 | Denial Loom | FirstSpun | Stolen Element | Creatures | Region Hidden | Fortress |
 |---|---|---|---|---|---|
-| **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] and [[Smudgers]] | [[The Ink Well]] | [[The BlotWorks]] |
+| **The Not Loom** | [[If]] | If's Spindle | [[InkDrinkers]] and [[Smudgers]] | [[The InkWell]] | [[The BlotWorks]] |
 | **The None Loom** | [[Once]] | Once's Warp Stones | [[MemoryMoths]] | [[The Remnant Realms]] (the Memoir Mines) | [[The Keepsake]] |
 | **The Never Loom** | [[Ever]] | Ever's Shuttle | [[Storyvores]] | [[The SunSpun Sands]] | [[The Lost Library]] |
 
@@ -26,19 +26,19 @@ When Knot made the first Denial and became Not, they abandoned the Eternal Loom,
 
 On the Eternal Loom, the three elements had worked together, spinning new thread, setting it in place and binding it to last. Null split them apart. Each Denial Loom has only one element, and each does only one thing, turned against the gift it came from. The Spindle that once spun every new idea now spins only hunger for ideas. The Warp Stones that once held every memory in place now hold only forgetting. The Shuttle that once carried every thread onward now carries only endings. Null weaves from the last loose fibres that drift at the edge of the Fraying, the threads the world has almost let go.
 
-Each Loom is hidden where its Denial already feels at home. *Not* hides in the Ink Well, where every new word in *Threadbare* begins. *None* hides beneath the Remnant Realms, the remains of a whole people, in the Forgotten Village deep in the Memoir Mines below the fallen city, among a people forgotten so completely that no one would think to look. *Never* hides in the deep desert of the SunSpun Sands, in the Lost Library, a library of endings that the shifting dunes bury and uncover, where nothing is allowed to last.
+Each Loom is hidden where its Denial already feels at home. *Not* hides in the InkWell, where every new word in *Threadbare* begins. *None* hides beneath the Remnant Realms, the remains of a whole people, in the Forgotten Village deep in the Memoir Mines below the fallen city, among a people forgotten so completely that no one would think to look. *Never* hides in the deep desert of the SunSpun Sands, in the Lost Library, a library of endings that the shifting dunes bury and uncover, where nothing is allowed to last.
 
 ## The Not Loom: The BlotWorks
 
 *Main article: [[The BlotWorks]]*
 
-*Element: If's Spindle. Creatures: InkDrinkers and Smudgers. Region: the Ink Well.*
+*Element: If's Spindle. Creatures: InkDrinkers and Smudgers. Region: the InkWell.*
 
-The **BlotWorks** is a vast ink extraction rig, built by Null deep in the swamp of the Ink Well, far beyond the punt routes and the InkKeepers' Keeps, where the mangroves close overhead and the black water goes perfectly still. Reaching it is a long and arduous journey that few ordinary Threadlings would ever attempt. The InkKeepers call it the Black Mill, and do not like to say even that too loudly.
+The **BlotWorks** is a vast ink extraction rig, built by Null deep in the swamp of the InkWell, far beyond the punt routes and the InkKeepers' Keeps, where the mangroves close overhead and the black water goes perfectly still. Reaching it is a long and arduous journey that few ordinary Threadlings would ever attempt. The InkKeepers call it the Black Mill, and do not like to say even that too loudly.
 
 The BlotWorks rises out of the ink on iron stilts blackened by ink, a grim echo of the InkKeepers' own stilt-houses. It is a place of catwalks, gantries and ladders; of pipes, thick and dented and sweating ink at every joint; of levers, valves, stopcocks and pressure gauges whose needles never rest. Pump jacks shaped like giant dip pens nod endlessly into the swamp, and pipelines snake out from the rig across the swamp to every spring they can reach. Waste pipes spew bright splashes of hollow ink across the reeds. Everything is blue, purple and blue-black, slick with an oily sheen. The rig is never quiet: it clanks, hisses and groans, ink bubbles in its pipes and drips from every rail, and over it all comes the whine of InkDrinkers.
 
-Null built the BlotWorks to drain the Ink Well and pull out its [[Inklings]], so that no new idea could ever reach a page. It is *Not* made into machinery. Pumps draw the ink up from the swamp. Separators spin the Inklings out of it. The Inklings are locked away in holding vats, where, with no ideas to feed them, they slowly grow dull and fall asleep. The drained ink is carried to the top of the **Blotted Spire**, the rig's great derrick, where it pours over the **InkWheel**, a great wheel built like a water wheel, which drives the Not Loom. The Not Loom spins If's Spindle into InkDrinkers, and the InkDrinkers fly out across *Threadbare*, drain pages, and carry the ink and its Inklings back to the BlotWorks. That is where the Inklings go.
+Null built the BlotWorks to drain the InkWell and pull out its [[Inklings]], so that no new idea could ever reach a page. It is *Not* made into machinery. Pumps draw the ink up from the swamp. Separators spin the Inklings out of it. The Inklings are locked away in holding vats, where, with no ideas to feed them, they slowly grow dull and fall asleep. The drained ink is carried to the top of the **Blotted Spire**, the rig's great derrick, where it pours over the **InkWheel**, a great wheel built like a water wheel, which drives the Not Loom. The Not Loom spins If's Spindle into InkDrinkers, and the InkDrinkers fly out across *Threadbare*, drain pages, and carry the ink and its Inklings back to the BlotWorks. That is where the Inklings go.
 
 **The Blotted Spire** is the final climb. It is built like a giant fountain pen, nib-up, its barrel the tower and its split nib the summit, in layers of wet and dry ink set like dripping wax, in bands of indigo, violet and blue-black. Its walls are covered in writing: sigils, scribbles and symbols that no one can read, many of them redacted under heavy black bars.
 
@@ -107,7 +107,7 @@ In the [[Threadbare Plot]], each Denial Loom is the goal of one of the three arc
 - [[Null]] - who built them
 - [[The Eternal Loom]] - the loom their elements were stolen from
 - [[The Fray]] - the creatures woven on them
-- [[The Ink Well]], [[The Remnant Realms]] and [[The SunSpun Sands]] - where they are hidden (the None Loom deep in [[The Memoir Mines]])
+- [[The InkWell]], [[The Remnant Realms]] and [[The SunSpun Sands]] - where they are hidden (the None Loom deep in [[The Memoir Mines]])
 - [[The BlotWorks]], [[The Keepsake]] and [[The Lost Library]] - the three fortresses
 - [[The Undoing of Knot]] - how Null came to steal the elements
 - [[Threadbare Plot]] - the StoryWeaver's journey to destroy them
