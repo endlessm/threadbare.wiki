@@ -1,4 +1,4 @@
-WardWort grows in pots along every stilt and railing of [[The Ink Well]]. The [[InkKeepers]] rub its pungent leaves on corks and page edges to hide the scent of ink from the [[InkDrinkers]].
+WardWort grows in pots along every stilt and railing of [[The InkWell]]. The [[InkKeepers]] rub its pungent leaves on corks and page edges to hide the scent of ink from the [[InkDrinkers]].
 
 ---
 
@@ -7,7 +7,7 @@ WardWort grows in pots along every stilt and railing of [[The Ink Well]]. The [[
 | | |
 |---|---|
 | **Core Thread** | Memory |
-| **Found** | [[The Ink Well]], wherever the InkKeepers live and work |
+| **Found** | [[The InkWell]], wherever the InkKeepers live and work |
 
 ---
 
@@ -19,10 +19,10 @@ The InkKeepers are no fighters. When the InkDrinkers come whining in from the Fr
 
 ## Connections
 
-- [[The Ink Well]] - the swamp where it is grown
+- [[The InkWell]] - the swamp where it is grown
 - [[InkKeepers]] - who grow it
 - [[InkDrinkers]] - whom it keeps away
-- [[MordantMaples]] - the Ink Well's other defence
+- [[MordantMaples]] - the InkWell's other defence
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 
 ---
