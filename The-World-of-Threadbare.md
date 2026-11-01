@@ -61,7 +61,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 
 **Children of If (Imagination)**
 - [[Whim]] - LoomWarden, Elder of the Eternal Loom, Guardian of If's Spindle.
-- [[Muse]] - Keeper of the StoryQuests, Patron of Makers, Elder of the Ink Well
+- [[Muse]] - Keeper of the StoryQuests, Patron of Makers, Elder of the InkWell
 - [[Venture]] - Elder of the Imagine Isles, Overseer of the Dev Archipelago.
 
 **Children of Once (Memory)**
@@ -78,7 +78,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 
 ### Regions
 - [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the Void creeps across the landscape this is all that remains. The frayed fabric and fibres of the world drifting into the nothing. Where Null sets loose the Fray, the creatures woven to hasten the Void's spread. 
-- [[The Ink Well]] - A damp, dark region of Threadbare. At the centre of this glistening, oily swampland is the Ink Well, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
+- [[The InkWell]] - A damp, dark region of Threadbare. At the centre of this glistening, oily swampland is the InkWell, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
 - [[The Song Sanctuaries]] - Beautiful and fertile land where almost everything communicates in song. Plants, animals, and of course, people. Their earliest tribal stories told through rhyme and lyric.
 - [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Frays End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.
 - [[The Drowsy Downs]] - A land of soft, rolling hills rumpled like a duvet, where dusk lingers longest and dreams go when they are dreamed. Home of the Noddlings and Reverie RestWell, Keeper of the Quiet Quilt, who stitches unfinished dreams into the great patchwork of the Quiet Quilt.
@@ -114,12 +114,12 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Canopy of Curiosity]] - The circus of the Performance Playa, and the one tent there that never changes shape. Behind each curtain around its ring waits a story from a different culture, and a home for StoryQuests alongside the EverLasting Library. 
 - [[The Diwan Dunes]] - A StoryQuest region dedicated to stories of Arabic culture from the world of Earth.
 - [[The Interstice]] - The gaps in the fabric of the Weave, where Null hid in exile. Not the Void.
-- [[The Denial Looms]] - Null's three looms, the Not Loom, the None Loom and the Never Loom, built from the elements stolen from the Eternal Loom and hidden in fortresses in the Ink Well, the Remnant Realms and the SunSpun Sands. The Fray are woven on them.
-- [[The BlotWorks]] - Null's vast ink extraction rig, deep in the swamp of the Ink Well, built to drain the swamp and imprison its Inklings. Crowned by the Blotted Spire, and fortress of the Not Loom.
+- [[The Denial Looms]] - Null's three looms, the Not Loom, the None Loom and the Never Loom, built from the elements stolen from the Eternal Loom and hidden in fortresses in the InkWell, the Remnant Realms and the SunSpun Sands. The Fray are woven on them.
+- [[The BlotWorks]] - Null's vast ink extraction rig, deep in the swamp of the InkWell, built to drain the swamp and imprison its Inklings. Crowned by the Blotted Spire, and fortress of the Not Loom.
 - [[The Keepsake]] - A ruined watchtower in the Forgotten Village, deep in the Memoir Mines beneath the Remnant Realms, whose lantern once guided the Delvers home and whose bell called every shift. Fortress of the None Loom.
 - [[The Lost Library]] - A ruined library of unknown builders, half-buried in the deep desert of the SunSpun Sands. Not the EverLasting Library. Fortress of the Never Loom.
 - [[The Dev Archipelago|The Imagine Isles]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Reached only aboard the Ferries of Fable across the Sea of Sagas, like the rest of the Isles, living through an entire story on the way. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
-- [[The Port of Possibility]] - The great harbour of the Imagine Isles, drifting with whichever islands need it most, where the Ferries of Fable dock and the barrels of ink from the Ink Well are unloaded.
+- [[The Port of Possibility]] - The great harbour of the Imagine Isles, drifting with whichever islands need it most, where the Ferries of Fable dock and the barrels of ink from the InkWell are unloaded.
 - [[Pleat Street]] - The heart of news, printing and journalism in *Threadbare*. A steam-wreathed, folded lane of presses in Frays End, where *The Daily Yarn*, the broadsheet of record, and a good many lesser rags are pressed, starched and folded, hot off the iron.
 
 ### Key Events
@@ -146,7 +146,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[Storyvores]] - Savage, goblin-like creatures, woven by Null, made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories in any form, and unravelling any StoryWeaver they catch.
 - [[MemoryMoths]] - Plush, moth-like creatures with pages for wings, woven by Null on the None Loom, that feed on memory. Enemies of the StoryWeaver.
 - [[Noddlings]] - Small, soft, sleepy creatures who live inside sleep itself, stitching the dreams they visit onto patches that are sewn into the Quiet Quilt of the Drowsy Downs.
-- [[Inklings]] - Tiny, microbial creatures of magic that live in the ink, deep in the Ink Well. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
+- [[Inklings]] - Tiny, microbial creatures of magic that live in the ink, deep in the InkWell. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
 - [[WonderWings]] - The butterflies of Threadbare. Their wings are patchwork, and no two are ever alike. Where WonderWings gather, the Weave is still whole.  
 - [[BobbleBleats]] - The sheep of Threadbare. Round, woolly and unhurried, their fleece is the source of much of the wool in Threadbare, and always grows back.  
 - [[SpindleHops]] - The rabbits of Threadbare. Quick and bouncing, they spin and hop across the meadows and hills.  
@@ -163,13 +163,13 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[LanternLace]] - Lacy, lantern-gold flower of the Lucent Lakes, whose petals lit the LoomLight Festival. Lost to the Void.
 - [[StarWeave]] - Star-shaped, silver-blue flower of the Lucent Lakes, woven like a basket. Lost to the Void.
 - [[ShimmerStitch]] - Small, iridescent flower of the Lucent Lakes that shifted colour as you moved. Lost to the Void.
-- [[RiffleReeds]] - Straight, hollow reeds of the Ink Well that riffle like turning pages in the wind, and gave the ReedKin, and the world, their first pens.
+- [[RiffleReeds]] - Straight, hollow reeds of the InkWell that riffle like turning pages in the wind, and gave the ReedKin, and the world, their first pens.
 - [[GatherGrass]] - Ruffled, singing grass of the Song Sanctuaries that trills at every footstep and gathers many footsteps into one song.
 - [[GinghamGrass]] - Soft, silent grass of the Drowsy Downs, grown in checks of light and dark green like a picnic blanket.
 - [[SalveSallows]] - The healing willows of the Song Sanctuaries, whose catkins hum as they open.
 - [[LoreLarches]] - Trees of the Forgotten Forests, each holding a tale once told beneath its branches.
 - [[ParchmentPines]] - Wandering trees of the Mythical Meadows, whose bark peels away in sheets of parchment that Threadlings gather for writing.
-- [[MordantMaples]] - Ink Well tree whose bark fixes dye to thread and whose smoke keeps InkDrinkers away.
+- [[MordantMaples]] - InkWell tree whose bark fixes dye to thread and whose smoke keeps InkDrinkers away.
 - [[WardWort]] - A pungent herb grown by the InkKeepers to hide the scent of ink from InkDrinkers.
 - [[ButtonBerries]] - Small, round fruits of LoomLit, baked into the ButtonBerry pies of Thread Crumbs.
 - [[FoldFlax]] - The blue-flowering flax of LinenVille, which folds itself down each evening and is spun into its famous white linen.
@@ -186,7 +186,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Obscurists]] - The dark cult of Null. Followers of the Tenets of Null, dedicated to the Unweaving.
 - [[The Attuned]] - The term used for Threadlings of the Song Sanctuaries. Born into a world of sound and song as natural to them as the air they breathe.
 - [[The Order of the Humming Hem]] - An ancient and hallowed order of the Attuned, in the Song Sanctuaries. Keepers of sound, music, and song as the pillars of storytelling, and wardens of the Weave's fraying edges as it threatens the very existence of the Song Sanctuaries.
-- [[ReedKin]] - The first writers of Threadbare, who raised the standing stones of the Ink Well and wrote the world's first words upon them. Ancestors of the InkKeepers.
+- [[ReedKin]] - The first writers of Threadbare, who raised the standing stones of the InkWell and wrote the world's first words upon them. Ancestors of the InkKeepers.
 - [[The EverAfters]] - A troupe of ten travelling storytellers who came to HemsHollow for a single night and stayed forever, telling stories day and night from their wagon stage to hold the Void back from the East Wall.
 
 ### WeftBorn - _Threadlings born to a calling - an innate gift, in service of the Great Weave in all its complex, subtly balanced functions._
