@@ -24,6 +24,7 @@ For the full overview of the game world - including characters, creatures, locat
 ## Adventure Packs
 - [[Adventure Packs]] - Overview of all Adventure Packs
 - [[The Void Pack]] - The first Adventure Pack; new mechanics and lore
+- [[Library Pack]] - The second Adventure Pack; in development
 
 ## Style Guides for Contributors
 - [[Narrative Style Guide]] - Tone, voice, dialogue formatting, and naming conventions
