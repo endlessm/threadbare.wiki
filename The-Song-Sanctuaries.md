@@ -115,6 +115,7 @@ In the [[Threadbare Plot]], the Song Sanctuaries are where Knot first discovered
 
 ## Connections
 
+- [[WeftBorn]] - Threadlings born to a calling
 - [[The Attuned]] - the Threadlings of the Song Sanctuaries
 - [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
 - [[SongSmiths]] - WeftBorn architects of music
