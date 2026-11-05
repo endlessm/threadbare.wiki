@@ -1,5 +1,5 @@
-**Type:** [[Adventure Packs]] <br>
-**Order:** The second Adventure Pack <br>
+**Type:** [[Development Packs]] <br>
+**Order:** The second Development Pack <br>
 **Status:** In development <br>
 **Introduces:** The EverLasting Library, building interiors, artefacts, and StoryQuest storage <br>
 
@@ -7,9 +7,9 @@
 
 ## Overview
 
-The Library Pack is the second of *Threadbare*'s Adventure Packs, and is currently in development. It opens the doors of [[The EverLasting Library]], the eternal repository of ancient knowledge and stories from all times and places, and with it brings building interiors, artefacts, and a home where StoryQuests can be kept.
+The Library Pack is the second of *Threadbare*'s Development Packs, and is currently in development. It opens the doors of [[The EverLasting Library]], the eternal repository of ancient knowledge and stories from all times and places, and with it brings building interiors, artefacts, and a home where StoryQuests can be kept.
 
-Like every Adventure Pack, more of its contents will be shared here as it moves closer to release (see [[Adventure Packs]]).
+Like every Development Pack, more of its contents will be shared here as it moves closer to release (see [[Development Packs]]).
 
 ## What the Pack Introduces
 
@@ -28,8 +28,8 @@ Contributors who want to build toward the Library Pack should start on the [GitH
 
 ## Connections
 
-- [[Adventure Packs]] - all of *Threadbare*'s major content releases
-- [[The Void Pack]] - the first Adventure Pack
+- [[Development Packs]] - all of *Threadbare*'s major content releases
+- [[The Void Pack]] - the first Development Pack
 - [[The EverLasting Library]] - the heart of the Pack
 - [[StoryQuests]] - the stories the Library will keep
 - [[Playing the Game]] - how *Threadbare* plays
