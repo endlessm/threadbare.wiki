@@ -2,7 +2,7 @@
 
 This page is an index of all lore content in the Threadbare wiki.
 
-For the full overview of the game world - including characters, creatures, locations, The Void, and Adventure Packs - see the main hub:
+For the full overview of the game world - including characters, creatures, locations, The Void, and Development Packs - see the main hub:
 
 ➡️ **[[The World of Threadbare]]** - Founding Fabric One
 
@@ -21,10 +21,10 @@ For the full overview of the game world - including characters, creatures, locat
   - [[Observing the Unseen]] - Scientific observations of Void propagation (Creep, Blister, Bloom)
   - [[When Fabric Fades]] - Medical report on the effects of Void contact
 
-## Adventure Packs
-- [[Adventure Packs]] - Overview of all Adventure Packs
-- [[The Void Pack]] - The first Adventure Pack; new mechanics and lore
-- [[Library Pack]] - The second Adventure Pack; in development
+## Development Packs
+- [[Development Packs]] - Overview of all Development Packs
+- [[The Void Pack]] - The first Development Pack; new mechanics and lore
+- [[Library Pack]] - The second Development Pack; in development
 
 ## Style Guides for Contributors
 - [[Narrative Style Guide]] - Tone, voice, dialogue formatting, and naming conventions
