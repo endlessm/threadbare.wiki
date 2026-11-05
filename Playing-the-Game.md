@@ -2,7 +2,7 @@
 
 Threadbare is currently in **pre-alpha**. 
 New content is published in the game almost daily - this content is created and deployed by our team at Endless Access, and contributors all over the world. 
-New Adventure Packs are published every 3-4 months.
+New Development Packs are published every 3-4 months.
 This section covers everything you need to know to play and navigate the game.
 
 ▶️ [Play the current pre-alpha release](https://github.com/endlessm/threadbare) | [Play development versions](https://play.threadbare.game/branches/)
@@ -34,14 +34,14 @@ Self-contained stories that exist alongside the main narrative, StoryQuests are 
 
 ---
 
-## Adventure Packs
+## Development Packs
 
-Adventure Packs are major content expansions that introduce new areas, new mechanics, and new lore. Each pack adds a self-contained chapter to the Threadbare world.
+Development Packs are major content expansions that introduce new areas, new mechanics, and new lore. Each pack adds a self-contained chapter to the Threadbare world.
 
-➡️ [[Adventure Packs]]
+➡️ [[Development Packs]]
 
 **Current packs:**
-- **[[The Void Pack]]** - The first Adventure Pack. Introduces The Void Runner and the Grappling Hook mechanics.
+- **[[The Void Pack]]** - The first Development Pack. Introduces The Void Runner and the Grappling Hook mechanics.
 - **[[Library Pack]]** - Currently in development. Introduces the EverLasting Library, building interiors, artifacts, and StoryQuest storage.
 
 ---
