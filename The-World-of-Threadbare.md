@@ -257,11 +257,11 @@ These in-world documents illuminate the nature of The Void through the eyes of T
 
 ---
 
-## Adventure Packs
+## Development Packs
 
-Adventure Packs are the major content expansions for Threadbare, each introducing new lore, new locations, and new mechanics.
+Development Packs are the major content expansions for Threadbare, each introducing new lore, new locations, and new mechanics.
 
-➡️ [[Adventure Packs]]
+➡️ [[Development Packs]]
 
 | Pack | Status | New Mechanics |
 |---|---|---|
