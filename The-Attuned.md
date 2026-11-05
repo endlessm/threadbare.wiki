@@ -34,6 +34,7 @@ Beyond their homeland, the Attuned are recognised at once. They are the ones who
 
 ## Connections
 
+- [[WeftBorn]] - Threadlings born to a calling
 - [[Threadlings]] - the people of Threadbare
 - [[The Song Sanctuaries]] - the land where everything sings
 - [[SongSmiths]] - WeftBorn architects of music
