@@ -15,7 +15,7 @@ Each Development Pack is a self-contained chapter in the larger story of the Sto
 
 No two Development Packs are identical in scope or structure, but each one typically introduces some combination of the following:
 
-* **New Lore and LoreQuests** - extensions of the main narrative, advancing the StoryWeaver's story and deepening the canonical lore of Threadbare. LoreQuests introduced in an adventure Pack are permanent additions to the world - once woven in, they stay.
+* **New Lore and LoreQuests** - extensions of the main narrative, advancing the StoryWeaver's story and deepening the canonical lore of Threadbare. LoreQuests introduced in a Development Pack are permanent additions to the world - once woven in, they stay.
 * **New Locations** - regions, settlements, and key sites to explore, each with their own history, inhabitants, and relationship to the wider world. Development Packs have introduced everything from entirely new regions to a single, richly detailed building with stories layered into every room.
 * **New Characters** - NPCs, allies, enemies, and figures whose stories intersect with the StoryWeaver's journey in ways that range from brief and memorable to central and lasting.
 * **New Mechanics** - gameplay systems that change how the world is navigated and experienced. The Void Runner, the Grappling Hook, and other core mechanics of the game did not arrive at launch - they arrived in Development Packs, introduced by the demands of new stories that needed new ways to be told.
