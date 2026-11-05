@@ -24,7 +24,7 @@ These Core Threads are what all stories are made of. Both [[LoreQuests]] and [[S
 
 ## The World of Threadbare
 
-In the beginning, there was the Great Weave. A vast and luminous tapestry of life, story, and meaning, woven together across long-forgotten ages by those who remembered, those who imagined, and those who believed. Every landscape, every creature, every culture, every language had its own thread in the great fabric. Every story told added to its richness. Every voice that sang into the world made it more real.
+In the beginning, there was the Great Weave. A vast and luminous tapestry of life, story, and meaning, woven together across long-forgotten ages by those those who imagined, who remembered, and those who believed. Every landscape, every creature, every culture, every language had its own thread in the great fabric. Every story told added to its richness. Every voice that sang into the world made it more real.
 Then came the forgetting.
 
 No one can say when it started for them. While scripture records the first frayed edge, no Elder recalls the first thread that simply... ceased to exist. What is known is this: when stories are no longer told, they fade away, and what remains is The Void - that vast, hungry silence of collective amnesia, working its way quietly across the Weave. Since the first unpicked stitch in the Lucent Lakes, it has not stopped.
