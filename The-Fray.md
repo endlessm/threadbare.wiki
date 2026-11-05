@@ -78,6 +78,7 @@ Follow the [Naming Conventions](Naming-Conventions): Fray names should be compou
 - [[MemoryMoths]] - Null's creatures that eat memory
 - [[InkDrinkers]] - Null's creatures that drain ink
 - [[Storyvores]] - Null's creatures that devour stories
+- [[Smudgers]] - Null's creatures that smear writing until no one can read it
 - [[The Allegory Abyss]] - the canyon of poetry and prose
 - [[Frays End]] - the last bastion of hope against the Void
 - [[Hushrooms]] - watchful fungi that warn of danger
