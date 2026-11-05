@@ -118,9 +118,15 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The BlotWorks]] - Null's vast ink extraction rig, deep in the swamp of the InkWell, built to drain the swamp and imprison its Inklings. Crowned by the Blotted Spire, and fortress of the Not Loom.
 - [[The Keepsake]] - A ruined watchtower in the Forgotten Village, deep in the Memoir Mines beneath the Remnant Realms, whose lantern once guided the Delvers home and whose bell called every shift. Fortress of the None Loom.
 - [[The Lost Library]] - A ruined library of unknown builders, half-buried in the deep desert of the SunSpun Sands. Not the EverLasting Library. Fortress of the Never Loom.
-- [[The Dev Archipelago|The Imagine Isles]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Reached only aboard the Ferries of Fable across the Sea of Sagas, like the rest of the Isles, living through an entire story on the way. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
+- [[The Dev Archipelago]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Reached only aboard the Ferries of Fable across the Sea of Sagas, like the rest of the Isles, living through an entire story on the way. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
 - [[The Port of Possibility]] - The great harbour of the Imagine Isles, drifting with whichever islands need it most, where the Ferries of Fable dock and the barrels of ink from the InkWell are unloaded.
 - [[Pleat Street]] - The heart of news, printing and journalism in *Threadbare*. A steam-wreathed, folded lane of presses in Frays End, where *The Daily Yarn*, the broadsheet of record, and a good many lesser rags are pressed, starched and folded, hot off the iron.
+
+### Key Artefacts
+- [[Scarf]] - Echo's long black scarf, knitted by the KnitWitches of the Clothborn Coven from the loose ends left each time a StoryWeaver is unravelled and rewoven. Unfinished, and always will be.
+- [[The Unbound Book]] - Knot's own book, its pages torn from their binding and scattered across *Threadbare*. Null carries the empty binding.
+- [[WhipStitch]] - Rook RagRavel's ringmaster's whip, braided from a single, unbroken strand of pure Spirit thread.
+- [[Frith FrayWalker's Letter]] - Frith FrayWalker's personal letter on the Void, and the absence of community and care.
 
 ### Key Events
 *In order, from the Great Weaving to the present. For the full timeline, see [[Threadbare Plot]].*
@@ -145,6 +151,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[InkDrinkers]] - Mosquito-like creatures, woven by Null, that swarm in from the Fraying to drain the ink from books, leaving them blank and empty - starving the Imagination of the world.
 - [[Storyvores]] - Savage, goblin-like creatures, woven by Null, made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories in any form, and unravelling any StoryWeaver they catch.
 - [[MemoryMoths]] - Plush, moth-like creatures with pages for wings, woven by Null on the None Loom, that feed on memory. Enemies of the StoryWeaver.
+- [[Smudgers]] - Oily, slug-like creatures, woven by Null on the Not Loom, that lurk in the sumps of the BlotWorks and leap at passers-by to smudge them out. Driven off by clean water from the InkKeepers. Enemies of the StoryWeaver.
 - [[Noddlings]] - Small, soft, sleepy creatures who live inside sleep itself, stitching the dreams they visit onto patches that are sewn into the Quiet Quilt of the Drowsy Downs.
 - [[Inklings]] - Tiny, microbial creatures of magic that live in the ink, deep in the InkWell. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
 - [[WonderWings]] - The butterflies of Threadbare. Their wings are patchwork, and no two are ever alike. Where WonderWings gather, the Weave is still whole.  
@@ -187,11 +194,11 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Attuned]] - The term used for Threadlings of the Song Sanctuaries. Born into a world of sound and song as natural to them as the air they breathe.
 - [[The Order of the Humming Hem]] - An ancient and hallowed order of the Attuned, in the Song Sanctuaries. Keepers of sound, music, and song as the pillars of storytelling, and wardens of the Weave's fraying edges as it threatens the very existence of the Song Sanctuaries.
 - [[ReedKin]] - The first writers of Threadbare, who raised the standing stones of the InkWell and wrote the world's first words upon them. Ancestors of the InkKeepers.
-- [[The EverAfters]] - A troupe of ten travelling storytellers who came to HemsHollow for a single night and stayed forever, telling stories day and night from their wagon stage to hold the Void back from the East Wall.
+- [[The EverAfters]] - A troupe of ten travelling storytellers who came to HemsHollow for a single night and stayed forever, telling stories day and night from their wagon stage to hold the Void back from the East Wall. Members: [[Craw CrowdCaller]], [[Luve LimeLight]], [[Winn WellWhisper]], [[Petti PlotPatch]], [[Milla MoonMime]], [[Tolly TellTwice]], [[Horis HeckleHush]], [[Tillet TumbleTale]], [[Clem CurtainCall]] and [[Endil EncoresEdge]].
 
-### WeftBorn - _Threadlings born to a calling - an innate gift, in service of the Great Weave in all its complex, subtly balanced functions._
-- [[SongSmiths]] - Weftborn architects of music, who bind Spirit into lasting Song.
-- [[SeedSingers]] - Weftborn cultivators who sing the living world into being, shaping each SongSeed with the Spirit sung into it. Producing food, medicine, textiles, dyes, and more.  
+### [[WeftBorn]] - _Threadlings born to a calling - an innate gift, in service of the Great Weave in all its complex, subtly balanced functions._
+- [[SongSmiths]] - WeftBorn architects of music, who bind Spirit into lasting Song.
+- [[SeedSingers]] - WeftBorn cultivators who sing the living world into being, shaping each SongSeed with the Spirit sung into it. Producing food, medicine, textiles, dyes, and more.  
 
 ### Key Characters
 - [[StoryWeaver]] - The player character. A weaver of stories and rebuilder of the world.
@@ -200,6 +207,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[Bobbin Blench]] - Citizen of LoomLit. Overseer of the LoomLight Festival. Credited with the downfall of the festival...and the world. Also known as Wisp Bane.  
 - [[Bree ButtonBoon]] - The Button Collector. Wandering around Threadbare, trading collected buttons for various wares. 
 - [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven. Grand Matriarch of Mend Magic. Revered Threadbare historian. 
+- [[Elsa EverPurl]] - Eldest of the KnitWitches and of the Clothborn Coven, Keeper of Purl Power, with a stool beside the Eternal Loom.
 - [[Lint ReWeaver]] - Frays End's gentlest field-physician, who tends those touched by the Void. Author of 'When Fabric Fades'.
 - [[Moss MothBane]] - Wandering monk of the Order of the Humming Hem.  
 - [[Willomena WanderWeave]] - Chief Cartographer at the University of the Unseen
