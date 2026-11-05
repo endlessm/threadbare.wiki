@@ -6,6 +6,7 @@ SeedSingers are found wherever Threadbare's settlements need tending, though the
 
 ## Connections
 
+- [[WeftBorn]] - Threadlings born to a calling
 - [[SongSmiths]] - WeftBorn architects of music
 - [[The Attuned]] - the Threadlings of the Song Sanctuaries
 - [[The Song Sanctuaries]] - the land where everything sings
