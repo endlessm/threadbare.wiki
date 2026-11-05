@@ -87,6 +87,8 @@ That also means the Isles are only as safe as the imagination that keeps them. A
 
 ## The Dev Archipelago
 
+*Full entry: [[The Dev Archipelago]]*
+
 Within the Imagine Isles lies a small, separate group of islands with a purpose all of their own. The **Dev Archipelago** is *Threadbare*'s learning and exploration zone for game development: the place where StoryWeavers, and learners from every world, learn how *Threadbare* itself is made. Other regions are places to be explored and saved. The Dev Archipelago is where StoryWeavers learn *how*.
 
 > "This is a place of creativity, play, and experimentation!" <br>
@@ -177,6 +179,7 @@ A Threadling who lives on the Isles is an **Imagine Islander**. The cheerful loc
 
 ## Connections
 
+- [[The Dev Archipelago]] - the learning and exploration zone within the Isles
 - [[If]] - the Spinner; patron of the Isles, whose Scraps they are
 - [[Venture]] - Elder of the Imagine Isles, Overseer of the Dev Archipelago
 - [[Muse]] - Keeper of the StoryQuests, who waits on the Selvedge Strand
