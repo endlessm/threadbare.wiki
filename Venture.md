@@ -69,6 +69,7 @@ Note on breaking the fourth wall - Venture is the Elder who invites learners fro
 
 ## Connections
 
+- [[The Dev Archipelago]] - the islands Venture created and oversees
 - [[If]] - the FirstSpun of Imagination, the Spinner
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
