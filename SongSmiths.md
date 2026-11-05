@@ -6,6 +6,7 @@ Their work is prized, and in the Song Sanctuaries especially, considered a form 
 
 ## Connections
 
+- [[WeftBorn]] - Threadlings born to a calling
 - [[The Attuned]] - the Threadlings of the Song Sanctuaries
 - [[SeedSingers]] - WeftBorn cultivators who sing the living world
 - [[The Song Sanctuaries]] - the land where everything sings
