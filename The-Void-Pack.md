@@ -1,15 +1,15 @@
-**Type:** [[Adventure Packs]] <br>
-**Order:** The first Adventure Pack <br>
+**Type:** [[Development Packs]] <br>
+**Order:** The first Development Pack <br>
 **Status:** Released, 18th June 2026 <br>
 **Launched at:** The [Serious Play Conference](https://seriousplayconf.com/), Mainz, Germany <br>
 **New mechanics:** The Void Runner, the Grappling Hook <br>
-**Project board:** [Adventure Pack 1: Void + Grappling](https://github.com/orgs/endlessm/projects/24/views/1?filterQuery=milestone%3A%22Adventure+Pack+1%3A+Void+%2B+Grappling%22) <br>
+**Project board:** [Development Pack 1: Void + Grappling](https://github.com/orgs/endlessm/projects/24/views/1?filterQuery=milestone%3A%22Adventure+Pack+1%3A+Void+%2B+Grappling%22) <br>
 
 ---
 
 ## Overview
 
-The Void Pack is the first of *Threadbare*'s Adventure Packs, and the one that set the template for all that followed. It deepened the world's understanding of its central threat, [[The Void]], introduced the first major mechanical expansions, the Void Runner and the Grappling Hook, and carried the StoryWeaver's journey into territory the base game had only gestured toward.
+The Void Pack is the first of *Threadbare*'s Development Packs, and the one that set the template for all that followed. It deepened the world's understanding of its central threat, [[The Void]], introduced the first major mechanical expansions, the Void Runner and the Grappling Hook, and carried the StoryWeaver's journey into territory the base game had only gestured toward.
 
 It is where *Threadbare* first showed what it could become: a world capable of surprising itself, adding new mechanics not because they were features on a list, but because the story demanded them.
 
@@ -36,8 +36,8 @@ The Void is not a monster, a storm or a tyrant, but the absence of culture, memo
 
 ## Connections
 
-- [[Adventure Packs]] - all of *Threadbare*'s major content releases
-- [[Library Pack]] - the second Adventure Pack
+- [[Development Packs]] - all of *Threadbare*'s major content releases
+- [[Library Pack]] - the second Development Pack
 - [[The Void]] - the central threat of *Threadbare*
 - [[The Fraying]] - home of the Void Runner
 - [[The Dev Archipelago]] - where the Grappling Hook is learned
