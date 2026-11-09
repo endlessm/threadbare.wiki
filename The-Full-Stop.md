@@ -1,7 +1,7 @@
-**Type:** Keep (inkhouse, tavern and trading floor) <br>
+**Type:** Keep (inkhouse, trading house and lodging) <br>
 **City:** [[Frays End]] <br>
 **Kept by:** Dot DipWell <br>
-**Known for:** Being the oldest Keep in *Threadbare*, the finest mixed inks anywhere, and arguments that run until morning <br>
+**Known for:** Being the oldest Keep in *Threadbare*, the finest mixed inks anywhere, and conversations that run until morning <br>
 **Status:** Open until the last word <br>
 
 > *"A full stop isn't an ending, petal. It's just where you catch your breath before the next sentence."* <br>
@@ -11,9 +11,9 @@
 
 ## Overview
 
-The Full Stop is the oldest Keep of the [[InkKeepers]] in all of *Threadbare*, and by far the busiest. It stands at the very end of [[Pleat Street]] in [[Frays End]], where the folded lane finally stops folding, and like every Keep it is part workshop, part shop and part inn. Here it is mostly inn.
+The Full Stop is the oldest Keep of the [[InkKeepers]] in all of *Threadbare*, and by far the busiest. It stands at the very end of [[Pleat Street]] in [[Frays End]], where the folded lane finally stops folding, and like every Keep it is part workshop, part shop and part inn: a place to trade ink and ideas for writing, catch the latest gossip, and rent a room for the night.
 
-It is a hive of every kind of thinker, writer and trader in ink. Pressers drift in from the presses still smelling of hot starch. Scribes and librarians come down from [[The EverLasting Library]] with ink orders as long as their arms. Theorists from [[The University of the Unseen]] argue in the corners, poets scribble in the window seats, and merchants haggle over barrels fresh off the barges at the Hemline Harbour. Over all of it presides Dot DipWell, one of the most accomplished ink mixers *Threadbare* has ever known.
+It is a hive of every kind of thinker, writer and trader in ink, and most of all of travellers. Weary letter-carriers, wandering storytellers and scribes on the road take its rooms by the night, and leave with fresh ink and fresher news. Pressers drift in from the presses still smelling of hot starch. Scribes and librarians come down from [[The EverLasting Library]] with ink orders as long as their arms. Theorists from [[The University of the Unseen]] argue in the corners, poets scribble in the window seats, and merchants haggle over barrels fresh off the barges at the Hemline Harbour. Over all of it presides Dot DipWell, one of the most accomplished ink mixers *Threadbare* has ever known.
 
 ---
 
@@ -29,9 +29,10 @@ No one is quite sure who named it. The InkKeepers say it is because Frays End is
 
 ## Inside the Keep
 
-- **The Counter.** A long, ink-dark bar where ink is bought and sold by the barrel, the bottle and the drop, alongside strong tea and toasted crumpets. Every trade in Frays End that needs a written word does its buying here, and most of the inkhouses on Pleat Street fill their own shelves from the Full Stop.
+- **The Counter.** A long, ink-dark counter where ink is bought and sold by the barrel, the bottle and the drop, and where ideas change hands as freely as ink. Every trade in Frays End that needs a written word does its buying here, and most of the inkhouses on Pleat Street fill their own shelves from the Full Stop.
 - **The Rafters.** Strips of felt hang from every beam with their ends in pans of well-black, so that all evening the colours of the Climb rise slowly over the heads of the customers.
 - **The Snug.** A low, crowded back room where the thinkers sit. More theories have been started in the Snug than finished anywhere else, and the University's scholars insist that at least three of its greatest discoveries were first scribbled on a Full Stop napkin.
+- **The Rooms.** Narrow rooms under the eaves, rented by the night to travellers and writers of every kind. Each has a writing desk by the window and a fresh bottle of ink on it, and every guest leaves a line in the Guest Book before they go.
 - **The Mixing Room.** Behind a door marked *Mind the Wet Ink*, where Dot DipWell does her real work.
 
 ---
@@ -62,7 +63,8 @@ Dot will mix almost anything, but like every InkKeeper she always asks what the 
 
 ## Customs
 
-- **"Full stop!"** There are no last orders at the Full Stop. At closing, Dot rings the bell on the Counter and calls "Full stop!", and then nobody goes home, because someone always has one more thing to say.
+- **"Full stop!"** When the day's trading is done, Dot rings the bell on the Counter and calls "Full stop!" Then the stoppers go in, the ledgers close, and nobody goes to bed, because someone always has one more thing to say.
+- **Heard it at the Full Stop.** Travellers bring news from every corner of *Threadbare*, and the Pressers of Pleat Street swear that gossip reaches the Full Stop a full day before it reaches the presses.
 - **The Long Sentence.** Around the walls of the Keep runs a single sentence, begun on the day it opened. Every new customer may add one word, and it has never once been finished. It is the only sentence in the Full Stop without a full stop, and anyone who tries to end it is politely shown the door.
 - **The Evening Stopper.** As in every Keep, the springs are corked and the lanterns lit at dusk, and The Stopper Song is sung. The Full Stop claims to sing it the loudest, which the Ferry Keep strongly disputes.
 - **The toast to the Unsigned.** The first bottle of every new mix goes out unlabelled, in honour of the Unsigned. Dot leaves it at the end of the Counter for whoever needs it next.
@@ -77,7 +79,7 @@ The InkKeepers are no fighters, and neither is Dot. But a Keep full of stories i
 
 ## For Contributors
 
-- **The hub of the written word in Frays End.** Writers, scholars, journalists and merchants all pass through, which makes it a natural place to meet characters, overhear rumours and pick up LoreQuests.
+- **The hub of the written word in Frays End.** Travellers, writers, scholars, journalists and merchants all pass through, which makes it a natural place to meet characters, overhear rumours and pick up LoreQuests.
 - **Magic in a bottle.** Dot's inks are small, gentle magic. They help words do what the writer meant. They are never weapons, and they never make anyone do anything.
 - **The oldest Keep.** Use it for the history of the InkKeepers beyond the InkWell, and of ink in Frays End.
 - **Loud and warm.** The Full Stop is crowded, noisy and welcoming. It is never quiet, and never empty.
