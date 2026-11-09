@@ -1,7 +1,7 @@
 **Also known as:** The Black Mill (among the InkKeepers) <br>
 **Type:** Ink extraction rig, and fortress of the Not Loom <br>
 **Region:** [[The InkWell]] <br>
-**Built by:** [[Null]] <br>
+**Built by:** [[Null]], on the stolen skill of captured [[Awlings]] <br>
 **Holds:** The Not Loom, one of [[The Denial Looms]], and the stolen element If's Spindle <br>
 **Creatures:** [[InkDrinkers]] (Splugs, Sploads and Splats) and [[Smudgers]] <br>
 **Guardian:** The BlotQueen <br>
@@ -25,6 +25,12 @@ The BlotWorks is *Not* made into machinery. Its purpose is to pump the ink out o
 The BlotWorks rises out of the ink on iron stilts blackened by ink, a grim echo of the InkKeepers' own stilt-houses. It is a place of catwalks and gantries, ladders and platforms; of pipes, thick and dented and sweating ink at every joint; of levers, valves, stopcocks and pressure gauges whose needles never rest. Pump jacks shaped like giant dip pens nod endlessly into the swamp. Pipelines snake out from the rig across the swamp, over reed beds and under mangrove roots, to every coloured spring they can reach. Waste pipes spew bright splashes of hollow ink across the reeds, the only vivid colour for miles.
 
 Everything is blue, purple and blue-black, slick with an oily sheen of violet and green where the light catches it. The rig is never quiet. It clanks, hisses and groans; ink bubbles in its pipes and drips from every rail; and over it all, rising and falling, comes the whine of InkDrinkers.
+
+---
+
+## Stolen Engineering
+
+Null has no gift for making anything. The BlotWorks is built on stolen skill. When Null came to the InkWell, the [[Awlings]], the master engineers who had always drawn its ink, were chased deep underground, and their works fell silent. Some did not escape. They were captured and forced to work on the BlotWorks, and every pipe, pump and valve of the rig is Awling engineering twisted to Null's purpose: a machine that drains the swamp instead of tending it. The captured Awlings know every pipe and valve in the rig, and they are still somewhere inside it.
 
 ---
 
@@ -162,6 +168,7 @@ The BlotWorks ends the arc for the Not Loom in Act Two of the [[Threadbare Plot]
 ## Connections
 
 - [[The InkWell]] - the swamp of ink where the BlotWorks stands
+- [[Awlings]] - the engineers whose stolen skill built the rig, some held captive within it
 - [[The Denial Looms]] - Null's three looms, of which the Not Loom is one
 - [[Inklings]] - the tiny creatures of magic the BlotWorks holds captive
 - [[BookWorms]] - whose WormHoles carry the rescued Inklings home
