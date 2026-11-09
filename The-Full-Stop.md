@@ -31,7 +31,7 @@ No one is quite sure who named it. The InkKeepers say it is because Frays End is
 
 - **The Counter.** A long, ink-dark counter where ink is bought and sold by the barrel, the bottle and the drop, and where ideas change hands as freely as ink. Every trade in Frays End that needs a written word does its buying here, and most of the inkhouses on Pleat Street fill their own shelves from the Full Stop.
 - **The Rafters.** Strips of felt hang from every beam with their ends in pans of well-black, so that all evening the colours of the Climb rise slowly over the heads of the customers.
-- **The Snug.** A low, crowded back room where the thinkers sit. More theories have been started in the Snug than finished anywhere else, and the University's scholars insist that at least three of its greatest discoveries were first scribbled on a Full Stop napkin.
+- **The Nook.** A low, crowded back room where the thinkers sit. More theories have been started in the Nook than finished anywhere else, and the University's scholars insist that at least three of its greatest discoveries were first scribbled on a Full Stop napkin.
 - **The Rooms.** Narrow rooms under the eaves, rented by the night to travellers and writers of every kind. Each has a writing desk by the window and a fresh bottle of ink on it, and every guest leaves a line in the Guest Book before they go.
 - **The Mixing Room.** Behind a door marked *Mind the Wet Ink*, where Dot DipWell does her real work.
 
@@ -97,7 +97,7 @@ The InkKeepers are no fighters, and neither is Dot. But a Keep full of stories i
 - [[InkDrinkers]] - who never trouble a Keep full of stories
 - [[MordantMaples]] - whose bark makes its colours hold fast
 - [[The EverLasting Library]] - its oldest and largest customer
-- [[The University of the Unseen]] - whose scholars argue in the Snug
+- [[The University of the Unseen]] - whose scholars argue in the Nook
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 
 ---
