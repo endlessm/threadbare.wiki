@@ -155,6 +155,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[Smudgers]] - Oily, slug-like creatures, woven by Null on the Not Loom, that lurk in the sumps of the BlotWorks and leap at passers-by to smudge them out. Driven off by clean water from the InkKeepers. Enemies of the StoryWeaver.
 - [[Noddlings]] - Small, soft, sleepy creatures who live inside sleep itself, stitching the dreams they visit onto patches that are sewn into the Quiet Quilt of the Drowsy Downs.
 - [[Inklings]] - Tiny, microbial creatures of magic that live in the ink, deep in the InkWell. When the ink is drawn, these creatures remain in the extracted liquid, destined to live in the words on the pages of books for eternity. Their magic, the energy exchange of ideation for writers.  
+- [[Awlings]] - Small, mole-like creatures in coats of moleskin, and the master engineers of the InkWell. They dig down to the ink and build whole works of tunnels, reed piping, brass pumps and valves to bring it to the surface for the InkKeepers.
 - [[WonderWings]] - The butterflies of Threadbare. Their wings are patchwork, and no two are ever alike. Where WonderWings gather, the Weave is still whole.  
 - [[BobbleBleats]] - The sheep of Threadbare. Round, woolly and unhurried, their fleece is the source of much of the wool in Threadbare, and always grows back.  
 - [[SpindleHops]] - The rabbits of Threadbare. Quick and bouncing, they spin and hop across the meadows and hills.  
