@@ -36,7 +36,7 @@ That choice is still at the heart of the trade. An InkKeeper may write as well a
 
 An InkKeeper's Keep is part workshop, part shop, and part inn, and it is never, ever quiet. Keeps stand on stilts above the black water, strung with reed-chimes and lit with maple-smoke lanterns, their decks crowded with drying racks, bottle crates, and [[Yarnlings|Threadlings]] with half-finished stories looking for someone to hear them.
 
-Each Keep has its own character and its own springs. The **Lower Keep**, kept by Ossian OakGall, sits closest to the Well and takes in the deepest, oldest black. The **Ferry Keep**, kept by Elspeth EbonDrop, stands where the punt routes meet, and is said to have heard more stories than any library. Smaller Keeps and outposts are scattered well beyond the swamp, wherever the ink is needed. The oldest Keep of all is not in the swamp at all: it is [[The Full Stop]], at the very end of [[Pleat Street]] in [[Frays End]], the first Keep the InkKeepers ever raised beyond the Well.
+Each Keep has its own character and its own springs. The **Lower Keep**, kept by Ossian OakGall, sits closest to the Well and takes in the deepest, oldest black. The **Ferry Keep**, kept by Elspeth EbonDrop, stands where the punt routes meet, and is said to have heard more stories than any library. It is also the home port of [[The FirstFont Ferry]], which gathers the ink from the Awlings' spouts. Smaller Keeps and outposts are scattered well beyond the swamp, wherever the ink is needed. The oldest Keep of all is not in the swamp at all: it is [[The Full Stop]], at the very end of [[Pleat Street]] in [[Frays End]], the first Keep the InkKeepers ever raised beyond the Well.
 
 The heart of the InkWell is a place of work now, not of living. Every day, InkKeepers pole out through the mist to collect the ink the Awlings have drawn from the Well, past the ruins of the old ReedKin houses, and they work there quietly, in honour of the people who came before them. The InkKeepers have a saying: *the Well is for writing, and the Keep is for telling.* By the stones, they whisper. At the Keep, they roar.
 
@@ -95,6 +95,7 @@ For the [[StoryWeaver]], the InkKeepers are allies of Memory: suppliers, hosts, 
 
 - [[The InkWell]] - their home, and the source of all ink
 - [[Awlings]] - the engineers who draw the ink up from beneath the swamp
+- [[The FirstFont Ferry]] - the ink ferry that carries the Awlings' barrels to the Keeps
 - [[ReedKin]] - their ancestors, the first to write in ink
 - [[Rune]] - Elder of the Eternal Loom, who learned to write at the InkWell and encouraged the ink out into the world
 - [[Inklings]] - the tiny creatures of magic that live in every drop they bottle
