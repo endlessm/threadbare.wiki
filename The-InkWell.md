@@ -1,4 +1,4 @@
-See also: [[ReedKin]] · [[Inklings]] · [[InkKeepers]] · [[InkDrinkers]] · [[Frith FrayWalker]] · [[Frith FrayWalker's Letter]] · [[The Void]]
+See also: [[ReedKin]] · [[Awlings]] · [[Inklings]] · [[InkKeepers]] · [[InkDrinkers]] · [[Frith FrayWalker]] · [[Frith FrayWalker's Letter]] · [[The Void]]
 
 > "Ink remembers what the hand forgets, love. That's the whole trade. We just bottle it." <br>
 - Ossian OakGall - InkKeeper of the Lower Keep
@@ -32,7 +32,7 @@ Later marks cover the faces of the stones: needles and spools, thimbles and shea
 
 When the stones were full, the ReedKin turned to their own homes. Inside the ring, their low stone houses still stand in part, roofless now, with moss in the corners and vines across the doorways. Beneath the green, their walls are still covered floor to ceiling in ink: lists, lullabies, recipes, arguments, names. For the ReedKin, a home was not finished until its walls held a story.
 
-Within the ring of stones, no one speaks above a whisper. It is not a rule so much as a feeling: the stones have been listening for so long that it seems rude to interrupt them. Even the InkKeepers, who are loud almost everywhere else, lower their voices and their eyes when they come to draw from the Well.
+Within the ring of stones, no one speaks above a whisper. It is not a rule so much as a feeling: the stones have been listening for so long that it seems rude to interrupt them. Even the InkKeepers, who are loud almost everywhere else, lower their voices and their eyes when they come to the Well.
 
 It is still the custom for young writers to make the journey to the Well before they write anything they mean to keep. The walls of the old houses have been full for longer than anyone can remember, so they do as Rune once did. They cut a reed, dip it, and write a single line on a pressed leaf or a scrap of cloth, and carry it home. Most of these lines are small: a name, a wish, a first sentence. Scattered across *Threadbare*, they are the longest story in the world, and it is still being written.
 
@@ -60,11 +60,13 @@ The Temple is best known now for what was found near it. [[Frith FrayWalker's Le
 
 ## The People of the InkWell
 
-Few [[Threadlings]] make their homes in the swamp itself, and no one has lived at the heart of the Well since the ReedKin. It is a place of working now, not of living: every day, InkKeepers pole out through the mist to draw from the Well, and carry the ink back to their Keeps. Those who do make their homes in the swamp are among the most patient people in *Threadbare*. They build on stilts, travel by flat-bottomed punt, and measure their days by the tides of the ink, which rise and fall with no moon that anyone has ever seen.
+Few [[Threadlings]] make their homes in the swamp itself, and no one has lived at the heart of the Well since the ReedKin. It is a place of working now, not of living: every day, InkKeepers pole out through the mist to collect the ink the Awlings have drawn from the Well, and carry it back to their Keeps. Those who do make their homes in the swamp are among the most patient people in *Threadbare*. They build on stilts, travel by flat-bottomed punt, and measure their days by the tides of the ink, which rise and fall with no moon that anyone has ever seen.
 
-Chief among them are the InkKeepers, the direct descendants of the ReedKin and the ancient custodians of the world's ink supply. They draw ink from the Well and its many springs, refine it, bottle it, and carry it to every corner of *Threadbare*: to the [[EverLasting Library|The EverLasting Library]], to the KnitWitches of the Clothborn Coven, to schoolrooms and scribes and anyone with a story worth setting down. They are miners, merchants, and hosts all at once. Their Keeps, part workshop, part shop, part inn, are warm, noisy places, always full of Yarnlings with half-finished stories and an InkKeeper willing to listen to every one. You can always tell an InkKeeper by their fingers, stained blue-black to the second knuckle, just as the ReedKin's were.
+Chief among them are the InkKeepers, the direct descendants of the ReedKin and the ancient custodians of the world's ink supply. They take the ink the Awlings draw up from the Well and its many springs, refine it, mix it, bottle it, and carry it to every corner of *Threadbare*: to the [[EverLasting Library|The EverLasting Library]], to the KnitWitches of the Clothborn Coven, to schoolrooms and scribes and anyone with a story worth setting down. They are refiners, merchants, and hosts all at once. Their Keeps, part workshop, part shop, part inn, are warm, noisy places, always full of Yarnlings with half-finished stories and an InkKeeper willing to listen to every one. You can always tell an InkKeeper by their fingers, stained blue-black to the second knuckle, just as the ReedKin's were.
 
 The InkKeepers have a saying: *the Well is for writing, and the Keep is for telling.* Whatever cannot be said beside the stones gets said at the Keep instead, and usually twice as loud.
+
+Beneath the swamp work the [[Awlings]], small, mole-like creatures in coats of moleskin and the finest engineers in *Threadbare*. They dig down until they strike ink, then build whole works around it, tunnels and chambers threaded with RiffleReed piping, treadle pumps, brass valves and levers, that carry the ink up to spouts at the surface, where it is barrelled for the InkKeepers. They take only what a vein can spare, and the coloured springs at the swamp's edges are said to have begun as old Awling tunnels.
 
 Living within the ink itself are the [[Inklings]]: tiny, microbial creatures of magic, invisible to the naked eye, that swim in their billions through the depths of the Well. When ink is drawn, the Inklings come with it, and they stay in the words that ink becomes, living on the page for as long as the page survives. It is the Inklings, the InkKeepers say, that turn a thought into a sentence. A writer gives them an idea, and they give back the spark to finish it.
 
@@ -164,7 +166,7 @@ The [[StoryWeaver]] who comes to the InkWell must look carefully: every word sti
 
 ## In the Threadbare Plot
 
-The InkWell hides the Not Loom, one of Null's three [[Denial Looms|The Denial Looms]], in **[[The BlotWorks]]**: a vast ink extraction rig of pipes, pumps and levers, built deep in the swamp, far beyond the punt routes, where few ordinary Threadlings would ever go. The InkKeepers call it the Black Mill. Null built it to drain the swamp and pull out its [[Inklings]], so that no new idea could ever reach a page. The drained ink is carried to the top of the **Blotted Spire**, the rig's derrick, shaped like a giant fountain pen, where it turns the InkWheel that drives the Not Loom, which weaves [[InkDrinkers]] and [[Smudgers]]. This is why the springs of ink are running dry, and why writers across *Threadbare* have begun copying old books instead of writing new ones. In the [[Threadbare Plot]], the StoryWeaver reaches the Well on the trail from [[The Imagine Isles]], guided by the LoomWarden [[Whim]]. With the help of the [[InkKeepers]], who give them ink to write and draw things into existence and water to drive off the Smudgers, and the clue in Frith FrayWalker's Letter, they journey deep into the swamp to the BlotWorks, rescue the captured Inklings, climb the Blotted Spire, drive off its guardian, destroy the Not Loom, and carry If's Spindle home to the Eternal Loom.
+The InkWell hides the Not Loom, one of Null's three [[Denial Looms|The Denial Looms]], in **[[The BlotWorks]]**: a vast ink extraction rig of pipes, pumps and levers, built deep in the swamp, far beyond the punt routes, where few ordinary Threadlings would ever go. The InkKeepers call it the Black Mill. Null built it to drain the swamp and pull out its [[Inklings]], so that no new idea could ever reach a page. The drained ink is carried to the top of the **Blotted Spire**, the rig's derrick, shaped like a giant fountain pen, where it turns the InkWheel that drives the Not Loom, which weaves [[InkDrinkers]] and [[Smudgers]]. This is why the springs of ink are running dry, why the [[Awlings]] who drew the ink have been chased deep underground, with some captured and forced to work on the BlotWorks itself, and why writers across *Threadbare* have begun copying old books instead of writing new ones. In the [[Threadbare Plot]], the StoryWeaver reaches the Well on the trail from [[The Imagine Isles]], guided by the LoomWarden [[Whim]]. With the help of the [[InkKeepers]], who give them ink to write and draw things into existence and water to drive off the Smudgers, and the clue in Frith FrayWalker's Letter, they journey deep into the swamp to the BlotWorks, rescue the captured Inklings, climb the Blotted Spire, drive off its guardian, destroy the Not Loom, and carry If's Spindle home to the Eternal Loom.
 
 ---
 
@@ -173,6 +175,7 @@ The InkWell hides the Not Loom, one of Null's three [[Denial Looms|The Denial Lo
 - [[ReedKin]] - the ancient reed people who first wrote with the Well's ink
 - [[Rune]] - Keeper of the LoreQuests, whose waymarks came before the ReedKin's stones, and who first learned to write at the InkWell
 - [[Inklings]] - tiny creatures of the InkWell
+- [[Awlings]] - the engineers who draw the ink up from beneath the swamp
 - [[InkKeepers]] - keepers and traders of ink
 - [[InkDrinkers]] - Null's creatures that drain ink
 - [[Frith FrayWalker]] - Elder lost to the Void
