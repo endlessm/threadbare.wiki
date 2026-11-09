@@ -30,7 +30,7 @@ Awlings are the finest engineers in *Threadbare*, and they know it.
 
 A works begins with a survey. An Awling will spend days on a single patch of swamp, peering through its lenses, sniffing the mud and tapping the ground, until it is sure there is ink below. Then it digs, straight down, until it strikes a vein.
 
-What comes next is the clever part. Around the vein the Awlings build a works: a tangle of tunnels and chambers, lined and braced, threaded through with piping cut from the hollow [[RiffleReeds]], and fitted with treadle pumps, brass valves and long rows of levers. Pumped up through the reeds, the ink rises to a spout at the surface, where the Awlings cork it into barrels for the InkKeepers' punts. No two works are ever the same, and no Awling will explain how theirs works to anyone, least of all another Awling.
+What comes next is the clever part. Around the vein the Awlings build a works: a tangle of tunnels and chambers, lined and braced, threaded through with piping cut from the hollow [[RiffleReeds]], and fitted with treadle pumps, brass valves and long rows of levers. Pumped up through the reeds, the ink rises to a spout at the surface, where the Awlings cork it into barrels to be collected by [[The FirstFont Ferry]] and carried to the InkKeepers. No two works are ever the same, and no Awling will explain how theirs works to anyone, least of all another Awling.
 
 The springs of the swamp's edges are Awling work too. The coloured springs of the InkWell rise where an old works once ran, and the InkKeepers say that every red, gold or violet spring began as an Awling's tunnel, where the ink has seeped through the peat for so long that its colours have woken.
 
@@ -73,6 +73,7 @@ Some Awlings did not escape. They were captured and forced to work on [[The Blot
 - [[InkKeepers]] - who refine, mix and trade the ink they draw
 - [[Inklings]] - who come up through their pipes unharmed
 - [[RiffleReeds]] - the hollow reeds they cut for piping
+- [[The FirstFont Ferry]] - the ink ferry that collects their barrels, skippered by Elin EverEbb
 - [[The BlotWorks]] - Null's rig, built on captured Awling engineering
 - [[Null]] - who drove them underground
 - [[The Full Stop]] - the oldest Keep, whose ink came up an Awling pipe like all the rest
