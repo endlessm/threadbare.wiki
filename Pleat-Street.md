@@ -65,6 +65,7 @@ At the weekend, the Press also turns out *The Tapestry*, a magazine of longer st
 - [[Frays End]] - the city Pleat Street winds through
 - [[LinenVille]] and [[FoldFlax]] - where the linen for its pages is spun
 - [[The InkWell]] and [[InkKeepers]] - where its ink comes from
+- [[The Full Stop]] - the oldest Keep of the InkKeepers, at the very end of the street, where the Pressers buy their ink
 - [[MordantMaples]] - whose bark keeps the news from fading
 - [[The University of the Unseen]] - whose Forecast Division issues the Void Forecast
 - [[RagPies]] - persistent thieves of fresh headlines
