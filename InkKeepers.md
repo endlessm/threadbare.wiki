@@ -36,7 +36,7 @@ That choice is still at the heart of the trade. An InkKeeper may write as well a
 
 An InkKeeper's Keep is part workshop, part shop, and part inn, and it is never, ever quiet. Keeps stand on stilts above the black water, strung with reed-chimes and lit with maple-smoke lanterns, their decks crowded with drying racks, bottle crates, and [[Yarnlings|Threadlings]] with half-finished stories looking for someone to hear them.
 
-Each Keep has its own character and its own springs. The **Lower Keep**, kept by Ossian OakGall, sits closest to the Well and draws the deepest, oldest black. The **Ferry Keep**, kept by Elspeth EbonDrop, stands where the punt routes meet, and is said to have heard more stories than any library. Smaller Keeps and outposts are scattered well beyond the swamp, wherever the ink is needed.
+Each Keep has its own character and its own springs. The **Lower Keep**, kept by Ossian OakGall, sits closest to the Well and draws the deepest, oldest black. The **Ferry Keep**, kept by Elspeth EbonDrop, stands where the punt routes meet, and is said to have heard more stories than any library. Smaller Keeps and outposts are scattered well beyond the swamp, wherever the ink is needed. The oldest Keep of all is not in the swamp at all: it is [[The Full Stop]], at the very end of [[Pleat Street]] in [[Frays End]], the first Keep the InkKeepers ever raised beyond the Well.
 
 The heart of the InkWell is a place of work now, not of living. Every day, InkKeepers pole out through the mist to draw from the Well, past the ruins of the old ReedKin houses, and they work there quietly, in honour of the people who came before them. The InkKeepers have a saying: *the Well is for writing, and the Keep is for telling.* By the stones, they whisper. At the Keep, they roar.
 
@@ -81,6 +81,7 @@ Their greatest defence, though, is the loudest one. A spoken story has no ink to
 
 - **Ossian OakGall.** InkKeeper of the Lower Keep. Warm, unhurried, and fond of calling everyone "love." Keeper of the deepest springs, and the one most likely to know what a stranger's ink is really for.
 - **Elspeth EbonDrop.** Keepmistress of the Ferry Keep. Sharp-tongued, big-hearted, and the loudest voice in any chorus of *The Stopper Song*.
+- **Dot DipWell.** InkKeeper of [[The Full Stop]] in Frays End. Small, quick, and fond of calling everyone "petal." Stained blue-black to the elbow, and one of the most accomplished ink mixers in *Threadbare*, whose inks work like magic.
 
 ---
 
@@ -99,6 +100,7 @@ For the [[StoryWeaver]], the InkKeepers are allies of Memory: suppliers, hosts, 
 - [[InkDrinkers]] - the Void swarms they keep at bay
 - [[KnitWitches]] - of the Clothborn Coven; old customers for dye and veil-cloth
 - [[The EverLasting Library]] - their largest customer
+- [[The Full Stop]] - the oldest Keep of all, in Frays End
 - [[Frith FrayWalker's Letter]] - found near the Tangled Temple, in InkKeeper waters
 
 ← [[The World of Threadbare]] | Order
