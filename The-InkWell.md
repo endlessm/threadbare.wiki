@@ -66,7 +66,7 @@ Chief among them are the InkKeepers, the direct descendants of the ReedKin and t
 
 The InkKeepers have a saying: *the Well is for writing, and the Keep is for telling.* Whatever cannot be said beside the stones gets said at the Keep instead, and usually twice as loud.
 
-Beneath the swamp work the [[Awlings]], small, mole-like creatures in coats of moleskin and the finest engineers in *Threadbare*. They dig down until they strike ink, then build whole works around it, tunnels and chambers threaded with RiffleReed piping, treadle pumps, brass valves and levers, that carry the ink up to spouts at the surface, where it is barrelled for the InkKeepers. They take only what a vein can spare, and the coloured springs at the swamp's edges are said to have begun as old Awling tunnels.
+Beneath the swamp work the [[Awlings]], small, mole-like creatures in coats of moleskin and the finest engineers in *Threadbare*. They dig down until they strike ink, then build whole works around it, tunnels and chambers threaded with RiffleReed piping, treadle pumps, brass valves and levers, that carry the ink up to spouts at the surface, where it is barrelled and collected by [[The FirstFont Ferry]], the broad ink barge skippered by Elin EverEbb, which runs from spout to Keep on the tides of the ink. They take only what a vein can spare, and the coloured springs at the swamp's edges are said to have begun as old Awling tunnels.
 
 Living within the ink itself are the [[Inklings]]: tiny, microbial creatures of magic, invisible to the naked eye, that swim in their billions through the depths of the Well. When ink is drawn, the Inklings come with it, and they stay in the words that ink becomes, living on the page for as long as the page survives. It is the Inklings, the InkKeepers say, that turn a thought into a sentence. A writer gives them an idea, and they give back the spark to finish it.
 
@@ -177,6 +177,7 @@ The InkWell hides the Not Loom, one of Null's three [[Denial Looms|The Denial Lo
 - [[Inklings]] - tiny creatures of the InkWell
 - [[Awlings]] - the engineers who draw the ink up from beneath the swamp
 - [[InkKeepers]] - keepers and traders of ink
+- [[The FirstFont Ferry]] - the ink ferry that collects the Awlings' barrels
 - [[InkDrinkers]] - Null's creatures that drain ink
 - [[Frith FrayWalker]] - Elder lost to the Void
 - [[Frith FrayWalker's Letter]] - the letter sent back from the Void
