@@ -16,6 +16,7 @@ Frays End is the last bastion of hope against the ever-encroaching Void - the fi
 - [[Maud MendWell]] - solitary KnitWitch
 - [[Yearn]] - Keeper of What Is Missed, child of Once
 - [[Woal WickWeaver]] - Lamplighter of Frays End
+- [[Wyn WoolWind]] - kind old collector of wool scraps, keeper of the largest ball of wool in *Threadbare*
 - [[RagPies]] - the mischievous rag birds of its rooftops and washing lines
 - [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
 - [[Threadbare Plot]] - the main story of the game
