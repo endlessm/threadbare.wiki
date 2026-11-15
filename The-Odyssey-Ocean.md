@@ -99,6 +99,6 @@ In the main narrative, the Odyssey Ocean suits voyages, island-hopping adventure
 - [[Rook RagRavel]] - the Rag King, and a regular visitor to FareWell
 - [[Willomena WanderWeave]] - who has drawn the Far Shore twelve times
 - [[The Sea of Sagas]] - the great western sea, where every wave is a story
-- [[The Sea of Stolen Dreams]] - the small, quiet sea of the Drowsy Downs
+- [[The Sea of Slumber]] - the small, quiet sea of the Drowsy Downs
 - [[The Void]] - and the Forgetting Fog that rolls across the open ocean
 - [[Content Guidelines]] - including the rules on animals, loss, and the Void
