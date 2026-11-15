@@ -1,11 +1,11 @@
 **Name:** Rune <br>
-**Title / Role:** Elder of the Eternal Loom, Keeper of the LoreQuests, Carver of Memory <br>
+**Title / Role:** Elder of the Eternal Loom, Keeper of the LoreQuests, Carver of Memory, Artisan of Stone <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
 **Core Thread:** Memory <br>
-**Home:** The EverLasting Library, Frays End, and the ridges of the WeaveWatch Wale <br>
+**Home:** The road. His base is the EverLasting Library, Frays End <br>
 **Status:** Active <br>
-**Themes:** The Written Word, Stone, Permanence, Record, Canon, Wayfinding <br>
+**Themes:** The Written Word, Stone, Permanence, Record, Canon, Wayfinding, Travel <br>
 
 ---
 
@@ -18,7 +18,7 @@ Rune is a child of Once, and the Elder who keeps the LoreQuests: the canonical s
 
 He is slow, deliberate, and practically immovable once he has decided on something, which is rarely. He speaks in short sentences, as though each word costs him a chisel stroke. He is also careful, precise, and deeply kind, and he checks every recovered story twice before he will let it be stitched back into the Weave.
 
-Rune divides his long life between two places. At the EverLasting Library in Frays End he keeps a desk of solid stone, where the LoreQuests are kept and every recovered story comes to be read. On the ridges of the WeaveWatch Wale, where the first threads ever spun rise into the sky, he keeps his waymarks. He never comes back from the Wale without a stone, and he never goes out to it without a pen.
+Rune is a traveller, and an artisan before anything else. He keeps his base at the EverLasting Library in Frays End, where his desk of solid stone holds the LoreQuests and every recovered story comes to be read, but he is rarely at it for long. He wanders the world with a chisel in his hand, carving new Waystones and tending the ancient ones, recording the world in stone, and finding the stories, old and new, that the stones have kept. He is a friend of the earth, of stone and rock, and the ridges of the WeaveWatch Wale, where the first threads ever spun rise into the sky, hold his oldest waymarks of all. He never comes back from his travels without a stone, and he never sets out without a pen.
 
 ## The Waymarks of the Wale
 
@@ -80,7 +80,7 @@ Rune is the LoreQuest Elder, and the keeper of *Threadbare*'s canon. He is the n
 
 For contributors, Rune is the face of the LoreQuests: the stories crafted by the core team that form the canonical heart of the world. Any contribution offered for the main lore passes, in the language of the world, across Rune's desk. He is also a patron for ancient history, monuments, ancestral stories, and any lore meant to feel old and permanent.
 
-In the [[Threadbare Plot]], the StoryWeaver finds Rune on the Imagine Isles at the start of the arc for the Not Loom, where he and his old friend [[Venture]] have been defending the fading Isles from swarms of [[InkDrinkers]].
+In the [[Threadbare Plot]], the StoryWeaver finds Rune on the Imagine Isles at the start of the arc for the Not Loom. He went there to support his old friend [[Venture]], and the two have been defending the fading Isles from swarms of [[InkDrinkers]].
 
 ---
 
