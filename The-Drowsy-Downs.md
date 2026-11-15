@@ -25,7 +25,7 @@ The name holds two meanings, and the Noddlings who live here enjoy both. Downs a
 - **The Snoring Stones** - A ring of ancient standing stones that rumble softly all night long. No one knows what they are dreaming, and the Noddlings consider it very rude to wake them and ask.
 - **The Waking Edge** - The border of the Downs, where dreams fade as their dreamers wake. It is here that unfinished dreams drift loose, and here that Reverie walks each dawn to gather them.
 - **The Knotted Knolls** - These small hills are said to be hollow and hold the creatures that might haunt the dreamer. Unsettling dreams originate here, but Noddlings are quick to point out that there are valuable messages in bad dreams too. 
-- **The Sea of Stolen Dreams** - A small, quiet sea in the lowest hollow of the Downs, where every dream forgotten on waking rolls downhill to rest. Reverie gathers the ones he missed from its Shallows of Almost each dusk, and the Noddlings sail it in Dreamboats, fast asleep. See [[The Sea of Stolen Dreams]].
+- **The Sea of Slumber** - A small, quiet sea in the lowest hollow of the Downs, where every dream forgotten on waking rolls downhill to rest. Reverie gathers the ones he missed from its Shallows of Almost each dusk, and the Noddlings sail it in Dreamboats, fast asleep. See [[The Sea of Slumber]].
 
 ## Nature
 
@@ -72,6 +72,6 @@ In gameplay, the Downs suit a waking and dreaming mechanic: the same space shift
 - [[The Imagine Isles]] - the remote archipelago of the Sea of Sagas
 - [[The Mythical Meadows]] - the Downs' waking neighbour in spirit, home to the myths of other worlds
 - [[Noddlings]] - who live inside sleep, and stitch the Quiet Quilt's patches
-- [[The Sea of Stolen Dreams]] - the small sea of forgotten dreams at the heart of the Downs
+- [[The Sea of Slumber]] - the small sea of forgotten dreams at the heart of the Downs
 - [[Null]] - and the denial *Not*, felt in the Whispering Wane
 - [[GinghamGrass]] - the soft, checked grass of the Downs
