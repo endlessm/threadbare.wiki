@@ -179,6 +179,6 @@ The Sea of Sagas is a playful, open setting for StoryQuests and LoreQuests alike
 - [[The Mythical Meadows]] - which lie far beyond the Last Lighthouse
 - [[Bree ButtonBoon]] - the only trader known to deal fairly with ThimbleCrabs
 - [[The University of the Unseen]] - whose Observists study tidal retelling
-- [[The Sea of Stolen Dreams]] - the small, quiet sea of the Drowsy Downs
+- [[The Sea of Slumber]] - the small, quiet sea of the Drowsy Downs
 - [[The Odyssey Ocean]] - the vast ocean to the East, beyond the SunSpun Sands
 - [[Content Guidelines]] - including the rules on animals, loss, and the Void
