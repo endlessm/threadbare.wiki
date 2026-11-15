@@ -3,7 +3,7 @@
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
 **Core Thread:** Memory <br>
-**Home:** The road. His base is the EverLasting Library, Frays End <br>
+**Home:** The road. His base is the EverLasting Library, Frays End, and his second home is [[The RuneDelve]], on the WeaveWatch Wale <br>
 **Status:** Active <br>
 **Themes:** The Written Word, Stone, Permanence, Record, Canon, Wayfinding, Travel <br>
 
@@ -27,6 +27,10 @@ The peaks of the WeaveWatch Wale are said to be Once's own warp: the oldest thre
 Rune decided long ago that luck was not good enough. He began to carve. Along every ridge and pass of the Wale he cut small, deep marks into the rock: a sign for *water here*, a sign for *the path turns*, a sign for *you came this way to find someone*. Each one was a memory that would not slip, left for those whose own memories might. The oldest are worn almost smooth now. Travellers still trace them with their fingers on the way down, and find, in the shape of a mark, the thing they had forgotten.
 
 These marks are the first runes in *Threadbare*, and the Elder who carved them has carried their name ever since. Among those who have followed his marks North is the Elder [[Venture]], who says she would have been lost a dozen times without them. She was young then, and very far from home, when she first found a mark cut low on a ridge of the Wale: *you came this way to find someone*. She sat beside it until the fear passed, and then she followed it down. She has never told Rune which mark it was. Rune has never needed her to.
+
+## The RuneDelve
+
+When Rune is not at the Library or on the road, he is most likely in [[The RuneDelve]], his second home, high on the WeaveWatch Wale. It is a vast round quarry sunk into the bedrock among the great mountains, and no tool has ever touched it. Rune carved it with thought alone: thousands of years of meditation, in the same quiet hollow, slowly wore the earth and rock away into a temple of contemplation. Its walls spiral down in terraces, covered in the stories of his wanderings, his prophecies, observations and musings, the newest near the top and the oldest worn almost smooth at the bottom. Every Waystone he sets out across the world began as a piece of it.
 
 ## The First Page
 
@@ -94,6 +98,7 @@ In the [[Threadbare Plot]], the StoryWeaver finds Rune on the Imagine Isles at t
 - [[The InkWell]] - where he wrote the first page
 - [[ReedKin]] - who carved in his tradition, and taught him to write
 - [[The WeaveWatch Wale]] - where his oldest waymarks are found
+- [[The RuneDelve]] - his second home on the Wale, carved by thought
 - [[The Memoir Mines]] - where he still carves
 - [[Venture]] - who followed his marks on her earliest journeys, and now helps him teach others to read them
 - [[Echo]] - his sister, LoomWarden of Memory
