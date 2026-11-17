@@ -352,55 +352,60 @@ Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/g
 
 #### Storyvores
 
-![Storyvores brand card: five colourways](https://github.com/user-attachments/assets/35b272fb-4868-4e55-99cf-d45d47013569)
+![Storyvores brand card: five colourways](https://github.com/user-attachments/assets/bf6ed1ce-7931-4de0-9c45-0397143822b3)
 
 **Sprite sheets.** The Storyvores in their five colourways. Links open the files in the repo (main branch).
 
 | Colourway | Idle | Move | Attack |
 | --- | --- | --- | --- |
 | Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_blue.png) |
-| Gray | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_gray.png) |
 | Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_green.png) |
 | Orange | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_orange.png) |
 | Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_red.png) |
+| Gray | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_gray.png) |
 
 Shared by both Storyvores: [exclamation mark](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/exclamation_mark.png) and [field of view](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/field_of_view.png).
 
-##### Storyvores in the InkDrinker purple colourway *(proposed)*
+##### Storyvores in six colourways from the InkDrinkers *(proposed)*
 
-A sixth Storyvore colourway, Purple, taken from the InkDrinkers so the two enemy families share it. The Storyvore body colours are swapped role for role for the InkDrinker purple ones: main `#326E79` to `#7E70BB`, shade `#394B59` to `#5F5479` and light `#4F968E` to `#B691DB` (from the blue sheets). The mouth, teeth, cloth and the Deep Ink outline are unchanged.
+The Storyvores take the same six colourways, in the same order: **Blue, Green, Yellow, Red, Purple, Grey**. Where a Storyvore colourway did not match its InkDrinker counterpart, it is remapped to the InkDrinker colours: the Storyvore main `#326E79`, shade `#394B59` and light `#4F968E` take the InkDrinker main, shade and light, role for role (see the table above). Blue, Green and Red are remapped, Yellow replaces Orange, and Purple is new. Grey keeps the existing Storyvore gray, which is also the InkDrinker Grey. The mouth, teeth, cloth and the Deep Ink outline are unchanged.
 
-![Storyvores with the InkDrinker purple colourway brand card](https://github.com/user-attachments/assets/79ef03a0-ccfc-46e7-9c9c-0cc93834d540)
+![Storyvores in six colourways from the InkDrinkers brand card](https://github.com/user-attachments/assets/4acf4d11-67f4-4f0b-96df-98fed9ba70e4)
 
-![Storyvores idle animation in six colourways, with Purple](https://github.com/user-attachments/assets/0c4b3d51-8f5b-4170-8c1a-57963357cadf)
+![Storyvores idle animation in six colourways](https://github.com/user-attachments/assets/4a26871a-5865-4e57-b80a-de8678447b76)
 
-**Animation file:** [GIF](https://github.com/user-attachments/assets/0c4b3d51-8f5b-4170-8c1a-57963357cadf)
+**Animation file:** [GIF](https://github.com/user-attachments/assets/4a26871a-5865-4e57-b80a-de8678447b76)
 
-**Sprite sheets.** Each sheet has the same size and frame layout as the original `storyvore_*.png` sheets (192 x 192 frames), so it can sit beside them.
+**Sprite sheets.** Each sheet has the same size and frame layout as the original `storyvore_*.png` sheets (192 x 192 frames), so it can replace them directly.
 
 | Colourway | Idle (11 frames) | Move (6 frames) | Attack (6 frames) | Note |
 | --- | --- | --- | --- | --- |
-| Purple (proposed) | [PNG](https://github.com/user-attachments/assets/64427796-96ac-4d00-90e1-102c8095178a) | [PNG](https://github.com/user-attachments/assets/bf221ac8-e921-4909-82d3-4e0a7deddc4c) | [PNG](https://github.com/user-attachments/assets/c538ac67-f553-4045-8dfa-a8d8043c8637) | Made from the blue sheets |
+| Blue | [PNG](https://github.com/user-attachments/assets/1d3b68e7-d30e-4af5-98e9-193a29dcaa49) | [PNG](https://github.com/user-attachments/assets/838e63af-a871-4e7d-85c6-875d2518f965) | [PNG](https://github.com/user-attachments/assets/70714776-37d9-4719-90f8-1f282c54f3a6) | Replaces `storyvore_*_blue.png` |
+| Green | [PNG](https://github.com/user-attachments/assets/d76ecbf5-7c29-4030-bbbd-3d4ea80017a9) | [PNG](https://github.com/user-attachments/assets/55c5369d-2cf4-43a8-a4cc-730ad05eb552) | [PNG](https://github.com/user-attachments/assets/b5453500-0241-4393-a8c8-1dff3e0544d5) | Replaces `storyvore_*_green.png` |
+| Yellow | [PNG](https://github.com/user-attachments/assets/28b8277b-cf4b-4257-a078-999b196efa55) | [PNG](https://github.com/user-attachments/assets/d0e27d79-e019-43d2-a1d1-18e22628cd49) | [PNG](https://github.com/user-attachments/assets/b64cd08c-6de6-46bf-8f44-dbbb2df72077) | New, replaces Orange (`storyvore_*_orange.png`) |
+| Red | [PNG](https://github.com/user-attachments/assets/d3bb0493-db58-4678-9e09-c0e2579e4071) | [PNG](https://github.com/user-attachments/assets/12e55e7f-f441-4eb2-a590-61c572d91fca) | [PNG](https://github.com/user-attachments/assets/4deb6764-a383-4007-a27b-e2ede6c335c2) | Replaces `storyvore_*_red.png` |
+| Purple | [PNG](https://github.com/user-attachments/assets/64427796-96ac-4d00-90e1-102c8095178a) | [PNG](https://github.com/user-attachments/assets/bf221ac8-e921-4909-82d3-4e0a7deddc4c) | [PNG](https://github.com/user-attachments/assets/c538ac67-f553-4045-8dfa-a8d8043c8637) | New |
+| Grey | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_gray.png) | Existing sheets, unchanged (`storyvore_*_gray.png`) |
 
-File names follow the Storyvore pattern: `storyvore_<animation>_purple.png`.
+File names follow the Storyvore pattern, `storyvore_<animation>_<colourway>.png`. The Storyvores - Lantern use the same colours and would follow the same change.
 
 #### Storyvores - Lantern
 
-![Storyvores - Lantern brand card: five colourways](https://github.com/user-attachments/assets/e0b3f1ba-d5fe-4f89-a5c0-50402e6fbcd5)
+![Storyvores - Lantern brand card: five colourways](https://github.com/user-attachments/assets/68ac4e6c-d628-4132-b5bc-cd131d45a992)
 
 **Sprite sheets.** The Storyvores - Lantern in their five colourways ("storyvoretorch" in the files). Links open the files in the repo (main branch).
 
 | Colourway | Idle | Move | Attack |
 | --- | --- | --- | --- |
 | Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_blue.png) |
-| Gray | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_gray.png) |
 | Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_green.png) |
 | Orange | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_orange.png) |
 | Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_red.png) |
+| Gray | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_gray.png) |
 
 #### InkDrinkers
 
-![InkDrinkers brand card: five colourways](https://github.com/user-attachments/assets/b4ca1de0-db8f-4548-8495-08c9f7e4a323)
+![InkDrinkers brand card: five colourways](https://github.com/user-attachments/assets/354799de-f965-452f-8826-c0d2f6e7e90a)
 
 **Sprite sheets.** The InkDrinkers in their five colourways. Links open the files in the repo (main branch).
 
@@ -408,27 +413,41 @@ File names follow the Storyvore pattern: `storyvore_<animation>_purple.png`.
 | --- | --- | --- | --- | --- |
 | Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_blue.png) |
 | Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_green.png) |
-| Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_purple.png) |
-| Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_red.png) |
 | Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_yellow.png) |
+| Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_red.png) |
+| Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_purple.png) |
 
-##### InkDrinkers in the Storyvore gray colourway *(proposed)*
+##### InkDrinkers in six colourways *(proposed)*
 
-A sixth InkDrinker colourway, Gray, taken from the Storyvores so the two enemy families share it. The InkDrinker body colours are swapped role for role for the Storyvore gray ones: main `#3691A6` to `#586C74`, shade `#386889` to `#3D4A58` and light `#5FC0BF` to `#7B898A` (from the blue sheets). Wings, eyes, ink and the Deep Ink outline are unchanged.
+The enemy colourways now run in one order for both enemy families: **Blue, Green, Yellow, Red, Purple, Grey**. The InkDrinker colours are the source for both families. Grey is new for the InkDrinkers, taken from the Storyvores: the body colours are swapped role for role, main `#3691A6` to `#586C74`, shade `#386889` to `#3D4A58` and light `#5FC0BF` to `#7B898A`. Wings, eyes, ink and the Deep Ink outline are unchanged.
 
-![InkDrinkers with the Storyvore gray colourway brand card](https://github.com/user-attachments/assets/de7f223b-fd04-4f70-88b4-da75b81aecfd)
+| Colourway | Main | Shade | Light |
+| --- | --- | --- | --- |
+| Blue | `#3691A6` | `#386889` | `#5FC0BF` |
+| Green | `#639A75` | `#4E686D` | `#8BC089` |
+| Yellow | `#BEA27B` | `#936754` | `#D7CDA1` |
+| Red | `#AF6468` | `#764D57` | `#CD9382` |
+| Purple | `#7E70BB` | `#5F5479` | `#B691DB` |
+| Grey | `#586C74` | `#3D4A58` | `#7B898A` |
 
-![InkDrinkers idle animation in six colourways, with Gray](https://github.com/user-attachments/assets/331585cd-da20-41a4-9e3a-a6e8c3719206)
+![InkDrinkers in six colourways brand card](https://github.com/user-attachments/assets/139e1673-7ee6-4f65-8396-1706a7831791)
 
-**Animation file:** [GIF](https://github.com/user-attachments/assets/331585cd-da20-41a4-9e3a-a6e8c3719206)
+![InkDrinkers idle animation in six colourways](https://github.com/user-attachments/assets/15893969-ae6c-4940-80e7-2dc0380949a2)
 
-**Sprite sheets.** Each sheet has the same size and frame layout as the original `inkdrinker_*.png` sheets (192 x 192 frames), so it can sit beside them.
+**Animation file:** [GIF](https://github.com/user-attachments/assets/15893969-ae6c-4940-80e7-2dc0380949a2)
+
+**Sprite sheets.** Each sheet has the same size and frame layout as the original `inkdrinker_*.png` sheets (192 x 192 frames).
 
 | Colourway | Idle (8 frames) | Move (6 frames) | Attack (8 frames) | Defeated (9 frames) | Note |
 | --- | --- | --- | --- | --- | --- |
-| Gray (proposed) | [PNG](https://github.com/user-attachments/assets/e6a15af5-1560-4759-ab4f-54ca4619ba25) | [PNG](https://github.com/user-attachments/assets/84b1aca7-89bd-44e8-8347-270071936438) | [PNG](https://github.com/user-attachments/assets/4655e7c6-577b-425c-81ef-d67a718a0da3) | [PNG](https://github.com/user-attachments/assets/b2ec07a1-0991-4dd6-bf55-36dc831ca9b9) | Made from the blue sheets |
+| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_blue.png) | Existing sheets, unchanged |
+| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_green.png) | Existing sheets, unchanged |
+| Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_yellow.png) | Existing sheets, unchanged |
+| Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_red.png) | Existing sheets, unchanged |
+| Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_purple.png) | Existing sheets, unchanged |
+| Grey (proposed) | [PNG](https://github.com/user-attachments/assets/e6a15af5-1560-4759-ab4f-54ca4619ba25) | [PNG](https://github.com/user-attachments/assets/84b1aca7-89bd-44e8-8347-270071936438) | [PNG](https://github.com/user-attachments/assets/4655e7c6-577b-425c-81ef-d67a718a0da3) | [PNG](https://github.com/user-attachments/assets/b2ec07a1-0991-4dd6-bf55-36dc831ca9b9) | New, made from the blue sheets |
 
-File names follow the InkDrinker pattern: `inkdrinker_<animation>_gray.png`, using "gray" as the Storyvore files do.
+File names follow the InkDrinker pattern, `inkdrinker_<animation>_<colourway>.png`, with Grey spelt `gray` as in the Storyvore files.
 
 #### MemoryMoths
 
