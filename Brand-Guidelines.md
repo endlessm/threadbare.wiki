@@ -2,7 +2,7 @@
 # *Threadbare* Brand Guidelines
 
 > [!NOTE]
-> **Status: early draft, November 2026.** These guidelines are being shaped by Creative Direction. Anything marked *proposed* may still change. Confirmed decisions are marked as such.
+> **Status: early draft, November 2026.** These guidelines are being shaped by Creative Direction. Confirmed decisions are marked as such.
 
 The *Threadbare* brand is how the project looks, sounds and feels everywhere it appears: in the game, on the Steam page, in a trailer, on a sticker, a social post or a slide. It already exists in the game's art and world. These guidelines name it, so that every contributor, artist and partner can pull on the same threads.
 
@@ -22,7 +22,7 @@ This page covers the brand as a whole. For the detail of making game assets, see
 
 ## Brand essence
 
-**Mended by stories** *(proposed)*. The world is worn thin, and every story, made or remembered, puts a stitch back in.
+**Every Stitch tells a Story.** The world is worn thin, and every story, made or remembered, puts a stitch back in.
 
 ## The five brand themes
 
@@ -52,7 +52,7 @@ The logo is a worn spool of thread pierced by a needle, with the word *threadbar
 
 ### Logo colourways
 
-The logo comes in five colourways. Only the spool flanges change; the thread, needle and outline stay the same in every one. **Blue is the primary logo** and uses Spool Teal `#217D94`. Use another colourway only when there is a reason *(proposed)*: to give each item in a set its own colour, to match one of the Loom Colourways, or to stand out against a background the blue would sink into.
+The logo comes in five colourways. Only the spool flanges change; the thread, needle and outline stay the same in every one. **Blue is the primary logo** and uses Spool Teal `#217D94`. Use another colourway only when there is a reason: to give each item in a set its own colour, to match one of the Loom Colourways, or to stand out against a background the blue would sink into.
 
 ![Logo colourways brand card: the five colourways and their spool colours](https://github.com/user-attachments/assets/ed18b380-c392-4a83-9e9a-df157202374a)
 
@@ -166,7 +166,7 @@ The spool icons use the same colours as the threads players collect in the world
 
 Shared by all three: [highlight](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_highlight.png) and [shadow](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/shadow.png).
 
-### Loom Colourways *(proposed)*
+### Loom Colourways
 
 Recolourable assets in the game share the same five colour pairs. The StoryWeaver's shield and the five versions of the Eternal Loom use them exactly (compare the StoryWeaver card under [Character and creature colours](#character-and-creature-colours)). New recolourable assets should use them too.
 
