@@ -49,12 +49,31 @@ The logo is a worn spool of thread pierced by a needle, with the word *threadbar
 
 ![Threadbare logo](https://github.com/endlessm/threadbare/raw/main/assets/first_party/logo/threadbare-logo.png)
 
+### Logo colourways
+
+The logo comes in five colourways. Only the spool flanges change; the thread, needle and outline stay the same in every one. **Blue is the primary logo** and uses Spool Teal `#217D94`. Use another colourway only when there is a reason *(proposed)*: to give each item in a set its own colour, to match one of the Loom Colourways, or to stand out against a background the blue would sink into.
+
+![Logo colourways brand card: the five colourways and their spool colours](https://github.com/user-attachments/assets/ed18b380-c392-4a83-9e9a-df157202374a)
+
+| Colourway | Spool colour | Full logo | Thread and text | Thread with TB | Thread, large | Thread, small |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Blue (primary)** | `#217D94` | [PNG](https://github.com/endlessm/threadbare/raw/main/assets/first_party/logo/threadbare-logo.png) | [PNG](https://github.com/endlessm/threadbare/raw/main/assets/first_party/logo/thread-beside-text.png) | [PNG](https://github.com/endlessm/threadbare/raw/main/assets/first_party/logo/thread-256-tb.png) | [PNG](https://github.com/endlessm/threadbare/raw/main/assets/first_party/logo/thread-512-needle.png) | [PNG](https://github.com/endlessm/threadbare/raw/main/assets/first_party/logo/thread-256-needle.png) |
+| Purple | `#7C65DD` | [PNG](https://github.com/user-attachments/assets/fb851e3d-dd2a-4ba5-82ec-420491c0d812) | [PNG](https://github.com/user-attachments/assets/86fefc19-bc04-4914-a887-b9ae2842000d) | [PNG](https://github.com/user-attachments/assets/f774cb3a-8009-4218-ac84-30f74dd518b0) | [PNG](https://github.com/user-attachments/assets/27d1ebf1-6633-4560-b146-ee1221924755) | [PNG](https://github.com/user-attachments/assets/27601a5b-d104-4fa3-ab0f-edf167b1053a) |
+| Green | `#63A95A` | [PNG](https://github.com/user-attachments/assets/626387b9-c5bd-4f1a-9f5a-39604f2843f8) | [PNG](https://github.com/user-attachments/assets/8eda75d4-2bc7-4648-b3ec-eb5f9f0981cf) | [PNG](https://github.com/user-attachments/assets/e7621e0d-d6d8-404a-9410-8d4225e44606) | [PNG](https://github.com/user-attachments/assets/2fceaa46-e873-41e4-9ca9-1419d3e19735) | [PNG](https://github.com/user-attachments/assets/0407dbf3-29bd-4913-95b8-26cd3caf58f8) |
+| Red | `#E54B4B` | [PNG](https://github.com/user-attachments/assets/440c2947-061b-4fcd-8d85-00ff240d0a65) | [PNG](https://github.com/user-attachments/assets/c69604eb-a9e1-48ce-bdec-32c0ca34db75) | [PNG](https://github.com/user-attachments/assets/e91b6b93-f8a3-48e8-96af-903b92a95f98) | [PNG](https://github.com/user-attachments/assets/baa84e2e-7f4c-46b6-8e4e-6bd8edc49278) | [PNG](https://github.com/user-attachments/assets/8d2e5340-2e4b-4463-9ad8-e2f61d896a53) |
+| Yellow | `#F7DF6A` | [PNG](https://github.com/user-attachments/assets/c860501f-a3a8-4f81-b624-c8ebb1191b4d) | [PNG](https://github.com/user-attachments/assets/9e11e8e8-6577-4286-bf46-dade6d4aed41) | [PNG](https://github.com/user-attachments/assets/5673175e-34e9-42ff-b1c2-494f46022bb3) | [PNG](https://github.com/user-attachments/assets/ad3c6e53-3c56-4b59-9318-028d984836f1) | [PNG](https://github.com/user-attachments/assets/34e9cd59-0b87-44d1-93eb-7657a67cb550) |
+
+The blue files live in the game repo ([`assets/first_party/logo`](https://github.com/endlessm/threadbare/tree/main/assets/first_party/logo)). The other four colourways are attached to this page; click a link to download the PNG.
+
+![Logo lock-ups brand card: all five lock-ups in all five colourways](https://github.com/user-attachments/assets/cc8c5f3f-ce14-420d-a5ad-29edfd463209)
+
 **Rules**
 
 - **Clear space:** keep at least the height of one spool flange clear on every side.
 - **Minimum size:** full logo 240 px wide on screen (40 mm in print). Below that, use the spool and needle alone, at no less than 32 px.
 - **Backgrounds:** light cream, knitted yellow or a dark grey all work, because the logo carries its own outline. Do not place it straight onto a busy game scene; put it on a knitted panel instead.
 - **Pixel edges:** scale by whole numbers (2x, 3x) with nearest-neighbour scaling, so the pixels stay crisp.
+- **Use only the five colourways.** Do not make new ones or recolour the spool by hand.
 - **Do not** stretch, rotate, recolour the thread, add shadows or glows, swap the wordmark for a font, or separate the needle from the spool.
 
 ## Colour
