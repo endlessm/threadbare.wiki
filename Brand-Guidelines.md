@@ -157,6 +157,8 @@ Recolourable assets in the game share the same five colour pairs. The StoryWeave
 
 ![Eternal Loom brand card: the five Loom Colourways](https://github.com/user-attachments/assets/6fd18a2b-d6b9-4bd7-b383-2a430faaafe5)
 
+![The Eternal Loom animation in its five colourways](https://github.com/user-attachments/assets/53d9c2f2-f4e6-43f8-bd0e-50091931de60)
+
 **Sprite sheets.** The Eternal Loom in its five colourways (320 x 256 frames, 12 frames each). Links open the files in the repo (main branch).
 
 | Colourway | Sheet |
@@ -399,6 +401,8 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 
 ![SpindleHops in the animal colour standard brand card](https://github.com/user-attachments/assets/63d547af-d24f-476c-84b7-80e53ab6b9aa)
 
+![SpindleHops idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/b658254e-cd6d-4557-9de5-62d9bad8493d)
+
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `bunny_idle_*.png` sheets (128 x 128 frames), so it can sit beside them or replace them directly.
 
 | Colourway | Idle (14 frames) | Note |
@@ -446,6 +450,8 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 
 ![WonderWings in the animal colour standard brand card](https://github.com/user-attachments/assets/0c04ab0d-5eef-405f-b924-bed4af2a0a3d)
 
+![WonderWings air loop in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/1a494c80-f74a-4eab-9531-5727fcbf78cf)
+
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `butterfly_*.png` sheets (192 x 192 frames for the air loop, 128 x 128 for the flower loops), so it can sit beside them or replace them directly.
 
 | Colourway | Air loop (88 frames) | Flower loop 1 (4 frames) | Flower loop 2 (55 frames) |
@@ -490,6 +496,8 @@ File names follow the pattern `butterfly_<animation>_<colourway>.png`, for examp
 It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats-the-animal-colour-standard-proposed): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). Yellow-Dark, Pink-Dark, Grey and Brown-Dark are the existing CapyCorn colourways, unchanged. The existing light brown is retired. The body takes each colourway's main and shade, with a deep shade mixed 35% towards Deep Ink. The horn is unchanged. White is the White variant proposed earlier.
 
 ![CapyCorn in the animal colour standard brand card](https://github.com/user-attachments/assets/08e3812f-4bfa-445d-b686-03ed4425c82e)
+
+![CapyCorn idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/a58504bb-e78b-46b5-b6ba-aa1d23c1c2e3)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `capycorn_idle_*.png` sheets (128 x 128 frames), so it can sit beside them or replace them directly.
 
@@ -538,30 +546,32 @@ Blue is the model pair: Blue-Pale is the SpindleHops blue and Blue-Dark is the I
 
 ![BobbleBleats animal colour standard brand card](https://github.com/user-attachments/assets/ecbd69d7-2266-4fe8-8584-bcb31aee0b05)
 
+![BobbleBleats idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/ac760e4e-15f0-4a36-966f-91b10511e5b6)
+
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `sheep_idle.png` and `sheep_annoy.png` sheets (128 x 128 frames), so it can sit beside them.
 
 | Colourway | Made from | Idle (29 frames) | Annoyed (12 frames) | Note |
 | --- | --- | --- | --- | --- |
-| Blue-Pale | Hops blue | [PNG](https://github.com/user-attachments/assets/9421be77-a06c-4cba-9187-fa79a66547e7) | [PNG](https://github.com/user-attachments/assets/9cfee520-e910-4654-8a8a-bcb1214952f8) | |
-| Green-Pale | Hops green | [PNG](https://github.com/user-attachments/assets/6c484b44-5b99-4c78-85c3-3229b3d3ba6a) | [PNG](https://github.com/user-attachments/assets/ce9daa91-423d-4c9c-b75d-67f65ea56aeb) | |
-| Yellow-Pale | Hops yellow | [PNG](https://github.com/user-attachments/assets/af685b5b-54a3-49d4-b7f6-962c67109596) | [PNG](https://github.com/user-attachments/assets/2ceb6cb1-fe8a-49fb-bf02-1f2997ef7063) | |
-| Orange-Pale | New | [PNG](https://github.com/user-attachments/assets/ea28c446-44fd-43a3-ae5a-f4f5613b505c) | [PNG](https://github.com/user-attachments/assets/a8c24790-77ba-4077-b27f-492659b7f8d9) | |
-| Red-Pale | Ink red | [PNG](https://github.com/user-attachments/assets/3dd60234-7365-4553-a45d-d67d9d074029) | [PNG](https://github.com/user-attachments/assets/c44b0ee8-aaf2-453f-8b09-e467c96396b6) | |
-| Pink-Pale | Hops pink | [PNG](https://github.com/user-attachments/assets/64ca7802-caee-4d71-a1ca-131eca961e2b) | [PNG](https://github.com/user-attachments/assets/7fc253c4-7654-4178-ad82-e92bbc6a8f37) | |
-| Purple-Pale | New | [PNG](https://github.com/user-attachments/assets/45ba0775-47bb-4f06-b13a-5d816b78547a) | [PNG](https://github.com/user-attachments/assets/9853d49a-fb74-408c-84a6-d5b716a3cb9e) | |
-| Blue-Dark | Ink blue | [PNG](https://github.com/user-attachments/assets/9047133e-fdf9-4e47-b1b4-ec6d7cd97919) | [PNG](https://github.com/user-attachments/assets/23efa537-7216-4421-ad8e-fb8734fe7c6a) | |
-| Green-Dark | Ink green | [PNG](https://github.com/user-attachments/assets/6906d8f8-f0f1-48d2-9026-bf76cf65ad44) | [PNG](https://github.com/user-attachments/assets/a487bad1-a90f-4051-8ec7-1439a1366336) | |
-| Yellow-Dark | Capy yellow | [PNG](https://github.com/user-attachments/assets/213bf34b-d252-42f3-838d-7f4307171bb1) | [PNG](https://github.com/user-attachments/assets/b5e1675a-6acc-4fc7-983b-0d8507d564fe) | |
-| Orange-Dark | New | [PNG](https://github.com/user-attachments/assets/cdb5d972-260b-4990-9ed4-63c73c940c47) | [PNG](https://github.com/user-attachments/assets/cf3a4f7f-14ac-4f9f-8f0b-91e0b4861705) | |
-| Red-Dark | New | [PNG](https://github.com/user-attachments/assets/2fbabc69-0768-43f7-9b63-7792c4cce0ab) | [PNG](https://github.com/user-attachments/assets/4c2da646-7944-4b68-9fe4-6207aa79dc4f) | |
-| Pink-Dark | Capy purple | [PNG](https://github.com/user-attachments/assets/408a46e6-f68e-4c29-8457-5450695bf520) | [PNG](https://github.com/user-attachments/assets/00b67fc0-2328-40e3-ad82-1031a85c65c3) | |
-| Purple-Dark | Ink purple | [PNG](https://github.com/user-attachments/assets/17c2b88d-155b-4da0-9464-2be3a0da191d) | [PNG](https://github.com/user-attachments/assets/c2a3b39e-0fa4-4989-af84-847fffa10f29) | |
-| Grey | Capy gray | [PNG](https://github.com/user-attachments/assets/9ad8a68a-b520-4510-b0bf-e62d90faa92b) | [PNG](https://github.com/user-attachments/assets/eca58cd2-5da8-495a-8e35-a42e7adc8d28) | |
-| Brown-Pale | Ink yellow | [PNG](https://github.com/user-attachments/assets/9f678401-88ec-4f08-9218-7c15ff4b7dd4) | [PNG](https://github.com/user-attachments/assets/cc278bb0-02e2-404d-83fd-957099b0c515) | |
-| Brown-Dark | Capy dark brown | [PNG](https://github.com/user-attachments/assets/bd12f9ca-40fe-443d-80d0-8b304accd850) | [PNG](https://github.com/user-attachments/assets/aba37f70-aaea-405f-8ffd-bbe9209ace48) | |
+| Blue-Pale | Hops blue | [PNG](https://github.com/user-attachments/assets/b976b2a1-a319-4b56-819a-6563d824db72) | [PNG](https://github.com/user-attachments/assets/9c9414d2-d624-4ccc-b2eb-c7db10f9c630) | |
+| Green-Pale | Hops green | [PNG](https://github.com/user-attachments/assets/f6b3d006-94cd-4338-8235-559e442c6bc4) | [PNG](https://github.com/user-attachments/assets/e40043dd-d52f-4d2a-a7db-b3994b76d307) | |
+| Yellow-Pale | Hops yellow | [PNG](https://github.com/user-attachments/assets/a1a87915-66a6-465b-955b-6bbcbd99c715) | [PNG](https://github.com/user-attachments/assets/b9c13dc4-f0d1-4d6a-8433-e22fccaccd3f) | |
+| Orange-Pale | New | [PNG](https://github.com/user-attachments/assets/893a16c0-c360-47d5-9a52-d7d2529e7072) | [PNG](https://github.com/user-attachments/assets/0d1fbdf6-4380-4981-bf3d-061cfc7c5781) | |
+| Red-Pale | Ink red | [PNG](https://github.com/user-attachments/assets/7547f773-3c8e-4bf9-b3f0-e8f92171f93c) | [PNG](https://github.com/user-attachments/assets/26b07732-dffd-4bde-9c5f-5ce7d8624659) | |
+| Pink-Pale | Hops pink | [PNG](https://github.com/user-attachments/assets/c0f45357-cefd-434b-b4b3-afa6b7c41c99) | [PNG](https://github.com/user-attachments/assets/467512a5-2bab-49b4-ba15-2725aeddb0e5) | |
+| Purple-Pale | New | [PNG](https://github.com/user-attachments/assets/d333503c-809a-41ee-8843-35e39a98175a) | [PNG](https://github.com/user-attachments/assets/32daf726-fc8b-4621-83f6-291ea965dee1) | |
+| Blue-Dark | Ink blue | [PNG](https://github.com/user-attachments/assets/b9a8b3e2-9cfa-445b-86c9-a667ef18ca52) | [PNG](https://github.com/user-attachments/assets/0e990b1b-435b-460d-9204-9c77beb64519) | |
+| Green-Dark | Ink green | [PNG](https://github.com/user-attachments/assets/15fd3938-3a10-48c6-85fc-6b8b0dc3692f) | [PNG](https://github.com/user-attachments/assets/e072da2e-78ed-49d9-95bc-20cca6780340) | |
+| Yellow-Dark | Capy yellow | [PNG](https://github.com/user-attachments/assets/e01a84c1-9607-43a4-b385-a679959aa7fd) | [PNG](https://github.com/user-attachments/assets/2e2910cd-b150-4a48-8864-04300c163e5c) | |
+| Orange-Dark | New | [PNG](https://github.com/user-attachments/assets/89daae30-aa39-42c5-a61c-f97b5b7f7cbf) | [PNG](https://github.com/user-attachments/assets/2ddc5298-2497-47ee-a506-4fca4f5151be) | |
+| Red-Dark | New | [PNG](https://github.com/user-attachments/assets/232658fb-4416-4c01-a11d-2f884f34ebca) | [PNG](https://github.com/user-attachments/assets/ba4a7e42-c3e6-449a-b242-40335aeb80f1) | |
+| Pink-Dark | Capy purple | [PNG](https://github.com/user-attachments/assets/85912a48-7e4a-4a18-a21d-4916f37593d6) | [PNG](https://github.com/user-attachments/assets/7321c397-a6fa-4cf0-9b9b-021d00dcb3ff) | |
+| Purple-Dark | Ink purple | [PNG](https://github.com/user-attachments/assets/fae230e2-06b9-4d70-9b78-1601a11e15d3) | [PNG](https://github.com/user-attachments/assets/5135266a-d9f6-44af-9c90-aded3fbaf0c4) | |
+| Grey | Capy gray | [PNG](https://github.com/user-attachments/assets/ec6a4126-9b02-4680-b8ba-ff168a8201a7) | [PNG](https://github.com/user-attachments/assets/84126a8a-e0cd-4bd4-adbf-1736a0756fb6) | |
+| Brown-Pale | Ink yellow | [PNG](https://github.com/user-attachments/assets/a64ec212-b6ff-4222-9186-1995ec951daa) | [PNG](https://github.com/user-attachments/assets/7b67b6bc-17aa-4b40-92e1-de28278368d3) | |
+| Brown-Dark | Capy dark brown | [PNG](https://github.com/user-attachments/assets/8e1739d5-320b-42db-936a-0fe2eedf753c) | [PNG](https://github.com/user-attachments/assets/c77b3b2b-0d71-4202-a98a-2905a03b7b1b) | |
 | White | Original wool | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/sheep/sheep_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/sheep/sheep_annoy.png) | Existing sheets, unchanged (`sheep_idle.png`, `sheep_annoy.png`) |
 
-File names follow the pattern `sheep_<animation>_<colourway>.png`, for example `sheep_idle_red_dark.png`. The linked sheets are the same images under the names of the colourways they were made from; rename them to this pattern when adding them.
+File names follow the pattern `sheep_<animation>_<colourway>.png`, for example `sheep_idle_red_dark.png`.
 
 **About the files.** Every sheet has the same size and frame layout as the original it was made from (SpindleHops, CapyCorn and BobbleBleats 128 x 128 frames; WonderWings air loop 192 x 192, flower loops 128 x 128), so it can sit beside the existing sheets. Files for SpindleHops, CapyCorn and WonderWings take the standard colourway name, for example `bunny_idle_orange_pale.png`, `capycorn_idle_blue_dark.png` and `butterfly_air_loop_brown_pale.png`. The BobbleBleats files still carry the name of the colourway each was made from (see its table).
 
