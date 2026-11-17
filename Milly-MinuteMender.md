@@ -9,7 +9,7 @@
 | **Found** | Nowhere, exactly. Always one minute behind wherever you are. |
 | **Status** | Officially lost in the Fall. Unofficially, still publishing. |
 | **Keeps** | The Last Row, the only exact record of the Fall of the Observatory |
-| **Sacred Element** | Memory |
+| **Core Thread** | Memory |
 | **Associated with** | [The University of the Unseen](https://github.com/endlessm/threadbare/wiki/The-University-of-the-Unseen), [The Observists](https://github.com/endlessm/threadbare/wiki/The-Observists), [The Observatory of the Unseen](https://github.com/endlessm/threadbare/wiki/The-Observatory-of-the-Unseen), [Bree ButtonBoon](https://github.com/endlessm/threadbare/wiki/Bree-ButtonBoon), [Once](https://github.com/endlessm/threadbare/wiki/Once) |
 
 ## Overview
