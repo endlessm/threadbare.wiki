@@ -334,7 +334,7 @@ Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/g
 
 The Storyvores take the same six colourways, in the same order: **Blue, Green, Yellow, Red, Purple, Grey**. Where a Storyvore colourway did not match its InkDrinker counterpart, it is remapped to the InkDrinker colours: the Storyvore main `#326E79`, shade `#394B59` and light `#4F968E` take the InkDrinker main, shade and light, role for role (see the table above). Blue, Green and Red are remapped, Yellow replaces Orange, and Purple is new. Grey keeps the existing Storyvore gray, which is also the InkDrinker Grey. The mouth, teeth, cloth and the Deep Ink outline are unchanged.
 
-![Storyvores in six colourways from the InkDrinkers brand card](https://github.com/user-attachments/assets/e838533d-41be-483b-8a19-dd765795fade)
+![Storyvores brand card: Blue, Green, Yellow, Red, Purple and Grey](https://github.com/user-attachments/assets/b1e78004-4a42-426b-be4d-f182ad850772)
 
 ![Storyvores idle animation in six colourways](https://github.com/user-attachments/assets/4a26871a-5865-4e57-b80a-de8678447b76)
 
@@ -382,7 +382,7 @@ The enemy colourways now run in one order for both enemy families: **Blue, Green
 | Purple | `#7E70BB` | `#5F5479` | `#B691DB` |
 | Grey | `#586C74` | `#3D4A58` | `#7B898A` |
 
-![InkDrinkers in six colourways brand card](https://github.com/user-attachments/assets/da448aac-3320-4536-8492-d79652efebaa)
+![InkDrinkers brand card: Blue, Green, Yellow, Red, Purple and Grey](https://github.com/user-attachments/assets/b73811c4-f08d-4308-a4eb-7edbed311e65)
 
 ![InkDrinkers idle animation in six colourways](https://github.com/user-attachments/assets/634f54e3-a131-4517-9d77-af9127ef3654)
 
@@ -415,7 +415,7 @@ File names follow the InkDrinker pattern, `inkdrinker_<animation>_<colourway>.pn
 
 The MemoryMoth recoloured into the six enemy colourways, in the order shared with the InkDrinkers and Storyvores: **Blue, Green, Yellow, Red, Purple, Grey**. Body, head and legs take each colourway's main, shade and light (see [InkDrinkers in six colourways](#inkdrinkers)). Fur and wings are soft tints of the same colourway. Antennae and muzzle take the InkDrinker eye yellows (`#E8D95D`, `#C7AC61`). The purple compound eye and the Deep Ink outline are unchanged. Grey is new: the Storyvore gray, main `#586C74`, shade `#3D4A58` and light `#7B898A`.
 
-![MemoryMoths in six colourways from the InkDrinkers brand card](https://github.com/user-attachments/assets/f7981ec9-033a-42ba-9324-3e33fd6b5095)
+![MemoryMoths brand card: Blue, Green, Yellow, Red, Purple and Grey](https://github.com/user-attachments/assets/be384c46-d5b3-4b57-9a8e-b8fe64d838d2)
 
 ![MemoryMoths idle animation in six colourways](https://github.com/user-attachments/assets/39a16085-e9f6-4958-ace4-79c14eb15386)
 
