@@ -264,7 +264,7 @@ Five new colourways in the InkDrinker colours, made 30% paler under the [paler a
 
 BobbleBleats comes in every colourway the other animals have, added alongside the original White wool, which stays as it is: the five SpindleHops colourways (Hops), the five CapyCorn colourways (Capy) and the five InkDrinker colourways, 30% paler as on CapyCorn (Ink). The wool takes each colourway's main, shade and light. SpindleHops and CapyCorn colours are already animal colours, so they are not lightened again; the CapyCorn light is its main made 30% paler. The face, eyes, legs and the red annoyed face are unchanged.
 
-![BobbleBleats in every animal colourway brand card](https://github.com/user-attachments/assets/b4bf709a-d222-4dfe-bc12-9dcd0f2360d1)
+![BobbleBleats in every animal colourway brand card, grouped by colour family](https://github.com/user-attachments/assets/5fe10ef6-6308-4120-b8d9-b8f7af2a44b7)
 
 | Colourway | Idle (29 frames) | Annoyed (12 frames) |
 | --- | --- | --- |
