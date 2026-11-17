@@ -217,19 +217,19 @@ File names follow the InkDrinker pattern: `memorymoth_<animation>_<colourway>.pn
 
 ![SpindleHops brand card: five colourways](https://github.com/user-attachments/assets/6d6b337b-8416-401d-b144-daf1391abb37)
 
-##### SpindleHops in the InkDrinker colourways *(proposed)*
+##### SpindleHops in the CapyCorn colourways *(proposed)*
 
-Five new colourways in the InkDrinker colours, made 30% paler under the [paler animals rule](#character-and-creature-colours), added alongside the existing five, which stay as they are. Main, shade and light take the InkDrinker body colours.
+Five new colourways that match the CapyCorn exactly, added alongside the existing five, which stay as they are. Main and shade use the CapyCorn colours; the light is the CapyCorn main made 30% paler. CapyCorn colours are already animal colours, so they are not lightened again.
 
-![SpindleHops with InkDrinker colourways brand card](https://github.com/user-attachments/assets/79722d0e-55bb-4f2d-96e7-04ef6caa7749)
+![SpindleHops with CapyCorn colourways brand card](https://github.com/user-attachments/assets/57f80b73-4bb8-4ccb-ac75-a8b9e914f9ae)
 
 | Colourway | Idle (14 frames) |
 | --- | --- |
-| Ink blue | [PNG](https://github.com/user-attachments/assets/ced87706-9405-40d3-8039-ca96004199ee) |
-| Ink green | [PNG](https://github.com/user-attachments/assets/2ea531c4-db0c-4f2b-b9d1-fd771006c6a2) |
-| Ink purple | [PNG](https://github.com/user-attachments/assets/9789856c-9bc4-4988-8bc5-44441a40b1f0) |
-| Ink red | [PNG](https://github.com/user-attachments/assets/557b86c7-bbf7-422c-8910-a0eb907722a9) |
-| Ink yellow | [PNG](https://github.com/user-attachments/assets/9398f6bf-8ff2-4d19-964d-799d19b674cb) |
+| Capy dark brown | [PNG](https://github.com/user-attachments/assets/e7db7537-4bf7-4671-b009-20ff5b3da1b9) |
+| Capy gray | [PNG](https://github.com/user-attachments/assets/099c30db-6362-4f84-9d28-72474bf66ff3) |
+| Capy light brown | [PNG](https://github.com/user-attachments/assets/6e9236c9-5edc-4568-938e-b8c211f2d284) |
+| Capy purple | [PNG](https://github.com/user-attachments/assets/e45a9283-63e1-47c7-a12a-d8b983e3f9e3) |
+| Capy yellow | [PNG](https://github.com/user-attachments/assets/9dcf160e-bef1-48f4-b381-f5302ecaf556) |
 
 #### WonderWings
 
@@ -257,25 +257,25 @@ Five new colourways in the InkDrinker colours, made 30% paler under the [paler a
 
 ![BobbleBleats brand card](https://github.com/user-attachments/assets/d521383a-85f4-4d90-ac3f-65e897aeeec8)
 
-##### BobbleBleats in the InkDrinker colourways *(proposed)*
+##### BobbleBleats in the CapyCorn colourways *(proposed)*
 
-Five new colourways in the InkDrinker colours, made 30% paler under the [paler animals rule](#character-and-creature-colours), added alongside the original white wool, which stays as it is. The wool takes the InkDrinker main, shade and light. The face, eyes, legs and the red annoyed face are unchanged.
+Five new colourways that match the CapyCorn exactly, added alongside the original white wool, which stays as it is. The wool's main and shade use the CapyCorn colours; its highlight is the CapyCorn main made 30% paler. The face, eyes, legs and the red annoyed face are unchanged.
 
-![BobbleBleats with InkDrinker colourways brand card](https://github.com/user-attachments/assets/f879fed0-8fe2-4991-af7e-5478f0c1e65b)
+![BobbleBleats with CapyCorn colourways brand card](https://github.com/user-attachments/assets/d8097c4a-7b74-4a9f-8d78-7f5435895490)
 
 | Colourway | Idle (29 frames) | Annoyed (12 frames) |
 | --- | --- | --- |
-| Ink blue | [PNG](https://github.com/user-attachments/assets/52ad530a-7e68-4303-8c91-7a82b73f6d36) | [PNG](https://github.com/user-attachments/assets/ad71d1eb-abe2-4765-bced-43486c25c33d) |
-| Ink green | [PNG](https://github.com/user-attachments/assets/96e002eb-0052-4c3e-8ca9-b10f78a06ff3) | [PNG](https://github.com/user-attachments/assets/a174af75-985c-4472-a8ea-753928db68c2) |
-| Ink purple | [PNG](https://github.com/user-attachments/assets/aa96e529-6236-46a7-8e2e-2e17cd895d17) | [PNG](https://github.com/user-attachments/assets/8faeedc2-eee4-47fe-8821-79dfac7b2a88) |
-| Ink red | [PNG](https://github.com/user-attachments/assets/49f76ebf-9f9f-4dc9-80b2-ab34cc7a8808) | [PNG](https://github.com/user-attachments/assets/d31f84f3-6610-4326-81fe-6c03488c9b6d) |
-| Ink yellow | [PNG](https://github.com/user-attachments/assets/0881f5fd-9644-441f-9410-a136b6862ecd) | [PNG](https://github.com/user-attachments/assets/30fc7f62-a4f9-49f1-ae88-41c555612b53) |
+| Capy dark brown | [PNG](https://github.com/user-attachments/assets/bd12f9ca-40fe-443d-80d0-8b304accd850) | [PNG](https://github.com/user-attachments/assets/aba37f70-aaea-405f-8ffd-bbe9209ace48) |
+| Capy gray | [PNG](https://github.com/user-attachments/assets/9ad8a68a-b520-4510-b0bf-e62d90faa92b) | [PNG](https://github.com/user-attachments/assets/eca58cd2-5da8-495a-8e35-a42e7adc8d28) |
+| Capy light brown | [PNG](https://github.com/user-attachments/assets/bc151758-96e9-434d-a0c8-b1939c831362) | [PNG](https://github.com/user-attachments/assets/d4a4515c-98ba-44a2-a9ae-8350a367c387) |
+| Capy purple | [PNG](https://github.com/user-attachments/assets/408a46e6-f68e-4c29-8457-5450695bf520) | [PNG](https://github.com/user-attachments/assets/00b67fc0-2328-40e3-ad82-1031a85c65c3) |
+| Capy yellow | [PNG](https://github.com/user-attachments/assets/213bf34b-d252-42f3-838d-7f4307171bb1) | [PNG](https://github.com/user-attachments/assets/b5e1675a-6acc-4fc7-983b-0d8507d564fe) |
 
-**All three in motion.** SpindleHops, CapyCorn and BobbleBleats in the five InkDrinker colourways:
+**All three in motion.** Top: CapyCorn in the InkDrinker colourways (30% paler). Middle and bottom: SpindleHops and BobbleBleats in the CapyCorn colourways.
 
-![SpindleHops, CapyCorn and BobbleBleats idle animations in the five InkDrinker colourways](https://github.com/user-attachments/assets/3b95e328-485e-4089-94a6-44beaefb79a4)
+![CapyCorn in the InkDrinker colourways, and SpindleHops and BobbleBleats in the CapyCorn colourways, animated](https://github.com/user-attachments/assets/0bda7b73-b9b1-4c48-9045-eb7c44f1d25f)
 
-**About the files.** Every sheet has the same size and frame layout as the original it was made from (128 x 128 frames), so it can sit beside the existing sheets. New files add `ink_` before the colourway, for example `bunny_idle_ink_blue.png`, so they never clash with existing names such as `bunny_idle_blue.png`.
+**About the files.** Every sheet has the same size and frame layout as the original it was made from (128 x 128 frames), so it can sit beside the existing sheets. New files add a prefix before the colourway so they never clash with existing names: `ink_` for the InkDrinker colourways (for example `capycorn_idle_ink_blue.png`) and `capy_` for the CapyCorn colourways (for example `bunny_idle_capy_gray.png`).
 
 ## Typography
 
