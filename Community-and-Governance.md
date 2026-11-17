@@ -1,8 +1,8 @@
-# 🌐 Core Thread 5 - Community & Governance
+# 🌐 Founding Fabric Five - Community & Governance
 
 Threadbare is an open-source project built by the Endless Access team and a growing community of contributors from around the world - including learners, educators, artists, musicians, developers, and game designers.
 
-This Core Thread covers how the Threadbare community is organised, how we work together, and the rules and processes that keep contributions fair, legal, and high quality.
+This Founding Fabric covers how the Threadbare community is organised, how we work together, and the rules and processes that keep contributions fair, legal, and high quality.
 
 ---
 
