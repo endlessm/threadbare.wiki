@@ -155,9 +155,9 @@ Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours
 
 ### Enemies
 
-#### StoryVores
+#### Storyvores
 
-![StoryVores brand card: five colourways](https://github.com/user-attachments/assets/16a3503c-8454-4bfe-9954-c25d0ee15b3b)
+![Storyvores brand card: five colourways](https://github.com/user-attachments/assets/35b272fb-4868-4e55-99cf-d45d47013569)
 
 #### Storyvores - Lantern
 
