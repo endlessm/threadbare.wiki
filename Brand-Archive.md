@@ -5,12 +5,13 @@ The images and tables are as they were on the Brand Guidelines page. File links 
 ## Contents
 
 1. [Core Threads](#core-threads)
-2. [Storyvores](#storyvores)
-3. [InkDrinkers](#inkdrinkers)
-4. [SpindleHops](#spindlehops)
-5. [WonderWings](#wonderwings)
-6. [CapyCorn](#capycorn)
-7. [BobbleBleats](#bobblebleats)
+2. [KnitWitches](#knitwitches)
+3. [Storyvores](#storyvores)
+4. [InkDrinkers](#inkdrinkers)
+5. [SpindleHops](#spindlehops)
+6. [WonderWings](#wonderwings)
+7. [CapyCorn](#capycorn)
+8. [BobbleBleats](#bobblebleats)
 
 ## Core Threads
 
@@ -33,6 +34,26 @@ The images and tables are as they were on the Brand Guidelines page. File links 
 | Spirit | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/spirit.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/world_spirit.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_spirit_tail.png) |
 
 Shared by all three: [highlight](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_highlight.png) and [shadow](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/shadow.png).
+
+## KnitWitches
+
+*The KnitWitches in their five original game colourways (Blue, Brown, Green, Pink, Purple). Replaced by [KnitWitches, in the animal colour standard](Brand-Guidelines#knitwitches). Archived 18 November 2026.*
+
+![KnitWitches brand card: five colourways](https://github.com/user-attachments/assets/8b4d3acd-5460-4e66-bafe-c4c1fdd568fd)
+
+![KnitWitches idle and appear animation, five colourways](https://github.com/user-attachments/assets/7bfb12d3-0201-4c52-b7b6-c0ca5b9418ae)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/7bfb12d3-0201-4c52-b7b6-c0ca5b9418ae)
+
+**Sprite sheets.** The KnitWitches in their five colourways. Links open the files in the repo (main branch).
+
+| Colourway | Idle | Appear |
+| --- | --- | --- |
+| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Blue/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Blue/Knitwitch_Appear.png) |
+| Brown | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Brown/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Brown/Knitwitch_Appear.png) |
+| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Green/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Green/Knitwitch_Appear.png) |
+| Pink | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Pink/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Pink/Knitwitch_Appear.png) |
+| Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Purple/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Purple/Knitwitch_Appear.png) |
 
 ## Storyvores
 
