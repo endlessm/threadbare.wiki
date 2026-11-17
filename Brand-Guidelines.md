@@ -121,6 +121,28 @@ Each Core Thread has its own colour. Use these only when you mean that thread, n
 
 Shared by all three: [highlight](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_highlight.png) and [shadow](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/shadow.png).
 
+#### Core Thread spools matched to the world threads *(proposed)*
+
+The spool icons (`imagination.png`, `memory.png`, `spirit.png`) are brighter and more saturated than the threads players collect in the world. These recolours give each spool its world thread's colours, so the icon and the thread read as the same thing. The thread tones take the world thread's light, mid and dark by perceived lightness (CIE L*), with a highlight made from the light and a deep tone made from the dark. The wooden spool is unchanged. The black outline becomes Deep Ink `#161C2E`, as on the world threads.
+
+![Core Thread spools matched to the world threads brand card](https://github.com/user-attachments/assets/d67d72fc-0660-4055-9823-137f0095f7bb)
+
+| Core Thread | World light | World mid | World dark |
+| --- | --- | --- | --- |
+| Imagination | `#EAC20C` | `#A29500` | `#836400` |
+| Memory | `#A1E517` | `#6FB713` | `#5C890F` |
+| Spirit | `#EA3333` | `#A3292C` | `#821D1F` |
+
+**Sprite sheets.** Each file has the same size as the original spool icon (32 x 32), so it can replace it directly.
+
+| Core Thread | Proposed spool | Current spool | Note |
+| --- | --- | --- | --- |
+| Imagination | [PNG](https://github.com/user-attachments/assets/82610dce-3f21-4447-ae0d-c3e9c57da46a) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/imagination.png) | Replaces `imagination.png` |
+| Memory | [PNG](https://github.com/user-attachments/assets/3f94e2c0-b3ba-4fb0-ac2c-8101b1781ddd) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/memory.png) | Replaces `memory.png` |
+| Spirit | [PNG](https://github.com/user-attachments/assets/55d9e3fc-3064-4b46-9056-c0672831b3ac) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/spirit.png) | Replaces `spirit.png` |
+
+File names stay the same as the originals.
+
 ### Loom Colourways *(proposed)*
 
 Recolourable assets in the game share the same five colour pairs. The StoryWeaver's shield and the five versions of the Eternal Loom use them exactly (compare the StoryWeaver card under [Character and creature colours](#character-and-creature-colours)). New recolourable assets should use them too.
