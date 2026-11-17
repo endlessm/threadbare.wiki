@@ -142,6 +142,7 @@ Five rules hold across all of them:
 - **Bright heroes, muted enemies.** The StoryWeaver, allies and wildlife use bright, soft colours. Enemies use dusty, muted mid-tones. Keep this contrast so players can read a scene at a glance.
 - **Paler animals.** Animals (wildlife such as SpindleHops, WonderWings, CapyCorn and BobbleBleats) are 30% paler than regular creatures (characters and enemies). When an animal takes its colours from a creature, such as the InkDrinker colourways, lighten each colour 30% of the way towards white. For each of red, green and blue: new = old + (255 - old) x 0.3. For example, InkDrinker blue `#3691A6` becomes `#72B2C1` on an animal. Outlines (Deep Ink), eyes and fixed details such as the CapyCorn horn are not lightened.
 - **A white animal.** Every animal has a White colourway that matches the original BobbleBleats wool: white `#FFFFFF`, cream `#E8D5BA` and shade `#C9AC9F`. These are already animal colours, so they are not lightened again.
+- **The animal colour standard.** Every animal uses the same 18 colourways, set by BobbleBleats: seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus White, Grey, Brown-Pale and Brown-Dark. See [BobbleBleats, the animal colour standard](#bobblebleats-the-animal-colour-standard-proposed).
 
 Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours and recoloured in the engine.
 
@@ -219,43 +220,94 @@ File names follow the InkDrinker pattern: `memorymoth_<animation>_<colourway>.pn
 
 ![SpindleHops brand card: five colourways](https://github.com/user-attachments/assets/6d6b337b-8416-401d-b144-daf1391abb37)
 
-##### SpindleHops in the CapyCorn colourways *(proposed)*
+##### SpindleHops in the animal colour standard *(proposed)*
 
-Five new colourways that match the CapyCorn exactly, added alongside the existing five, which stay as they are. Main and shade use the CapyCorn colours; the light is the CapyCorn main made 30% paler. CapyCorn colours are already animal colours, so they are not lightened again. **White:** a sixth new variant matching the original BobbleBleats wool exactly (white `#FFFFFF`, with stripes in the wool shade `#C9AC9F`), so every animal has a white variant.
+It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats-the-animal-colour-standard-proposed): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). Blue-Pale, Green-Pale, Yellow-Pale and Pink-Pale are the existing SpindleHops colourways, unchanged. The existing brown is retired. The fur takes each colourway's main, shade and light. White is the White variant proposed earlier.
 
-![SpindleHops with White and CapyCorn colourways brand card](https://github.com/user-attachments/assets/d9b11f8f-4ffb-40c9-b64a-f41daf20cd7c)
+![SpindleHops in the animal colour standard brand card](https://github.com/user-attachments/assets/63d547af-d24f-476c-84b7-80e53ab6b9aa)
 
 | Colourway | Idle (14 frames) |
 | --- | --- |
-| White | [PNG](https://github.com/user-attachments/assets/57ddc786-066f-4720-89c2-cad42385971b) |
-| Capy dark brown | [PNG](https://github.com/user-attachments/assets/e7db7537-4bf7-4671-b009-20ff5b3da1b9) |
-| Capy gray | [PNG](https://github.com/user-attachments/assets/099c30db-6362-4f84-9d28-72474bf66ff3) |
-| Capy light brown | [PNG](https://github.com/user-attachments/assets/6e9236c9-5edc-4568-938e-b8c211f2d284) |
-| Capy purple | [PNG](https://github.com/user-attachments/assets/e45a9283-63e1-47c7-a12a-d8b983e3f9e3) |
-| Capy yellow | [PNG](https://github.com/user-attachments/assets/9dcf160e-bef1-48f4-b381-f5302ecaf556) |
+| Blue-Pale | Existing sheet, unchanged (`bunny_idle_blue.png`) |
+| Green-Pale | Existing sheet, unchanged (`bunny_idle_green.png`) |
+| Yellow-Pale | Existing sheet, unchanged (`bunny_idle_yellow.png`) |
+| Orange-Pale | [PNG](https://github.com/user-attachments/assets/03e53344-4901-4f4c-991d-378b1ac38748) |
+| Red-Pale | [PNG](https://github.com/user-attachments/assets/2a3e6743-b819-4b89-bfea-77fbcfdb4c26) |
+| Pink-Pale | Existing sheet, unchanged (`bunny_idle_pink.png`) |
+| Purple-Pale | [PNG](https://github.com/user-attachments/assets/b05dca4c-3812-434d-bc60-8db6b56f2442) |
+| Blue-Dark | [PNG](https://github.com/user-attachments/assets/aad3a0b6-1a9c-4740-891b-aa8e7eb2fde5) |
+| Green-Dark | [PNG](https://github.com/user-attachments/assets/b38a5aea-0703-4297-92cb-042f3248bb94) |
+| Yellow-Dark | [PNG](https://github.com/user-attachments/assets/c506c379-f236-4048-839b-f9b941287ebd) |
+| Orange-Dark | [PNG](https://github.com/user-attachments/assets/e0e19738-eeea-4fcf-9fe3-abb1eacd0677) |
+| Red-Dark | [PNG](https://github.com/user-attachments/assets/b3641abb-7133-4b6a-992c-f166fa86c791) |
+| Pink-Dark | [PNG](https://github.com/user-attachments/assets/1b3c7409-2357-4fee-b50f-55ae8427a626) |
+| Purple-Dark | [PNG](https://github.com/user-attachments/assets/20cbd3a8-372d-4af9-ba3b-743d384e8cc7) |
+| White | [PNG](https://github.com/user-attachments/assets/51452bd0-7647-47e9-b0f7-2c3bef4bed15) |
+| Grey | [PNG](https://github.com/user-attachments/assets/8f6c4733-37be-49d6-81b8-4c0892118010) |
+| Brown-Pale | [PNG](https://github.com/user-attachments/assets/aeaf8bf8-c047-4f9a-ab3b-77b64b6b551c) |
+| Brown-Dark | [PNG](https://github.com/user-attachments/assets/7a3ab06a-7c69-42ee-aec4-dfc75e48c1eb) |
 
 #### WonderWings
 
 ![WonderWings brand card: five colourways](https://github.com/user-attachments/assets/7798e7af-9a68-4900-b495-c5710d1ba890)
 
+##### WonderWings in the animal colour standard *(proposed)*
+
+It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats-the-animal-colour-standard-proposed): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). All 18 are new. The wings take each colourway's main, light and shade; Deep Ink outlines and the flowers in the flower loops are unchanged. The five existing colourways (blue, green, orange, pink and red) are brighter than the [paler animals rule](#character-and-creature-colours) allows, so this set would replace them.
+
+![WonderWings in the animal colour standard brand card](https://github.com/user-attachments/assets/0c04ab0d-5eef-405f-b924-bed4af2a0a3d)
+
+| Colourway | Air loop (88 frames) | Flower loop 1 (4 frames) | Flower loop 2 (55 frames) |
+| --- | --- | --- | --- |
+| Blue-Pale | [PNG](https://github.com/user-attachments/assets/37f00e7c-94e2-4e1a-88b7-1e86cfeb5c7d) | [PNG](https://github.com/user-attachments/assets/cca7da9f-aa20-4004-b922-fa16b3cc9b1c) | [PNG](https://github.com/user-attachments/assets/6008f327-999d-407d-bcd6-9495508381d5) |
+| Green-Pale | [PNG](https://github.com/user-attachments/assets/7a6afc4d-2ca4-439a-9bb1-c499356e1826) | [PNG](https://github.com/user-attachments/assets/2259d383-1277-4e03-a71a-5a9df7be7f95) | [PNG](https://github.com/user-attachments/assets/76331439-f6d5-4384-90c7-1179d2d88ba4) |
+| Yellow-Pale | [PNG](https://github.com/user-attachments/assets/4fb8c6f2-381d-4f23-aec2-62ca8298ea73) | [PNG](https://github.com/user-attachments/assets/a667e705-aaa7-49bc-a479-d58378a5b397) | [PNG](https://github.com/user-attachments/assets/79fd3236-21e2-43eb-9a21-8166a6ef61df) |
+| Orange-Pale | [PNG](https://github.com/user-attachments/assets/005bc040-c492-4718-86b2-a0aa4c472456) | [PNG](https://github.com/user-attachments/assets/8d3dcb0d-f1a0-4c19-8f35-fb3be76c418d) | [PNG](https://github.com/user-attachments/assets/8adc7057-adff-4af0-a9fb-2a9ee1937178) |
+| Red-Pale | [PNG](https://github.com/user-attachments/assets/55098e53-4e3e-4a18-a419-20f9dc863573) | [PNG](https://github.com/user-attachments/assets/8892a70b-213b-4d98-9f4e-4c0099939d34) | [PNG](https://github.com/user-attachments/assets/8d06fb46-d4c7-424f-b8b0-d7b2f53ef9b8) |
+| Pink-Pale | [PNG](https://github.com/user-attachments/assets/5a87ee52-ddf8-4842-9471-14454565929b) | [PNG](https://github.com/user-attachments/assets/ebf7327e-e04e-494d-b0bc-891fa5c35a0b) | [PNG](https://github.com/user-attachments/assets/a66a4171-113e-4d43-9653-fc033a55ff09) |
+| Purple-Pale | [PNG](https://github.com/user-attachments/assets/deedab68-33f5-4805-948e-3ce2d86d82c8) | [PNG](https://github.com/user-attachments/assets/178732c5-561b-460d-87f0-2c26015556ce) | [PNG](https://github.com/user-attachments/assets/619c0d88-3d43-4da0-a529-c736b5e34223) |
+| Blue-Dark | [PNG](https://github.com/user-attachments/assets/767ce0f9-5336-4639-9552-c47eeb39b81a) | [PNG](https://github.com/user-attachments/assets/8005c783-53f4-4e98-a6df-2b16eb056a07) | [PNG](https://github.com/user-attachments/assets/c7f76afc-2990-4bef-92a7-73bd74dca534) |
+| Green-Dark | [PNG](https://github.com/user-attachments/assets/72f948a3-7e53-4d21-a62c-fb681ac82da4) | [PNG](https://github.com/user-attachments/assets/d688b5ff-574b-4136-b553-f6d0deb09ac1) | [PNG](https://github.com/user-attachments/assets/2d302bae-1edd-4dcd-897e-fefbda640ba4) |
+| Yellow-Dark | [PNG](https://github.com/user-attachments/assets/148ad11c-c50f-486f-b0d0-9d5eef3dd6cc) | [PNG](https://github.com/user-attachments/assets/fd7db5f2-2361-4ba2-9b97-412dcbc61a77) | [PNG](https://github.com/user-attachments/assets/240a021d-25bc-4ac5-9057-cc9362e587be) |
+| Orange-Dark | [PNG](https://github.com/user-attachments/assets/3b212548-46c3-49b1-9b73-7b852b0fac4e) | [PNG](https://github.com/user-attachments/assets/90a3f3a3-4bec-42fa-afe6-ec32bba4c0cb) | [PNG](https://github.com/user-attachments/assets/2381e130-d41a-450e-be62-a1b69cecbd4c) |
+| Red-Dark | [PNG](https://github.com/user-attachments/assets/d9782ed9-eb4a-4155-8b69-91ce0272379d) | [PNG](https://github.com/user-attachments/assets/bb5e4fc2-31e9-4d52-b2e4-600ba2f1fccc) | [PNG](https://github.com/user-attachments/assets/6aab5f19-4d71-4099-8ea0-e934b845a19a) |
+| Pink-Dark | [PNG](https://github.com/user-attachments/assets/578b2522-0a58-4c8e-9f29-e75ef9d746ee) | [PNG](https://github.com/user-attachments/assets/8dbb1fb7-0364-401a-8d79-43df62f39183) | [PNG](https://github.com/user-attachments/assets/3f3588c9-6084-4c1b-8f21-5e0d599dfdde) |
+| Purple-Dark | [PNG](https://github.com/user-attachments/assets/5cdbfc82-8151-4c05-80e7-4002a2486709) | [PNG](https://github.com/user-attachments/assets/492026c7-9e17-4a8f-a8ba-251e9c143ee1) | [PNG](https://github.com/user-attachments/assets/0777de4f-ef82-4c2f-a2c2-8ff21b2d08d8) |
+| White | [PNG](https://github.com/user-attachments/assets/b6715ad8-d03d-4b80-bba6-a5a7730bfb52) | [PNG](https://github.com/user-attachments/assets/0aa81dbe-f6c8-46dc-8796-a5c92aba5377) | [PNG](https://github.com/user-attachments/assets/6b639b30-7908-4650-8d67-ad1b71a87f2c) |
+| Grey | [PNG](https://github.com/user-attachments/assets/1d3b9ef3-84c6-490a-a9e7-e494312c647f) | [PNG](https://github.com/user-attachments/assets/58240af7-1317-4ba2-aa24-f236b69661ca) | [PNG](https://github.com/user-attachments/assets/bf7acc08-c5c1-4127-8712-cbec0c931ffa) |
+| Brown-Pale | [PNG](https://github.com/user-attachments/assets/18af337f-4e0e-4ca2-8ca5-7910bcee9f9b) | [PNG](https://github.com/user-attachments/assets/012ebcb6-b4c0-485c-8a52-d77ab300a0b4) | [PNG](https://github.com/user-attachments/assets/973bfa82-5d0c-402d-a4db-2e9f2fa12ecb) |
+| Brown-Dark | [PNG](https://github.com/user-attachments/assets/80980bba-5ee4-400d-a883-7fa605d1d284) | [PNG](https://github.com/user-attachments/assets/f6dd7b82-4b28-4355-97f2-692f76345b97) | [PNG](https://github.com/user-attachments/assets/c6c97c47-0ec1-436f-a4cf-59ce9abfa0fe) |
+
 #### CapyCorn
 
 ![CapyCorn brand card: five colourways](https://github.com/user-attachments/assets/92919a27-6e3e-4e8c-8b87-1abd951127f8)
 
-##### CapyCorn in the InkDrinker colourways *(proposed)*
+##### CapyCorn in the animal colour standard *(proposed)*
 
-Five new colourways in the InkDrinker colours, made 30% paler under the [paler animals rule](#character-and-creature-colours), added alongside the existing five, which stay as they are. Main and shade take the InkDrinker body colours, with a deeper shade made from the same colour. The rainbow horn is unchanged. **White:** a new variant matching the original BobbleBleats wool exactly (white `#FFFFFF`, cream `#E8D5BA`, shade `#C9AC9F`), so every animal has a white variant.
+It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats-the-animal-colour-standard-proposed): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). Yellow-Dark, Pink-Dark, Grey and Brown-Dark are the existing CapyCorn colourways, unchanged. The existing light brown is retired. The body takes each colourway's main and shade, with a deep shade mixed 35% towards Deep Ink. The horn is unchanged. White is the White variant proposed earlier.
 
-![CapyCorn with White and InkDrinker colourways brand card](https://github.com/user-attachments/assets/a2fdc50d-013d-4978-8192-a6e40b25030d)
+![CapyCorn in the animal colour standard brand card](https://github.com/user-attachments/assets/08e3812f-4bfa-445d-b686-03ed4425c82e)
 
 | Colourway | Idle (11 frames) |
 | --- | --- |
-| White | [PNG](https://github.com/user-attachments/assets/0547a891-6d7f-497a-be13-ac5863d815a9) |
-| Ink blue | [PNG](https://github.com/user-attachments/assets/d7e36165-4fb9-4ec5-9a3f-c88d41ce7856) |
-| Ink green | [PNG](https://github.com/user-attachments/assets/5bdbcdf2-7856-4843-b048-4553ca3858e2) |
-| Ink purple | [PNG](https://github.com/user-attachments/assets/055efa3f-c2e9-486f-b83f-79272d7f7078) |
-| Ink red | [PNG](https://github.com/user-attachments/assets/4cc7e1c7-05cf-482d-a056-961e41a4bfbb) |
-| Ink yellow | [PNG](https://github.com/user-attachments/assets/daeedd76-5c67-457d-bc57-aeb7294e6341) |
+| Blue-Pale | [PNG](https://github.com/user-attachments/assets/53526be9-f444-4947-bb52-bd089735a2f0) |
+| Green-Pale | [PNG](https://github.com/user-attachments/assets/7c11956c-29af-4340-9b4c-f2df08bbcc42) |
+| Yellow-Pale | [PNG](https://github.com/user-attachments/assets/f808bc84-774c-40bd-81b0-59f83da02a1b) |
+| Orange-Pale | [PNG](https://github.com/user-attachments/assets/524ae4f9-910d-4bda-a767-bc16b29366c2) |
+| Red-Pale | [PNG](https://github.com/user-attachments/assets/440293f7-0e16-447b-9bc2-37d3f2975a55) |
+| Pink-Pale | [PNG](https://github.com/user-attachments/assets/33a8b80b-b950-4d92-bdb6-8e524c9bf13f) |
+| Purple-Pale | [PNG](https://github.com/user-attachments/assets/76181f05-578e-481b-bc01-857c20cd2093) |
+| Blue-Dark | [PNG](https://github.com/user-attachments/assets/ce9faa16-0932-486a-849a-0644a63ca7e4) |
+| Green-Dark | [PNG](https://github.com/user-attachments/assets/c777c91d-075f-462b-8c6a-b4e45048aa0c) |
+| Yellow-Dark | Existing sheet, unchanged (`capycorn_idle_yellow.png`) |
+| Orange-Dark | [PNG](https://github.com/user-attachments/assets/b086da97-2580-407a-a8d6-283cf9205c01) |
+| Red-Dark | [PNG](https://github.com/user-attachments/assets/d6a5b99f-b7d1-49da-b361-5b62774724df) |
+| Pink-Dark | Existing sheet, unchanged (`capycorn_idle_purple.png`) |
+| Purple-Dark | [PNG](https://github.com/user-attachments/assets/ad2d2438-9f93-4ca3-bd89-eb304939d673) |
+| White | [PNG](https://github.com/user-attachments/assets/374a5db2-568e-4ccd-9459-63636d94fa8b) |
+| Grey | Existing sheet, unchanged (`capycorn_idle_gray.png`) |
+| Brown-Pale | [PNG](https://github.com/user-attachments/assets/db8d0a0e-922a-4328-9957-78d417d54470) |
+| Brown-Dark | Existing sheet, unchanged (`capycorn_idle_dark_brown.png`) |
 
 #### BobbleBleats
 
@@ -294,11 +346,7 @@ Blue is the model pair: Blue-Pale is the SpindleHops blue and Blue-Dark is the I
 | Brown-Dark | Capy dark brown | [PNG](https://github.com/user-attachments/assets/bd12f9ca-40fe-443d-80d0-8b304accd850) | [PNG](https://github.com/user-attachments/assets/aba37f70-aaea-405f-8ffd-bbe9209ace48) |
 | White | Original wool | Existing sheet | Existing sheet |
 
-**All three in motion.** Top: CapyCorn in the InkDrinker colourways (30% paler). Middle and bottom: SpindleHops and BobbleBleats in the CapyCorn colourways.
-
-![CapyCorn in the InkDrinker colourways, and SpindleHops and BobbleBleats in the CapyCorn colourways, animated](https://github.com/user-attachments/assets/0bda7b73-b9b1-4c48-9045-eb7c44f1d25f)
-
-**About the files.** Every sheet has the same size and frame layout as the original it was made from (128 x 128 frames), so it can sit beside the existing sheets. The White variants use the plain colour name (`bunny_idle_white.png`, `capycorn_idle_white.png`), like the existing colourways. Other new files add a prefix before the colourway so they never clash with existing names: `ink_` for the InkDrinker colourways (for example `capycorn_idle_ink_blue.png`), `capy_` for the CapyCorn colourways (for example `bunny_idle_capy_gray.png`) and `hops_` for the SpindleHops colourways (for example `sheep_idle_hops_pink.png`).
+**About the files.** Every sheet has the same size and frame layout as the original it was made from (SpindleHops, CapyCorn and BobbleBleats 128 x 128 frames; WonderWings air loop 192 x 192, flower loops 128 x 128), so it can sit beside the existing sheets. Files for SpindleHops, CapyCorn and WonderWings take the standard colourway name, for example `bunny_idle_orange_pale.png`, `capycorn_idle_blue_dark.png` and `butterfly_air_loop_brown_pale.png`. The BobbleBleats files still carry the name of the colourway each was made from (see its table).
 
 ## Typography
 
