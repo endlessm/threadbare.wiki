@@ -323,6 +323,41 @@ The KnitWitches use the same 18 colourways as the [BobbleBleats animal colour st
 | Brown-Pale | [PNG](https://github.com/user-attachments/assets/9ce9cff5-e5ea-4d3e-b4c6-2bddeb03999c) | [PNG](https://github.com/user-attachments/assets/47adb08d-0bc5-496b-a701-7ebda6dce6c5) | Green-Pale |
 | Brown-Dark | [PNG](https://github.com/user-attachments/assets/c52d2366-94f9-47f1-8e90-d1408400f8a9) | [PNG](https://github.com/user-attachments/assets/76fb7835-322d-401b-a6b5-7c65b9d9f79d) | Green-Dark |
 
+##### KnitWitches without the knitting
+
+A variant of the KnitWitches with the needles, scarf, thread and yarn ball removed, in the same 18 colourways. Nothing behind the knitting was redrawn: the original `Knitwitch.aseprite` keeps the knitting on its own layers (Ball, Left, Weave, Thread, Right) over a fully drawn robe, so these frames are built from the Shadow, Hair, Body and Hat layers only, then recoloured. The animation is unchanged. The first two Appear frames are empty, because the original Appear opens with only the needles. The witch's right hand is still in the knitting pose.
+
+![KnitWitches without the knitting, idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/44af8b4d-fb40-4889-9ef4-87e1a4b96a09)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/44af8b4d-fb40-4889-9ef4-87e1a4b96a09)
+
+![KnitWitches without the knitting, appear animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/2ba9bbb1-dce7-4c4d-8884-f3e4d5d171c7)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/2ba9bbb1-dce7-4c4d-8884-f3e4d5d171c7)
+
+**Sprite sheets.** Same size and frame layout as the KnitWitch sheets above (192 x 192 frames).
+
+| Colourway | Idle (6 frames) | Appear (9 frames) |
+| --- | --- | --- |
+| Blue-Pale | [PNG](https://github.com/user-attachments/assets/52bed5d2-a4f5-464c-92d5-3469e70b648d) | [PNG](https://github.com/user-attachments/assets/878e8fc8-01b1-41fa-a065-80824540cc48) |
+| Green-Pale | [PNG](https://github.com/user-attachments/assets/98e83208-b314-4977-8855-0afd92977531) | [PNG](https://github.com/user-attachments/assets/f3d46459-dd15-4f80-ac58-9cd45a8c1b2b) |
+| Yellow-Pale | [PNG](https://github.com/user-attachments/assets/10d94aad-0bde-4a65-9a92-8732c39bff77) | [PNG](https://github.com/user-attachments/assets/d3bd1e35-6e2d-47f4-89ce-652fcef57f67) |
+| Orange-Pale | [PNG](https://github.com/user-attachments/assets/74fb9bf3-6ed7-4e95-b1fc-460502878c59) | [PNG](https://github.com/user-attachments/assets/a0b33f3f-6839-47f3-9b0d-715cfd79776d) |
+| Red-Pale | [PNG](https://github.com/user-attachments/assets/6e8b64c5-3eec-4a9d-8118-0c00b6a6890f) | [PNG](https://github.com/user-attachments/assets/f010937f-19cd-4587-9a7c-91e76a389dcf) |
+| Pink-Pale | [PNG](https://github.com/user-attachments/assets/3d4aa1e6-75d4-4f6e-b684-033c6740b5bc) | [PNG](https://github.com/user-attachments/assets/fab1b5f5-c97d-4b94-a162-738eb98e28aa) |
+| Purple-Pale | [PNG](https://github.com/user-attachments/assets/8a62f22f-c263-4675-875f-1df491ca33ca) | [PNG](https://github.com/user-attachments/assets/67f462b9-3cf9-4cd6-8cc7-00b5a2b3e0a5) |
+| Blue-Dark | [PNG](https://github.com/user-attachments/assets/ca31a4b9-e99b-4454-b525-97ea747624c7) | [PNG](https://github.com/user-attachments/assets/b99c89fc-b381-4340-9709-c80cfdd0e1b8) |
+| Green-Dark | [PNG](https://github.com/user-attachments/assets/53644239-6a64-4c55-8300-a796b5cf6a29) | [PNG](https://github.com/user-attachments/assets/8154f4b4-c575-4ef7-88af-eb06330d291d) |
+| Yellow-Dark | [PNG](https://github.com/user-attachments/assets/a11c5ff7-86c7-45cf-8e8b-a070f9560e59) | [PNG](https://github.com/user-attachments/assets/c05eaef2-3526-4f47-b069-2514ac61b753) |
+| Orange-Dark | [PNG](https://github.com/user-attachments/assets/295ea80e-1bba-495c-b057-755d7aa90cbf) | [PNG](https://github.com/user-attachments/assets/6907f127-3219-4fff-aa6d-cd9e96122968) |
+| Red-Dark | [PNG](https://github.com/user-attachments/assets/13c88b28-7ffd-4fff-b791-37764ae0b34e) | [PNG](https://github.com/user-attachments/assets/b1ad12f7-cc24-49f0-8a70-a0f4e80fb2b5) |
+| Pink-Dark | [PNG](https://github.com/user-attachments/assets/3839bc9a-d107-41c5-b337-b5c576ec47ab) | [PNG](https://github.com/user-attachments/assets/6f0611bd-23e2-428d-9da5-a7a8f0d05ae5) |
+| Purple-Dark | [PNG](https://github.com/user-attachments/assets/4a98ff36-7917-41b6-98e7-ad0707f1f70a) | [PNG](https://github.com/user-attachments/assets/441bb3ca-b9b0-4ebb-a5b1-73de75381d3a) |
+| White | [PNG](https://github.com/user-attachments/assets/933219ff-1fc8-4706-996a-189d6da231cf) | [PNG](https://github.com/user-attachments/assets/6987f591-7c05-4de9-9b47-cd3d48008ffe) |
+| Grey | [PNG](https://github.com/user-attachments/assets/358f2847-6b39-4504-bd29-150a993ed1f8) | [PNG](https://github.com/user-attachments/assets/0f947591-2a4b-424d-9290-ac98bb309a29) |
+| Brown-Pale | [PNG](https://github.com/user-attachments/assets/f6856885-34d4-4f32-b5a0-51cace691371) | [PNG](https://github.com/user-attachments/assets/95899924-49e2-4d9b-bef8-053510d6e120) |
+| Brown-Dark | [PNG](https://github.com/user-attachments/assets/eeaa2557-3f67-4b2e-b345-8a803c88365a) | [PNG](https://github.com/user-attachments/assets/32071a02-fa4d-441f-bc4c-e66a7ad84dcb) |
+
 #### Moss MothBane
 
 ![Moss MothBane brand card](https://github.com/user-attachments/assets/4945ebe5-aae9-4ba3-80b2-52b9e3c1f6c1)
