@@ -359,6 +359,10 @@ Shared by both Storyvores: [exclamation mark](https://github.com/endlessm/thread
 
 ![Storyvores - Lantern brand card: five colourways](https://github.com/user-attachments/assets/68ac4e6c-d628-4132-b5bc-cd131d45a992)
 
+![Storyvores - Lantern idle animation in five colourways](https://github.com/user-attachments/assets/8af534c6-6627-4f16-95c5-3c4de8e3dcb6)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/8af534c6-6627-4f16-95c5-3c4de8e3dcb6)
+
 **Sprite sheets.** The Storyvores - Lantern in their five colourways ("storyvoretorch" in the files). Links open the files in the repo (main branch).
 
 | Colourway | Idle | Move | Attack |
