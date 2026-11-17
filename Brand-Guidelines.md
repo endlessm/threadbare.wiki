@@ -1,4 +1,3 @@
-
 # *Threadbare* Brand Guidelines
 
 > [!NOTE]
@@ -156,6 +155,10 @@ The spool icons use the same colours as the threads players collect in the world
 
 ![Core Thread spools matched to the world threads brand card](https://github.com/user-attachments/assets/0847749b-c856-47f4-a72a-d048e3eca220)
 
+![Core Threads tail animation with the world threads](https://github.com/user-attachments/assets/6158b4a1-4da9-46b3-a06f-f6d3eabd728b)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/6158b4a1-4da9-46b3-a06f-f6d3eabd728b)
+
 **Sprite sheets.** The Core Threads: the spool icon (32 x 32), the thread in the world and its trailing tail.
 
 | Core Thread | Spool | In the world | Tail | Note |
@@ -200,6 +203,10 @@ The Void is Deep Ink `#161C2E` with small light stars, always with a stitched or
 
 ![The Void brand card: Void tile colours](https://github.com/user-attachments/assets/7d1963a4-9297-4ba6-8926-41e8065f1103)
 
+![The Void animated edges animation](https://github.com/user-attachments/assets/981d7069-19cd-47d8-8f2d-dc592a4da433)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/981d7069-19cd-47d8-8f2d-dc592a4da433)
+
 **Sprite sheets.** The Void tile sets. Links open the files in the repo (main branch).
 
 | Tile set | PNG |
@@ -239,6 +246,10 @@ Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours
 
 ![The StoryWeaver brand card: five colourways](https://github.com/user-attachments/assets/8fb54ac4-dd7e-4778-a9b8-eb71722b3d26)
 
+![The StoryWeaver idle animation, five colourways](https://github.com/user-attachments/assets/18022073-77a1-4003-8409-307f3dd2b309)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/18022073-77a1-4003-8409-307f3dd2b309)
+
 **Sprite sheets.** The StoryWeaver in its five colourways. Links open the files in the repo (main branch).
 
 | Colourway | Idle | Walk | Attack 1 | Attack 2 | Defeated |
@@ -256,6 +267,10 @@ Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/g
 #### Elders
 
 ![Elders brand card: two robed Elders and the juggling Elder in seven colourways](https://github.com/user-attachments/assets/dd27c0a8-6bef-4ec6-9a12-fcd918e32641)
+
+![Elders idle animation, every variant](https://github.com/user-attachments/assets/b7485e67-64f4-4f9a-b305-31bc7af4ad18)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/b7485e67-64f4-4f9a-b305-31bc7af4ad18)
 
 **Sprite sheets.** The Elders. Links open the files in the repo (main branch).
 
@@ -275,6 +290,10 @@ Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/g
 
 ![KnitWitches brand card: five colourways](https://github.com/user-attachments/assets/8b4d3acd-5460-4e66-bafe-c4c1fdd568fd)
 
+![KnitWitches idle and appear animation, five colourways](https://github.com/user-attachments/assets/7bfb12d3-0201-4c52-b7b6-c0ca5b9418ae)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/7bfb12d3-0201-4c52-b7b6-c0ca5b9418ae)
+
 **Sprite sheets.** The KnitWitches in their five colourways. Links open the files in the repo (main branch).
 
 | Colourway | Idle | Appear |
@@ -289,6 +308,10 @@ Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/g
 
 ![Moss MothBane brand card](https://github.com/user-attachments/assets/4945ebe5-aae9-4ba3-80b2-52b9e3c1f6c1)
 
+![Moss MothBane idle animation](https://github.com/user-attachments/assets/9fe859e3-29b2-4e7d-b610-35ac2f65db2f)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/9fe859e3-29b2-4e7d-b610-35ac2f65db2f)
+
 **Sprite sheets.** Moss MothBane ("monk" in the files). Links open the files in the repo (main branch).
 
 | Animation | PNG |
@@ -298,6 +321,10 @@ Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/g
 #### The Musician
 
 ![The Musician brand card](https://github.com/user-attachments/assets/2d6a0e1f-5ecf-44d5-890a-1089dda7fd93)
+
+![The Musician idle and playing animation](https://github.com/user-attachments/assets/c7d01a8a-3e10-4f6f-bdf4-f03a855b78fa)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/c7d01a8a-3e10-4f6f-bdf4-f03a855b78fa)
 
 **Sprite sheets.** The Musician. Links open the files in the repo (main branch).
 
@@ -310,6 +337,10 @@ Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/g
 
 ![Bree ButtonBoon brand card](https://github.com/user-attachments/assets/41fadf69-73ba-4d88-ae53-6f09120b3937)
 
+![Bree ButtonBoon idle animation](https://github.com/user-attachments/assets/3dd08860-23e6-40a0-90e7-0bb5d1055b28)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/3dd08860-23e6-40a0-90e7-0bb5d1055b28)
+
 **Sprite sheets.** Bree ButtonBoon ("girl_with_button" in the files). Links open the files in the repo (main branch).
 
 | Animation | PNG |
@@ -319,6 +350,10 @@ Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/g
 #### The Frays End cat
 
 ![The Frays End cat brand card](https://github.com/user-attachments/assets/4c44f344-2578-4f4c-bd3c-5a6b97ae8494)
+
+![The Frays End cat idle, walk and pet animation](https://github.com/user-attachments/assets/c7819f5e-f807-45a3-a2e0-f4501c41ebea)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/c7819f5e-f807-45a3-a2e0-f4501c41ebea)
 
 **Sprite sheets.** The Frays End cat. Links open the files in the repo (main branch).
 
