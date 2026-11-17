@@ -1,6 +1,6 @@
-# ⚙️ Core Thread 4 - Building the Game
+# ⚙️ Founding Fabric Four - Building the Game
 
-This Core Thread is the technical reference hub for everyone working on the Threadbare codebase - whether you're a contributor fixing a bug, a learner building a StoryQuest level, or a developer extending the game's systems.
+This Founding Fabric is the technical reference hub for everyone working on the Threadbare codebase - whether you're a contributor fixing a bug, a learner building a StoryQuest level, or a developer extending the game's systems.
 
 Threadbare is built with **Godot Engine** and hosted on **GitHub**. The source code is open under the Mozilla Public License 2.0.
 
