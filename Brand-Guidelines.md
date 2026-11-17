@@ -459,27 +459,28 @@ File names follow the InkDrinker pattern, `inkdrinker_<animation>_<colourway>.pn
 | --- | --- | --- | --- | --- |
 | Original | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_move.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_attack.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_defeat.png) |
 
-##### MemoryMoths in the InkDrinker colourways *(proposed)*
+##### MemoryMoths in six colourways from the InkDrinkers *(proposed)*
 
-The MemoryMoth recoloured into the five InkDrinker colourways, so the two enemy families share one colour system. Body, head and legs take the InkDrinker body colours. Fur and wings are soft tints of the same colourway. Antennae and muzzle take the InkDrinker eye yellows (`#E8D95D`, `#C7AC61`). The purple compound eye and the Deep Ink outline are unchanged.
+The MemoryMoth recoloured into the six enemy colourways, in the order shared with the InkDrinkers and Storyvores: **Blue, Green, Yellow, Red, Purple, Grey**. Body, head and legs take each colourway's main, shade and light (see [InkDrinkers in six colourways](#inkdrinkers-in-six-colourways-proposed)). Fur and wings are soft tints of the same colourway. Antennae and muzzle take the InkDrinker eye yellows (`#E8D95D`, `#C7AC61`). The purple compound eye and the Deep Ink outline are unchanged. Grey is new: the Storyvore gray, main `#586C74`, shade `#3D4A58` and light `#7B898A`.
 
-![MemoryMoths in the InkDrinker colourways brand card](https://github.com/user-attachments/assets/af09ee5b-c5f3-49fa-ad68-79314b7d3d25)
+![MemoryMoths in six colourways from the InkDrinkers brand card](https://github.com/user-attachments/assets/bfef741d-fb91-41ed-a5f2-b850f5e454a7)
 
-![MemoryMoths idle animation in the five InkDrinker colourways](https://github.com/user-attachments/assets/27dcfdc2-ad9e-453f-80fc-bfbc3f83b9eb)
+![MemoryMoths idle animation in six colourways](https://github.com/user-attachments/assets/39a16085-e9f6-4958-ace4-79c14eb15386)
 
-**Animation file:** [GIF](https://github.com/user-attachments/assets/27dcfdc2-ad9e-453f-80fc-bfbc3f83b9eb)
+**Animation file:** [GIF](https://github.com/user-attachments/assets/39a16085-e9f6-4958-ace4-79c14eb15386)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `mothsache_*.png` sheets (192 x 192 frames), so it can replace them directly.
 
-| Colourway | Idle (7 frames) | Move (6 frames) | Attack (8 frames) | Defeat (10 frames) |
-| --- | --- | --- | --- | --- |
-| Blue | [PNG](https://github.com/user-attachments/assets/5dc40588-5cc6-4c9e-a17e-ef6cfeeea981) | [PNG](https://github.com/user-attachments/assets/26bfb9bc-b557-4c8a-9e0e-eb1ccb7136f5) | [PNG](https://github.com/user-attachments/assets/3e653484-79bb-4fb9-8cc1-dc7ff95c1d09) | [PNG](https://github.com/user-attachments/assets/0f7f7c99-f833-4e83-8a01-d47014748c1f) |
-| Green | [PNG](https://github.com/user-attachments/assets/1c73af2a-781a-476c-9311-54661d46c9e0) | [PNG](https://github.com/user-attachments/assets/92f49a25-7b17-4f92-8c93-b9554359e695) | [PNG](https://github.com/user-attachments/assets/a90a09d0-3c83-491f-b270-be5ea42ac2dc) | [PNG](https://github.com/user-attachments/assets/152b72a8-68fa-4d90-ad37-4ff2000fce16) |
-| Purple | [PNG](https://github.com/user-attachments/assets/e13755cc-b673-4090-8be0-6e6cb9135b86) | [PNG](https://github.com/user-attachments/assets/9a68c0be-3c0d-4f0a-a2b6-1774e5e30f46) | [PNG](https://github.com/user-attachments/assets/cb05bc07-03c7-4af4-931d-d7f961f816b3) | [PNG](https://github.com/user-attachments/assets/bcd39553-8025-4b7e-a873-6e65a4c2dceb) |
-| Red | [PNG](https://github.com/user-attachments/assets/855df6fd-c8e4-4bad-87c2-18ba5bb351fe) | [PNG](https://github.com/user-attachments/assets/058432f1-5ed3-4735-ba60-a025e074f570) | [PNG](https://github.com/user-attachments/assets/69f801ff-09af-4a5d-8c6b-b6d38f0ad5dd) | [PNG](https://github.com/user-attachments/assets/7d0fae81-770e-42be-ba92-740b80d12845) |
-| Yellow | [PNG](https://github.com/user-attachments/assets/89484b2b-d26d-48e1-919e-0a18384f5d8e) | [PNG](https://github.com/user-attachments/assets/ef45782e-379c-4f93-98d6-b082759acd6f) | [PNG](https://github.com/user-attachments/assets/b7173a98-06f5-4af6-ab3f-6eef35cedbf1) | [PNG](https://github.com/user-attachments/assets/23ac4619-9172-430d-b562-7d498345b54d) |
+| Colourway | Idle (7 frames) | Move (6 frames) | Attack (8 frames) | Defeat (10 frames) | Note |
+| --- | --- | --- | --- | --- | --- |
+| Blue | [PNG](https://github.com/user-attachments/assets/5dc40588-5cc6-4c9e-a17e-ef6cfeeea981) | [PNG](https://github.com/user-attachments/assets/26bfb9bc-b557-4c8a-9e0e-eb1ccb7136f5) | [PNG](https://github.com/user-attachments/assets/3e653484-79bb-4fb9-8cc1-dc7ff95c1d09) | [PNG](https://github.com/user-attachments/assets/0f7f7c99-f833-4e83-8a01-d47014748c1f) | |
+| Green | [PNG](https://github.com/user-attachments/assets/1c73af2a-781a-476c-9311-54661d46c9e0) | [PNG](https://github.com/user-attachments/assets/92f49a25-7b17-4f92-8c93-b9554359e695) | [PNG](https://github.com/user-attachments/assets/a90a09d0-3c83-491f-b270-be5ea42ac2dc) | [PNG](https://github.com/user-attachments/assets/152b72a8-68fa-4d90-ad37-4ff2000fce16) | |
+| Yellow | [PNG](https://github.com/user-attachments/assets/89484b2b-d26d-48e1-919e-0a18384f5d8e) | [PNG](https://github.com/user-attachments/assets/ef45782e-379c-4f93-98d6-b082759acd6f) | [PNG](https://github.com/user-attachments/assets/b7173a98-06f5-4af6-ab3f-6eef35cedbf1) | [PNG](https://github.com/user-attachments/assets/23ac4619-9172-430d-b562-7d498345b54d) | |
+| Red | [PNG](https://github.com/user-attachments/assets/855df6fd-c8e4-4bad-87c2-18ba5bb351fe) | [PNG](https://github.com/user-attachments/assets/058432f1-5ed3-4735-ba60-a025e074f570) | [PNG](https://github.com/user-attachments/assets/69f801ff-09af-4a5d-8c6b-b6d38f0ad5dd) | [PNG](https://github.com/user-attachments/assets/7d0fae81-770e-42be-ba92-740b80d12845) | |
+| Purple | [PNG](https://github.com/user-attachments/assets/e13755cc-b673-4090-8be0-6e6cb9135b86) | [PNG](https://github.com/user-attachments/assets/9a68c0be-3c0d-4f0a-a2b6-1774e5e30f46) | [PNG](https://github.com/user-attachments/assets/cb05bc07-03c7-4af4-931d-d7f961f816b3) | [PNG](https://github.com/user-attachments/assets/bcd39553-8025-4b7e-a873-6e65a4c2dceb) | |
+| Grey | [PNG](https://github.com/user-attachments/assets/d5787b07-1db8-43d9-8c6c-fc4c87d32edf) | [PNG](https://github.com/user-attachments/assets/fb6e011a-a42a-4af9-9bd2-e31ea68d8db0) | [PNG](https://github.com/user-attachments/assets/d11ae7d4-234d-4340-9e94-edcbe29c928c) | [PNG](https://github.com/user-attachments/assets/f9506d70-a966-45e7-ad81-1bff9f50d06c) | New |
 
-File names follow the InkDrinker pattern: `memorymoth_<animation>_<colourway>.png`.
+File names follow the InkDrinker pattern: `memorymoth_<animation>_<colourway>.png`, with Grey spelt `gray` as in the Storyvore files.
 
 ### Wildlife
 
