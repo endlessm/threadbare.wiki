@@ -288,21 +288,40 @@ Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/g
 
 #### KnitWitches
 
-![KnitWitches brand card: five colourways](https://github.com/user-attachments/assets/8b4d3acd-5460-4e66-bafe-c4c1fdd568fd)
+The KnitWitches use the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). The robe and hat take each colourway's light, main and shade. The scarf and yarn ball take a contrasting colourway from the same tier, with its deepest tone mixed 45% towards Deep Ink. The outline, needles, face, hands and shadow are the same in every colourway. The five original colourways are on the [Brand Archive](Brand-Archive#knitwitches).
 
-![KnitWitches idle and appear animation, five colourways](https://github.com/user-attachments/assets/7bfb12d3-0201-4c52-b7b6-c0ca5b9418ae)
+![KnitWitches in the animal colour standard brand card](https://github.com/user-attachments/assets/973eca09-4993-4fc5-8d59-b5520aa2fb32)
 
-**Animation file:** [GIF](https://github.com/user-attachments/assets/7bfb12d3-0201-4c52-b7b6-c0ca5b9418ae)
+![KnitWitches idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/c88dbb4c-15a1-4936-b752-1ce997cedd87)
 
-**Sprite sheets.** The KnitWitches in their five colourways. Links open the files in the repo (main branch).
+**Animation file:** [GIF](https://github.com/user-attachments/assets/c88dbb4c-15a1-4936-b752-1ce997cedd87)
 
-| Colourway | Idle | Appear |
-| --- | --- | --- |
-| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Blue/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Blue/Knitwitch_Appear.png) |
-| Brown | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Brown/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Brown/Knitwitch_Appear.png) |
-| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Green/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Green/Knitwitch_Appear.png) |
-| Pink | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Pink/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Pink/Knitwitch_Appear.png) |
-| Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Purple/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Purple/Knitwitch_Appear.png) |
+![KnitWitches appear animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/691c96f1-aca3-4ef1-acd0-9363d6aa863d)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/691c96f1-aca3-4ef1-acd0-9363d6aa863d)
+
+**Sprite sheets.** Each sheet has the same size and frame layout as the original `Knitwitch_Idle.png` (6 frames) and `Knitwitch_Appear.png` (9 frames) sheets, 192 x 192 frames, so it can sit beside them or replace them directly. Every sheet is new; the original five are on the Brand Archive.
+
+| Colourway | Idle (6 frames) | Appear (9 frames) | Yarn |
+| --- | --- | --- | --- |
+| Blue-Pale | [PNG](https://github.com/user-attachments/assets/6d0c4801-4f0d-4015-a2d0-74b133b077ca) | [PNG](https://github.com/user-attachments/assets/bed84964-919b-4565-9140-d4ca0ca89688) | Pink-Pale |
+| Green-Pale | [PNG](https://github.com/user-attachments/assets/3367610b-6d2a-4f1a-955b-19a4e55b305e) | [PNG](https://github.com/user-attachments/assets/c4ff2764-7908-4e9e-aa9f-cedfa0ed30e2) | Orange-Pale |
+| Yellow-Pale | [PNG](https://github.com/user-attachments/assets/35e6b5cb-9b1e-419c-9157-10fdfad0b2fc) | [PNG](https://github.com/user-attachments/assets/f0859798-6dd0-43c0-9999-cb99dfd5eeff) | Purple-Pale |
+| Orange-Pale | [PNG](https://github.com/user-attachments/assets/b7900b8f-43e1-40a4-a450-4585db33e596) | [PNG](https://github.com/user-attachments/assets/872f8a4a-4cf1-44ef-b0a2-0428f39f84db) | Blue-Pale |
+| Red-Pale | [PNG](https://github.com/user-attachments/assets/940b9eda-c6f5-4ea4-9fbf-d90a270d8562) | [PNG](https://github.com/user-attachments/assets/93e9e91f-8f4d-4c92-9515-727ec34eb0d4) | Green-Pale |
+| Pink-Pale | [PNG](https://github.com/user-attachments/assets/06c48d59-9bbd-4a93-a414-83ddf0dee0bb) | [PNG](https://github.com/user-attachments/assets/1ac472b7-c8b8-4ee0-92e4-ccac1acc6bfd) | Blue-Pale |
+| Purple-Pale | [PNG](https://github.com/user-attachments/assets/3110ab74-fe84-4c53-8c94-dae42b0f1e19) | [PNG](https://github.com/user-attachments/assets/2f0adc8c-a8b2-4553-828a-1099fe7c4196) | Yellow-Pale |
+| Blue-Dark | [PNG](https://github.com/user-attachments/assets/ccc9d572-7b23-454f-a75d-ffd8cc627397) | [PNG](https://github.com/user-attachments/assets/81ee6c9e-240b-48ae-a9c4-f2d70049384a) | Pink-Dark |
+| Green-Dark | [PNG](https://github.com/user-attachments/assets/14538b81-9b7e-4a3c-8ea2-6febc701145d) | [PNG](https://github.com/user-attachments/assets/ca232a9d-4e57-4080-812e-66bb34089e80) | Orange-Dark |
+| Yellow-Dark | [PNG](https://github.com/user-attachments/assets/7c250770-a885-46ee-b340-8549b58275f4) | [PNG](https://github.com/user-attachments/assets/4f07c345-20c4-4e4e-be9f-c77d71c7347b) | Purple-Dark |
+| Orange-Dark | [PNG](https://github.com/user-attachments/assets/6b1a1452-c603-4ebb-9b21-fedc96e6df56) | [PNG](https://github.com/user-attachments/assets/5b517077-a274-4feb-a8d7-a789fd232a05) | Blue-Dark |
+| Red-Dark | [PNG](https://github.com/user-attachments/assets/436542d0-8cdd-4659-9726-7711157109bd) | [PNG](https://github.com/user-attachments/assets/bbf02bf2-bf4a-4461-a52e-c5c2c50db990) | Green-Dark |
+| Pink-Dark | [PNG](https://github.com/user-attachments/assets/2f84d29a-64f2-4404-b843-81d6b2bc4ae4) | [PNG](https://github.com/user-attachments/assets/d5bc4c01-9763-4c4e-af4d-664bfa9dbc3c) | Blue-Dark |
+| Purple-Dark | [PNG](https://github.com/user-attachments/assets/5de9d507-1343-44d3-88c1-d02e3ec604b4) | [PNG](https://github.com/user-attachments/assets/ce632ed1-e024-4ed2-8b23-ef1e704e4591) | Yellow-Dark |
+| White | [PNG](https://github.com/user-attachments/assets/11e32611-0399-49d2-bf8b-26f586b7d598) | [PNG](https://github.com/user-attachments/assets/4c48cfd4-9048-4820-b342-cdd8f70568dc) | Blue-Dark |
+| Grey | [PNG](https://github.com/user-attachments/assets/130d5915-c997-4939-a703-be6d0145dc07) | [PNG](https://github.com/user-attachments/assets/68886c9e-a4d6-4065-bf55-4e15143347b5) | Yellow-Dark |
+| Brown-Pale | [PNG](https://github.com/user-attachments/assets/9ce9cff5-e5ea-4d3e-b4c6-2bddeb03999c) | [PNG](https://github.com/user-attachments/assets/47adb08d-0bc5-496b-a701-7ebda6dce6c5) | Green-Pale |
+| Brown-Dark | [PNG](https://github.com/user-attachments/assets/c52d2366-94f9-47f1-8e90-d1408400f8a9) | [PNG](https://github.com/user-attachments/assets/76fb7835-322d-401b-a6b5-7c65b9d9f79d) | Green-Dark |
 
 #### Moss MothBane
 
