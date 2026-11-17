@@ -111,6 +111,16 @@ Each Core Thread has its own colour. Use these only when you mean that thread, n
 
 ![Core Threads brand card: the Imagination, Memory and Spirit collectibles and their colours](https://github.com/user-attachments/assets/9663a46d-6096-462f-bdea-52d3daab3a76)
 
+**Sprite sheets.** The Core Threads as they appear in the game: the spool icon, the thread in the world and its trailing tail. Links open the files in the repo (main branch).
+
+| Core Thread | Spool | In the world | Tail |
+| --- | --- | --- | --- |
+| Imagination | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/imagination.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/world_imagination.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_imagination_tail.png) |
+| Memory | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/memory.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/world_memory.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_memory_tail.png) |
+| Spirit | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/spirit.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/world_spirit.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_spirit_tail.png) |
+
+Shared by all three: [highlight](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_highlight.png) and [shadow](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/shadow.png).
+
 ### Loom Colourways *(proposed)*
 
 Recolourable assets in the game share the same five colour pairs. The StoryWeaver's shield and the five versions of the Eternal Loom use them exactly (compare the StoryWeaver card under [Character and creature colours](#character-and-creature-colours)). New recolourable assets should use them too.
@@ -125,11 +135,41 @@ Recolourable assets in the game share the same five colour pairs. The StoryWeave
 
 ![Eternal Loom brand card: the five Loom Colourways](https://github.com/user-attachments/assets/6fd18a2b-d6b9-4bd7-b383-2a430faaafe5)
 
+**Sprite sheets.** The Eternal Loom in its five colourways (320 x 256 frames, 12 frames each). Links open the files in the repo (main branch).
+
+| Colourway | Sheet |
+| --- | --- |
+| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/eternal_loom/components/eternal_loom_blue.png) |
+| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/eternal_loom/components/eternal_loom_green.png) |
+| Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/eternal_loom/components/eternal_loom_purple.png) |
+| Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/eternal_loom/components/eternal_loom_red.png) |
+| Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/eternal_loom/components/eternal_loom_yellow.png) |
+
 ### The Void
 
 The Void is Deep Ink `#161C2E` with small light stars, always with a stitched or frayed edge. Use it sparingly at the edges of a frame, never as a flood that covers the hero.
 
 ![The Void brand card: Void tile colours](https://github.com/user-attachments/assets/7d1963a4-9297-4ba6-8926-41e8065f1103)
+
+**Sprite sheets.** The Void tile sets. Links open the files in the repo (main branch).
+
+| Tile set | PNG |
+| --- | --- |
+| Stars, level 1 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Stars_Level1.png) |
+| Stars, level 2 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Stars_Level2.png) |
+| Stars, level 3 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Stars_Level3.png) |
+| Stars, level 4 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Stars_Level4.png) |
+| Empty | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Empty.png) |
+| Chromakey | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Chromakey.png) |
+| Void-affected, static | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_static/void_static.png) |
+| Void-affected, animated (top edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top.png) |
+| Void-affected, animated (top right edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top_right.png) |
+| Void-affected, animated (right edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-right.png) |
+| Void-affected, animated (bottom right edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom-right.png) |
+| Void-affected, animated (bottom edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom.png) |
+| Void-affected, animated (bottom left edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom_left.png) |
+| Void-affected, animated (left edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-left.png) |
+| Void-affected, animated (top left edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top_left.png) |
 
 ## Character and creature colours
 
@@ -150,31 +190,94 @@ Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours
 
 ![The StoryWeaver brand card: five colourways](https://github.com/user-attachments/assets/8fb54ac4-dd7e-4778-a9b8-eb71722b3d26)
 
+**Sprite sheets.** The StoryWeaver in its five colourways. Links open the files in the repo (main branch).
+
+| Colourway | Idle | Walk | Attack 1 | Attack 2 | Defeated |
+| --- | --- | --- | --- | --- | --- |
+| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_blue_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_blue_walk.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_blue_attack_01.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_blue_attack_02.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_blue_defeated.png) |
+| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_green_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_green_walk.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_green_attack_01.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_green_attack_02.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_green_defeated.png) |
+| Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_purple_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_purple_walk.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_purple_attack_01.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_purple_attack_02.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_purple_defeated.png) |
+| Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_red_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_red_walk.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_red_attack_01.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_red_attack_02.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_red_defeated.png) |
+| Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_yellow_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_yellow_walk.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_yellow_attack_01.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_yellow_attack_02.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_yellow_defeated.png) |
+
+Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/blow.png), [dust](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/dust.png), [hook-string](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/hook-string.png), [hook-string-2](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/hook-string-2.png).
+
 ### Allies and characters
 
 #### Elders
 
 ![Elders brand card: two robed Elders and the juggling Elder in seven colourways](https://github.com/user-attachments/assets/dd27c0a8-6bef-4ec6-9a12-fcd918e32641)
 
+**Sprite sheets.** The Elders. Links open the files in the repo (main branch).
+
+| Elder | Idle |
+| --- | --- |
+| Elder (robed, staff) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/elder_idle.png) |
+| Elder 2 (robed, staff) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/elder2_idle.png) |
+| Juggling Elder, black | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/elder-03_black_idle.png) |
+| Juggling Elder, black (alt) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/elder-03_black-alt_idle.png) |
+| Juggling Elder, blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/elder-03_blue_idle.png) |
+| Juggling Elder, green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/elder-03_green_idle.png) |
+| Juggling Elder, orange | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/elder-03_orange_idle.png) |
+| Juggling Elder, red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/elder-03_red_idle.png) |
+| Juggling Elder, white | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/elder-03_white_idle.png) |
+
 #### KnitWitches
 
 ![KnitWitches brand card: five colourways](https://github.com/user-attachments/assets/8b4d3acd-5460-4e66-bafe-c4c1fdd568fd)
+
+**Sprite sheets.** The KnitWitches in their five colourways. Links open the files in the repo (main branch).
+
+| Colourway | Idle | Appear |
+| --- | --- | --- |
+| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Blue/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Blue/Knitwitch_Appear.png) |
+| Brown | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Brown/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Brown/Knitwitch_Appear.png) |
+| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Green/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Green/Knitwitch_Appear.png) |
+| Pink | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Pink/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Pink/Knitwitch_Appear.png) |
+| Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Purple/Knitwitch_Idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/checkpoint/components/Purple/Knitwitch_Appear.png) |
 
 #### Moss MothBane
 
 ![Moss MothBane brand card](https://github.com/user-attachments/assets/4945ebe5-aae9-4ba3-80b2-52b9e3c1f6c1)
 
+**Sprite sheets.** Moss MothBane ("monk" in the files). Links open the files in the repo (main branch).
+
+| Animation | PNG |
+| --- | --- |
+| Idle | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/monk_idle.png) |
+
 #### The Musician
 
 ![The Musician brand card](https://github.com/user-attachments/assets/2d6a0e1f-5ecf-44d5-890a-1089dda7fd93)
+
+**Sprite sheets.** The Musician. Links open the files in the repo (main branch).
+
+| Animation | PNG |
+| --- | --- |
+| Idle | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/musician_idle.png) |
+| Playing | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/musician_playing.png) |
 
 #### Bree ButtonBoon
 
 ![Bree ButtonBoon brand card](https://github.com/user-attachments/assets/41fadf69-73ba-4d88-ae53-6f09120b3937)
 
+**Sprite sheets.** Bree ButtonBoon ("girl_with_button" in the files). Links open the files in the repo (main branch).
+
+| Animation | PNG |
+| --- | --- |
+| Idle | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/components/assets/girl_with_button.png) |
+
 #### The Frays End cat
 
 ![The Frays End cat brand card](https://github.com/user-attachments/assets/4c44f344-2578-4f4c-bd3c-5a6b97ae8494)
+
+**Sprite sheets.** The Frays End cat. Links open the files in the repo (main branch).
+
+| Animation | PNG |
+| --- | --- |
+| Idle | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/npcs/cat/components/cat-idle.png) |
+| Walk | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/npcs/cat/components/cat-walk.png) |
+| Pet | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/npcs/cat/components/cat_pet.png) |
 
 ### Enemies
 
@@ -182,17 +285,55 @@ Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours
 
 ![Storyvores brand card: five colourways](https://github.com/user-attachments/assets/35b272fb-4868-4e55-99cf-d45d47013569)
 
+**Sprite sheets.** The Storyvores in their five colourways. Links open the files in the repo (main branch).
+
+| Colourway | Idle | Move | Attack |
+| --- | --- | --- | --- |
+| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_blue.png) |
+| Gray | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_gray.png) |
+| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_green.png) |
+| Orange | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_orange.png) |
+| Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_red.png) |
+
+Shared by both Storyvores: [exclamation mark](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/exclamation_mark.png) and [field of view](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/field_of_view.png).
+
 #### Storyvores - Lantern
 
 ![Storyvores - Lantern brand card: five colourways](https://github.com/user-attachments/assets/e0b3f1ba-d5fe-4f89-a5c0-50402e6fbcd5)
+
+**Sprite sheets.** The Storyvores - Lantern in their five colourways ("storyvoretorch" in the files). Links open the files in the repo (main branch).
+
+| Colourway | Idle | Move | Attack |
+| --- | --- | --- | --- |
+| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_blue.png) |
+| Gray | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_gray.png) |
+| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_green.png) |
+| Orange | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_orange.png) |
+| Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_red.png) |
 
 #### InkDrinkers
 
 ![InkDrinkers brand card: five colourways](https://github.com/user-attachments/assets/b4ca1de0-db8f-4548-8495-08c9f7e4a323)
 
+**Sprite sheets.** The InkDrinkers in their five colourways. Links open the files in the repo (main branch).
+
+| Colourway | Idle | Move | Attack | Defeated |
+| --- | --- | --- | --- | --- |
+| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_blue.png) |
+| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_green.png) |
+| Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_purple.png) |
+| Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_red.png) |
+| Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_yellow.png) |
+
 #### MemoryMoths
 
 ![MemoryMoths brand card](https://github.com/user-attachments/assets/6fcb4453-f147-4a22-9e48-3a7364b3b4be)
+
+**Sprite sheets.** The MemoryMoth as it is in the game ("mothsache" in the files). Links open the files in the repo (main branch).
+
+| Colourway | Idle | Move | Attack | Defeat |
+| --- | --- | --- | --- | --- |
+| Original | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_move.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_attack.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_defeat.png) |
 
 ##### MemoryMoths in the InkDrinker colourways *(proposed)*
 
@@ -220,6 +361,16 @@ File names follow the InkDrinker pattern: `memorymoth_<animation>_<colourway>.pn
 
 ![SpindleHops brand card: five colourways](https://github.com/user-attachments/assets/6d6b337b-8416-401d-b144-daf1391abb37)
 
+**Sprite sheets.** SpindleHops in its five game colourways ("bunny" in the files). Links open the files in the repo (main branch).
+
+| Colourway | Idle |
+| --- | --- |
+| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_blue.png) |
+| Brown | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_brown.png) |
+| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_green.png) |
+| Pink | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_pink.png) |
+| Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_yellow.png) |
+
 ##### SpindleHops in the animal colour standard *(proposed)*
 
 It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats-the-animal-colour-standard-proposed): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). Blue-Pale, Green-Pale, Yellow-Pale and Pink-Pale are the existing SpindleHops colourways, unchanged. The existing brown is retired. The fur takes each colourway's main, shade and light. White is the White variant proposed earlier.
@@ -228,32 +379,44 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `bunny_idle_*.png` sheets (128 x 128 frames), so it can sit beside them or replace them directly.
 
-| Colourway | Idle (14 frames) |
-| --- | --- |
-| Blue-Pale | Existing sheet, unchanged (`bunny_idle_blue.png`) |
-| Green-Pale | Existing sheet, unchanged (`bunny_idle_green.png`) |
-| Yellow-Pale | Existing sheet, unchanged (`bunny_idle_yellow.png`) |
-| Orange-Pale | [PNG](https://github.com/user-attachments/assets/03e53344-4901-4f4c-991d-378b1ac38748) |
-| Red-Pale | [PNG](https://github.com/user-attachments/assets/2a3e6743-b819-4b89-bfea-77fbcfdb4c26) |
-| Pink-Pale | Existing sheet, unchanged (`bunny_idle_pink.png`) |
-| Purple-Pale | [PNG](https://github.com/user-attachments/assets/b05dca4c-3812-434d-bc60-8db6b56f2442) |
-| Blue-Dark | [PNG](https://github.com/user-attachments/assets/aad3a0b6-1a9c-4740-891b-aa8e7eb2fde5) |
-| Green-Dark | [PNG](https://github.com/user-attachments/assets/b38a5aea-0703-4297-92cb-042f3248bb94) |
-| Yellow-Dark | [PNG](https://github.com/user-attachments/assets/c506c379-f236-4048-839b-f9b941287ebd) |
-| Orange-Dark | [PNG](https://github.com/user-attachments/assets/e0e19738-eeea-4fcf-9fe3-abb1eacd0677) |
-| Red-Dark | [PNG](https://github.com/user-attachments/assets/b3641abb-7133-4b6a-992c-f166fa86c791) |
-| Pink-Dark | [PNG](https://github.com/user-attachments/assets/1b3c7409-2357-4fee-b50f-55ae8427a626) |
-| Purple-Dark | [PNG](https://github.com/user-attachments/assets/20cbd3a8-372d-4af9-ba3b-743d384e8cc7) |
-| White | [PNG](https://github.com/user-attachments/assets/51452bd0-7647-47e9-b0f7-2c3bef4bed15) |
-| Grey | [PNG](https://github.com/user-attachments/assets/8f6c4733-37be-49d6-81b8-4c0892118010) |
-| Brown-Pale | [PNG](https://github.com/user-attachments/assets/aeaf8bf8-c047-4f9a-ab3b-77b64b6b551c) |
-| Brown-Dark | [PNG](https://github.com/user-attachments/assets/7a3ab06a-7c69-42ee-aec4-dfc75e48c1eb) |
+| Colourway | Idle (14 frames) | Note |
+| --- | --- | --- |
+| Blue-Pale | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_blue.png) | Existing sheet, unchanged (`bunny_idle_blue.png`) |
+| Green-Pale | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_green.png) | Existing sheet, unchanged (`bunny_idle_green.png`) |
+| Yellow-Pale | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_yellow.png) | Existing sheet, unchanged (`bunny_idle_yellow.png`) |
+| Orange-Pale | [PNG](https://github.com/user-attachments/assets/03e53344-4901-4f4c-991d-378b1ac38748) | |
+| Red-Pale | [PNG](https://github.com/user-attachments/assets/2a3e6743-b819-4b89-bfea-77fbcfdb4c26) | |
+| Pink-Pale | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_pink.png) | Existing sheet, unchanged (`bunny_idle_pink.png`) |
+| Purple-Pale | [PNG](https://github.com/user-attachments/assets/b05dca4c-3812-434d-bc60-8db6b56f2442) | |
+| Blue-Dark | [PNG](https://github.com/user-attachments/assets/aad3a0b6-1a9c-4740-891b-aa8e7eb2fde5) | |
+| Green-Dark | [PNG](https://github.com/user-attachments/assets/b38a5aea-0703-4297-92cb-042f3248bb94) | |
+| Yellow-Dark | [PNG](https://github.com/user-attachments/assets/c506c379-f236-4048-839b-f9b941287ebd) | |
+| Orange-Dark | [PNG](https://github.com/user-attachments/assets/e0e19738-eeea-4fcf-9fe3-abb1eacd0677) | |
+| Red-Dark | [PNG](https://github.com/user-attachments/assets/b3641abb-7133-4b6a-992c-f166fa86c791) | |
+| Pink-Dark | [PNG](https://github.com/user-attachments/assets/1b3c7409-2357-4fee-b50f-55ae8427a626) | |
+| Purple-Dark | [PNG](https://github.com/user-attachments/assets/20cbd3a8-372d-4af9-ba3b-743d384e8cc7) | |
+| White | [PNG](https://github.com/user-attachments/assets/51452bd0-7647-47e9-b0f7-2c3bef4bed15) | |
+| Grey | [PNG](https://github.com/user-attachments/assets/8f6c4733-37be-49d6-81b8-4c0892118010) | |
+| Brown-Pale | [PNG](https://github.com/user-attachments/assets/aeaf8bf8-c047-4f9a-ab3b-77b64b6b551c) | |
+| Brown-Dark | [PNG](https://github.com/user-attachments/assets/7a3ab06a-7c69-42ee-aec4-dfc75e48c1eb) | |
 
 File names follow the pattern `bunny_idle_<colourway>.png`, for example `bunny_idle_orange_pale.png`.
 
 #### WonderWings
 
 ![WonderWings brand card: five colourways](https://github.com/user-attachments/assets/7798e7af-9a68-4900-b495-c5710d1ba890)
+
+**Sprite sheets.** WonderWings in its five game colourways ("butterfly" in the files). Links open the files in the repo (main branch).
+
+| Colourway | Air loop | Flower loop 1 | Flower loop 2 |
+| --- | --- | --- | --- |
+| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_air_loop_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_1_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_2_blue.png) |
+| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_air_loop_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_1_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_2_green.png) |
+| Orange | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_air_loop_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_1_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_2_orange.png) |
+| Pink | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_air_loop_pink.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_1_pink.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_2_pink.png) |
+| Red | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_air_loop_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_1_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_2_red.png) |
+
+The flowers in the flower loops: [flower 1](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_1.png), [flower 2](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_2.png), [flower 3](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_3.png), [flower 4](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_4.png).
 
 ##### WonderWings in the animal colour standard *(proposed)*
 
@@ -290,6 +453,16 @@ File names follow the pattern `butterfly_<animation>_<colourway>.png`, for examp
 
 ![CapyCorn brand card: five colourways](https://github.com/user-attachments/assets/92919a27-6e3e-4e8c-8b87-1abd951127f8)
 
+**Sprite sheets.** CapyCorn in its five game colourways. Links open the files in the repo (main branch).
+
+| Colourway | Idle |
+| --- | --- |
+| Dark brown | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_dark_brown.png) |
+| Gray | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_gray.png) |
+| Light brown | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_light_brown.png) |
+| Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_purple.png) |
+| Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_yellow.png) |
+
 ##### CapyCorn in the animal colour standard *(proposed)*
 
 It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats-the-animal-colour-standard-proposed): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). Yellow-Dark, Pink-Dark, Grey and Brown-Dark are the existing CapyCorn colourways, unchanged. The existing light brown is retired. The body takes each colourway's main and shade, with a deep shade mixed 35% towards Deep Ink. The horn is unchanged. White is the White variant proposed earlier.
@@ -298,32 +471,38 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `capycorn_idle_*.png` sheets (128 x 128 frames), so it can sit beside them or replace them directly.
 
-| Colourway | Idle (11 frames) |
-| --- | --- |
-| Blue-Pale | [PNG](https://github.com/user-attachments/assets/53526be9-f444-4947-bb52-bd089735a2f0) |
-| Green-Pale | [PNG](https://github.com/user-attachments/assets/7c11956c-29af-4340-9b4c-f2df08bbcc42) |
-| Yellow-Pale | [PNG](https://github.com/user-attachments/assets/f808bc84-774c-40bd-81b0-59f83da02a1b) |
-| Orange-Pale | [PNG](https://github.com/user-attachments/assets/524ae4f9-910d-4bda-a767-bc16b29366c2) |
-| Red-Pale | [PNG](https://github.com/user-attachments/assets/440293f7-0e16-447b-9bc2-37d3f2975a55) |
-| Pink-Pale | [PNG](https://github.com/user-attachments/assets/33a8b80b-b950-4d92-bdb6-8e524c9bf13f) |
-| Purple-Pale | [PNG](https://github.com/user-attachments/assets/76181f05-578e-481b-bc01-857c20cd2093) |
-| Blue-Dark | [PNG](https://github.com/user-attachments/assets/ce9faa16-0932-486a-849a-0644a63ca7e4) |
-| Green-Dark | [PNG](https://github.com/user-attachments/assets/c777c91d-075f-462b-8c6a-b4e45048aa0c) |
-| Yellow-Dark | Existing sheet, unchanged (`capycorn_idle_yellow.png`) |
-| Orange-Dark | [PNG](https://github.com/user-attachments/assets/b086da97-2580-407a-a8d6-283cf9205c01) |
-| Red-Dark | [PNG](https://github.com/user-attachments/assets/d6a5b99f-b7d1-49da-b361-5b62774724df) |
-| Pink-Dark | Existing sheet, unchanged (`capycorn_idle_purple.png`) |
-| Purple-Dark | [PNG](https://github.com/user-attachments/assets/ad2d2438-9f93-4ca3-bd89-eb304939d673) |
-| White | [PNG](https://github.com/user-attachments/assets/374a5db2-568e-4ccd-9459-63636d94fa8b) |
-| Grey | Existing sheet, unchanged (`capycorn_idle_gray.png`) |
-| Brown-Pale | [PNG](https://github.com/user-attachments/assets/db8d0a0e-922a-4328-9957-78d417d54470) |
-| Brown-Dark | Existing sheet, unchanged (`capycorn_idle_dark_brown.png`) |
+| Colourway | Idle (11 frames) | Note |
+| --- | --- | --- |
+| Blue-Pale | [PNG](https://github.com/user-attachments/assets/53526be9-f444-4947-bb52-bd089735a2f0) | |
+| Green-Pale | [PNG](https://github.com/user-attachments/assets/7c11956c-29af-4340-9b4c-f2df08bbcc42) | |
+| Yellow-Pale | [PNG](https://github.com/user-attachments/assets/f808bc84-774c-40bd-81b0-59f83da02a1b) | |
+| Orange-Pale | [PNG](https://github.com/user-attachments/assets/524ae4f9-910d-4bda-a767-bc16b29366c2) | |
+| Red-Pale | [PNG](https://github.com/user-attachments/assets/440293f7-0e16-447b-9bc2-37d3f2975a55) | |
+| Pink-Pale | [PNG](https://github.com/user-attachments/assets/33a8b80b-b950-4d92-bdb6-8e524c9bf13f) | |
+| Purple-Pale | [PNG](https://github.com/user-attachments/assets/76181f05-578e-481b-bc01-857c20cd2093) | |
+| Blue-Dark | [PNG](https://github.com/user-attachments/assets/ce9faa16-0932-486a-849a-0644a63ca7e4) | |
+| Green-Dark | [PNG](https://github.com/user-attachments/assets/c777c91d-075f-462b-8c6a-b4e45048aa0c) | |
+| Yellow-Dark | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_yellow.png) | Existing sheet, unchanged (`capycorn_idle_yellow.png`) |
+| Orange-Dark | [PNG](https://github.com/user-attachments/assets/b086da97-2580-407a-a8d6-283cf9205c01) | |
+| Red-Dark | [PNG](https://github.com/user-attachments/assets/d6a5b99f-b7d1-49da-b361-5b62774724df) | |
+| Pink-Dark | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_purple.png) | Existing sheet, unchanged (`capycorn_idle_purple.png`) |
+| Purple-Dark | [PNG](https://github.com/user-attachments/assets/ad2d2438-9f93-4ca3-bd89-eb304939d673) | |
+| White | [PNG](https://github.com/user-attachments/assets/374a5db2-568e-4ccd-9459-63636d94fa8b) | |
+| Grey | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_gray.png) | Existing sheet, unchanged (`capycorn_idle_gray.png`) |
+| Brown-Pale | [PNG](https://github.com/user-attachments/assets/db8d0a0e-922a-4328-9957-78d417d54470) | |
+| Brown-Dark | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_dark_brown.png) | Existing sheet, unchanged (`capycorn_idle_dark_brown.png`) |
 
 File names follow the pattern `capycorn_idle_<colourway>.png`, for example `capycorn_idle_blue_dark.png`.
 
 #### BobbleBleats
 
 ![BobbleBleats brand card](https://github.com/user-attachments/assets/d521383a-85f4-4d90-ac3f-65e897aeeec8)
+
+**Sprite sheets.** BobbleBleats as it is in the game ("sheep" in the files). Links open the files in the repo (main branch).
+
+| Colourway | Idle | Annoyed |
+| --- | --- | --- |
+| White (original) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/sheep/sheep_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/sheep/sheep_annoy.png) |
 
 ##### BobbleBleats, the animal colour standard *(proposed)*
 
@@ -339,26 +518,26 @@ Blue is the model pair: Blue-Pale is the SpindleHops blue and Blue-Dark is the I
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `sheep_idle.png` and `sheep_annoy.png` sheets (128 x 128 frames), so it can sit beside them.
 
-| Colourway | Made from | Idle (29 frames) | Annoyed (12 frames) |
-| --- | --- | --- | --- |
-| Blue-Pale | Hops blue | [PNG](https://github.com/user-attachments/assets/9421be77-a06c-4cba-9187-fa79a66547e7) | [PNG](https://github.com/user-attachments/assets/9cfee520-e910-4654-8a8a-bcb1214952f8) |
-| Green-Pale | Hops green | [PNG](https://github.com/user-attachments/assets/6c484b44-5b99-4c78-85c3-3229b3d3ba6a) | [PNG](https://github.com/user-attachments/assets/ce9daa91-423d-4c9c-b75d-67f65ea56aeb) |
-| Yellow-Pale | Hops yellow | [PNG](https://github.com/user-attachments/assets/af685b5b-54a3-49d4-b7f6-962c67109596) | [PNG](https://github.com/user-attachments/assets/2ceb6cb1-fe8a-49fb-bf02-1f2997ef7063) |
-| Orange-Pale | New | [PNG](https://github.com/user-attachments/assets/ea28c446-44fd-43a3-ae5a-f4f5613b505c) | [PNG](https://github.com/user-attachments/assets/a8c24790-77ba-4077-b27f-492659b7f8d9) |
-| Red-Pale | Ink red | [PNG](https://github.com/user-attachments/assets/3dd60234-7365-4553-a45d-d67d9d074029) | [PNG](https://github.com/user-attachments/assets/c44b0ee8-aaf2-453f-8b09-e467c96396b6) |
-| Pink-Pale | Hops pink | [PNG](https://github.com/user-attachments/assets/64ca7802-caee-4d71-a1ca-131eca961e2b) | [PNG](https://github.com/user-attachments/assets/7fc253c4-7654-4178-ad82-e92bbc6a8f37) |
-| Purple-Pale | New | [PNG](https://github.com/user-attachments/assets/45ba0775-47bb-4f06-b13a-5d816b78547a) | [PNG](https://github.com/user-attachments/assets/9853d49a-fb74-408c-84a6-d5b716a3cb9e) |
-| Blue-Dark | Ink blue | [PNG](https://github.com/user-attachments/assets/9047133e-fdf9-4e47-b1b4-ec6d7cd97919) | [PNG](https://github.com/user-attachments/assets/23efa537-7216-4421-ad8e-fb8734fe7c6a) |
-| Green-Dark | Ink green | [PNG](https://github.com/user-attachments/assets/6906d8f8-f0f1-48d2-9026-bf76cf65ad44) | [PNG](https://github.com/user-attachments/assets/a487bad1-a90f-4051-8ec7-1439a1366336) |
-| Yellow-Dark | Capy yellow | [PNG](https://github.com/user-attachments/assets/213bf34b-d252-42f3-838d-7f4307171bb1) | [PNG](https://github.com/user-attachments/assets/b5e1675a-6acc-4fc7-983b-0d8507d564fe) |
-| Orange-Dark | New | [PNG](https://github.com/user-attachments/assets/cdb5d972-260b-4990-9ed4-63c73c940c47) | [PNG](https://github.com/user-attachments/assets/cf3a4f7f-14ac-4f9f-8f0b-91e0b4861705) |
-| Red-Dark | New | [PNG](https://github.com/user-attachments/assets/2fbabc69-0768-43f7-9b63-7792c4cce0ab) | [PNG](https://github.com/user-attachments/assets/4c2da646-7944-4b68-9fe4-6207aa79dc4f) |
-| Pink-Dark | Capy purple | [PNG](https://github.com/user-attachments/assets/408a46e6-f68e-4c29-8457-5450695bf520) | [PNG](https://github.com/user-attachments/assets/00b67fc0-2328-40e3-ad82-1031a85c65c3) |
-| Purple-Dark | Ink purple | [PNG](https://github.com/user-attachments/assets/17c2b88d-155b-4da0-9464-2be3a0da191d) | [PNG](https://github.com/user-attachments/assets/c2a3b39e-0fa4-4989-af84-847fffa10f29) |
-| Grey | Capy gray | [PNG](https://github.com/user-attachments/assets/9ad8a68a-b520-4510-b0bf-e62d90faa92b) | [PNG](https://github.com/user-attachments/assets/eca58cd2-5da8-495a-8e35-a42e7adc8d28) |
-| Brown-Pale | Ink yellow | [PNG](https://github.com/user-attachments/assets/9f678401-88ec-4f08-9218-7c15ff4b7dd4) | [PNG](https://github.com/user-attachments/assets/cc278bb0-02e2-404d-83fd-957099b0c515) |
-| Brown-Dark | Capy dark brown | [PNG](https://github.com/user-attachments/assets/bd12f9ca-40fe-443d-80d0-8b304accd850) | [PNG](https://github.com/user-attachments/assets/aba37f70-aaea-405f-8ffd-bbe9209ace48) |
-| White | Original wool | Existing sheet | Existing sheet |
+| Colourway | Made from | Idle (29 frames) | Annoyed (12 frames) | Note |
+| --- | --- | --- | --- | --- |
+| Blue-Pale | Hops blue | [PNG](https://github.com/user-attachments/assets/9421be77-a06c-4cba-9187-fa79a66547e7) | [PNG](https://github.com/user-attachments/assets/9cfee520-e910-4654-8a8a-bcb1214952f8) | |
+| Green-Pale | Hops green | [PNG](https://github.com/user-attachments/assets/6c484b44-5b99-4c78-85c3-3229b3d3ba6a) | [PNG](https://github.com/user-attachments/assets/ce9daa91-423d-4c9c-b75d-67f65ea56aeb) | |
+| Yellow-Pale | Hops yellow | [PNG](https://github.com/user-attachments/assets/af685b5b-54a3-49d4-b7f6-962c67109596) | [PNG](https://github.com/user-attachments/assets/2ceb6cb1-fe8a-49fb-bf02-1f2997ef7063) | |
+| Orange-Pale | New | [PNG](https://github.com/user-attachments/assets/ea28c446-44fd-43a3-ae5a-f4f5613b505c) | [PNG](https://github.com/user-attachments/assets/a8c24790-77ba-4077-b27f-492659b7f8d9) | |
+| Red-Pale | Ink red | [PNG](https://github.com/user-attachments/assets/3dd60234-7365-4553-a45d-d67d9d074029) | [PNG](https://github.com/user-attachments/assets/c44b0ee8-aaf2-453f-8b09-e467c96396b6) | |
+| Pink-Pale | Hops pink | [PNG](https://github.com/user-attachments/assets/64ca7802-caee-4d71-a1ca-131eca961e2b) | [PNG](https://github.com/user-attachments/assets/7fc253c4-7654-4178-ad82-e92bbc6a8f37) | |
+| Purple-Pale | New | [PNG](https://github.com/user-attachments/assets/45ba0775-47bb-4f06-b13a-5d816b78547a) | [PNG](https://github.com/user-attachments/assets/9853d49a-fb74-408c-84a6-d5b716a3cb9e) | |
+| Blue-Dark | Ink blue | [PNG](https://github.com/user-attachments/assets/9047133e-fdf9-4e47-b1b4-ec6d7cd97919) | [PNG](https://github.com/user-attachments/assets/23efa537-7216-4421-ad8e-fb8734fe7c6a) | |
+| Green-Dark | Ink green | [PNG](https://github.com/user-attachments/assets/6906d8f8-f0f1-48d2-9026-bf76cf65ad44) | [PNG](https://github.com/user-attachments/assets/a487bad1-a90f-4051-8ec7-1439a1366336) | |
+| Yellow-Dark | Capy yellow | [PNG](https://github.com/user-attachments/assets/213bf34b-d252-42f3-838d-7f4307171bb1) | [PNG](https://github.com/user-attachments/assets/b5e1675a-6acc-4fc7-983b-0d8507d564fe) | |
+| Orange-Dark | New | [PNG](https://github.com/user-attachments/assets/cdb5d972-260b-4990-9ed4-63c73c940c47) | [PNG](https://github.com/user-attachments/assets/cf3a4f7f-14ac-4f9f-8f0b-91e0b4861705) | |
+| Red-Dark | New | [PNG](https://github.com/user-attachments/assets/2fbabc69-0768-43f7-9b63-7792c4cce0ab) | [PNG](https://github.com/user-attachments/assets/4c2da646-7944-4b68-9fe4-6207aa79dc4f) | |
+| Pink-Dark | Capy purple | [PNG](https://github.com/user-attachments/assets/408a46e6-f68e-4c29-8457-5450695bf520) | [PNG](https://github.com/user-attachments/assets/00b67fc0-2328-40e3-ad82-1031a85c65c3) | |
+| Purple-Dark | Ink purple | [PNG](https://github.com/user-attachments/assets/17c2b88d-155b-4da0-9464-2be3a0da191d) | [PNG](https://github.com/user-attachments/assets/c2a3b39e-0fa4-4989-af84-847fffa10f29) | |
+| Grey | Capy gray | [PNG](https://github.com/user-attachments/assets/9ad8a68a-b520-4510-b0bf-e62d90faa92b) | [PNG](https://github.com/user-attachments/assets/eca58cd2-5da8-495a-8e35-a42e7adc8d28) | |
+| Brown-Pale | Ink yellow | [PNG](https://github.com/user-attachments/assets/9f678401-88ec-4f08-9218-7c15ff4b7dd4) | [PNG](https://github.com/user-attachments/assets/cc278bb0-02e2-404d-83fd-957099b0c515) | |
+| Brown-Dark | Capy dark brown | [PNG](https://github.com/user-attachments/assets/bd12f9ca-40fe-443d-80d0-8b304accd850) | [PNG](https://github.com/user-attachments/assets/aba37f70-aaea-405f-8ffd-bbe9209ace48) | |
+| White | Original wool | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/sheep/sheep_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/sheep/sheep_annoy.png) | Existing sheets, unchanged (`sheep_idle.png`, `sheep_annoy.png`) |
 
 File names follow the pattern `sheep_<animation>_<colourway>.png`, for example `sheep_idle_red_dark.png`. The linked sheets are the same images under the names of the colourways they were made from; rename them to this pattern when adding them.
 
