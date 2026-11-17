@@ -7,6 +7,18 @@ The *Threadbare* brand is how the project looks, sounds and feels everywhere it 
 
 This page covers the brand as a whole. For the detail of making game assets, see the [Visual Style Guide](Visual-Style-Guide), [Audio Style Guide](Audio-Style-Guide) and [Narrative Style Guide](Narrative-Style-Guide). For what content is allowed, see the [Content Guidelines](Content-Guidelines). For names, see [Naming Conventions](Naming-Conventions).
 
+## Contents
+
+1. [Brand essence](#brand-essence)
+2. [The five brand themes](#the-five-brand-themes)
+3. [Logo](#logo)
+4. [Colour](#colour)
+5. [Character and creature colours](#character-and-creature-colours)
+6. [Typography](#typography)
+7. [Image styles](#image-styles)
+8. [Voice](#voice)
+9. [*Threadbare* and Endless Access](#threadbare-and-endless-access)
+
 ## Brand essence
 
 **Mended by stories** *(proposed)*. The world is worn thin, and every story, made or remembered, puts a stitch back in.
@@ -53,6 +65,8 @@ The logo is a worn spool of thread pierced by a needle, with the word *threadbar
 | --- | --- | --- | --- |
 | **Spool Teal** | `#217D94` | 33, 125, 148 | The *Threadbare* brand colour: the mid teal of the spool flanges in the logo. Headers, buttons, key shapes. White text on Spool Teal is readable at body size (4.7:1). |
 
+![Spool Teal brand card: the primary colour shown in the logo, with the teal family from dark to light](https://github.com/user-attachments/assets/25b45f46-0587-4bd9-b78f-c673f6155f1a)
+
 ### Core palette (from the logo)
 
 | Name | Hex | Use |
@@ -75,9 +89,11 @@ Each Core Thread has its own colour. Use these only when you mean that thread, n
 | Memory | Once | Green, about `#AFFC19` | Canon colour is bright moss green. Final hex to be agreed |
 | Spirit | Ever | Red, about `#FF1414` | Canon colour is raspberry red. Final hex to be agreed |
 
+![Core Threads brand card: the Imagination, Memory and Spirit collectibles and their colours](https://github.com/user-attachments/assets/9663a46d-6096-462f-bdea-52d3daab3a76)
+
 ### Loom Colourways *(proposed)*
 
-Recolourable assets in the game share the same five colour pairs. The StoryWeaver's shield and the five versions of the Eternal Loom use them exactly. New recolourable assets should use them too.
+Recolourable assets in the game share the same five colour pairs. The StoryWeaver's shield and the five versions of the Eternal Loom use them exactly (compare the StoryWeaver card under [Character and creature colours](#character-and-creature-colours)). New recolourable assets should use them too.
 
 | Colourway | Main | Shade |
 | --- | --- | --- |
@@ -87,11 +103,95 @@ Recolourable assets in the game share the same five colour pairs. The StoryWeave
 | Red | `#E76161` | `#924159` |
 | Yellow | `#E5D550` | `#A5895D` |
 
-**Readability rule:** heroes, allies and wildlife use bright, soft colours. Enemies use dusty, muted mid-tones. Keep this contrast so players can read a scene at a glance.
+![Eternal Loom brand card: the five Loom Colourways](https://github.com/user-attachments/assets/6fd18a2b-d6b9-4bd7-b383-2a430faaafe5)
 
 ### The Void
 
 The Void is Deep Ink `#161C2E` with small light stars, always with a stitched or frayed edge. Use it sparingly at the edges of a frame, never as a flood that covers the hero.
+
+![The Void brand card: Void tile colours](https://github.com/user-attachments/assets/7d1963a4-9297-4ba6-8926-41e8065f1103)
+
+## Character and creature colours
+
+These cards record the colours of every character, enemy and creature in the LoreQuests, measured from the sprite sheets in the repo (main branch, 17 November 2026). Each card shows every colour variant of an asset, its five main colours and their share of the sprite, and the colours all its variants share. Use them when you recolour an asset, make a new variant, or draw a character outside the game.
+
+Three rules hold across all of them:
+
+- **Deep Ink outlines.** Every sprite is outlined in Deep Ink `#161C2E`. It is left out of the percentages so it does not swamp them.
+- **Three-colour cel shading.** Each shape has a main colour, a light and a shade (see the [Visual Style Guide](Visual-Style-Guide)).
+- **Bright heroes, muted enemies.** The StoryWeaver, allies and wildlife use bright, soft colours. Enemies use dusty, muted mid-tones. Keep this contrast so players can read a scene at a glance.
+
+Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours and recoloured in the engine.
+
+### The StoryWeaver
+
+![The StoryWeaver brand card: five colourways](https://github.com/user-attachments/assets/8fb54ac4-dd7e-4778-a9b8-eb71722b3d26)
+
+### Allies and characters
+
+#### KnitWitches
+
+![KnitWitches brand card: five colourways](https://github.com/user-attachments/assets/8b4d3acd-5460-4e66-bafe-c4c1fdd568fd)
+
+#### Frays End Elders
+
+![Frays End Elders brand card](https://github.com/user-attachments/assets/71fc163c-ef86-46a9-8b73-3dcf0cc1b0dd)
+
+#### The Juggling Elder
+
+![The Juggling Elder brand card: seven robe colourways](https://github.com/user-attachments/assets/78c453a2-ff7b-4637-8c8d-0ea7a2ff774d)
+
+#### Moss MothBane
+
+![Moss MothBane brand card](https://github.com/user-attachments/assets/4945ebe5-aae9-4ba3-80b2-52b9e3c1f6c1)
+
+#### The Musician
+
+![The Musician brand card](https://github.com/user-attachments/assets/2d6a0e1f-5ecf-44d5-890a-1089dda7fd93)
+
+#### Girl with a button
+
+![Girl with a button brand card](https://github.com/user-attachments/assets/70a3ab8e-9a09-4926-b412-ce05fbd86be2)
+
+#### The Frays End cat
+
+![The Frays End cat brand card](https://github.com/user-attachments/assets/4c44f344-2578-4f4c-bd3c-5a6b97ae8494)
+
+### Enemies
+
+#### StoryVores
+
+![StoryVores brand card: five colourways](https://github.com/user-attachments/assets/16a3503c-8454-4bfe-9954-c25d0ee15b3b)
+
+#### StoryVores, lantern-carrying
+
+![Lantern-carrying StoryVores brand card: five colourways](https://github.com/user-attachments/assets/8c2d8bba-d71d-4979-80e7-839533b4b25a)
+
+#### InkDrinkers
+
+![InkDrinkers brand card: five colourways](https://github.com/user-attachments/assets/b4ca1de0-db8f-4548-8495-08c9f7e4a323)
+
+#### MemoryMoths
+
+![MemoryMoths brand card](https://github.com/user-attachments/assets/6fcb4453-f147-4a22-9e48-3a7364b3b4be)
+
+### Wildlife
+
+#### SpindleHops
+
+![SpindleHops brand card: five colourways](https://github.com/user-attachments/assets/6d6b337b-8416-401d-b144-daf1391abb37)
+
+#### WonderWings
+
+![WonderWings brand card: five colourways](https://github.com/user-attachments/assets/7798e7af-9a68-4900-b495-c5710d1ba890)
+
+#### CapyCorn
+
+![CapyCorn brand card: five colourways](https://github.com/user-attachments/assets/92919a27-6e3e-4e8c-8b87-1abd951127f8)
+
+#### BobbleBleats
+
+![BobbleBleats brand card](https://github.com/user-attachments/assets/d521383a-85f4-4d90-ac3f-65e897aeeec8)
 
 ## Typography
 
