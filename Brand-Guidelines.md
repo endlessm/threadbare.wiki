@@ -134,11 +134,12 @@ The Void is Deep Ink `#161C2E` with small light stars, always with a stitched or
 
 These cards record the colours of every character, enemy and creature in the LoreQuests, measured from the sprite sheets in the repo (main branch, 17 November 2026). Each card shows every colour variant of an asset, its five main colours and their share of the sprite, and the colours all its variants share. Use them when you recolour an asset, make a new variant, or draw a character outside the game.
 
-Three rules hold across all of them:
+Four rules hold across all of them:
 
 - **Deep Ink outlines.** Every sprite is outlined in Deep Ink `#161C2E`. It is left out of the percentages so it does not swamp them.
 - **Three-colour cel shading.** Each shape has a main colour, a light and a shade (see the [Visual Style Guide](Visual-Style-Guide)).
 - **Bright heroes, muted enemies.** The StoryWeaver, allies and wildlife use bright, soft colours. Enemies use dusty, muted mid-tones. Keep this contrast so players can read a scene at a glance.
+- **Paler animals.** Animals (wildlife such as SpindleHops, WonderWings, CapyCorn and BobbleBleats) are 30% paler than regular creatures (characters and enemies). When an animal takes its colours from a creature, such as the InkDrinker colourways, lighten each colour 30% of the way towards white. For each of red, green and blue: new = old + (255 - old) x 0.3. For example, InkDrinker blue `#3691A6` becomes `#72B2C1` on an animal. Outlines (Deep Ink), eyes and fixed details such as the CapyCorn horn are not lightened.
 
 Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours and recoloured in the engine.
 
@@ -218,17 +219,17 @@ File names follow the InkDrinker pattern: `memorymoth_<animation>_<colourway>.pn
 
 ##### SpindleHops in the InkDrinker colourways *(proposed)*
 
-Five new colourways in the InkDrinker colours, made 25% paler so they sit with the other wildlife, added alongside the existing five, which stay as they are. Main, shade and light take the InkDrinker body colours.
+Five new colourways in the InkDrinker colours, made 30% paler under the [paler animals rule](#character-and-creature-colours), added alongside the existing five, which stay as they are. Main, shade and light take the InkDrinker body colours.
 
-![SpindleHops with InkDrinker colourways brand card](https://github.com/user-attachments/assets/d478eda8-ded2-4284-b2f2-e167fcdee5cc)
+![SpindleHops with InkDrinker colourways brand card](https://github.com/user-attachments/assets/79722d0e-55bb-4f2d-96e7-04ef6caa7749)
 
 | Colourway | Idle (14 frames) |
 | --- | --- |
-| Ink blue | [PNG](https://github.com/user-attachments/assets/9a3d1795-9cff-41bc-8ef9-84ed5b2467a7) |
-| Ink green | [PNG](https://github.com/user-attachments/assets/461ee5c8-63a5-46fa-9487-75dea4b6bca9) |
-| Ink purple | [PNG](https://github.com/user-attachments/assets/e5c1536b-8521-40dc-a7ca-a33067c56881) |
-| Ink red | [PNG](https://github.com/user-attachments/assets/44079194-adee-4e9c-a838-3ed481696124) |
-| Ink yellow | [PNG](https://github.com/user-attachments/assets/61aa9488-5091-4b70-89b9-846bc659e609) |
+| Ink blue | [PNG](https://github.com/user-attachments/assets/ced87706-9405-40d3-8039-ca96004199ee) |
+| Ink green | [PNG](https://github.com/user-attachments/assets/2ea531c4-db0c-4f2b-b9d1-fd771006c6a2) |
+| Ink purple | [PNG](https://github.com/user-attachments/assets/9789856c-9bc4-4988-8bc5-44441a40b1f0) |
+| Ink red | [PNG](https://github.com/user-attachments/assets/557b86c7-bbf7-422c-8910-a0eb907722a9) |
+| Ink yellow | [PNG](https://github.com/user-attachments/assets/9398f6bf-8ff2-4d19-964d-799d19b674cb) |
 
 #### WonderWings
 
@@ -240,17 +241,17 @@ Five new colourways in the InkDrinker colours, made 25% paler so they sit with t
 
 ##### CapyCorn in the InkDrinker colourways *(proposed)*
 
-Five new colourways in the InkDrinker colours, made 25% paler so they sit with the other wildlife, added alongside the existing five, which stay as they are. Main and shade take the InkDrinker body colours, with a deeper shade made from the same colour. The rainbow horn is unchanged.
+Five new colourways in the InkDrinker colours, made 30% paler under the [paler animals rule](#character-and-creature-colours), added alongside the existing five, which stay as they are. Main and shade take the InkDrinker body colours, with a deeper shade made from the same colour. The rainbow horn is unchanged.
 
-![CapyCorn with InkDrinker colourways brand card](https://github.com/user-attachments/assets/9d774f4e-8aff-455a-a3fb-d4530993bb9b)
+![CapyCorn with InkDrinker colourways brand card](https://github.com/user-attachments/assets/411ca981-68ac-4c3a-84be-a9890fd8f950)
 
 | Colourway | Idle (11 frames) |
 | --- | --- |
-| Ink blue | [PNG](https://github.com/user-attachments/assets/4caa4723-7266-41c7-9a0f-2f9e9c328490) |
-| Ink green | [PNG](https://github.com/user-attachments/assets/46596c9c-e7b5-4864-ba3e-bb6aa24a3165) |
-| Ink purple | [PNG](https://github.com/user-attachments/assets/d448938a-9c7a-4be5-bf52-b343f9307c27) |
-| Ink red | [PNG](https://github.com/user-attachments/assets/ccf02ce6-55c1-445a-9b3f-ec1a2fa8f1a5) |
-| Ink yellow | [PNG](https://github.com/user-attachments/assets/af10fd3a-3467-42fb-aea9-65fdd41c06b6) |
+| Ink blue | [PNG](https://github.com/user-attachments/assets/d7e36165-4fb9-4ec5-9a3f-c88d41ce7856) |
+| Ink green | [PNG](https://github.com/user-attachments/assets/5bdbcdf2-7856-4843-b048-4553ca3858e2) |
+| Ink purple | [PNG](https://github.com/user-attachments/assets/055efa3f-c2e9-486f-b83f-79272d7f7078) |
+| Ink red | [PNG](https://github.com/user-attachments/assets/4cc7e1c7-05cf-482d-a056-961e41a4bfbb) |
+| Ink yellow | [PNG](https://github.com/user-attachments/assets/daeedd76-5c67-457d-bc57-aeb7294e6341) |
 
 #### BobbleBleats
 
@@ -258,21 +259,21 @@ Five new colourways in the InkDrinker colours, made 25% paler so they sit with t
 
 ##### BobbleBleats in the InkDrinker colourways *(proposed)*
 
-Five new colourways in the InkDrinker colours, made 25% paler so they sit with the other wildlife, added alongside the original white wool, which stays as it is. The wool takes the InkDrinker main, shade and light. The face, eyes, legs and the red annoyed face are unchanged.
+Five new colourways in the InkDrinker colours, made 30% paler under the [paler animals rule](#character-and-creature-colours), added alongside the original white wool, which stays as it is. The wool takes the InkDrinker main, shade and light. The face, eyes, legs and the red annoyed face are unchanged.
 
-![BobbleBleats with InkDrinker colourways brand card](https://github.com/user-attachments/assets/35c4a7de-f179-4156-bfb2-09e59cf9dc75)
+![BobbleBleats with InkDrinker colourways brand card](https://github.com/user-attachments/assets/f879fed0-8fe2-4991-af7e-5478f0c1e65b)
 
 | Colourway | Idle (29 frames) | Annoyed (12 frames) |
 | --- | --- | --- |
-| Ink blue | [PNG](https://github.com/user-attachments/assets/bbee139b-6757-4b6a-ae12-13b11c0bc98d) | [PNG](https://github.com/user-attachments/assets/fceccbbb-30ce-4359-96d8-4b2f101777d4) |
-| Ink green | [PNG](https://github.com/user-attachments/assets/b13597d2-1871-49e4-829d-644232705dce) | [PNG](https://github.com/user-attachments/assets/6923605e-ebcb-433a-a0a1-74090b4c4f96) |
-| Ink purple | [PNG](https://github.com/user-attachments/assets/82809b21-29c6-46c2-acda-631e92f8a759) | [PNG](https://github.com/user-attachments/assets/c7e66e83-bd5b-42a9-a409-6339d049b2d9) |
-| Ink red | [PNG](https://github.com/user-attachments/assets/560e0f21-6829-4570-ba4f-7ab66e72853d) | [PNG](https://github.com/user-attachments/assets/c3d6f869-8138-42e8-9627-53021eb79346) |
-| Ink yellow | [PNG](https://github.com/user-attachments/assets/d27d4409-b272-4259-b850-345d6659bc4a) | [PNG](https://github.com/user-attachments/assets/37f6a502-e50a-4ab0-b0e8-efa434b2f047) |
+| Ink blue | [PNG](https://github.com/user-attachments/assets/52ad530a-7e68-4303-8c91-7a82b73f6d36) | [PNG](https://github.com/user-attachments/assets/ad71d1eb-abe2-4765-bced-43486c25c33d) |
+| Ink green | [PNG](https://github.com/user-attachments/assets/96e002eb-0052-4c3e-8ca9-b10f78a06ff3) | [PNG](https://github.com/user-attachments/assets/a174af75-985c-4472-a8ea-753928db68c2) |
+| Ink purple | [PNG](https://github.com/user-attachments/assets/aa96e529-6236-46a7-8e2e-2e17cd895d17) | [PNG](https://github.com/user-attachments/assets/8faeedc2-eee4-47fe-8821-79dfac7b2a88) |
+| Ink red | [PNG](https://github.com/user-attachments/assets/49f76ebf-9f9f-4dc9-80b2-ab34cc7a8808) | [PNG](https://github.com/user-attachments/assets/d31f84f3-6610-4326-81fe-6c03488c9b6d) |
+| Ink yellow | [PNG](https://github.com/user-attachments/assets/0881f5fd-9644-441f-9410-a136b6862ecd) | [PNG](https://github.com/user-attachments/assets/30fc7f62-a4f9-49f1-ae88-41c555612b53) |
 
 **All three in motion.** SpindleHops, CapyCorn and BobbleBleats in the five InkDrinker colourways:
 
-![SpindleHops, CapyCorn and BobbleBleats idle animations in the five InkDrinker colourways](https://github.com/user-attachments/assets/09d20940-deb2-4737-9fb5-aa338e223951)
+![SpindleHops, CapyCorn and BobbleBleats idle animations in the five InkDrinker colourways](https://github.com/user-attachments/assets/3b95e328-485e-4089-94a6-44beaefb79a4)
 
 **About the files.** Every sheet has the same size and frame layout as the original it was made from (128 x 128 frames), so it can sit beside the existing sheets. New files add `ink_` before the colourway, for example `bunny_idle_ink_blue.png`, so they never clash with existing names such as `bunny_idle_blue.png`.
 
