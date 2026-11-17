@@ -64,6 +64,14 @@ Threadbare is a game for people aged **13 and older**, designed for use in homes
 
 ---
 
+## Brand Guidelines
+
+How *Threadbare* looks, sounds and feels everywhere it appears: the logo, colours, typefaces, image styles, voice, and how *Threadbare* sits alongside the Endless Access brand. Early draft, November 2026.
+
+➡️ [[Brand Guidelines]] - Brand essence and themes, logo use, colour palette, typography, image styles and voice
+
+---
+
 ## Contributing
 
 ➡️ [[Contributing]] - The full contribution guide covering coding style, language conventions, Godot conventions, PR format, and co-authorship
