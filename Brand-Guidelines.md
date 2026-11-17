@@ -87,6 +87,27 @@ The blue files live in the game repo ([`assets/first_party/logo`](https://github
 
 ![Spool Teal brand card: the primary colour shown in the logo, with the teal family from dark to light](https://github.com/user-attachments/assets/25b45f46-0587-4bd9-b78f-c673f6155f1a)
 
+### Logo colourway colours
+
+The other four logo colourways each have their own spool colour, the counterpart to Spool Teal. Spool Teal stays the primary colour; use these with their own logo colourway. Only the four spool flange colours change between colourways. Needle Teal `#6EBBBD` and the highlight `#7BF3C7` stay the same in all five.
+
+| Colourway | Spool colour | Deep flange shadow | Flange shade | Flange light | Text on it |
+| --- | --- | --- | --- | --- | --- |
+| Blue (primary) | Spool Teal `#217D94` | `#2E4153` | `#325A7A` | `#35A097` | White (4.7:1) |
+| Purple | Spool Purple `#7C65DD` | `#653E6E` | `#6F4DA7` | `#BF7EF1` | White, large text only (4.4:1) |
+| Green | Spool Green `#63A95A` | `#466058` | `#49815B` | `#9EC582` | Deep Ink (5.9:1) |
+| Red | Spool Red `#E54B4B` | `#854D6C` | `#BB455C` | `#FBA984` | Deep Ink, large text only (4.4:1) |
+| Yellow | Spool Yellow `#F7DF6A` | `#927E6C` | `#CCB067` | `#FDFFCB` | Deep Ink (12.7:1) |
+
+![Spool Purple brand card: the purple logo colourway's spool colour and its family](https://github.com/user-attachments/assets/880c37f2-8f76-4b2d-9ebb-3ac247e44a30)
+
+![Spool Green brand card: the green logo colourway's spool colour and its family](https://github.com/user-attachments/assets/f8645ccc-091e-420a-a4d7-0a40e09dd82b)
+
+![Spool Red brand card: the red logo colourway's spool colour and its family](https://github.com/user-attachments/assets/6578c578-a303-4e65-8e2a-a623c310d48f)
+
+![Spool Yellow brand card: the yellow logo colourway's spool colour and its family](https://github.com/user-attachments/assets/4c3e27b1-bc1d-4690-99c7-64662450f756)
+
+
 ### Core palette (from the logo)
 
 | Name | Hex | Use |
