@@ -146,45 +146,25 @@ The other four logo colourways each have their own spool colour, the counterpart
 
 Each Core Thread has its own colour. Use these only when you mean that thread, never as decoration. When all three appear together, show them as equal threads in the order Imagination, Memory, Spirit.
 
-| Core Thread | FirstSpun | Colour in the game today | Status |
+| Core Thread | FirstSpun | Colour (light, mid, dark) | Status |
 | --- | --- | --- | --- |
-| Imagination | If | Yellow, about `#FFC714` | Canon colour is canary yellow. Final hex to be agreed |
-| Memory | Once | Green, about `#AFFC19` | Canon colour is bright moss green. Final hex to be agreed |
-| Spirit | Ever | Red, about `#FF1414` | Canon colour is raspberry red. Final hex to be agreed |
+| Imagination | If | Yellow: `#EAC20C`, `#A29500`, `#836400` | Canon colour is canary yellow. Final hex to be agreed |
+| Memory | Once | Green: `#A1E517`, `#6FB713`, `#5C890F` | Canon colour is bright moss green. Final hex to be agreed |
+| Spirit | Ever | Red: `#EA3333`, `#A3292C`, `#821D1F` | Canon colour is raspberry red. Final hex to be agreed |
 
-![Core Threads brand card: the Imagination, Memory and Spirit collectibles and their colours](https://github.com/user-attachments/assets/9663a46d-6096-462f-bdea-52d3daab3a76)
+The spool icons use the same colours as the threads players collect in the world, so the icon and the thread read as the same thing. Each spool's thread tones take its world thread's light, mid and dark by perceived lightness (CIE L*), with a highlight made from the light and a deep tone made from the dark. The wooden spool is unchanged, and the outline is Deep Ink `#161C2E`, as on the world threads. Tracked in [issue #3085](https://github.com/endlessm/threadbare/issues/3085).
 
-**Sprite sheets.** The Core Threads as they appear in the game: the spool icon, the thread in the world and its trailing tail. Links open the files in the repo (main branch).
+![Core Thread spools matched to the world threads brand card](https://github.com/user-attachments/assets/0847749b-c856-47f4-a72a-d048e3eca220)
 
-| Core Thread | Spool | In the world | Tail |
-| --- | --- | --- | --- |
-| Imagination | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/imagination.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/world_imagination.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_imagination_tail.png) |
-| Memory | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/memory.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/world_memory.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_memory_tail.png) |
-| Spirit | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/spirit.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/world_spirit.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_spirit_tail.png) |
+**Sprite sheets.** The Core Threads: the spool icon (32 x 32), the thread in the world and its trailing tail.
+
+| Core Thread | Spool | In the world | Tail | Note |
+| --- | --- | --- | --- | --- |
+| Imagination | [PNG](https://github.com/user-attachments/assets/82610dce-3f21-4447-ae0d-c3e9c57da46a) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/world_imagination.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_imagination_tail.png) | Spool replaces `imagination.png`; world and tail are the existing files |
+| Memory | [PNG](https://github.com/user-attachments/assets/3f94e2c0-b3ba-4fb0-ac2c-8101b1781ddd) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/world_memory.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_memory_tail.png) | Spool replaces `memory.png`; world and tail are the existing files |
+| Spirit | [PNG](https://github.com/user-attachments/assets/55d9e3fc-3064-4b46-9056-c0672831b3ac) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/world_spirit.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_spirit_tail.png) | Spool replaces `spirit.png`; world and tail are the existing files |
 
 Shared by all three: [highlight](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_highlight.png) and [shadow](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/shadow.png).
-
-#### Core Thread spools matched to the world threads *(proposed)*
-
-The spool icons (`imagination.png`, `memory.png`, `spirit.png`) are brighter and more saturated than the threads players collect in the world. These recolours give each spool its world thread's colours, so the icon and the thread read as the same thing. The thread tones take the world thread's light, mid and dark by perceived lightness (CIE L*), with a highlight made from the light and a deep tone made from the dark. The wooden spool is unchanged. The black outline becomes Deep Ink `#161C2E`, as on the world threads.
-
-![Core Thread spools matched to the world threads brand card](https://github.com/user-attachments/assets/d67d72fc-0660-4055-9823-137f0095f7bb)
-
-| Core Thread | World light | World mid | World dark |
-| --- | --- | --- | --- |
-| Imagination | `#EAC20C` | `#A29500` | `#836400` |
-| Memory | `#A1E517` | `#6FB713` | `#5C890F` |
-| Spirit | `#EA3333` | `#A3292C` | `#821D1F` |
-
-**Sprite sheets.** Each file has the same size as the original spool icon (32 x 32), so it can replace it directly.
-
-| Core Thread | Proposed spool | Current spool | Note |
-| --- | --- | --- | --- |
-| Imagination | [PNG](https://github.com/user-attachments/assets/82610dce-3f21-4447-ae0d-c3e9c57da46a) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/imagination.png) | Replaces `imagination.png` |
-| Memory | [PNG](https://github.com/user-attachments/assets/3f94e2c0-b3ba-4fb0-ac2c-8101b1781ddd) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/memory.png) | Replaces `memory.png` |
-| Spirit | [PNG](https://github.com/user-attachments/assets/55d9e3fc-3064-4b46-9056-c0672831b3ac) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/spirit.png) | Replaces `spirit.png` |
-
-File names stay the same as the originals. Tracked in [issue #3085](https://github.com/endlessm/threadbare/issues/3085).
 
 ### Loom Colourways *(proposed)*
 
@@ -251,7 +231,7 @@ Five rules hold across all of them:
 - **Bright heroes, muted enemies.** The StoryWeaver, allies and wildlife use bright, soft colours. Enemies use dusty, muted mid-tones. Keep this contrast so players can read a scene at a glance.
 - **Paler animals.** Animals (wildlife such as SpindleHops, WonderWings, CapyCorn and BobbleBleats) are 30% paler than regular creatures (characters and enemies). When an animal takes its colours from a creature, such as the InkDrinker colourways, lighten each colour 30% of the way towards white. For each of red, green and blue: new = old + (255 - old) x 0.3. For example, InkDrinker blue `#3691A6` becomes `#72B2C1` on an animal. Outlines (Deep Ink), eyes and fixed details such as the CapyCorn horn are not lightened.
 - **A white animal.** Every animal has a White colourway that matches the original BobbleBleats wool: white `#FFFFFF`, cream `#E8D5BA` and shade `#C9AC9F`. These are already animal colours, so they are not lightened again.
-- **The animal colour standard.** Every animal uses the same 18 colourways, set by BobbleBleats: seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus White, Grey, Brown-Pale and Brown-Dark. See [BobbleBleats, the animal colour standard](#bobblebleats-the-animal-colour-standard-proposed).
+- **The animal colour standard.** Every animal uses the same 18 colourways, set by BobbleBleats: seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus White, Grey, Brown-Pale and Brown-Dark. See [BobbleBleats, the animal colour standard](#bobblebleats).
 
 Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours and recoloured in the engine.
 
@@ -352,25 +332,9 @@ Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/g
 
 #### Storyvores
 
-![Storyvores brand card: five colourways](https://github.com/user-attachments/assets/bf6ed1ce-7931-4de0-9c45-0397143822b3)
-
-**Sprite sheets.** The Storyvores in their five colourways. Links open the files in the repo (main branch).
-
-| Colourway | Idle | Move | Attack |
-| --- | --- | --- | --- |
-| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_blue.png) |
-| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_green.png) |
-| Orange | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_orange.png) |
-| Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_red.png) |
-| Gray | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_gray.png) |
-
-Shared by both Storyvores: [exclamation mark](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/exclamation_mark.png) and [field of view](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/field_of_view.png).
-
-##### Storyvores in six colourways from the InkDrinkers *(proposed)*
-
 The Storyvores take the same six colourways, in the same order: **Blue, Green, Yellow, Red, Purple, Grey**. Where a Storyvore colourway did not match its InkDrinker counterpart, it is remapped to the InkDrinker colours: the Storyvore main `#326E79`, shade `#394B59` and light `#4F968E` take the InkDrinker main, shade and light, role for role (see the table above). Blue, Green and Red are remapped, Yellow replaces Orange, and Purple is new. Grey keeps the existing Storyvore gray, which is also the InkDrinker Grey. The mouth, teeth, cloth and the Deep Ink outline are unchanged.
 
-![Storyvores in six colourways from the InkDrinkers brand card](https://github.com/user-attachments/assets/4acf4d11-67f4-4f0b-96df-98fed9ba70e4)
+![Storyvores in six colourways from the InkDrinkers brand card](https://github.com/user-attachments/assets/e838533d-41be-483b-8a19-dd765795fade)
 
 ![Storyvores idle animation in six colourways](https://github.com/user-attachments/assets/4a26871a-5865-4e57-b80a-de8678447b76)
 
@@ -389,6 +353,8 @@ The Storyvores take the same six colourways, in the same order: **Blue, Green, Y
 
 File names follow the Storyvore pattern, `storyvore_<animation>_<colourway>.png`. The Storyvores - Lantern use the same colours and would follow the same change.
 
+Shared by both Storyvores: [exclamation mark](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/exclamation_mark.png) and [field of view](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/field_of_view.png).
+
 #### Storyvores - Lantern
 
 ![Storyvores - Lantern brand card: five colourways](https://github.com/user-attachments/assets/68ac4e6c-d628-4132-b5bc-cd131d45a992)
@@ -405,20 +371,6 @@ File names follow the Storyvore pattern, `storyvore_<animation>_<colourway>.png`
 
 #### InkDrinkers
 
-![InkDrinkers brand card: five colourways](https://github.com/user-attachments/assets/354799de-f965-452f-8826-c0d2f6e7e90a)
-
-**Sprite sheets.** The InkDrinkers in their five colourways. Links open the files in the repo (main branch).
-
-| Colourway | Idle | Move | Attack | Defeated |
-| --- | --- | --- | --- | --- |
-| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_blue.png) |
-| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_green.png) |
-| Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_yellow.png) |
-| Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_red.png) |
-| Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_purple.png) |
-
-##### InkDrinkers in six colourways *(proposed)*
-
 The enemy colourways now run in one order for both enemy families: **Blue, Green, Yellow, Red, Purple, Grey**. The InkDrinker colours are the source for both families. Grey is new for the InkDrinkers, taken from the Storyvores: the body colours are swapped role for role, main `#3691A6` to `#586C74`, shade `#386889` to `#3D4A58` and light `#5FC0BF` to `#7B898A`. Wings, eyes, ink and the Deep Ink outline are unchanged.
 
 | Colourway | Main | Shade | Light |
@@ -430,11 +382,11 @@ The enemy colourways now run in one order for both enemy families: **Blue, Green
 | Purple | `#7E70BB` | `#5F5479` | `#B691DB` |
 | Grey | `#586C74` | `#3D4A58` | `#7B898A` |
 
-![InkDrinkers in six colourways brand card](https://github.com/user-attachments/assets/139e1673-7ee6-4f65-8396-1706a7831791)
+![InkDrinkers in six colourways brand card](https://github.com/user-attachments/assets/da448aac-3320-4536-8492-d79652efebaa)
 
-![InkDrinkers idle animation in six colourways](https://github.com/user-attachments/assets/15893969-ae6c-4940-80e7-2dc0380949a2)
+![InkDrinkers idle animation in six colourways](https://github.com/user-attachments/assets/634f54e3-a131-4517-9d77-af9127ef3654)
 
-**Animation file:** [GIF](https://github.com/user-attachments/assets/15893969-ae6c-4940-80e7-2dc0380949a2)
+**Animation file:** [GIF](https://github.com/user-attachments/assets/634f54e3-a131-4517-9d77-af9127ef3654)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `inkdrinker_*.png` sheets (192 x 192 frames).
 
@@ -445,7 +397,7 @@ The enemy colourways now run in one order for both enemy families: **Blue, Green
 | Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_yellow.png) | Existing sheets, unchanged |
 | Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_red.png) | Existing sheets, unchanged |
 | Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_purple.png) | Existing sheets, unchanged |
-| Grey (proposed) | [PNG](https://github.com/user-attachments/assets/e6a15af5-1560-4759-ab4f-54ca4619ba25) | [PNG](https://github.com/user-attachments/assets/84b1aca7-89bd-44e8-8347-270071936438) | [PNG](https://github.com/user-attachments/assets/4655e7c6-577b-425c-81ef-d67a718a0da3) | [PNG](https://github.com/user-attachments/assets/b2ec07a1-0991-4dd6-bf55-36dc831ca9b9) | New, made from the blue sheets |
+| Grey | [PNG](https://github.com/user-attachments/assets/e6a15af5-1560-4759-ab4f-54ca4619ba25) | [PNG](https://github.com/user-attachments/assets/84b1aca7-89bd-44e8-8347-270071936438) | [PNG](https://github.com/user-attachments/assets/4655e7c6-577b-425c-81ef-d67a718a0da3) | [PNG](https://github.com/user-attachments/assets/b2ec07a1-0991-4dd6-bf55-36dc831ca9b9) | New, made from the blue sheets |
 
 File names follow the InkDrinker pattern, `inkdrinker_<animation>_<colourway>.png`, with Grey spelt `gray` as in the Storyvore files.
 
@@ -459,11 +411,11 @@ File names follow the InkDrinker pattern, `inkdrinker_<animation>_<colourway>.pn
 | --- | --- | --- | --- | --- |
 | Original | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_move.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_attack.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_defeat.png) |
 
-##### MemoryMoths in six colourways from the InkDrinkers *(proposed)*
+##### MemoryMoths in six colourways from the InkDrinkers
 
-The MemoryMoth recoloured into the six enemy colourways, in the order shared with the InkDrinkers and Storyvores: **Blue, Green, Yellow, Red, Purple, Grey**. Body, head and legs take each colourway's main, shade and light (see [InkDrinkers in six colourways](#inkdrinkers-in-six-colourways-proposed)). Fur and wings are soft tints of the same colourway. Antennae and muzzle take the InkDrinker eye yellows (`#E8D95D`, `#C7AC61`). The purple compound eye and the Deep Ink outline are unchanged. Grey is new: the Storyvore gray, main `#586C74`, shade `#3D4A58` and light `#7B898A`.
+The MemoryMoth recoloured into the six enemy colourways, in the order shared with the InkDrinkers and Storyvores: **Blue, Green, Yellow, Red, Purple, Grey**. Body, head and legs take each colourway's main, shade and light (see [InkDrinkers in six colourways](#inkdrinkers)). Fur and wings are soft tints of the same colourway. Antennae and muzzle take the InkDrinker eye yellows (`#E8D95D`, `#C7AC61`). The purple compound eye and the Deep Ink outline are unchanged. Grey is new: the Storyvore gray, main `#586C74`, shade `#3D4A58` and light `#7B898A`.
 
-![MemoryMoths in six colourways from the InkDrinkers brand card](https://github.com/user-attachments/assets/bfef741d-fb91-41ed-a5f2-b850f5e454a7)
+![MemoryMoths in six colourways from the InkDrinkers brand card](https://github.com/user-attachments/assets/f7981ec9-033a-42ba-9324-3e33fd6b5095)
 
 ![MemoryMoths idle animation in six colourways](https://github.com/user-attachments/assets/39a16085-e9f6-4958-ace4-79c14eb15386)
 
@@ -486,23 +438,9 @@ File names follow the InkDrinker pattern: `memorymoth_<animation>_<colourway>.pn
 
 #### SpindleHops
 
-![SpindleHops brand card: five colourways](https://github.com/user-attachments/assets/6d6b337b-8416-401d-b144-daf1391abb37)
+It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). Blue-Pale, Green-Pale, Yellow-Pale and Pink-Pale are the existing SpindleHops colourways, unchanged. The existing brown is retired. The fur takes each colourway's main, shade and light. White matches the original BobbleBleats wool.
 
-**Sprite sheets.** SpindleHops in its five game colourways ("bunny" in the files). Links open the files in the repo (main branch).
-
-| Colourway | Idle |
-| --- | --- |
-| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_blue.png) |
-| Brown | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_brown.png) |
-| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_green.png) |
-| Pink | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_pink.png) |
-| Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_yellow.png) |
-
-##### SpindleHops in the animal colour standard *(proposed)*
-
-It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats-the-animal-colour-standard-proposed): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). Blue-Pale, Green-Pale, Yellow-Pale and Pink-Pale are the existing SpindleHops colourways, unchanged. The existing brown is retired. The fur takes each colourway's main, shade and light. White is the White variant proposed earlier.
-
-![SpindleHops in the animal colour standard brand card](https://github.com/user-attachments/assets/63d547af-d24f-476c-84b7-80e53ab6b9aa)
+![SpindleHops in the animal colour standard brand card](https://github.com/user-attachments/assets/951c5e4d-3185-4472-ac42-b6d91ba3c36c)
 
 ![SpindleHops idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/b658254e-cd6d-4557-9de5-62d9bad8493d)
 
@@ -535,25 +473,9 @@ File names follow the pattern `bunny_idle_<colourway>.png`, for example `bunny_i
 
 #### WonderWings
 
-![WonderWings brand card: five colourways](https://github.com/user-attachments/assets/7798e7af-9a68-4900-b495-c5710d1ba890)
+It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). All 18 are new. The wings take each colourway's main, light and shade; Deep Ink outlines and the flowers in the flower loops are unchanged. The five existing colourways (blue, green, orange, pink and red) are brighter than the [paler animals rule](#character-and-creature-colours) allows, so this set replaces them.
 
-**Sprite sheets.** WonderWings in its five game colourways ("butterfly" in the files). Links open the files in the repo (main branch).
-
-| Colourway | Air loop | Flower loop 1 | Flower loop 2 |
-| --- | --- | --- | --- |
-| Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_air_loop_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_1_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_2_blue.png) |
-| Green | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_air_loop_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_1_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_2_green.png) |
-| Orange | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_air_loop_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_1_orange.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_2_orange.png) |
-| Pink | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_air_loop_pink.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_1_pink.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_2_pink.png) |
-| Red | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_air_loop_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_1_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/butterfly_flower_loop_2_red.png) |
-
-The flowers in the flower loops: [flower 1](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_1.png), [flower 2](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_2.png), [flower 3](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_3.png), [flower 4](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_4.png).
-
-##### WonderWings in the animal colour standard *(proposed)*
-
-It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats-the-animal-colour-standard-proposed): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). All 18 are new. The wings take each colourway's main, light and shade; Deep Ink outlines and the flowers in the flower loops are unchanged. The five existing colourways (blue, green, orange, pink and red) are brighter than the [paler animals rule](#character-and-creature-colours) allows, so this set would replace them.
-
-![WonderWings in the animal colour standard brand card](https://github.com/user-attachments/assets/0c04ab0d-5eef-405f-b924-bed4af2a0a3d)
+![WonderWings in the animal colour standard brand card](https://github.com/user-attachments/assets/b2d60e24-ee4f-48e7-975e-c46be502a6dc)
 
 ![WonderWings air loop in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/1a494c80-f74a-4eab-9531-5727fcbf78cf)
 
@@ -584,25 +506,13 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 
 File names follow the pattern `butterfly_<animation>_<colourway>.png`, for example `butterfly_air_loop_brown_pale.png`.
 
+The flowers in the flower loops: [flower 1](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_1.png), [flower 2](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_2.png), [flower 3](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_3.png), [flower 4](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_4.png).
+
 #### CapyCorn
 
-![CapyCorn brand card: five colourways](https://github.com/user-attachments/assets/92919a27-6e3e-4e8c-8b87-1abd951127f8)
+It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). Yellow-Dark, Pink-Dark, Grey and Brown-Dark are the existing CapyCorn colourways, unchanged. The existing light brown is retired. The body takes each colourway's main and shade, with a deep shade mixed 35% towards Deep Ink. The horn is unchanged. White matches the original BobbleBleats wool.
 
-**Sprite sheets.** CapyCorn in its five game colourways. Links open the files in the repo (main branch).
-
-| Colourway | Idle |
-| --- | --- |
-| Dark brown | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_dark_brown.png) |
-| Gray | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_gray.png) |
-| Light brown | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_light_brown.png) |
-| Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_purple.png) |
-| Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_yellow.png) |
-
-##### CapyCorn in the animal colour standard *(proposed)*
-
-It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats-the-animal-colour-standard-proposed): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). Yellow-Dark, Pink-Dark, Grey and Brown-Dark are the existing CapyCorn colourways, unchanged. The existing light brown is retired. The body takes each colourway's main and shade, with a deep shade mixed 35% towards Deep Ink. The horn is unchanged. White is the White variant proposed earlier.
-
-![CapyCorn in the animal colour standard brand card](https://github.com/user-attachments/assets/08e3812f-4bfa-445d-b686-03ed4425c82e)
+![CapyCorn in the animal colour standard brand card](https://github.com/user-attachments/assets/539cc415-9e6a-4b23-bc3f-b45ac7108493)
 
 ![CapyCorn idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/a58504bb-e78b-46b5-b6ba-aa1d23c1c2e3)
 
@@ -635,16 +545,6 @@ File names follow the pattern `capycorn_idle_<colourway>.png`, for example `capy
 
 #### BobbleBleats
 
-![BobbleBleats brand card](https://github.com/user-attachments/assets/d521383a-85f4-4d90-ac3f-65e897aeeec8)
-
-**Sprite sheets.** BobbleBleats as it is in the game ("sheep" in the files). Links open the files in the repo (main branch).
-
-| Colourway | Idle | Annoyed |
-| --- | --- | --- |
-| White (original) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/sheep/sheep_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/sheep/sheep_annoy.png) |
-
-##### BobbleBleats, the animal colour standard *(proposed)*
-
 BobbleBleats sets the colour standard for every animal. There are seven colour families, each with a Pale and a Dark, plus four neutrals.
 
 - **Pale:** Blue-Pale, Green-Pale, Yellow-Pale, Orange-Pale, Red-Pale, Pink-Pale, Purple-Pale.
@@ -653,7 +553,7 @@ BobbleBleats sets the colour standard for every animal. There are seven colour f
 
 Blue is the model pair: Blue-Pale is the SpindleHops blue and Blue-Dark is the InkDrinker blue, 30% paler. Orange, Red-Dark and Purple-Pale are new colours, made with the same lightness and saturation step as the Blue pair. Hops brown and Capy light brown are retired. The wool takes each colourway's main, shade and light. The face, eyes, legs and the red annoyed face are unchanged.
 
-![BobbleBleats animal colour standard brand card](https://github.com/user-attachments/assets/ecbd69d7-2266-4fe8-8584-bcb31aee0b05)
+![BobbleBleats animal colour standard brand card](https://github.com/user-attachments/assets/fab5084e-4785-4c5f-87fe-6738e0b6675a)
 
 ![BobbleBleats idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/ac760e4e-15f0-4a36-966f-91b10511e5b6)
 
@@ -744,3 +644,7 @@ Endless Orange (`#FF6B00`) is not used inside *Threadbare* artwork, so it stays 
 ---
 
 ← [Community and Governance](Community-and-Governance) | Back to: [Home](Home) →
+
+---
+
+Earlier versions of the creature and Core Thread sets, replaced by the sets above, are kept on the [Brand Archive](Brand-Archive) page.
