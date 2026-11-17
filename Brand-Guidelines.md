@@ -83,6 +83,8 @@ The logo animates on the title screen: the thread winds onto the spool and the n
 
 ![The Threadbare logo animation in all five logo colourways](https://github.com/user-attachments/assets/a16bc1da-3a79-40b0-9bc3-2f1ee8d21f4b)
 
+**Animation file:** [GIF](https://github.com/user-attachments/assets/a16bc1da-3a79-40b0-9bc3-2f1ee8d21f4b)
+
 Only Blue is in the game. The other four colourways are made from it by swapping the four spool flange colours exactly as in the logo files (see [Logo colourway colours](#logo-colourway-colours)); Needle Teal, the highlight, the thread and the outline are unchanged. They are ready if a colourway logo ever needs to move.
 
 | Colourway | Animation (GIF) | Sprite sheet (18 frames, 768 x 768) | Note |
@@ -94,6 +96,8 @@ Only Blue is in the game. The other four colourways are made from it by swapping
 | Yellow | [GIF](https://github.com/user-attachments/assets/9348e572-81eb-44f4-aed5-d7d1f0ec44b6) | [PNG](https://github.com/user-attachments/assets/80e952d0-fc60-4771-aea8-885071572b52) | Made from the Blue sheet |
 
 ![The Threadbare logo animation, Blue (primary)](https://github.com/user-attachments/assets/a80aa74b-cac9-41dc-b478-31fef16b2971)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/a80aa74b-cac9-41dc-b478-31fef16b2971)
 
 ## Colour
 
@@ -197,6 +201,8 @@ Recolourable assets in the game share the same five colour pairs. The StoryWeave
 ![Eternal Loom brand card: the five Loom Colourways](https://github.com/user-attachments/assets/6fd18a2b-d6b9-4bd7-b383-2a430faaafe5)
 
 ![The Eternal Loom animation in its five colourways](https://github.com/user-attachments/assets/53d9c2f2-f4e6-43f8-bd0e-50091931de60)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/53d9c2f2-f4e6-43f8-bd0e-50091931de60)
 
 **Sprite sheets.** The Eternal Loom in its five colourways (320 x 256 frames, 12 frames each). Links open the files in the repo (main branch).
 
@@ -406,6 +412,8 @@ The MemoryMoth recoloured into the five InkDrinker colourways, so the two enemy 
 
 ![MemoryMoths idle animation in the five InkDrinker colourways](https://github.com/user-attachments/assets/27dcfdc2-ad9e-453f-80fc-bfbc3f83b9eb)
 
+**Animation file:** [GIF](https://github.com/user-attachments/assets/27dcfdc2-ad9e-453f-80fc-bfbc3f83b9eb)
+
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `mothsache_*.png` sheets (192 x 192 frames), so it can replace them directly.
 
 | Colourway | Idle (7 frames) | Move (6 frames) | Attack (8 frames) | Defeat (10 frames) |
@@ -441,6 +449,8 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 ![SpindleHops in the animal colour standard brand card](https://github.com/user-attachments/assets/63d547af-d24f-476c-84b7-80e53ab6b9aa)
 
 ![SpindleHops idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/b658254e-cd6d-4557-9de5-62d9bad8493d)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/b658254e-cd6d-4557-9de5-62d9bad8493d)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `bunny_idle_*.png` sheets (128 x 128 frames), so it can sit beside them or replace them directly.
 
@@ -491,6 +501,8 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 
 ![WonderWings air loop in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/1a494c80-f74a-4eab-9531-5727fcbf78cf)
 
+**Animation file:** [GIF](https://github.com/user-attachments/assets/1a494c80-f74a-4eab-9531-5727fcbf78cf)
+
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `butterfly_*.png` sheets (192 x 192 frames for the air loop, 128 x 128 for the flower loops), so it can sit beside them or replace them directly.
 
 | Colourway | Air loop (88 frames) | Flower loop 1 (4 frames) | Flower loop 2 (55 frames) |
@@ -537,6 +549,8 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 ![CapyCorn in the animal colour standard brand card](https://github.com/user-attachments/assets/08e3812f-4bfa-445d-b686-03ed4425c82e)
 
 ![CapyCorn idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/a58504bb-e78b-46b5-b6ba-aa1d23c1c2e3)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/a58504bb-e78b-46b5-b6ba-aa1d23c1c2e3)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `capycorn_idle_*.png` sheets (128 x 128 frames), so it can sit beside them or replace them directly.
 
@@ -586,6 +600,8 @@ Blue is the model pair: Blue-Pale is the SpindleHops blue and Blue-Dark is the I
 ![BobbleBleats animal colour standard brand card](https://github.com/user-attachments/assets/ecbd69d7-2266-4fe8-8584-bcb31aee0b05)
 
 ![BobbleBleats idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/ac760e4e-15f0-4a36-966f-91b10511e5b6)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/ac760e4e-15f0-4a36-966f-91b10511e5b6)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `sheep_idle.png` and `sheep_annoy.png` sheets (128 x 128 frames), so it can sit beside them.
 
