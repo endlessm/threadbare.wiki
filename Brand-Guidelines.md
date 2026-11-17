@@ -134,12 +134,13 @@ The Void is Deep Ink `#161C2E` with small light stars, always with a stitched or
 
 These cards record the colours of every character, enemy and creature in the LoreQuests, measured from the sprite sheets in the repo (main branch, 17 November 2026). Each card shows every colour variant of an asset, its five main colours and their share of the sprite, and the colours all its variants share. Use them when you recolour an asset, make a new variant, or draw a character outside the game.
 
-Four rules hold across all of them:
+Five rules hold across all of them:
 
 - **Deep Ink outlines.** Every sprite is outlined in Deep Ink `#161C2E`. It is left out of the percentages so it does not swamp them.
 - **Three-colour cel shading.** Each shape has a main colour, a light and a shade (see the [Visual Style Guide](Visual-Style-Guide)).
 - **Bright heroes, muted enemies.** The StoryWeaver, allies and wildlife use bright, soft colours. Enemies use dusty, muted mid-tones. Keep this contrast so players can read a scene at a glance.
 - **Paler animals.** Animals (wildlife such as SpindleHops, WonderWings, CapyCorn and BobbleBleats) are 30% paler than regular creatures (characters and enemies). When an animal takes its colours from a creature, such as the InkDrinker colourways, lighten each colour 30% of the way towards white. For each of red, green and blue: new = old + (255 - old) x 0.3. For example, InkDrinker blue `#3691A6` becomes `#72B2C1` on an animal. Outlines (Deep Ink), eyes and fixed details such as the CapyCorn horn are not lightened.
+- **A white animal.** Every animal has a White colourway that matches the original BobbleBleats wool: white `#FFFFFF`, cream `#E8D5BA` and shade `#C9AC9F`. These are already animal colours, so they are not lightened again.
 
 Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours and recoloured in the engine.
 
@@ -219,12 +220,13 @@ File names follow the InkDrinker pattern: `memorymoth_<animation>_<colourway>.pn
 
 ##### SpindleHops in the CapyCorn colourways *(proposed)*
 
-Five new colourways that match the CapyCorn exactly, added alongside the existing five, which stay as they are. Main and shade use the CapyCorn colours; the light is the CapyCorn main made 30% paler. CapyCorn colours are already animal colours, so they are not lightened again.
+Five new colourways that match the CapyCorn exactly, added alongside the existing five, which stay as they are. Main and shade use the CapyCorn colours; the light is the CapyCorn main made 30% paler. CapyCorn colours are already animal colours, so they are not lightened again. **White:** a sixth new variant matching the original BobbleBleats wool exactly (white `#FFFFFF`, with stripes in the wool shade `#C9AC9F`), so every animal has a white variant.
 
-![SpindleHops with CapyCorn colourways brand card](https://github.com/user-attachments/assets/57f80b73-4bb8-4ccb-ac75-a8b9e914f9ae)
+![SpindleHops with White and CapyCorn colourways brand card](https://github.com/user-attachments/assets/d9b11f8f-4ffb-40c9-b64a-f41daf20cd7c)
 
 | Colourway | Idle (14 frames) |
 | --- | --- |
+| White | [PNG](https://github.com/user-attachments/assets/57ddc786-066f-4720-89c2-cad42385971b) |
 | Capy dark brown | [PNG](https://github.com/user-attachments/assets/e7db7537-4bf7-4671-b009-20ff5b3da1b9) |
 | Capy gray | [PNG](https://github.com/user-attachments/assets/099c30db-6362-4f84-9d28-72474bf66ff3) |
 | Capy light brown | [PNG](https://github.com/user-attachments/assets/6e9236c9-5edc-4568-938e-b8c211f2d284) |
@@ -241,12 +243,13 @@ Five new colourways that match the CapyCorn exactly, added alongside the existin
 
 ##### CapyCorn in the InkDrinker colourways *(proposed)*
 
-Five new colourways in the InkDrinker colours, made 30% paler under the [paler animals rule](#character-and-creature-colours), added alongside the existing five, which stay as they are. Main and shade take the InkDrinker body colours, with a deeper shade made from the same colour. The rainbow horn is unchanged.
+Five new colourways in the InkDrinker colours, made 30% paler under the [paler animals rule](#character-and-creature-colours), added alongside the existing five, which stay as they are. Main and shade take the InkDrinker body colours, with a deeper shade made from the same colour. The rainbow horn is unchanged. **White:** a new variant matching the original BobbleBleats wool exactly (white `#FFFFFF`, cream `#E8D5BA`, shade `#C9AC9F`), so every animal has a white variant.
 
-![CapyCorn with InkDrinker colourways brand card](https://github.com/user-attachments/assets/411ca981-68ac-4c3a-84be-a9890fd8f950)
+![CapyCorn with White and InkDrinker colourways brand card](https://github.com/user-attachments/assets/a2fdc50d-013d-4978-8192-a6e40b25030d)
 
 | Colourway | Idle (11 frames) |
 | --- | --- |
+| White | [PNG](https://github.com/user-attachments/assets/0547a891-6d7f-497a-be13-ac5863d815a9) |
 | Ink blue | [PNG](https://github.com/user-attachments/assets/d7e36165-4fb9-4ec5-9a3f-c88d41ce7856) |
 | Ink green | [PNG](https://github.com/user-attachments/assets/5bdbcdf2-7856-4843-b048-4553ca3858e2) |
 | Ink purple | [PNG](https://github.com/user-attachments/assets/055efa3f-c2e9-486f-b83f-79272d7f7078) |
@@ -261,7 +264,7 @@ Five new colourways in the InkDrinker colours, made 30% paler under the [paler a
 
 Five new colourways that match the CapyCorn exactly, added alongside the original white wool, which stays as it is. The wool's main and shade use the CapyCorn colours; its highlight is the CapyCorn main made 30% paler. The face, eyes, legs and the red annoyed face are unchanged.
 
-![BobbleBleats with CapyCorn colourways brand card](https://github.com/user-attachments/assets/d8097c4a-7b74-4a9f-8d78-7f5435895490)
+![BobbleBleats with CapyCorn colourways brand card](https://github.com/user-attachments/assets/e9725bd4-d143-4da1-8aef-b1230b6ec2a3)
 
 | Colourway | Idle (29 frames) | Annoyed (12 frames) |
 | --- | --- | --- |
@@ -275,7 +278,7 @@ Five new colourways that match the CapyCorn exactly, added alongside the origina
 
 ![CapyCorn in the InkDrinker colourways, and SpindleHops and BobbleBleats in the CapyCorn colourways, animated](https://github.com/user-attachments/assets/0bda7b73-b9b1-4c48-9045-eb7c44f1d25f)
 
-**About the files.** Every sheet has the same size and frame layout as the original it was made from (128 x 128 frames), so it can sit beside the existing sheets. New files add a prefix before the colourway so they never clash with existing names: `ink_` for the InkDrinker colourways (for example `capycorn_idle_ink_blue.png`) and `capy_` for the CapyCorn colourways (for example `bunny_idle_capy_gray.png`).
+**About the files.** Every sheet has the same size and frame layout as the original it was made from (128 x 128 frames), so it can sit beside the existing sheets. The White variants use the plain colour name (`bunny_idle_white.png`, `capycorn_idle_white.png`), like the existing colourways. Other new files add a prefix before the colourway so they never clash with existing names: `ink_` for the InkDrinker colourways (for example `capycorn_idle_ink_blue.png`) and `capy_` for the CapyCorn colourways (for example `bunny_idle_capy_gray.png`).
 
 ## Typography
 
