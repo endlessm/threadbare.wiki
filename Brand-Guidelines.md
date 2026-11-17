@@ -129,17 +129,13 @@ Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours
 
 ### Allies and characters
 
+#### Elders
+
+![Elders brand card: two robed Elders and the juggling Elder in seven colourways](https://github.com/user-attachments/assets/dd27c0a8-6bef-4ec6-9a12-fcd918e32641)
+
 #### KnitWitches
 
 ![KnitWitches brand card: five colourways](https://github.com/user-attachments/assets/8b4d3acd-5460-4e66-bafe-c4c1fdd568fd)
-
-#### Frays End Elders
-
-![Frays End Elders brand card](https://github.com/user-attachments/assets/71fc163c-ef86-46a9-8b73-3dcf0cc1b0dd)
-
-#### The Juggling Elder
-
-![The Juggling Elder brand card: seven robe colourways](https://github.com/user-attachments/assets/78c453a2-ff7b-4637-8c8d-0ea7a2ff774d)
 
 #### Moss MothBane
 
@@ -149,9 +145,9 @@ Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours
 
 ![The Musician brand card](https://github.com/user-attachments/assets/2d6a0e1f-5ecf-44d5-890a-1089dda7fd93)
 
-#### Girl with a button
+#### Bree ButtonBoon
 
-![Girl with a button brand card](https://github.com/user-attachments/assets/70a3ab8e-9a09-4926-b412-ce05fbd86be2)
+![Bree ButtonBoon brand card](https://github.com/user-attachments/assets/41fadf69-73ba-4d88-ae53-6f09120b3937)
 
 #### The Frays End cat
 
@@ -163,9 +159,9 @@ Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours
 
 ![StoryVores brand card: five colourways](https://github.com/user-attachments/assets/16a3503c-8454-4bfe-9954-c25d0ee15b3b)
 
-#### StoryVores, lantern-carrying
+#### Storyvores - Lantern
 
-![Lantern-carrying StoryVores brand card: five colourways](https://github.com/user-attachments/assets/8c2d8bba-d71d-4979-80e7-839533b4b25a)
+![Storyvores - Lantern brand card: five colourways](https://github.com/user-attachments/assets/e0b3f1ba-d5fe-4f89-a5c0-50402e6fbcd5)
 
 #### InkDrinkers
 
