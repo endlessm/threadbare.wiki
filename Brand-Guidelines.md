@@ -141,7 +141,7 @@ The spool icons (`imagination.png`, `memory.png`, `spirit.png`) are brighter and
 | Memory | [PNG](https://github.com/user-attachments/assets/3f94e2c0-b3ba-4fb0-ac2c-8101b1781ddd) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/memory.png) | Replaces `memory.png` |
 | Spirit | [PNG](https://github.com/user-attachments/assets/55d9e3fc-3064-4b46-9056-c0672831b3ac) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/spirit.png) | Replaces `spirit.png` |
 
-File names stay the same as the originals.
+File names stay the same as the originals. Tracked in [issue #3085](https://github.com/endlessm/threadbare/issues/3085).
 
 ### Loom Colourways *(proposed)*
 
