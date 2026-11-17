@@ -77,6 +77,24 @@ The blue files live in the game repo ([`assets/first_party/logo`](https://github
 - **Use only the five colourways.** Do not make new ones or recolour the spool by hand.
 - **Do not** stretch, rotate, recolour the thread, add shadows or glows, swap the wordmark for a font, or separate the needle from the spool.
 
+### Logo animation
+
+The logo animates on the title screen: the thread winds onto the spool and the needle stitches the wordmark. It is a sprite sheet, `assets/first_party/logo/threadbare-logo-animation.png` (with its Aseprite source, `threadbare-logo-animation.aseprite`), played by `scenes/menus/title/components/logos/threadbare_logo_animation.tres`: 18 frames of 768 x 768 at 10 frames a second, with the last frame held for half a second, played once. The GIFs here loop so it can be watched.
+
+![The Threadbare logo animation in all five logo colourways](https://github.com/user-attachments/assets/a16bc1da-3a79-40b0-9bc3-2f1ee8d21f4b)
+
+Only Blue is in the game. The other four colourways are made from it by swapping the four spool flange colours exactly as in the logo files (see [Logo colourway colours](#logo-colourway-colours)); Needle Teal, the highlight, the thread and the outline are unchanged. They are ready if a colourway logo ever needs to move.
+
+| Colourway | Animation (GIF) | Sprite sheet (18 frames, 768 x 768) | Note |
+| --- | --- | --- | --- |
+| Blue (primary) | [GIF](https://github.com/user-attachments/assets/a80aa74b-cac9-41dc-b478-31fef16b2971) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/logo/threadbare-logo-animation.png) | Existing sheet, unchanged (`threadbare-logo-animation.png`) |
+| Purple | [GIF](https://github.com/user-attachments/assets/bde14049-e4be-47fd-8250-02f3a27f22b9) | [PNG](https://github.com/user-attachments/assets/8fd4f6f0-650c-4f67-aa09-9840b9445882) | Made from the Blue sheet |
+| Green | [GIF](https://github.com/user-attachments/assets/d59ba690-498e-4892-a293-a8594e4b378d) | [PNG](https://github.com/user-attachments/assets/fd02ccfb-1a4c-44d3-8a64-3272ae758862) | Made from the Blue sheet |
+| Red | [GIF](https://github.com/user-attachments/assets/53ee35a2-9ebc-460c-a2d6-f72045a0a176) | [PNG](https://github.com/user-attachments/assets/2a59006d-de7a-4fa2-90ba-de302cdb244e) | Made from the Blue sheet |
+| Yellow | [GIF](https://github.com/user-attachments/assets/9348e572-81eb-44f4-aed5-d7d1f0ec44b6) | [PNG](https://github.com/user-attachments/assets/80e952d0-fc60-4771-aea8-885071572b52) | Made from the Blue sheet |
+
+![The Threadbare logo animation, Blue (primary)](https://github.com/user-attachments/assets/a80aa74b-cac9-41dc-b478-31fef16b2971)
+
 ## Colour
 
 ### Primary colour (confirmed)
