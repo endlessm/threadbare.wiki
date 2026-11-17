@@ -12,7 +12,7 @@
 | **Found** | Wherever books are kept, read or left unfinished |
 | **Feeds on** | Finished stories, read one line at a time |
 | **Leaves behind** | WormHoles, known to Threadlings as plot holes |
-| **Sacred Element** | Imagination (proposed) |
+| **Core Thread** | Imagination (proposed) |
 | **Associated with** | [[The EverLasting Library]], [[Page PaperPleat]], [[Figment FarFetched]], [[The Remnant Realms]], [[The Allegory Abyss]], [[StoryQuests]] |
 | **Credit** | Sean Kelly, IntoFilm - www.intofilm.org |
 
@@ -117,7 +117,7 @@ Open threads to settle as the entry firms up:
 - **BookWorms and world travel.** BookWorms link book to book, anywhere there are books, and specialise in linking libraries. In the [[Threadbare Plot]], the BookWorm of the Lost Library carries the StoryWeaver back to the EverLasting Library in Act Two, and in Act Three the BookWorm beneath the EverLasting Library carries them home from the Observatory of the Obscure, whose shelves still hold the books of the University of the Unseen. There are no Grand BookWorms: every grown BookWorm can do this.
 - **The BookWorm beneath the EverLasting Library** needs a name. Candidates: *Marginalia*, *Errata*, *Quarto*.
 - **The StoryWeaver's companion BookWorm** needs a name. Candidates: *Spectacle*, *Dog-Ear*, *Pip* (for the full stop it hatched from).
-- **Sacred Element and patron.** Imagination is proposed, as every WormHole opens onto a world someone imagined. A link to [[If]] or to [[Muse]], Keeper of the StoryQuests, is worth considering.
+- **Core Thread and patron.** Imagination is proposed, as every WormHole opens onto a world someone imagined. A link to [[If]] or to [[Muse]], Keeper of the StoryQuests, is worth considering.
 - **The world within a book** may need its own term.
 
 ---
