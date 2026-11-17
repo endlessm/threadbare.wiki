@@ -1,4 +1,4 @@
-# 🎮 Core Thread 2 - Playing the Game
+# 🎮 Founding Fabric Two - Playing the Game
 
 Threadbare is currently in **pre-alpha**. 
 New content is published in the game almost daily - this content is created and deployed by our team at Endless Access, and contributors all over the world. 
