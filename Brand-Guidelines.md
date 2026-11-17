@@ -1,3 +1,4 @@
+
 # *Threadbare* Brand Guidelines
 
 > [!NOTE]
@@ -260,29 +261,36 @@ Five new colourways in the InkDrinker colours, made 30% paler under the [paler a
 
 ![BobbleBleats brand card](https://github.com/user-attachments/assets/d521383a-85f4-4d90-ac3f-65e897aeeec8)
 
-##### BobbleBleats in every animal colourway *(proposed)*
+##### BobbleBleats, the animal colour standard *(proposed)*
 
-BobbleBleats comes in every colourway the other animals have, added alongside the original White wool, which stays as it is: the five SpindleHops colourways (Hops), the five CapyCorn colourways (Capy) and the five InkDrinker colourways, 30% paler as on CapyCorn (Ink). The wool takes each colourway's main, shade and light. SpindleHops and CapyCorn colours are already animal colours, so they are not lightened again; the CapyCorn light is its main made 30% paler. The face, eyes, legs and the red annoyed face are unchanged.
+BobbleBleats sets the colour standard for every animal. There are seven colour families, each with a Pale and a Dark, plus two neutrals.
 
-![BobbleBleats in every animal colourway brand card, grouped by colour family](https://github.com/user-attachments/assets/5fe10ef6-6308-4120-b8d9-b8f7af2a44b7)
+- **Pale:** Blue-Pale, Green-Pale, Yellow-Pale, Brown-Pale, Pink-Pale, Red-Pale, Purple-Pale.
+- **Dark:** Blue-Dark, Green-Dark, Yellow-Dark, Brown-Dark, Pink-Dark, Red-Dark, Purple-Dark.
+- **Neutral:** White (the original wool) and Grey.
 
-| Colourway | Idle (29 frames) | Annoyed (12 frames) |
-| --- | --- | --- |
-| Hops blue | [PNG](https://github.com/user-attachments/assets/9421be77-a06c-4cba-9187-fa79a66547e7) | [PNG](https://github.com/user-attachments/assets/9cfee520-e910-4654-8a8a-bcb1214952f8) |
-| Hops brown | [PNG](https://github.com/user-attachments/assets/774c226a-82e4-4fa6-9e63-6c3fb5aea4fa) | [PNG](https://github.com/user-attachments/assets/3bfc0aa6-1c02-4a6a-9a57-498795cdb031) |
-| Hops green | [PNG](https://github.com/user-attachments/assets/6c484b44-5b99-4c78-85c3-3229b3d3ba6a) | [PNG](https://github.com/user-attachments/assets/ce9daa91-423d-4c9c-b75d-67f65ea56aeb) |
-| Hops pink | [PNG](https://github.com/user-attachments/assets/64ca7802-caee-4d71-a1ca-131eca961e2b) | [PNG](https://github.com/user-attachments/assets/7fc253c4-7654-4178-ad82-e92bbc6a8f37) |
-| Hops yellow | [PNG](https://github.com/user-attachments/assets/af685b5b-54a3-49d4-b7f6-962c67109596) | [PNG](https://github.com/user-attachments/assets/2ceb6cb1-fe8a-49fb-bf02-1f2997ef7063) |
-| Capy dark brown | [PNG](https://github.com/user-attachments/assets/bd12f9ca-40fe-443d-80d0-8b304accd850) | [PNG](https://github.com/user-attachments/assets/aba37f70-aaea-405f-8ffd-bbe9209ace48) |
-| Capy gray | [PNG](https://github.com/user-attachments/assets/9ad8a68a-b520-4510-b0bf-e62d90faa92b) | [PNG](https://github.com/user-attachments/assets/eca58cd2-5da8-495a-8e35-a42e7adc8d28) |
-| Capy light brown | [PNG](https://github.com/user-attachments/assets/bc151758-96e9-434d-a0c8-b1939c831362) | [PNG](https://github.com/user-attachments/assets/d4a4515c-98ba-44a2-a9ae-8350a367c387) |
-| Capy purple | [PNG](https://github.com/user-attachments/assets/408a46e6-f68e-4c29-8457-5450695bf520) | [PNG](https://github.com/user-attachments/assets/00b67fc0-2328-40e3-ad82-1031a85c65c3) |
-| Capy yellow | [PNG](https://github.com/user-attachments/assets/213bf34b-d252-42f3-838d-7f4307171bb1) | [PNG](https://github.com/user-attachments/assets/b5e1675a-6acc-4fc7-983b-0d8507d564fe) |
-| Ink blue | [PNG](https://github.com/user-attachments/assets/9047133e-fdf9-4e47-b1b4-ec6d7cd97919) | [PNG](https://github.com/user-attachments/assets/23efa537-7216-4421-ad8e-fb8734fe7c6a) |
-| Ink green | [PNG](https://github.com/user-attachments/assets/6906d8f8-f0f1-48d2-9026-bf76cf65ad44) | [PNG](https://github.com/user-attachments/assets/a487bad1-a90f-4051-8ec7-1439a1366336) |
-| Ink purple | [PNG](https://github.com/user-attachments/assets/17c2b88d-155b-4da0-9464-2be3a0da191d) | [PNG](https://github.com/user-attachments/assets/c2a3b39e-0fa4-4989-af84-847fffa10f29) |
-| Ink red | [PNG](https://github.com/user-attachments/assets/3dd60234-7365-4553-a45d-d67d9d074029) | [PNG](https://github.com/user-attachments/assets/c44b0ee8-aaf2-453f-8b09-e467c96396b6) |
-| Ink yellow | [PNG](https://github.com/user-attachments/assets/9f678401-88ec-4f08-9218-7c15ff4b7dd4) | [PNG](https://github.com/user-attachments/assets/cc278bb0-02e2-404d-83fd-957099b0c515) |
+Blue is the model pair: Blue-Pale is the SpindleHops blue and Blue-Dark is the InkDrinker blue, 30% paler. Red-Dark and Purple-Pale are new colours, made with the same lightness and saturation step as the Blue pair. Hops brown and Capy light brown are retired. The wool takes each colourway's main, shade and light. The face, eyes, legs and the red annoyed face are unchanged.
+
+![BobbleBleats animal colour standard brand card](https://github.com/user-attachments/assets/b9329327-e24d-4ef7-83a0-9194779a902d)
+
+| Colourway | Made from | Idle (29 frames) | Annoyed (12 frames) |
+| --- | --- | --- | --- |
+| Blue-Pale | Hops blue | [PNG](https://github.com/user-attachments/assets/9421be77-a06c-4cba-9187-fa79a66547e7) | [PNG](https://github.com/user-attachments/assets/9cfee520-e910-4654-8a8a-bcb1214952f8) |
+| Green-Pale | Hops green | [PNG](https://github.com/user-attachments/assets/6c484b44-5b99-4c78-85c3-3229b3d3ba6a) | [PNG](https://github.com/user-attachments/assets/ce9daa91-423d-4c9c-b75d-67f65ea56aeb) |
+| Yellow-Pale | Hops yellow | [PNG](https://github.com/user-attachments/assets/af685b5b-54a3-49d4-b7f6-962c67109596) | [PNG](https://github.com/user-attachments/assets/2ceb6cb1-fe8a-49fb-bf02-1f2997ef7063) |
+| Brown-Pale | Ink yellow | [PNG](https://github.com/user-attachments/assets/9f678401-88ec-4f08-9218-7c15ff4b7dd4) | [PNG](https://github.com/user-attachments/assets/cc278bb0-02e2-404d-83fd-957099b0c515) |
+| Pink-Pale | Hops pink | [PNG](https://github.com/user-attachments/assets/64ca7802-caee-4d71-a1ca-131eca961e2b) | [PNG](https://github.com/user-attachments/assets/7fc253c4-7654-4178-ad82-e92bbc6a8f37) |
+| Red-Pale | Ink red | [PNG](https://github.com/user-attachments/assets/3dd60234-7365-4553-a45d-d67d9d074029) | [PNG](https://github.com/user-attachments/assets/c44b0ee8-aaf2-453f-8b09-e467c96396b6) |
+| Purple-Pale | New | [PNG](https://github.com/user-attachments/assets/45ba0775-47bb-4f06-b13a-5d816b78547a) | [PNG](https://github.com/user-attachments/assets/9853d49a-fb74-408c-84a6-d5b716a3cb9e) |
+| Blue-Dark | Ink blue | [PNG](https://github.com/user-attachments/assets/9047133e-fdf9-4e47-b1b4-ec6d7cd97919) | [PNG](https://github.com/user-attachments/assets/23efa537-7216-4421-ad8e-fb8734fe7c6a) |
+| Green-Dark | Ink green | [PNG](https://github.com/user-attachments/assets/6906d8f8-f0f1-48d2-9026-bf76cf65ad44) | [PNG](https://github.com/user-attachments/assets/a487bad1-a90f-4051-8ec7-1439a1366336) |
+| Yellow-Dark | Capy yellow | [PNG](https://github.com/user-attachments/assets/213bf34b-d252-42f3-838d-7f4307171bb1) | [PNG](https://github.com/user-attachments/assets/b5e1675a-6acc-4fc7-983b-0d8507d564fe) |
+| Brown-Dark | Capy dark brown | [PNG](https://github.com/user-attachments/assets/bd12f9ca-40fe-443d-80d0-8b304accd850) | [PNG](https://github.com/user-attachments/assets/aba37f70-aaea-405f-8ffd-bbe9209ace48) |
+| Pink-Dark | Capy purple | [PNG](https://github.com/user-attachments/assets/408a46e6-f68e-4c29-8457-5450695bf520) | [PNG](https://github.com/user-attachments/assets/00b67fc0-2328-40e3-ad82-1031a85c65c3) |
+| Red-Dark | New | [PNG](https://github.com/user-attachments/assets/2fbabc69-0768-43f7-9b63-7792c4cce0ab) | [PNG](https://github.com/user-attachments/assets/4c2da646-7944-4b68-9fe4-6207aa79dc4f) |
+| Purple-Dark | Ink purple | [PNG](https://github.com/user-attachments/assets/17c2b88d-155b-4da0-9464-2be3a0da191d) | [PNG](https://github.com/user-attachments/assets/c2a3b39e-0fa4-4989-af84-847fffa10f29) |
+| Grey | Capy gray | [PNG](https://github.com/user-attachments/assets/9ad8a68a-b520-4510-b0bf-e62d90faa92b) | [PNG](https://github.com/user-attachments/assets/eca58cd2-5da8-495a-8e35-a42e7adc8d28) |
+| White | Original wool | Existing sheet | Existing sheet |
 
 **All three in motion.** Top: CapyCorn in the InkDrinker colourways (30% paler). Middle and bottom: SpindleHops and BobbleBleats in the CapyCorn colourways.
 
