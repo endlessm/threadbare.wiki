@@ -226,6 +226,8 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 
 ![SpindleHops in the animal colour standard brand card](https://github.com/user-attachments/assets/63d547af-d24f-476c-84b7-80e53ab6b9aa)
 
+**Sprite sheets.** Each sheet has the same size and frame layout as the original `bunny_idle_*.png` sheets (128 x 128 frames), so it can sit beside them or replace them directly.
+
 | Colourway | Idle (14 frames) |
 | --- | --- |
 | Blue-Pale | Existing sheet, unchanged (`bunny_idle_blue.png`) |
@@ -247,6 +249,8 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 | Brown-Pale | [PNG](https://github.com/user-attachments/assets/aeaf8bf8-c047-4f9a-ab3b-77b64b6b551c) |
 | Brown-Dark | [PNG](https://github.com/user-attachments/assets/7a3ab06a-7c69-42ee-aec4-dfc75e48c1eb) |
 
+File names follow the pattern `bunny_idle_<colourway>.png`, for example `bunny_idle_orange_pale.png`.
+
 #### WonderWings
 
 ![WonderWings brand card: five colourways](https://github.com/user-attachments/assets/7798e7af-9a68-4900-b495-c5710d1ba890)
@@ -256,6 +260,8 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats-the-animal-colour-standard-proposed): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). All 18 are new. The wings take each colourway's main, light and shade; Deep Ink outlines and the flowers in the flower loops are unchanged. The five existing colourways (blue, green, orange, pink and red) are brighter than the [paler animals rule](#character-and-creature-colours) allows, so this set would replace them.
 
 ![WonderWings in the animal colour standard brand card](https://github.com/user-attachments/assets/0c04ab0d-5eef-405f-b924-bed4af2a0a3d)
+
+**Sprite sheets.** Each sheet has the same size and frame layout as the original `butterfly_*.png` sheets (192 x 192 frames for the air loop, 128 x 128 for the flower loops), so it can sit beside them or replace them directly.
 
 | Colourway | Air loop (88 frames) | Flower loop 1 (4 frames) | Flower loop 2 (55 frames) |
 | --- | --- | --- | --- |
@@ -278,6 +284,8 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 | Brown-Pale | [PNG](https://github.com/user-attachments/assets/18af337f-4e0e-4ca2-8ca5-7910bcee9f9b) | [PNG](https://github.com/user-attachments/assets/012ebcb6-b4c0-485c-8a52-d77ab300a0b4) | [PNG](https://github.com/user-attachments/assets/973bfa82-5d0c-402d-a4db-2e9f2fa12ecb) |
 | Brown-Dark | [PNG](https://github.com/user-attachments/assets/80980bba-5ee4-400d-a883-7fa605d1d284) | [PNG](https://github.com/user-attachments/assets/f6dd7b82-4b28-4355-97f2-692f76345b97) | [PNG](https://github.com/user-attachments/assets/c6c97c47-0ec1-436f-a4cf-59ce9abfa0fe) |
 
+File names follow the pattern `butterfly_<animation>_<colourway>.png`, for example `butterfly_air_loop_brown_pale.png`.
+
 #### CapyCorn
 
 ![CapyCorn brand card: five colourways](https://github.com/user-attachments/assets/92919a27-6e3e-4e8c-8b87-1abd951127f8)
@@ -287,6 +295,8 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats-the-animal-colour-standard-proposed): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). Yellow-Dark, Pink-Dark, Grey and Brown-Dark are the existing CapyCorn colourways, unchanged. The existing light brown is retired. The body takes each colourway's main and shade, with a deep shade mixed 35% towards Deep Ink. The horn is unchanged. White is the White variant proposed earlier.
 
 ![CapyCorn in the animal colour standard brand card](https://github.com/user-attachments/assets/08e3812f-4bfa-445d-b686-03ed4425c82e)
+
+**Sprite sheets.** Each sheet has the same size and frame layout as the original `capycorn_idle_*.png` sheets (128 x 128 frames), so it can sit beside them or replace them directly.
 
 | Colourway | Idle (11 frames) |
 | --- | --- |
@@ -309,6 +319,8 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 | Brown-Pale | [PNG](https://github.com/user-attachments/assets/db8d0a0e-922a-4328-9957-78d417d54470) |
 | Brown-Dark | Existing sheet, unchanged (`capycorn_idle_dark_brown.png`) |
 
+File names follow the pattern `capycorn_idle_<colourway>.png`, for example `capycorn_idle_blue_dark.png`.
+
 #### BobbleBleats
 
 ![BobbleBleats brand card](https://github.com/user-attachments/assets/d521383a-85f4-4d90-ac3f-65e897aeeec8)
@@ -324,6 +336,8 @@ BobbleBleats sets the colour standard for every animal. There are seven colour f
 Blue is the model pair: Blue-Pale is the SpindleHops blue and Blue-Dark is the InkDrinker blue, 30% paler. Orange, Red-Dark and Purple-Pale are new colours, made with the same lightness and saturation step as the Blue pair. Hops brown and Capy light brown are retired. The wool takes each colourway's main, shade and light. The face, eyes, legs and the red annoyed face are unchanged.
 
 ![BobbleBleats animal colour standard brand card](https://github.com/user-attachments/assets/ecbd69d7-2266-4fe8-8584-bcb31aee0b05)
+
+**Sprite sheets.** Each sheet has the same size and frame layout as the original `sheep_idle.png` and `sheep_annoy.png` sheets (128 x 128 frames), so it can sit beside them.
 
 | Colourway | Made from | Idle (29 frames) | Annoyed (12 frames) |
 | --- | --- | --- | --- |
@@ -345,6 +359,8 @@ Blue is the model pair: Blue-Pale is the SpindleHops blue and Blue-Dark is the I
 | Brown-Pale | Ink yellow | [PNG](https://github.com/user-attachments/assets/9f678401-88ec-4f08-9218-7c15ff4b7dd4) | [PNG](https://github.com/user-attachments/assets/cc278bb0-02e2-404d-83fd-957099b0c515) |
 | Brown-Dark | Capy dark brown | [PNG](https://github.com/user-attachments/assets/bd12f9ca-40fe-443d-80d0-8b304accd850) | [PNG](https://github.com/user-attachments/assets/aba37f70-aaea-405f-8ffd-bbe9209ace48) |
 | White | Original wool | Existing sheet | Existing sheet |
+
+File names follow the pattern `sheep_<animation>_<colourway>.png`, for example `sheep_idle_red_dark.png`. The linked sheets are the same images under the names of the colourways they were made from; rename them to this pattern when adding them.
 
 **About the files.** Every sheet has the same size and frame layout as the original it was made from (SpindleHops, CapyCorn and BobbleBleats 128 x 128 frames; WonderWings air loop 192 x 192, flower loops 128 x 128), so it can sit beside the existing sheets. Files for SpindleHops, CapyCorn and WonderWings take the standard colourway name, for example `bunny_idle_orange_pale.png`, `capycorn_idle_blue_dark.png` and `butterfly_air_loop_brown_pale.png`. The BobbleBleats files still carry the name of the colourway each was made from (see its table).
 
