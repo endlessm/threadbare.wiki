@@ -14,10 +14,11 @@ This page covers the brand as a whole. For the detail of making game assets, see
 3. [Logo](#logo)
 4. [Colour](#colour)
 5. [Character and creature colours](#character-and-creature-colours)
-6. [Typography](#typography)
-7. [Image styles](#image-styles)
-8. [Voice](#voice)
-9. [*Threadbare* and Endless Access](#threadbare-and-endless-access)
+6. [Tile Sets - Regions and Biomes](#tile-sets---regions-and-biomes)
+7. [Typography](#typography)
+8. [Image styles](#image-styles)
+9. [Voice](#voice)
+10. [*Threadbare* and Endless Access](#threadbare-and-endless-access)
 
 ## Brand essence
 
@@ -678,6 +679,201 @@ Blue is the model pair: Blue-Pale is the SpindleHops blue and Blue-Dark is the I
 File names follow the pattern `sheep_<animation>_<colourway>.png`, for example `sheep_idle_red_dark.png`.
 
 **About the files.** Every sheet has the same size and frame layout as the original it was made from (SpindleHops, CapyCorn and BobbleBleats 128 x 128 frames; WonderWings air loop 192 x 192, flower loops 128 x 128), so it can sit beside the existing sheets. Files for SpindleHops, CapyCorn and WonderWings take the standard colourway name, for example `bunny_idle_orange_pale.png`, `capycorn_idle_blue_dark.png` and `butterfly_air_loop_brown_pale.png`. The BobbleBleats files still carry the name of the colourway each was made from (see its table).
+
+## Tile Sets - Regions and Biomes
+
+The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recoloured sets for individual regions, starting with the InkWell. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colours and their share of the sheet.
+
+### The standard tile sets
+
+The ten tile sets used by the main game (StoryQuest tile sets are not included). Water, foam and shadows come from the third-party Tiny Swords pack; everything else is first-party art.
+
+#### Ground
+
+##### Exterior floors
+
+**TileSet:** [`tiles/exterior_floors.tres`](https://github.com/endlessm/threadbare/blob/main/tiles/exterior_floors.tres) · used in 57 main-game scenes
+
+![Exterior floors brand card: dirt, grass, sand and light grass](https://github.com/user-attachments/assets/134441b8-31bc-41be-8c7e-6cd31801259e)
+
+![Dirt brand card](https://github.com/user-attachments/assets/d60bb11a-7d00-4d44-a507-eee6ec505507)
+
+![Grass brand card](https://github.com/user-attachments/assets/2b9ff796-168a-483c-8427-7da14f88aefc)
+
+![Sand brand card](https://github.com/user-attachments/assets/2ad44270-49df-4071-8ce9-4796ca7ae275)
+
+![Light grass brand card](https://github.com/user-attachments/assets/e1bf71c0-b1c6-4e89-a754-a918a0e00def)
+
+| File | Link |
+| --- | --- |
+| `Dirt_Tiles.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Dirt_Tiles.png) |
+| `Grass_And_Sand_Tiles.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Grass_And_Sand_Tiles.png) |
+| `Grass_Tiles_Light.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Grass_Tiles_Light.png) |
+
+Grass and sand share one sheet in the repo; the cards show the two halves apart.
+
+##### Elevation (cliffs)
+
+**TileSet:** [`tiles/elevation_2.tres`](https://github.com/endlessm/threadbare/blob/main/tiles/elevation_2.tres) · used in 41 main-game scenes
+
+![Elevation (cliffs) brand card](https://github.com/user-attachments/assets/5a0c610c-604f-43dc-8142-8f6846327456)
+
+| File | Link |
+| --- | --- |
+| `Cliff_Tiles.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Cliff_Tiles.png) |
+
+The main game uses `elevation_2.tres`. `elevation.tres`, which adds the mine cliffs, is only used by StoryQuests.
+
+##### Decoration (mines)
+
+**TileSet:** [`tiles/decoration.tres`](https://github.com/endlessm/threadbare/blob/main/tiles/decoration.tres) · used in 3 main-game scenes
+
+![Decoration (mines) brand card](https://github.com/user-attachments/assets/d490f73f-186e-4f0e-9a85-ba8d86610ed2)
+
+| File | Link |
+| --- | --- |
+| `Cliff_Mines_Decoration_Tiles.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Cliff_Mines_Decoration_Tiles.png) |
+
+#### Structures
+
+##### Bridges
+
+**TileSet:** [`tiles/bridges.tres`](https://github.com/endlessm/threadbare/blob/main/tiles/bridges.tres) · used in 27 main-game scenes
+
+![Bridges brand card](https://github.com/user-attachments/assets/233534fd-0719-4d51-9e9d-ec2a6c1d40db)
+
+| File | Link |
+| --- | --- |
+| `Bridge_All.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Bridge_All.png) |
+
+##### Fence
+
+**TileSet:** [`tiles/fence.tres`](https://github.com/endlessm/threadbare/blob/main/tiles/fence.tres) · used in 7 main-game scenes
+
+![Fence brand card](https://github.com/user-attachments/assets/b4518c9d-4caf-47d4-b2b8-a4fc86b0a82a)
+
+| File | Link |
+| --- | --- |
+| `fence.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/fence.png) |
+
+#### Water
+
+##### Water
+
+**TileSet:** [`tiles/water.tres`](https://github.com/endlessm/threadbare/blob/main/tiles/water.tres) · used in 45 main-game scenes
+
+![Water brand card](https://github.com/user-attachments/assets/f111a119-8492-4d77-a4fe-88335088d66f)
+
+| File | Link |
+| --- | --- |
+| `Water.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/third_party/tiny-swords/Terrain/Water/Water.png) |
+
+##### Foam
+
+**TileSet:** [`tiles/foam_2.tres`](https://github.com/endlessm/threadbare/blob/main/tiles/foam_2.tres) · used in 43 main-game scenes
+
+![Foam brand card](https://github.com/user-attachments/assets/a2bb2ec9-2250-429d-ae16-9bf39a86672b)
+
+| File | Link |
+| --- | --- |
+| `Foam.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/third_party/tiny-swords/Terrain/Water/Foam/Foam.png) |
+
+##### Shadows
+
+**TileSet:** [`tiles/shadows.tres`](https://github.com/endlessm/threadbare/blob/main/tiles/shadows.tres) · used in 29 main-game scenes
+
+![Shadows brand card](https://github.com/user-attachments/assets/aaacb4e2-0298-49e0-b253-ab6ed09a7dcc)
+
+| File | Link |
+| --- | --- |
+| `Shadows.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/third_party/tiny-swords/Terrain/Ground/Shadows.png) |
+
+The shadow is Deep Ink `#161C2E` drawn at low opacity.
+
+#### The Void
+
+**TileSet:** [`tiles/void_chromakey.tres`](https://github.com/endlessm/threadbare/blob/main/tiles/void_chromakey.tres) · used in 22 main-game scenes
+
+![The Void tiles brand card: void tiles, void static and animated edges](https://github.com/user-attachments/assets/c99a0d1f-30f8-47c0-ad59-a6e34dcbf0eb)
+
+![Void tiles brand card](https://github.com/user-attachments/assets/957fdc64-7b27-414d-9af7-71daa1a35d2b)
+
+![Void static brand card](https://github.com/user-attachments/assets/c7e51704-ac16-4716-a622-bae7d8f74709)
+
+![Void animated edges brand card](https://github.com/user-attachments/assets/737a78f9-4db8-41f7-a565-e5db5c39c436)
+
+| File | Link |
+| --- | --- |
+| `Void_Tiles_Chromakey.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Chromakey.png) |
+| `void_static.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_static/void_static.png) |
+| `void_animated-top_left.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top_left.png) |
+| `void_animated-top.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top.png) |
+| `void_animated-top_right.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top_right.png) |
+| `void_animated-left.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-left.png) |
+| `void_animated-right.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-right.png) |
+| `void_animated-bottom_left.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom_left.png) |
+| `void_animated-bottom.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom.png) |
+| `void_animated-bottom-right.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom-right.png) |
+
+Red `#FF0000` is a chromakey stand-in, not a brand colour: it marks where the game draws the Void.
+
+#### The Eternal Loom
+
+**TileSet:** [`scenes/eternal_loom_sokoban/components/eternal_loom_tileset.tres`](https://github.com/endlessm/threadbare/blob/main/scenes/eternal_loom_sokoban/components/eternal_loom_tileset.tres) · used in 10 main-game scenes
+
+![Eternal Loom tiles brand card: floor and the three Core Thread tiles](https://github.com/user-attachments/assets/2d4fe2e9-9455-4c71-856d-cdc693b8e6ee)
+
+![Eternal Loom floor brand card](https://github.com/user-attachments/assets/47797796-18fb-4cf2-8aa2-985f72a49d7d)
+
+![Eternal Loom threads brand card: Imagination, Memory and Spirit](https://github.com/user-attachments/assets/846097b8-6e2b-4855-bdb8-2ac13b5c82f4)
+
+| File | Link |
+| --- | --- |
+| `floor.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/eternal_loom_sokoban/components/floor/floor.png) |
+| `thread_yellow.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/eternal_loom_sokoban/components/threads/thread_yellow.png) |
+| `thread_green.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/eternal_loom_sokoban/components/threads/thread_green.png) |
+| `thread_red.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/eternal_loom_sokoban/components/threads/thread_red.png) |
+
+### The InkWell
+
+The damp, dark and oily swampland around the Well ([The InkWell](The-InkWell)). The standard ground tiles recoloured to an oily blue-green, with an oil-on-water sheen, and a new oily ichor water in five interchangeable tiles. Not yet in the game: tracked in [issue #3092](https://github.com/endlessm/threadbare/issues/3092). Recolouring done with AI; the ichor water tiles were also generated with AI.
+
+![The InkWell tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/ea74dac5-0ed1-427b-9184-d1987bd9ac11)
+
+![InkWell grass brand card](https://github.com/user-attachments/assets/4e8addc6-6f3e-4593-ae06-e67708c0f4d0)
+
+![InkWell sand brand card](https://github.com/user-attachments/assets/94eee36a-3af4-492a-94b9-ef4aaa8e39d5)
+
+![InkWell light grass brand card](https://github.com/user-attachments/assets/f80d93fd-c968-4849-97d4-fcf74c1ff2a8)
+
+![InkWell dirt brand card](https://github.com/user-attachments/assets/03b07c8d-9345-495a-8cc8-87874a18a44f)
+
+![InkWell cliffs brand card](https://github.com/user-attachments/assets/21695f3e-bd39-4925-97c5-b5b04bcc803f)
+
+![InkWell ichor water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/d26a7d0f-ef10-4e70-82c0-c64b0f1a5968)
+
+![The five interchangeable ichor water tiles, and a random mix of them](https://github.com/user-attachments/assets/7b4e1227-b691-4ab3-97cc-ce9c5eb5cce1)
+
+![The ichor water tiles mixed at random and animated](https://github.com/user-attachments/assets/b0531947-5909-4250-abff-d072cd3297d7)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/b0531947-5909-4250-abff-d072cd3297d7)
+
+![InkWell foam brand card](https://github.com/user-attachments/assets/60e384aa-270a-4b0c-b3c1-d64bbad38d66)
+
+| File | Replaces | Link |
+| --- | --- | --- |
+| `Grass_And_Sand_Tiles.png` | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/b6de4a46-1ca2-48c3-b602-acd0e65c2246) |
+| `Grass_Tiles_Light.png` | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/68745feb-0ac5-4a7a-be11-7136970c62ae) |
+| `Dirt_Tiles.png` | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/d77ba1a3-1905-4d4f-ac37-5812ab05967a) |
+| `Cliff_Tiles.png` | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/6c9d5716-926b-4e9c-9861-91fabcc23d29) |
+| `Water.png` | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/314f2dea-b739-44c1-b565-39af116e590b) |
+| `Water_2.png` | Alternative water tile | [PNG](https://github.com/user-attachments/assets/34b256de-ea87-4c58-8f7c-c43e3890975a) |
+| `Water_3.png` | Alternative water tile | [PNG](https://github.com/user-attachments/assets/a6d5fe75-9295-4bef-9483-d6f66bf3516a) |
+| `Water_4.png` | Alternative water tile | [PNG](https://github.com/user-attachments/assets/6d3b300c-e19d-4c23-b51a-4917c548f34c) |
+| `Water_5.png` | Alternative water tile | [PNG](https://github.com/user-attachments/assets/662d014b-dee5-49d4-b9e0-132f0cf9b1aa) |
+| `Foam.png` | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/fabb5dd7-ef74-499b-a6b9-a88d79971f8f) |
+
+The five water tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
 ## Typography
 
