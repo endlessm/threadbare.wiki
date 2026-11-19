@@ -823,42 +823,60 @@ Red `#FF0000` is a chromakey stand-in, not a brand colour: it marks where the ga
 
 The damp, dark and oily swampland around the Well ([The InkWell](The-InkWell)). The standard ground tiles recoloured to an oily blue-green, with an oil-on-water sheen, and a new oily ichor water in five interchangeable tiles. Not yet in the game: tracked in [issue #3092](https://github.com/endlessm/threadbare/issues/3092). Recolouring done with AI; the ichor water tiles were also generated with AI.
 
-![The InkWell tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/ea74dac5-0ed1-427b-9184-d1987bd9ac11)
+![The InkWell tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/13cd1f61-b020-4b32-9bb5-299b0febea3a)
 
-![InkWell grass brand card](https://github.com/user-attachments/assets/4e8addc6-6f3e-4593-ae06-e67708c0f4d0)
+![InkWell grass brand card](https://github.com/user-attachments/assets/979843f7-4337-420c-a093-9f897f8787d4)
 
-![InkWell sand brand card](https://github.com/user-attachments/assets/94eee36a-3af4-492a-94b9-ef4aaa8e39d5)
+![InkWell sand brand card](https://github.com/user-attachments/assets/7273d475-dd29-4a45-b1f2-478a11644db0)
 
-![InkWell light grass brand card](https://github.com/user-attachments/assets/f80d93fd-c968-4849-97d4-fcf74c1ff2a8)
+![InkWell light grass brand card](https://github.com/user-attachments/assets/2d30becb-f049-43b0-a57d-415b9cf46aef)
 
-![InkWell dirt brand card](https://github.com/user-attachments/assets/03b07c8d-9345-495a-8cc8-87874a18a44f)
+![InkWell dirt brand card](https://github.com/user-attachments/assets/9c298c97-8ff8-4f70-b24d-ae299a7e0efd)
 
-![InkWell cliffs brand card](https://github.com/user-attachments/assets/21695f3e-bd39-4925-97c5-b5b04bcc803f)
+![InkWell cliffs brand card](https://github.com/user-attachments/assets/486b48ca-c4d5-4730-b550-8890f5efc6a3)
 
-![InkWell ichor water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/d26a7d0f-ef10-4e70-82c0-c64b0f1a5968)
+![InkWell ichor water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/f992b7b5-f520-404b-af0f-90712ef2f3fb)
 
-![The five interchangeable ichor water tiles, and a random mix of them](https://github.com/user-attachments/assets/7b4e1227-b691-4ab3-97cc-ce9c5eb5cce1)
+![The five interchangeable ichor water tiles, and a random mix of them](https://github.com/user-attachments/assets/ada92361-6141-4268-89dd-ef4999247411)
 
 ![The ichor water tiles mixed at random and animated](https://github.com/user-attachments/assets/b0531947-5909-4250-abff-d072cd3297d7)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/b0531947-5909-4250-abff-d072cd3297d7)
 
-![InkWell foam brand card](https://github.com/user-attachments/assets/60e384aa-270a-4b0c-b3c1-d64bbad38d66)
+![InkWell foam brand card](https://github.com/user-attachments/assets/75dc3814-e139-428a-823f-7d742683d2f9)
 
-| File | Replaces | Link |
+**Files.** All in `assets/first_party/tiles/regions/inkwell/`.
+
+| File | Recolour of | Link |
 | --- | --- | --- |
-| `Grass_And_Sand_Tiles.png` | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/b6de4a46-1ca2-48c3-b602-acd0e65c2246) |
-| `Grass_Tiles_Light.png` | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/68745feb-0ac5-4a7a-be11-7136970c62ae) |
-| `Dirt_Tiles.png` | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/d77ba1a3-1905-4d4f-ac37-5812ab05967a) |
-| `Cliff_Tiles.png` | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/6c9d5716-926b-4e9c-9861-91fabcc23d29) |
-| `Water.png` | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/314f2dea-b739-44c1-b565-39af116e590b) |
-| `Water_2.png` | Alternative water tile | [PNG](https://github.com/user-attachments/assets/34b256de-ea87-4c58-8f7c-c43e3890975a) |
-| `Water_3.png` | Alternative water tile | [PNG](https://github.com/user-attachments/assets/a6d5fe75-9295-4bef-9483-d6f66bf3516a) |
-| `Water_4.png` | Alternative water tile | [PNG](https://github.com/user-attachments/assets/6d3b300c-e19d-4c23-b51a-4917c548f34c) |
-| `Water_5.png` | Alternative water tile | [PNG](https://github.com/user-attachments/assets/662d014b-dee5-49d4-b9e0-132f0cf9b1aa) |
-| `Foam.png` | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/fabb5dd7-ef74-499b-a6b9-a88d79971f8f) |
+| `inkwell_grass_and_sand_tiles.png` | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/cc02a8b5-5d89-4de6-b63d-8a78ea80d432) |
+| `inkwell_grass_tiles_light.png` | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/e32e0bf6-20b0-475c-9a6a-874eb6360d3c) |
+| `inkwell_dirt_tiles.png` | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/d65a92ee-f062-46ef-af2c-f841ea7c4348) |
+| `inkwell_cliff_tiles.png` | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/a13212c5-4f12-4125-a6cc-1c6fbdfb22b5) |
+| `inkwell_water_1.png` | `tiny-swords/Terrain/Water/Water.png` (new ichor tile) | [PNG](https://github.com/user-attachments/assets/767c575f-35ad-4c8c-8ad0-ad375c5751db) |
+| `inkwell_water_2.png` | Alternative of `inkwell_water_1.png` | [PNG](https://github.com/user-attachments/assets/0aa7a536-f725-446c-ab44-8c9aa46046e5) |
+| `inkwell_water_3.png` | Alternative of `inkwell_water_1.png` | [PNG](https://github.com/user-attachments/assets/0d212e58-27b1-42e3-9062-c9790b90b8f9) |
+| `inkwell_water_4.png` | Alternative of `inkwell_water_1.png` | [PNG](https://github.com/user-attachments/assets/05793a80-d45a-4f7c-ae50-e77486d07562) |
+| `inkwell_water_5.png` | Alternative of `inkwell_water_1.png` | [PNG](https://github.com/user-attachments/assets/c3eb8d5d-543e-4aeb-976b-bb666bd81df6) |
+| `inkwell_foam.png` | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/44cfea7d-5b2c-4538-b9e1-139b7cabeb69) |
 
 The five water tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+
+### Naming region tile sets
+
+Every region tile set uses the same naming, so a region's files are easy to find and never overwrite the standard set.
+
+| Thing | Pattern | Example |
+| --- | --- | --- |
+| Folder | `assets/first_party/tiles/regions/<region>/` | `assets/first_party/tiles/regions/inkwell/` |
+| Sheet | `<region>_<set>.png` | `inkwell_grass_and_sand_tiles.png` |
+| Water tiles | `<region>_water_<n>.png`, numbered from 1 | `inkwell_water_1.png` to `inkwell_water_5.png` |
+| TileSet | `tiles/regions/<region>/<region>_<tileset>.tres` | `tiles/regions/inkwell/inkwell_exterior_floors.tres` |
+
+- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `song_sanctuaries`, `forgotten_forests`. Lowercase with underscores, as Godot recommends.
+- **How it works in the game:** levels paint with TileSets, not images. Each region gets its own copy of each TileSet, pointing at its own sheets. Region sheets keep the exact size and tile layout of the originals, so terrains, collisions and physics carry over unchanged. A level switches region by switching TileSet; the standard files are never touched.
+- **The standard set keeps its current names.** It is the default (Frays End), and renaming it would touch every scene that uses it.
+- **Water and foam** are recolours of the third-party Tiny Swords art: they can live in the regions folder, but keep their Tiny Swords licence annotation.
 
 ## Typography
 
