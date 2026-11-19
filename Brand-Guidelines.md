@@ -198,36 +198,6 @@ Recolourable assets in the game share the same five colour pairs. The StoryWeave
 | Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/eternal_loom/components/eternal_loom_red.png) |
 | Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/eternal_loom/components/eternal_loom_yellow.png) |
 
-### The Void
-
-The Void is Deep Ink `#161C2E` with small light stars, always with a stitched or frayed edge. Use it sparingly at the edges of a frame, never as a flood that covers the hero.
-
-![The Void brand card: Void tile colours](https://github.com/user-attachments/assets/7d1963a4-9297-4ba6-8926-41e8065f1103)
-
-![The Void animated edges animation](https://github.com/user-attachments/assets/981d7069-19cd-47d8-8f2d-dc592a4da433)
-
-**Animation file:** [GIF](https://github.com/user-attachments/assets/981d7069-19cd-47d8-8f2d-dc592a4da433)
-
-**Sprite sheets.** The Void tile sets. Links open the files in the repo (main branch).
-
-| Tile set | PNG |
-| --- | --- |
-| Stars, level 1 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Stars_Level1.png) |
-| Stars, level 2 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Stars_Level2.png) |
-| Stars, level 3 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Stars_Level3.png) |
-| Stars, level 4 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Stars_Level4.png) |
-| Empty | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Empty.png) |
-| Chromakey | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Chromakey.png) |
-| Void-affected, static | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_static/void_static.png) |
-| Void-affected, animated (top edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top.png) |
-| Void-affected, animated (top right edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top_right.png) |
-| Void-affected, animated (right edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-right.png) |
-| Void-affected, animated (bottom right edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom-right.png) |
-| Void-affected, animated (bottom edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom.png) |
-| Void-affected, animated (bottom left edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom_left.png) |
-| Void-affected, animated (left edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-left.png) |
-| Void-affected, animated (top left edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top_left.png) |
-
 ## Character and creature colours
 
 These cards record the colours of every character, enemy and creature in the LoreQuests, measured from the sprite sheets in the repo (main branch, 17 November 2026). Each card shows every colour variant of an asset, its five main colours and their share of the sprite, and the colours all its variants share. Use them when you recolour an asset, make a new variant, or draw a character outside the game.
@@ -792,7 +762,15 @@ The shadow is Deep Ink `#161C2E` drawn at low opacity.
 
 #### The Void
 
+The Void is Deep Ink `#161C2E` with small light stars, always with a stitched or frayed edge. Use it sparingly at the edges of a frame, never as a flood that covers the hero.
+
 **TileSet:** [`tiles/void_chromakey.tres`](https://github.com/endlessm/threadbare/blob/main/tiles/void_chromakey.tres) · used in 22 main-game scenes
+
+![The Void brand card: Void tile colours](https://github.com/user-attachments/assets/7d1963a4-9297-4ba6-8926-41e8065f1103)
+
+![The Void animated edges animation](https://github.com/user-attachments/assets/981d7069-19cd-47d8-8f2d-dc592a4da433)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/981d7069-19cd-47d8-8f2d-dc592a4da433)
 
 ![The Void tiles brand card: void tiles, void static and animated edges](https://github.com/user-attachments/assets/c99a0d1f-30f8-47c0-ad59-a6e34dcbf0eb)
 
@@ -802,18 +780,25 @@ The shadow is Deep Ink `#161C2E` drawn at low opacity.
 
 ![Void animated edges brand card](https://github.com/user-attachments/assets/737a78f9-4db8-41f7-a565-e5db5c39c436)
 
-| File | Link |
+**Sprite sheets.** Every Void tile sheet. Links open the files in the repo (main branch).
+
+| Tile set | PNG |
 | --- | --- |
-| `Void_Tiles_Chromakey.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Chromakey.png) |
-| `void_static.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_static/void_static.png) |
-| `void_animated-top_left.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top_left.png) |
-| `void_animated-top.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top.png) |
-| `void_animated-top_right.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top_right.png) |
-| `void_animated-left.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-left.png) |
-| `void_animated-right.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-right.png) |
-| `void_animated-bottom_left.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom_left.png) |
-| `void_animated-bottom.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom.png) |
-| `void_animated-bottom-right.png` | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom-right.png) |
+| Stars, level 1 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Stars_Level1.png) |
+| Stars, level 2 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Stars_Level2.png) |
+| Stars, level 3 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Stars_Level3.png) |
+| Stars, level 4 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Stars_Level4.png) |
+| Empty | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Empty.png) |
+| Chromakey | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/Void_Tiles_Chromakey.png) |
+| Void-affected, static | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_static/void_static.png) |
+| Void-affected, animated (top edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top.png) |
+| Void-affected, animated (top right edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top_right.png) |
+| Void-affected, animated (right edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-right.png) |
+| Void-affected, animated (bottom right edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom-right.png) |
+| Void-affected, animated (bottom edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom.png) |
+| Void-affected, animated (bottom left edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-bottom_left.png) |
+| Void-affected, animated (left edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-left.png) |
+| Void-affected, animated (top left edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top_left.png) |
 
 Red `#FF0000` is a chromakey stand-in, not a brand colour: it marks where the game draws the Void.
 
