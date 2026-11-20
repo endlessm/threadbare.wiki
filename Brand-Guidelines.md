@@ -652,7 +652,7 @@ File names follow the pattern `sheep_<animation>_<colourway>.png`, for example `
 
 ## Tile Sets - Regions and Biomes
 
-The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recoloured sets for individual regions, starting with the InkWell. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colours and their share of the sheet.
+The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recoloured sets for individual regions: the InkWell and the SunSpun Sands. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colours and their share of the sheet.
 
 ### The standard tile sets
 
@@ -862,6 +862,54 @@ The damp, dark and oily swampland around the Well ([The InkWell](The-InkWell)). 
 
 The five water tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
+### The SunSpun Sands
+
+The endless desert in eternal sunshine to the East ([The SunSpun Sands](The-SunSpun-Sands)). The standard ground tiles recoloured to dry scrub, baked clay and sandstone, with an oasis-blue sea, and the sand in six kinds: pale, golden and amber (the Sands run "gold-to-amber"), each plain and sparkling in the sun. Golden is the default. Not yet in the game: tracked in [issue #3093](https://github.com/endlessm/threadbare/issues/3093). Recolouring done with AI; the sand sparkle was also made with AI.
+
+![The SunSpun Sands tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/654e703e-42fd-4970-8af1-9a050ab4473c)
+
+![SunSpun Sands grass brand card](https://github.com/user-attachments/assets/db3c54de-9c21-4f6c-ab68-8652d79225a1)
+
+![SunSpun Sands: six sands brand card, plain on the top row and sparkling on the bottom row](https://github.com/user-attachments/assets/42eaf02c-e35f-45ca-a97d-ec2ea1ba0736)
+
+| Tone | Colour ramp (dark, mid, light) |
+| --- | --- |
+| Pale | `#E8C98C`, `#FAE3B0`, `#FFF4D6` |
+| Golden | `#D9A85C`, `#F0C77A`, `#FFE4A8` |
+| Amber | `#B87434`, `#D6944A`, `#ECB46A` |
+
+The sparkle is a light, subtle scatter of glints tinted from each sand's own lightest colour, with the odd tiny four-point star, only inside the sand, never on outlines, edges or grass. On the pale sand the glints are white and sit on its slightly darker grains, so they can be seen. A plain sheet and its sparkling sheet share the same layout, so they are drop-in alternatives of each other. The game's tiles are static; the previews show how a slow twinkle could look if it is ever animated.
+
+| Pale | Golden | Amber |
+| --- | --- | --- |
+| ![Pale sand twinkling](https://github.com/user-attachments/assets/17c3b597-50ad-4280-87be-602bb335617f) | ![Golden sand twinkling](https://github.com/user-attachments/assets/30f17a3a-4ed2-48d8-aef4-4922f2b53575) | ![Amber sand twinkling](https://github.com/user-attachments/assets/7c3bb1ee-51cc-4e61-9049-6037f7e17129) |
+
+![SunSpun Sands light grass brand card](https://github.com/user-attachments/assets/33dc1807-b335-4f0a-a568-d6009ec173e7)
+
+![SunSpun Sands dirt brand card](https://github.com/user-attachments/assets/334bdfa5-830a-4c9f-995e-c796b8301640)
+
+![SunSpun Sands cliffs brand card](https://github.com/user-attachments/assets/20b4a78e-2776-4191-91b0-87a9ef13966c)
+
+![SunSpun Sands water brand card](https://github.com/user-attachments/assets/9239f7d9-ec83-490d-8f93-f4aed06adfdc)
+
+![SunSpun Sands foam brand card](https://github.com/user-attachments/assets/07ffbca0-76e2-4d12-af0c-44eef1d990f4)
+
+**Files.** All in `assets/first_party/tiles/regions/sunspun_sands/`.
+
+| File | Link |
+| --- | --- |
+| `sunspun_sands_grass_and_sand_tiles_pale.png` | [PNG](https://github.com/user-attachments/assets/f872872f-3838-4041-a084-a8bf4d8d2dcb) |
+| `sunspun_sands_grass_and_sand_tiles_golden.png` | [PNG](https://github.com/user-attachments/assets/152ff116-089c-4361-8723-0550062591bf) |
+| `sunspun_sands_grass_and_sand_tiles_amber.png` | [PNG](https://github.com/user-attachments/assets/9371cb27-adc5-4d18-b809-7807325b891b) |
+| `sunspun_sands_grass_and_sand_tiles_pale_sparkle.png` | [PNG](https://github.com/user-attachments/assets/84c9e8c8-b7fd-4d13-8b6c-6e256fcb86bb) |
+| `sunspun_sands_grass_and_sand_tiles_golden_sparkle.png` | [PNG](https://github.com/user-attachments/assets/c11340d5-2c19-4b46-a3d6-ad5c23030881) |
+| `sunspun_sands_grass_and_sand_tiles_amber_sparkle.png` | [PNG](https://github.com/user-attachments/assets/8893eeed-3056-43a0-8fc7-182c70be1458) |
+| `sunspun_sands_grass_tiles_light.png` | [PNG](https://github.com/user-attachments/assets/15c2e2f2-6ae2-45fe-8ed7-5603fdbd5342) |
+| `sunspun_sands_dirt_tiles.png` | [PNG](https://github.com/user-attachments/assets/5cf1d30c-64d9-4eb3-85a6-e21b27e4d78b) |
+| `sunspun_sands_cliff_tiles.png` | [PNG](https://github.com/user-attachments/assets/4b001636-843a-471f-9904-acb4de07963e) |
+| `sunspun_sands_water_1.png` | [PNG](https://github.com/user-attachments/assets/6a860bbd-3c43-4a25-a2f7-727dccf5999f) |
+| `sunspun_sands_foam.png` | [PNG](https://github.com/user-attachments/assets/8f2db41b-a220-47b8-b6a9-eab9d50d3811) |
+
 ### Naming region tile sets
 
 Every region tile set uses the same naming, so a region's files are easy to find and never overwrite the standard set.
@@ -870,6 +918,7 @@ Every region tile set uses the same naming, so a region's files are easy to find
 | --- | --- | --- |
 | Folder | `assets/first_party/tiles/regions/<region>/` | `assets/first_party/tiles/regions/inkwell/` |
 | Sheet | `<region>_<set>.png` | `inkwell_grass_and_sand_tiles.png` |
+| Sheet in several kinds | `<region>_<set>_<kind>.png` | `sunspun_sands_grass_and_sand_tiles_amber_sparkle.png` |
 | Water tiles | `<region>_water_<n>.png`, numbered from 1 | `inkwell_water_1.png` to `inkwell_water_5.png` |
 | TileSet | `tiles/regions/<region>/<region>_<tileset>.tres` | `tiles/regions/inkwell/inkwell_exterior_floors.tres` |
 
