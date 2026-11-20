@@ -147,7 +147,7 @@ Much of what the InkKeepers do, they do because the ReedKin did it first.
 
 ## Narrative Function
 
-For the [[StoryWeaver]], the ReedKin are the deep history of the InkWell, and the reason the InkKeepers do what they do. The ruins and standing stones at the heart of the Well make a natural place of quiet and discovery, set within a region that is still busy with work. The scattered stones, found in almost any region of *Threadbare*, can reward exploration anywhere, and together tell the story of the ReedKin's journey one home at a time. Stitch-script offers a thread for LoreQuests about learning to read what others have forgotten, with Rune and Venture as natural guides. For contributors, the ReedKin are a way into the origins of writing in *Threadbare*, and into a question every generation asks again: when something new arrives, what do we keep of the old?
+For the [[StoryWeaver]], the ReedKin are the deep history of the InkWell, and the reason the InkKeepers do what they do. The ruins and standing stones at the heart of the Well make a natural place of quiet and discovery, set within a region that is still busy with work. The scattered stones, found in almost any region of *Threadbare*, can reward exploration anywhere, and together tell the story of the ReedKin's journey one home at a time. Stitch-script offers a thread for LoreQuests about learning to read what others have forgotten, with Rune and Kindle as natural guides. For contributors, the ReedKin are a way into the origins of writing in *Threadbare*, and into a question every generation asks again: when something new arrives, what do we keep of the old?
 
 ---
 
