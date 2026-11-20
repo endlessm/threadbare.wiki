@@ -1,6 +1,7 @@
 **Name:** Page PaperPleat <br>
 **Title / Role:** Chief Librarian of the EverLasting Library <br>
 **Species:** Threadling <br>
+**Student of:** the arts of [[Rune]] <br>
 **Affiliation:** [[The EverLasting Library]], and the Threadbare, its librarians and archivists <br>
 **Core Thread:** Memory <br>
 **Home:** The EverLasting Library, Frays End <br>
@@ -73,7 +74,7 @@ For contributors, Page is the right voice for stories about reading, libraries, 
 ## Connections
 
 - [[The EverLasting Library]] - the eternal repository of story at Frays End, which she keeps
-- [[Rune]] - Keeper of the LoreQuests, who wrote the first page
+- [[Rune]] - Keeper of the LoreQuests, who wrote the first page, and whose arts she studies
 - [[Perrin PageSpun]] - cataloguer of the EverLasting Library
 - [[Figment FarFetched]] - Curator of the Archive of the Unfinished, who would dearly like her mother's pages
 - [[Muse]] - Keeper of the StoryQuests
