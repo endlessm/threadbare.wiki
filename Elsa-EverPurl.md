@@ -26,7 +26,7 @@ She is also the coven's teacher of Spirit, the thread no witch can knit alone. E
 
 Elsa's oldest friend is Vigil, LoomWarden of Spirit, child of Ever. The two are known as the longest watchers in *Threadbare*: Vigil, who has never left the Eternal Loom, and Elsa, who has kept the Coven's knowledge since before most of its rooms were knitted on.
 
-Every night, Elsa walks from the Coven's hearth to the Eternal Loom with her needles and a flask of something warm. She sits beside Vigil on a stool that no one else is permitted to use, and purls them a night's rest, knitting it on the reverse side of time, where no one sees it worked. A whole night folds into a single moment, and Vigil rests without ever leaving their post. Then Elsa stays a while longer anyway, because she likes the company.
+Every night, Elsa walks from the Coven's hearth to the Eternal Loom with her needles and a flask of something warm. She sits beside Vigil on a stool that no one else is permitted to use, and purls him a night's rest, knitting it on the reverse side of time, where no one sees it worked. A whole night folds into a single moment, and Vigil rests without ever leaving his post. Then Elsa stays a while longer anyway, because she likes the company.
 
 Through Elsa, the Coven counts Vigil as one of the Two Needles, the pair of Elders closest to the KnitWitches (see [[KnitWitches]]).
 
