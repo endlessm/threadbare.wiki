@@ -26,7 +26,7 @@ The peaks of the WeaveWatch Wale are said to be Once's own warp: the oldest thre
 
 Rune decided long ago that luck was not good enough. He began to carve. Along every ridge and pass of the Wale he cut small, deep marks into the rock: a sign for *water here*, a sign for *the path turns*, a sign for *you came this way to find someone*. Each one was a memory that would not slip, left for those whose own memories might. The oldest are worn almost smooth now. Travellers still trace them with their fingers on the way down, and find, in the shape of a mark, the thing they had forgotten.
 
-These marks are the first runes in *Threadbare*, and the Elder who carved them has carried their name ever since. Among those who have followed his marks North is the Elder [[Venture]], who says she would have been lost a dozen times without them. She was young then, and very far from home, when she first found a mark cut low on a ridge of the Wale: *you came this way to find someone*. She sat beside it until the fear passed, and then she followed it down. She has never told Rune which mark it was. Rune has never needed her to.
+These marks are the first runes in *Threadbare*, and the Elder who carved them has carried their name ever since. Among those who have followed his marks North is the Elder [[Kindle]], who says she would have been lost a dozen times without them. She was young then, and very far from home, when she first found a mark cut low on a ridge of the Wale: *you came this way to find someone*. She sat beside it until the fear passed, and then she followed it down. She has never told Rune which mark it was. Rune has never needed her to.
 
 ## The RuneDelve
 
@@ -51,18 +51,18 @@ Every story recovered by a StoryWeaver comes, in the end, across Rune's stone de
 
 He works beside the Chief Librarian of the EverLasting Library, [[Page PaperPleat]], and beside the long line of PaperPleat librarians who came before her. The PaperPleats like to say that their family's habit of naming its children for the written word began with the first page Rune ever wrote. Rune has never confirmed it. He has never denied it either, and he keeps a small, careful record of every PaperPleat who has ever held the post.
 
-## Rune and Venture
+## Rune and Kindle
 
-Rune and Venture could hardly be less alike. She is restless, loud, and forever halfway to somewhere else. He is slow, quiet, and rarely moves at all. Rune keeps knowledge in stone. Venture stitches lessons into the world. Each has always trusted the other to do the half they cannot.
+Rune and [[Kindle]] could hardly be less alike. She is bright, loud, and forever halfway to the next gathering. He is slow, quiet, and rarely moves at all. Rune keeps knowledge in stone. Kindle keeps it in people. Both are wandering Elders, and they have travelled the ages together, Rune cutting the waymarks and Kindle gathering whoever follows them. Each has always trusted the other to do the half they cannot.
 
 Rune has carved and written for longer than anyone, but he has always known what he could not make: a reader. A mark no one can read is a mark made for no one. Across *Threadbare*, his oldest waymarks and the stitch-script of the ReedKin still stand, but fewer Threadlings each year can read what they say. The stories are not going anywhere. It is the readers who are disappearing. For a long time, that was a quiet sorrow he carried alone.
 
-Venture was the one who saw it. Where Rune saw stones going unread, she saw lessons waiting to be taught. Together, they have begun the slow work of bringing stitch-script back: Rune keeping and recarving the old stones, and Venture bringing learners to them, one traveller at a time, until the marks mean something again.
+Kindle was the one who saw it. Where Rune saw stones going unread, she saw people waiting to be gathered. Together, they have begun the slow work of bringing stitch-script back: Rune keeping and recarving the old stones, and Kindle gathering Threadlings around them, one fireside at a time, until the marks mean something again.
 
 Rune does not say much about it. But those who have seen him watch a Stitchling trace a line of stitch-script for the first time, and read it aloud, say it is the only time they have ever seen him smile.
 
 > *"He'd carve for ten thousand years if no one ever came. I just think someone should come."* <br>
--- Venture
+-- Kindle
 
 ## Depictions
 
@@ -76,7 +76,7 @@ This is Null's second denial, *None*: *nothing remains*. Nothing written is ever
 
 Rune does not argue with Null. He writes it again, and he carves it again. He walks his old routes, recarving what he can and marking, for the first time, the places no one should go. And his marks along the Wale, old and new, are the path the StoryWeaver follows North on the final journey to the Observatory: memory, cut into stone, leading straight to the one who denies it.
 
-Rune knows the Void does not only swallow stone and ink. It swallows the knowing of what they say, and that often goes first. This is why he has never carved alone, and why, whenever Venture comes back from her travels with a new pack of learners, he puts down his chisel to meet them.
+Rune knows the Void does not only swallow stone and ink. It swallows the knowing of what they say, and that often goes first. This is why he has never carved alone, and why, whenever Kindle gathers a new circle of Threadlings around one of his stones, he puts down his chisel to meet them.
 
 ## Narrative Function
 
@@ -84,7 +84,7 @@ Rune is the LoreQuest Elder, and the keeper of *Threadbare*'s canon. He is the n
 
 For contributors, Rune is the face of the LoreQuests: the stories crafted by the core team that form the canonical heart of the world. Any contribution offered for the main lore passes, in the language of the world, across Rune's desk. He is also a patron for ancient history, monuments, ancestral stories, and any lore meant to feel old and permanent.
 
-In the [[Threadbare Plot]], the StoryWeaver finds Rune on the Imagine Isles at the start of the arc for the Not Loom. He went there to support his old friend [[Venture]], and the two have been defending the fading Isles from swarms of [[InkDrinkers]].
+In the [[Threadbare Plot]], the StoryWeaver finds Rune on the Imagine Isles at the start of the arc for the Not Loom. When [[Venture]] called on her siblings of the Loom from the wreckage of Maybe Manor, the wandering Elders, Rune and [[Kindle]], answered, and the three have been defending the fading Isles from swarms of [[InkDrinkers]].
 
 ---
 
@@ -100,7 +100,8 @@ In the [[Threadbare Plot]], the StoryWeaver finds Rune on the Imagine Isles at t
 - [[The WeaveWatch Wale]] - where his oldest waymarks are found
 - [[The RuneDelve]] - his second home on the Wale, carved by thought
 - [[The Memoir Mines]] - where he still carves
-- [[Venture]] - who followed his marks on her earliest journeys, and now helps him teach others to read them
+- [[Kindle]] - his companion of the ages, who followed his marks on her earliest journeys, and now gathers others to read them
+- [[Venture]] - Elder of the Imagine Isles, whose call he answered with Kindle
 - [[Echo]] - his sister, LoomWarden of Memory
 - [[Muse]] - Keeper of the StoryQuests, child of If
 - [[Null]] - the Dark Elder, and the denial *None*
