@@ -84,7 +84,7 @@ The Troupe is also the crew that runs the entire Performance Playa. In the Canop
 
 ## Muse in the Front Row
 
-[[Muse]], the Elder who keeps the StoryQuests at the EverLasting Library in Frays End, has always been found among the audience at the Performance Playa, and on many nights she can be found in the front row of the Canopy. When a StoryWeaver steps back through a curtain, it is Muse who is first on her feet to applaud.
+[[Muse]], the Elder who keeps the StoryQuests at the EverLasting Library in Frays End, has always been found among the audience at the Performance Playa, and on many nights she can be found in the front row of the Canopy. When a StoryWeaver steps back through a curtain, it is Muse who is first on their feet to applaud.
 
 Muse helps a story get made. Rook makes sure it gets told. The Canopy is where the two meet.
 
