@@ -2,7 +2,7 @@ WishWisps are small, weightless lights that drift wherever there is still hope t
 
 ## Wisps and Yearn
 
-The Wisps were born of the Lucent Lakes, and since the Lakes were lost to the Void, they have never been able to go home. Their longing for the Lakes draws them to the Elder [[Yearn]], who keeps that same longing at the water's edge in Frays End. Through this bond, the Wisps gift Yearn their wishes freely, whenever they ask, a power no other Elder holds, and they use them to help Threadlings relive a story from their past once more.
+The Wisps were born of the Lucent Lakes, and since the Lakes were lost to the Void, they have never been able to go home. Their longing for the Lakes draws them to the Elder [[Yearn]], who keeps that same longing at the water's edge in Frays End. Through this bond, the Wisps gift Yearn their wishes freely, whenever she asks, a power no other Elder holds, and she uses them to help Threadlings relive a story from their past once more.
 
 ## Wishes and Rekindling
 
@@ -10,7 +10,7 @@ Every Wisp carries a wish, and can give it. But a wish is made of the Wisp's own
 
 ## Wisps and the StoryWeaver
 
-In the StoryWeaver's journey, it is by helping Yearn, gathering the Wisps the Void has scattered and guiding them home to their shore, that a Wisp first chooses to travel with the StoryWeaver as a companion. Because Yearn has vouched for them, the Wisp offers the StoryWeaver the same gift it offers them: its wishes, freely given, each followed by the slow rekindling of its light (see [[Threadbare Plot]]).
+In the StoryWeaver's journey, it is by helping Yearn, gathering the Wisps the Void has scattered and guiding them home to her shore, that a Wisp first chooses to travel with the StoryWeaver as a companion. Because Yearn has vouched for them, the Wisp offers the StoryWeaver the same gift it offers her: its wishes, freely given, each followed by the slow rekindling of its light (see [[Threadbare Plot]]).
 
 ---
 
