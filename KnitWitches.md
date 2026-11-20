@@ -96,7 +96,7 @@ It is the coven that reweaves every StoryWeaver who is unravelled, and every rew
 
 **The Needle That Reaches**
 
-Vigil has never once left the Eternal Loom untended, and has never once been seen to sleep. The coven knows why. Each night, Elsa EverPurl sits with Vigil at the Loom and purls them a night's rest, knitting it on the reverse side of time, where no one sees it worked. A whole night folds into a single moment, and Vigil rests without ever leaving their post. It is the oldest proof of an old saying: *a KnitWitch will leave you with more time than you arrived with.*
+Vigil has never once left the Eternal Loom untended, and has never once been seen to sleep. The coven knows why. Each night, Elsa EverPurl sits with Vigil at the Loom and purls him a night's rest, knitting it on the reverse side of time, where no one sees it worked. A whole night folds into a single moment, and Vigil rests without ever leaving his post. It is the oldest proof of an old saying: *a KnitWitch will leave you with more time than you arrived with.*
 
 Vigil and the coven also hold the same truth, the one that broke Not: there is no cast-off row. Ever wove the Great Weave to go onward, and Vigil keeps the Loom turning because of it. When the StoryWeaver sets out to face the Third Denial, it is to the coven that Vigil turns for help (see [[Threadbare Plot]]).
 
