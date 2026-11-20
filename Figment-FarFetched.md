@@ -1,6 +1,7 @@
 **Name:** Figment FarFetched <br>
 **Title / Role:** Curator of the Archive of the Unfinished <br>
 **Species:** Threadling <br>
+**Student of:** the arts of [[Muse]] <br>
 **Affiliation:** [[The EverLasting Library]] <br>
 **Core Thread:** Imagination <br>
 **Home:** The EverLasting Library, Frays End <br>
@@ -53,7 +54,7 @@ For contributors, Figment belongs to anyone who has ever abandoned an idea. He i
 
 - [[The EverLasting Library]] - the eternal repository of story at Frays End, and home of his archive
 - [[Perrin PageSpun]] - Chief Archivist of the EverLasting Library, who gave him his first room
-- [[Muse]] - Keeper of the StoryQuests, who sends makers to his door
+- [[Muse]] - Keeper of the StoryQuests, who sends makers to his door, and whose arts he studies
 - [[Rune]] - Keeper of the LoreQuests
 - [[Page PaperPleat]] - Chief Librarian of the EverLasting Library, whose mother's unfinished novel he would dearly love to keep
 - [[If]] - the FirstSpun of Imagination, the Spinner of What Might Be
