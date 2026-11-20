@@ -1,6 +1,7 @@
 **Name:** Refrain RoundSong <br>
 **Title / Role:** Cantor of the Order of the Humming Hem <br>
 **Species:** Threadling, of the Attuned <br>
+**Student of:** the arts of [[Echo]] <br>
 **Affiliation:** [[The Order of the Humming Hem]] <br>
 **Core Thread:** Spirit <br>
 **Home:** The Song Sanctuaries <br>
@@ -44,6 +45,7 @@ For contributors, Refrain is the right voice for music, communal song, and audio
 
 ## Connections
 
+- [[Echo]] - Elder of the Eternal Loom, whose arts he studies
 - [[The Order of the Humming Hem]] - the Order he leads in song
 - [[The Song Sanctuaries]] - his home
 - [[The Attuned]] - the Threadlings of the Song Sanctuaries
