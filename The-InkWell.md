@@ -36,7 +36,7 @@ Within the ring of stones, no one speaks above a whisper. It is not a rule so mu
 
 It is still the custom for young writers to make the journey to the Well before they write anything they mean to keep. The walls of the old houses have been full for longer than anyone can remember, so they do as Rune once did. They cut a reed, dip it, and write a single line on a pressed leaf or a scrap of cloth, and carry it home. Most of these lines are small: a name, a wish, a first sentence. Scattered across *Threadbare*, they are the longest story in the world, and it is still being written.
 
-It was here that [[Rune]], Elder of the Eternal Loom, first learned to write, cutting a reed of his own and writing the first story on a pressed leaf, so that writing could at last leave the swamp and travel. Few Threadlings today can read the stitch-script on the stones, and fewer each year. [[Rune]] and [[Venture]] are working to change that.
+It was here that [[Rune]], Elder of the Eternal Loom, first learned to write, cutting a reed of his own and writing the first story on a pressed leaf, so that writing could at last leave the swamp and travel. Few Threadlings today can read the stitch-script on the stones, and fewer each year. [[Rune]] and [[Kindle]] are working to change that.
 
 ## The Unsigned
 
