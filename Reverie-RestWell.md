@@ -1,6 +1,7 @@
 **Name:** Reverie RestWell <br>
 **Title / Role:** Keeper of the Quiet Quilt <br>
 **Species:** Threadling <br>
+**Student of:** the arts of [[Whim]] <br>
 **Core Thread:** Imagination <br>
 **Home:** The Quiet Quilt, in the Drowsy Downs <br>
 **Status:** Active <br>
@@ -60,6 +61,7 @@ For contributors, Reverie belongs in stories about dreams and dreamlike places, 
 
 ## Connections
 
+- [[Whim]] - Elder of the Eternal Loom, whose arts he studies
 - [[The Drowsy Downs]] - the region of sleep and dreams, and his home
 - [[Noddlings]] - sleepy creatures who live inside sleep, and bring him their patches
 - [[Hushrooms]] - watchful fungi that warn of danger
