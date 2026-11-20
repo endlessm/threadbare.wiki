@@ -67,7 +67,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 **Children of Once (Memory)**
 - [[Echo]] - LoomWarden, Elder of the Eternal Loom, Guardian of Once's Warp Stones.
 - [[Rune]] - Keeper of the LoreQuests, Carver of Memory, who cut the first marks in stone and wrote the first page in ink.
-- [[Yearn]] - Keeper of What Is Missed, Elder of the Lucent Lakes, Mother of Wisps
+- [[Yearn]] - Keeper of What Is Missed, Elder of the Lucent Lakes, Warden of Wisps
 
 **Children of Ever (Spirit)**
 - [[Vigil]] - LoomWarden of Spirit, who has never once left the Loom untended. Keeper of the empty socket where Ever's Shuttle once sat.
