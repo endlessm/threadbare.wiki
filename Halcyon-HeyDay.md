@@ -1,6 +1,7 @@
 **Name:** Halcyon HeyDay <br>
 **Title / Role:** Professor of History, the University of the Unseen <br>
 **Species:** Threadling, or so she says <br>
+**Student of:** the arts of [[Yearn]] <br>
 **Affiliation:** [[The University of the Unseen]] and the [[Observists|The Observists]]. Formerly of the Observatory of the Unseen <br>
 **Core Thread:** Memory <br>
 **Home:** The University of the Unseen <br>
@@ -71,5 +72,5 @@ For contributors, Halcyon is the right voice for histories, golden ages, anniver
 - [[Noria NeedleNest]] - High KnitWitch, and her seasonal tea companion
 - [[The LoomLight Festival]] - the brightest celebration she remembers
 - [[Woal WickWeaver]] - with whom she will light the LoomLight again
-- [[Yearn]] - who remembers everything as further away than it is
+- [[Yearn]] - who remembers everything as further away than it is, and whose arts she studies
 - [[Null]] - and the denials *None* and *Never*
