@@ -1,6 +1,6 @@
 # The ReedKin
 
-See also: [[The InkWell]] · [[InkKeepers]] · [[Rune]] · [[Venture]] · [[Inklings]] · [[InkDrinkers]]
+See also: [[The InkWell]] · [[InkKeepers]] · [[Rune]] · [[Kindle]] · [[Inklings]] · [[InkDrinkers]]
 
 > "Every swamp they ever called home, they left a stone in. The InkWell's the only one they never left." <br>
 - Ossian OakGall - InkKeeper of the Lower Keep
@@ -10,7 +10,7 @@ See also: [[The InkWell]] · [[InkKeepers]] · [[Rune]] · [[Venture]] · [[Inkl
 **Home:** The InkWell, and before it, many swamps across *Threadbare* <br>
 **Known for:** The standing stones, stitch-script, and the first writing in ink <br>
 **Core Thread:** Memory <br>
-**Associated with:** The InkKeepers, Rune, Venture, the Inklings, the Unsigned <br>
+**Associated with:** The InkKeepers, Rune, Kindle, the Inklings, the Unsigned <br>
 
 ---
 
@@ -117,7 +117,7 @@ But the Well itself has never stopped working. It is still the source of all ink
 
 The stories carved by the ReedKin are still there. The trouble is that almost no one can read them. Stitch-script is not taught in schools, where teachers say there is barely time to teach the script everyone already uses, and each generation, fewer can read the stones than the one before. The stories have not gone anywhere. It is the readers who are disappearing.
 
-A few still try. Scholars from the University of the Unseen come to copy the stones, among them the Observist Tamsin TallyStitch, who has copied them for forty years. And two Elders, [[Rune]] and [[Venture]], have begun the slow work of bringing stitch-script back: Rune keeping the old stones, and Venture teaching new readers to find their way to them.
+A few still try. Scholars from the University of the Unseen come to copy the stones, among them the Observist Tamsin TallyStitch, who has copied them for forty years. And two Elders, [[Rune]] and [[Kindle]], have begun the slow work of bringing stitch-script back: Rune keeping the old stones, and Kindle gathering new readers around them.
 
 > "Paper forgets in a hundred years. Stone forgets in ten thousand. I prefer to give the world time to catch up." <br>
 - Rune - Elder of the Eternal Loom
@@ -156,7 +156,7 @@ For the [[StoryWeaver]], the ReedKin are the deep history of the InkWell, and th
 - [[The InkWell]] - where the ReedKin settled for the last time, and the site of the great ring of standing stones
 - [[InkKeepers]] - their descendants, who carried the ink out into the world
 - [[Rune]] - Keeper of the LoreQuests, whose waymarks came before the ReedKin's stones, who learned to write at the InkWell, and who keeps the old way alive
-- [[Venture]] - Rune's partner in teaching stitch-script to a new generation
+- [[Kindle]] - Rune's companion of the ages, and his partner in bringing stitch-script to a new generation
 - [[The Observists]] - scholars who still come to copy the stones
 - [[Inklings]] - the oldest live in the inked stitch-script of the standing stones
 - [[InkDrinkers]] - the Void swarms that take ink from the old walls and stones
