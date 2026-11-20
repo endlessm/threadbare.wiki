@@ -30,11 +30,9 @@ Venture is bowed like all Elders, though less by the weight of her book than by 
 
 In the earliest days, when the Elders were first woven, the three LoomWardens took their station at the Eternal Loom, and there they remained. Venture turned immediately towards the horizon. She was the first Elder to walk to the edges of the known world and come back with more than she left with - not treasure, but understanding. And the first thing she did with each discovery was to find someone and teach it to.
 
-## Venture and Rune
+## Venture's Call
 
-Her closest kin among the Elders is Rune, a child of Once and the carver of memory into stone. Rune's ancient carvings along the ridges of the WeaveWatch Wale were the waymarks Venture followed on her earliest journeys North, long before the two ever met. When they finally did, they found they were doing the same work in different materials. Rune carves what must never be forgotten into stone so that it lasts. Venture stitches what must be learned into the Isles so that it too is not lost. Rune still leaves a mark on every ridge he knows she will one day cross.
-
-In recent years, the two have taken on a shared cause. Across *Threadbare*, the oldest stones still stand, Rune's waymarks and the stitch-script of the [[ReedKin]], but fewer Threadlings each year can read them. Rune can keep a stone for ten thousand years. What he cannot do is make someone read it. That, Venture decided, was her half of the work. She has begun bringing learners to the old stones, turning stitch-script from a lost art into a lesson worth learning, and some say the first charted isle for it is already taking shape. She does it for the learners, as she does everything. But those who know her best say she also does it for Rune, so that he never has to carve for no one.
+Venture is the only Elder who lives on the drift, and she rarely asks anyone for help. But she knows exactly whom to call when the Isles are in danger. When Maybe Manor fell to the InkDrinkers, she called on her siblings of the Loom from its wreckage, and the call was answered by the two Elders who are always already on the road: [[Rune]] and [[Kindle]].
 
 ## The Imagine Isles
 
@@ -61,7 +59,7 @@ Venture is the resident Elder of the Imagine Isles, and the keeper of *Threadbar
 
 For contributors, Venture is the voice of every template, practice quest and learning module, and a model for how *Threadbare* teaches: learn it for real, then build a place where others can learn it safely. When a new mechanic or learning module arrives, it becomes a new island, and in the language of the world, it is one more of Venture's adventures brought home.
 
-In the Threadbare Plot, Venture has gone quiet when the arc for the Not Loom begins. The StoryWeaver finds her safe on the Imagine Isles with [[Rune]], defending the Isles from swarms of [[InkDrinkers]] as they fade. She sends the StoryWeaver into the fallen Port of Possibility in **Port in a Storm**, to free a ship and take charge of it, then in **Creature Comforts** to carry the Isles' refugees to safety, and then on to the [[InkKeepers]], to find out why the ink has stopped arriving from [[The InkWell]] (see [[Threadbare Plot]]).
+In the Threadbare Plot, Venture has gone quiet when the arc for the Not Loom begins. From the wreckage of Maybe Manor, she has called on her siblings of the Loom, and the wandering Elders [[Rune]] and [[Kindle]] have answered. The StoryWeaver finds her safe on the Imagine Isles with them, the three defending the Isles from swarms of [[InkDrinkers]] as they fade. She sends the StoryWeaver into the fallen Port of Possibility in **Port in a Storm**, to free a ship and take charge of it, then in **Creature Comforts** to carry the Isles' refugees to safety, and then on to the [[InkKeepers]], to find out why the ink has stopped arriving from [[The InkWell]] (see [[Threadbare Plot]]).
 
 Note on breaking the fourth wall - Venture is the Elder who invites learners from all worlds. The Dev Archipelago breaks the fourth wall as we acknowledge outsiders existing, or at least visiting Threadbare via these islands. 
 
@@ -73,8 +71,7 @@ Note on breaking the fourth wall - Venture is the Elder who invites learners fro
 - [[If]] - the FirstSpun of Imagination, the Spinner
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
-- [[Rune]] - Keeper of the LoreQuests and Carver of Memory, child of Once, her closest kin and partner in reviving stitch-script
-- [[ReedKin]] - the ancient carvers of stitch-script
+- [[Rune]] and [[Kindle]] - the wandering Elders who answered her call when Maybe Manor fell
 - [[The Fraying]] - the ever-encroaching borderland of the Void
 - [[The WeaveWatch Wale]] - the mountains that crown the world, Once's oldest threads
 - [[Muse]] - Keeper of the StoryQuests, child of If
