@@ -1,5 +1,5 @@
 **Name:** Yearn <br>
-**Title / Role:** Elder of the Eternal Loom, Keeper of What Is Missed, Mother of Wisps <br>
+**Title / Role:** Elder of the Eternal Loom, Keeper of What Is Missed, Warden of Wisps <br>
 **Order:** The Elders of the Eternal Loom <br>
 **Parent:** [[Once]] <br>
 **Core Thread:** Memory <br>
