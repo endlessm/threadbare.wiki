@@ -912,7 +912,7 @@ The sparkle is a light, subtle scatter of glints tinted from each sand's own lig
 
 ### The WeaveWatch Wale
 
-The vast, cold mountain range crowning the very top of the Great Weave ([The WeaveWatch Wale](The-WeaveWatch-Wale)). The standard ground tiles recoloured to snow, ice, frosted grass, cold slate and blue-grey stone, with a cold northern sea. The tears in the snow and ice show a deeper ice-blue fabric. Not yet in the game. Recolouring done with AI.
+The vast, cold mountain range crowning the very top of the Great Weave ([The WeaveWatch Wale](The-WeaveWatch-Wale)). The standard ground tiles recoloured to snow, ice, frosted grass, cold slate and blue-grey stone, with a cold northern sea. The tears in the snow and ice show a deeper ice-blue fabric. Not yet in the game: tracked in [issue #3096](https://github.com/endlessm/threadbare/issues/3096). Recolouring done with AI.
 
 ![The WeaveWatch Wale tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/d8f5bcd2-4ec2-47f2-8537-217bd0d7a4bb)
 
