@@ -652,7 +652,7 @@ File names follow the pattern `sheep_<animation>_<colourway>.png`, for example `
 
 ## Tile Sets - Regions and Biomes
 
-The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recoloured sets for individual regions: the InkWell, the SunSpun Sands and the WeaveWatch Wale. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colours and their share of the sheet.
+The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recoloured sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale and the Drowsy Downs. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colours and their share of the sheet.
 
 ### The standard tile sets
 
@@ -942,6 +942,47 @@ The vast, cold mountain range crowning the very top of the Great Weave ([The Wea
 | `weavewatch_wale_foam.png` | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/ff659181-440e-4d96-b821-6cd8da1dc868) |
 
 The leaf-litter tears and the wooden cliff scaffolding keep their original outlines; the scaffolding keeps its original wood colours.
+
+### The Drowsy Downs
+
+Soft, rolling hills where dusk lingers longest ([The Drowsy Downs](The-Drowsy-Downs)). The standard ground tiles recoloured to periwinkle grass, lilac sand, violet light grass, dusky plum dirt and slate-blue cliffs. The water is new **dreamwater** for [The Sea of Slumber](The-Sea-of-Slumber): warm, deep indigo, smooth as satin, with a slow lilac sheen, in five interchangeable tiles. The tears in the grass and sand show a deeper blue and lilac fabric. Not yet in the game: tracked in [issue #3097](https://github.com/endlessm/threadbare/issues/3097). Recolouring done with AI; the dreamwater tiles were also generated with AI.
+
+![The Drowsy Downs tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/fae30063-d9dd-439d-88dd-c2d295683427)
+
+![The Drowsy Downs grass brand card](https://github.com/user-attachments/assets/2901f46a-52ba-4fa5-8abe-a4ba577ef580)
+
+![The Drowsy Downs sand brand card](https://github.com/user-attachments/assets/b9408d02-ff06-49f3-9c63-6a0d6946b96d)
+
+![The Drowsy Downs light grass brand card](https://github.com/user-attachments/assets/389553f5-36f2-4812-af84-d7b95a55ea0c)
+
+![The Drowsy Downs dirt brand card](https://github.com/user-attachments/assets/ba7a950c-84ca-4604-9a7a-b3fb0242ad48)
+
+![The Drowsy Downs cliffs brand card](https://github.com/user-attachments/assets/f07d28db-7f60-4bd3-851a-f1056d8901c9)
+
+![The Drowsy Downs dreamwater brand card: five interchangeable tiles](https://github.com/user-attachments/assets/e905b204-f445-49f4-b578-c7a9dc9023d8)
+
+![The five dreamwater tiles, and a random mix of them](https://github.com/user-attachments/assets/425e45b3-c858-4453-82f3-b62a7f84b7fb)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/27a0b5a4-7dc6-4a8f-9f3e-f326f2fadb49)
+
+![The Drowsy Downs foam brand card](https://github.com/user-attachments/assets/b9cbca70-927c-47be-a55a-d7f82a842839)
+
+**Files.** All in `assets/first_party/tiles/regions/drowsy_downs/`.
+
+| File | Recolour of | Link |
+| --- | --- | --- |
+| `drowsy_downs_grass_and_sand_tiles.png` | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/4a6e0aa8-46ce-4c03-a70a-147dcfae337d) |
+| `drowsy_downs_grass_tiles_light.png` | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/fd34fe61-0150-477a-8b10-aee645c636d5) |
+| `drowsy_downs_dirt_tiles.png` | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/764879c7-aa00-45d8-8e09-b644287efb62) |
+| `drowsy_downs_cliff_tiles.png` | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/3cc5bc72-26c7-4b0d-8590-06675062f0c7) |
+| `drowsy_downs_water_1.png` | `tiny-swords/Terrain/Water/Water.png` (new dreamwater tile) | [PNG](https://github.com/user-attachments/assets/3244c75d-abdd-42ec-9c59-d63755135133) |
+| `drowsy_downs_water_2.png` | Alternative of `drowsy_downs_water_1.png` | [PNG](https://github.com/user-attachments/assets/8766c8e6-beef-44cb-a751-c63b58622bc4) |
+| `drowsy_downs_water_3.png` | Alternative of `drowsy_downs_water_1.png` | [PNG](https://github.com/user-attachments/assets/c1e77bef-88df-4796-892e-027ad5152ba0) |
+| `drowsy_downs_water_4.png` | Alternative of `drowsy_downs_water_1.png` | [PNG](https://github.com/user-attachments/assets/9de878f6-c8c9-4141-ab48-437f8a7a11ee) |
+| `drowsy_downs_water_5.png` | Alternative of `drowsy_downs_water_1.png` | [PNG](https://github.com/user-attachments/assets/49945085-f391-4acc-8a56-9eaf92754de6) |
+| `drowsy_downs_foam.png` | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/e9135dc4-2e64-4621-b5c7-ece466f255b3) |
+
+The five dreamwater tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
 ### Naming region tile sets
 
