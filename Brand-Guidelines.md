@@ -910,6 +910,39 @@ The sparkle is a light, subtle scatter of glints tinted from each sand's own lig
 | `sunspun_sands_water_1.png` | [PNG](https://github.com/user-attachments/assets/6a860bbd-3c43-4a25-a2f7-727dccf5999f) |
 | `sunspun_sands_foam.png` | [PNG](https://github.com/user-attachments/assets/8f2db41b-a220-47b8-b6a9-eab9d50d3811) |
 
+### The WeaveWatch Wale
+
+The vast, cold mountain range crowning the very top of the Great Weave ([The WeaveWatch Wale](The-WeaveWatch-Wale)). The standard ground tiles recoloured to snow, ice, frosted grass, cold slate and blue-grey stone, with a cold northern sea. The tears in the snow and ice show a deeper ice-blue fabric. Not yet in the game. Recolouring done with AI.
+
+![The WeaveWatch Wale tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/d8f5bcd2-4ec2-47f2-8537-217bd0d7a4bb)
+
+![The WeaveWatch Wale grass (snow) brand card](https://github.com/user-attachments/assets/18bac988-66c2-44ef-883d-47417d62a77c)
+
+![The WeaveWatch Wale sand (ice) brand card](https://github.com/user-attachments/assets/7db6b334-7096-45a1-94fd-b572f1a80aff)
+
+![The WeaveWatch Wale light grass brand card](https://github.com/user-attachments/assets/7df25177-a1b9-4782-a08b-f94e02be6307)
+
+![The WeaveWatch Wale dirt brand card](https://github.com/user-attachments/assets/6bcd077a-6956-4712-97d1-27c429f86ce7)
+
+![The WeaveWatch Wale cliffs brand card](https://github.com/user-attachments/assets/c6397619-e0f7-44ad-a751-779a2c0cd5fc)
+
+![The WeaveWatch Wale water brand card](https://github.com/user-attachments/assets/b46ccd59-2f33-4669-bb72-f35df811cfb9)
+
+![The WeaveWatch Wale foam brand card](https://github.com/user-attachments/assets/34ec31c0-ce02-46c1-95e1-ca92800b6b14)
+
+**Files.** All in `assets/first_party/tiles/regions/weavewatch_wale/`.
+
+| File | Recolour of | Link |
+| --- | --- | --- |
+| `weavewatch_wale_grass_and_sand_tiles.png` | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/8cdb26dd-0e94-4183-a905-580a8f9e3bea) |
+| `weavewatch_wale_grass_tiles_light.png` | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/5a0831bf-10e0-4592-abf5-dfac3df16ebd) |
+| `weavewatch_wale_dirt_tiles.png` | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/4a028df9-e476-4b59-afc2-1182b2e0f309) |
+| `weavewatch_wale_cliff_tiles.png` | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/0848b0c0-9fb4-4ac4-ab78-fd3635285082) |
+| `weavewatch_wale_water_1.png` | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/5554078c-e4cf-45b3-9738-2de96657330e) |
+| `weavewatch_wale_foam.png` | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/ff659181-440e-4d96-b821-6cd8da1dc868) |
+
+The leaf-litter tears and the wooden cliff scaffolding keep their original outlines; the scaffolding keeps its original wood colours.
+
 ### Naming region tile sets
 
 Every region tile set uses the same naming, so a region's files are easy to find and never overwrite the standard set.
