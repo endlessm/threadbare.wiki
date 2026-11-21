@@ -652,7 +652,7 @@ File names follow the pattern `sheep_<animation>_<colourway>.png`, for example `
 
 ## Tile Sets - Regions and Biomes
 
-The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recoloured sets for individual regions: the InkWell and the SunSpun Sands. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colours and their share of the sheet.
+The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recoloured sets for individual regions: the InkWell, the SunSpun Sands and the WeaveWatch Wale. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colours and their share of the sheet.
 
 ### The standard tile sets
 
