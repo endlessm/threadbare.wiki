@@ -159,6 +159,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[WonderWings]] - The butterflies of Threadbare. Their wings are patchwork, and no two are ever alike. Where WonderWings gather, the Weave is still whole.  
 - [[BobbleBleats]] - The sheep of Threadbare. Round, woolly and unhurried, their fleece is the source of much of the wool in Threadbare, and always grows back.  
 - [[SpindleHops]] - The rabbits of Threadbare. Quick and bouncing, they spin and hop across the meadows and hills.  
+- [[PrickleTufts]] - The hedgehogs of Threadbare. Small and spiky, they waddle through hedgerows and gardens, gathering tufts of wool, thread and fluff on their backs.  
 - [[BookWorms]] - Reading worms that leave holes in books. Through them, readers can peer and portal into the living worlds each book holds.  
 - [[CapyCorn]] - Capybaras with a single unicorn horn. Calm, gentle, and friends to every creature in Threadbare.  
 - [[RagPies]] - The magpies of Threadbare, made entirely of rags. Mischievous thieves of buttons and washing, whose stolen things so often lead Patchlings into adventure. A group is called a mischief.
