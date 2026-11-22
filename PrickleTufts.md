@@ -32,7 +32,7 @@ When a PrickleTuft's tuft grows too heavy, it rolls in the long grass until the 
 
 Threadlings say that every tuft a PrickleTuft carries holds a little of where it has been: a thread from a wedding dress, a wisp from a newborn's blanket, a strand from a grandmother's shawl. A PrickleTuft that falls asleep in your lap is said to leave you dreaming of all the places it has wandered.
 
-They are great favourites with [[Threadlings#patchlings---infants-and-very-young-children|Patchlings]]. The first story carved at [[Rune]]'s workshop beneath [[The EverLasting Library]] was a Patchling's dream about a PrickleTuft who went on an adventure. It did not fit on one stone.
+They are great favourites with [[Patchlings|Threadlings]]. The first story carved at [[Rune]]'s workshop beneath [[The EverLasting Library]] was a Patchling's dream about a PrickleTuft who went on an adventure. It did not fit on one stone.
 
 [[Wyn WoolWind]] has always left a dish of wool ends at her gate for the PrickleTufts of her lane. She says they are the only other creatures in *Threadbare* who understand.
 
