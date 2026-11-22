@@ -4,7 +4,7 @@
 **Location:** Within the [[Drowsy Downs|The Drowsy Downs]], cradled in the lowest hollow of the hills, where every slope of the Downs gently tips towards it <br>
 **Core Thread:** Imagination, with a strong vein of Memory <br>
 **Patron:** [[If]], the Spinner of What Might Be <br>
-**Notable Inhabitants:** NightMares, Snoozles, Nightlights, visiting [[Noddlings]] <br>
+**Notable Inhabitants:** NightMares, Snoozlings, Nightlights, visiting [[Noddlings]] <br>
 **Notable Places:** The Shallows of Almost, the Tip of the Tongue, the Forty Winks, the Deep End <br>
 **Themes:** Dreams, Forgetting, Remembering, Rest, Wonder <br>
 
@@ -66,7 +66,7 @@ The Noddlings help, in their own way. They sail out across the sea in **Dreamboa
 
 **NightMares** - Silver-maned sea horses that gallop across the surface of the sea at night, their hooves never quite touching the water. Despite their name, the NightMares are gentle and kind. It is their work to carry bad dreams away from the Knotted Knolls and out to the middle of the sea, where the water slowly unties their knots. By morning, a bad dream carried by a NightMare is usually just a strange one, and sometimes a funny one.
 
-**Snoozles** - Round, whiskery seals who spend their whole lives asleep, floating on their backs in the warm water with their flippers folded on their tummies. Their snores ripple across the sea in slow, soft rings. A Snoozle who is disturbed will open one eye, look at you with great disappointment, and go back to sleep.
+**Snoozlings** - Round, whiskery seals who spend their whole lives asleep, floating on their backs in the warm water with their flippers folded on their tummies. Their snores ripple across the sea in slow, soft rings. A Snoozling who is disturbed will open one eye, look at you with great disappointment, and go back to sleep.
 
 **Nightlights** - Tiny, softly glowing jellyfish that bob in the Shallows of Almost. They keep lost dreams company until someone comes to find them. Children of the Downs say that every Nightlight is keeping watch over a dream for someone special, and that if you find one glowing near you, it is keeping watch over yours.
 
