@@ -102,10 +102,26 @@ Vigil and the coven also hold the same truth, the one that broke Not: there is n
 
 ---
 
+## The Covens
+
+Most KnitWitches belong to a coven: a circle of witches who knit together, keep one another's secrets, and answer the door to anyone in need. The oldest and best known is the [[Clothborn Coven]], house of the High KnitWitches. Many others keep to their own corners of the Weave, and some went unknown for ages, until [[Wyn WoolWind]]'s runaway wool brought them all to [[Frays End]] at once.
+
+- **[[Clothborn Coven]]** - the ancient house of the High KnitWitches, and the circle of circles.
+- **[[SkySeam]]** - the coven of [[The WeaveWatch Wale]], who knit on the wind and travel by kite.
+- **[[CloudCast Coven]]** - who live on the clouds, knit them too, and travel by cloud, of course.
+- **[[DuneDarners]]** - of [[The SunSpun Sands]], who mend the dunes after storms and travel in great caravans of hot air balloons.
+- **[[KnotNanas]]** - everybody's grandmother. Nobody ever sees them arrive; they are just there, as Nanas always are.
+- **[[PomPom Parliament]]** - the most ceremonial coven in *Threadbare*, who debate everything and vote with pompoms.
+
+Some KnitWitches, like [[Maud MendWell]], belong to no coven at all.
+
+---
+
 ## Connections
 
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
 - [[Clothborn Coven]] - the house of the High KnitWitches
+- [[SkySeam]], [[CloudCast Coven]], [[DuneDarners]], [[KnotNanas]] and [[PomPom Parliament]] - covens from across the Weave
 - [[Threadlings]] - the people of Threadbare
 - [[Once]] - the FirstSpun of Memory, the Weaver
 - [[If]] - the FirstSpun of Imagination, the Spinner
