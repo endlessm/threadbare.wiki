@@ -82,6 +82,7 @@ Not every KnitWitch keeps a circle. Some, like [[Maud MendWell]], are solitary w
 ## Connections
 
 - [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
+- [[SkySeam]], [[CloudCast Coven]], [[DuneDarners]], [[KnotNanas]] and [[PomPom Parliament]] - other covens of the Weave
 - [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
 - [[Maud MendWell]] - solitary KnitWitch
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
