@@ -1,5 +1,5 @@
 Generated with `tools/show_quest_scene_graph.gd`.
-StoryQuests as of main at [6c6caef3a](https://github.com/endlessm/threadbare/commit/6c6caef3aa1e6c2e0e0b4c42c05554bf59eab701).
+StoryQuests as of main at [ed66d2edf](https://github.com/endlessm/threadbare/commit/ed66d2edf6dd0ae05818396fe67e4b2ff10d3c98).
 
 ### After The Tremor
 
@@ -183,7 +183,7 @@ flowchart TD
 - Scripts that change scene in code, check by hand:
   - 1_stealth/stealth_components/eldrune_stealth_game_logic.gd
 
-### Legend without name ⚠️
+### Legend without name
 
 res://scenes/quests/story_quests/legends_without_name/quest.tres
 
@@ -204,10 +204,6 @@ flowchart TD
   s4 -->|"NextSceneLink"| s5
   s5 -->|"Cinematic"| s6
 ```
-
-- Unreachable scenes:
-  - 1_stealth/lampara_nvl_1Wlight.tscn
-  - sequence_puzzle/legends_without_name_sequence_puzzle.tscn
 
 ### Renya: Beyond Sorrow
 
