@@ -138,6 +138,13 @@ In brief:
 - `assets/third_party/` - Third-party assets
 - `tiles/` - TileSet resources
 
+### Quests Scene Graphs
+
+The `tools/show_quest_scene_graph.gd` can follow the `SceneLink` nodes from the first scene of a quest until it returns to the home scene.
+
+- [[LoreQuests scene graphs]]
+- [[StoryQuests scene graphs]]
+
 ### Input System
 ➡️ [[Input Handling]] - Current input mapping for keyboard, mouse, joypad, and mobile (in development)
 
