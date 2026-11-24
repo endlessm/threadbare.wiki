@@ -18,3 +18,5 @@ Threadbare is primarily tested with Xbox-style joypads. It should work with any 
 ## Touch
 
 Mobile touch support is experimental since v0.2.4, as an easy way to showcase the game using a mobile phone in conferences and workshops. The main target of the game continues to be desktop.
+
+Use the Virtual Joystick on the left side of the screen (default) to move or run. On the right side (default), use *Swipe* to Grapple and *Tap* to Interact or Repel. In the Input Settings, the user can flip the sides by enabling the *left-handed* setting.
