@@ -1,15 +1,14 @@
-> [!NOTE]
-> The control scheme is still under discussion!
-
-## Keyboard Only
-
-In PC, the game is **passable** with keyboard input only, using the arrow keys for moving with your right hand and the <kbd>Z</kbd>, <kbd>X</kbd>, and <kbd>Space</kbd> keys for actions with your left hand. Although the game is best experienced in PC by using...
+The game has input hints always visible (by default) at the bottom of the screen. Here are the inputs:
 
 ## Keyboard + Mouse
 
 In PC the game is **best experienced** by using keyboard + mouse. Use <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> keys for moving, <kbd>Space</kbd> to interact, mouse to aim, and mouse buttons for the main player abilities.
 
-On most laptops, keypresses are ignored while the touchpad is being used, so you cannot play Threadbare with the touchpad on such laptops.
+On most laptops, keypresses are ignored while the touchpad is being used, so you cannot play Threadbare with the touchpad on such laptops. For that, there is a **keyboard-only** setting under Input Settings. Which enables...
+
+## Keyboard Only
+
+In PC, the game is **passable** with keyboard input only, using the arrow keys for moving with your right hand and the <kbd>Z</kbd>, <kbd>X</kbd>, and <kbd>Space</kbd> keys for actions with your left hand.
 
 ## Joypad
 
