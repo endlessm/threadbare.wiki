@@ -1,5 +1,5 @@
 Generated with `tools/show_quest_scene_graph.gd`.
-LoreQuests as of main at [75e56b92d](https://github.com/endlessm/threadbare/commit/75e56b92d3b0ebbf1355a8a01d30b6ca6725f44b).
+LoreQuests as of main at [6c6caef3a](https://github.com/endlessm/threadbare/commit/6c6caef3aa1e6c2e0e0b4c42c05554bf59eab701).
 
 ### Tutorial
 

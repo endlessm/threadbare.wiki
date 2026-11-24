@@ -1,5 +1,5 @@
 Generated with `tools/show_quest_scene_graph.gd`.
-StoryQuests as of main at [75e56b92d](https://github.com/endlessm/threadbare/commit/75e56b92d3b0ebbf1355a8a01d30b6ca6725f44b).
+StoryQuests as of main at [6c6caef3a](https://github.com/endlessm/threadbare/commit/6c6caef3aa1e6c2e0e0b4c42c05554bf59eab701).
 
 ### After The Tremor
 
@@ -119,7 +119,7 @@ flowchart TD
   - shared/scripts/el_hilo_que_no_teji_collectible.gd
   - shared/scripts/puente_caedizo.gd
 
-### El Juguete Perdido ⚠️
+### El Juguete Perdido
 
 res://scenes/quests/story_quests/el_juguete_perdido/quest.tres
 
@@ -139,9 +139,6 @@ flowchart TD
   s4 -->|"CollectibleItem"| s5
   s5 -->|"Cinematic"| s6
 ```
-
-- Unreachable scenes:
-  - 2_combat/components/fuego.tscn
 
 ### El ojo revelador
 
@@ -197,21 +194,20 @@ flowchart TD
   s2["legends_without_name_stealth"]
   s3["legends_without_name_combat"]
   s4["legends_without_name_stealth"]
+  s5["legends_without_name_outro"]
+  s6["Home Scene"]
   s0 --> s1
   s1 -->|"Cinematic"| s2
   s2 -->|"Teleporter"| s3
   s3 -->|"Teleporter"| s4
   s3 -->|"CollectibleItem"| s4
+  s4 -->|"NextSceneLink"| s5
+  s5 -->|"Cinematic"| s6
 ```
 
-- Ends: none, the quest never returns to the Home Scene
-- Dead ends:
-  - 3_sokoban_ritual/legends_without_name_stealth.tscn
 - Unreachable scenes:
   - 1_stealth/lampara_nvl_1Wlight.tscn
   - sequence_puzzle/legends_without_name_sequence_puzzle.tscn
-- Scripts that change scene in code, check by hand:
-  - 3_sokoban_ritual/legends_without_name_stealth.gd
 
 ### Renya: Beyond Sorrow
 
@@ -246,12 +242,14 @@ res://scenes/quests/story_quests/shjourney/quest.tres
 flowchart TD
   s0["Start"]
   s1["IntroVideo"]
+  s2["SleepingBros"]
   s0 --> s1
+  s1 -->|"NextSceneLink"| s2
 ```
 
 - Ends: none, the quest never returns to the Home Scene
 - Dead ends:
-  - 0_IntroVideo/IntroVideo.tscn
+  - 1_IntroAnimacion/SleepingBros.tscn
 - Unreachable scenes:
   - 3_shjourney_intro/Enemigos/Fantasma_SueñosNocturnos.tscn
   - 3_shjourney_intro/template_intro0.2.tscn (linked from 2_shjourney_intro/template_intro.tscn)
@@ -263,7 +261,6 @@ flowchart TD
   - 8_shjourney_outro/Outro.tscn (linked from 7_shjourney_combate/Combate.tscn)
   - 9_shjourney_outro_2/Outro2.tscn
 - Scripts that change scene in code, check by hand:
-  - 0_IntroVideo/saltar_video.gd
   - 1_IntroAnimacion/saltar_escena.gd
   - 4_Laberinto/kaenamanto.gd
 
