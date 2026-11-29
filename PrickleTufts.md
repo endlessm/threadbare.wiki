@@ -32,9 +32,29 @@ When a PrickleTuft's tuft grows too heavy, it rolls in the long grass until the 
 
 Threadlings say that every tuft a PrickleTuft carries holds a little of where it has been: a thread from a wedding dress, a wisp from a newborn's blanket, a strand from a grandmother's shawl. A PrickleTuft that falls asleep in your lap is said to leave you dreaming of all the places it has wandered.
 
-They are great favourites with [[Patchlings|Threadlings]]. The first story carved at [[Rune]]'s workshop beneath [[The EverLasting Library]] was a Patchling's dream about a PrickleTuft who went on an adventure. It did not fit on one stone.
+They are great favourites with [[Patchlings|Threadlings]]. The first story carved at [[Rune]]'s workshop beneath [[The EverLasting Library]] was a Patchling's dream about a PrickleTuft who went on an adventure. It did not fit on one stone, or on two.
 
 [[Wyn WoolWind]] has always left a dish of wool ends at her gate for the PrickleTufts of her lane. She says they are the only other creatures in *Threadbare* who understand.
+
+---
+
+## Spotting a PrickleTuft
+
+As printed in [[The Daily Yarn|Pleat Street#the-daily-yarn]]'s PrickleTuft Spotting Guide. Cut out and keep, ideally away from your knitting.
+
+| | |
+|---|---|
+| **Size** | About a teacup. Larger if it has been near a sheep. |
+| **Shape** | Round, spiky, and always in a gentle hurry, though never in a straight line. |
+| **Tufts** | Whatever soft thing it last walked past, worn on its back like a hat. |
+| **Where to look** | Hedgerows, woodpiles, and any basket of knitting left unattended. |
+| **When to look** | Dusk. A PrickleTuft that is up at dawn has usually been up all night. |
+
+**Pincushion or PrickleTuft?** The two are easily confused, especially in a sewing basket. Pincushions do not sniff. If it sniffs, do not put pins in it.
+
+**If one falls asleep in your lap**, stay still. You may dream of everywhere it has been.
+
+**Never brush one.** It took all summer to get like that.
 
 ---
 
