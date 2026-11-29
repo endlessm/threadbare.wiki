@@ -1,13 +1,13 @@
 # The Mythical Meadows
 
-A never-ending sprawl of flowering meadows and soft rolling hills, far to the North of Frays End. Some say this land itself is a myth, while others say they've seen it, bathed in its glory, or barely survived, depending on the tale. Stories abound of creatures even the KnitWitches could not conjure.
+A never-ending sprawl of flowering meadows and soft rolling hills, far to the North of Frays End, where myths live. The Meadows are not themselves a myth. They are a real and well-known place, and they take their name from what lives there: every myth and legend ever told, with all of its creatures and all of its places. If you can think of a mythical creature, from dragons to minotaurs, or a mythical place, from Brigadoon to the city of gold, this is where you will find it. Those who have made the crossing say they have seen it, bathed in its glory, or barely survived, depending on the tale. Stories abound of creatures even the KnitWitches could not conjure.
 
 # The Edge of Everywhere
 
 Far to the North of Frays End, across the HemHaven river, there lies a land that few have ever reached, and even fewer have ever returned from.
 This is the Mythical Meadows - the strangest region of Threadbare. A landscape of soft rolling hills stitched with wildflowers of colours that don't have names yet. Ancient forests that get up and move like great migrating herds. Mountains so high they converse with the sky in whispers we would call storms and valleys so impossibly deep they haven’t seen sunlight since the dawn of time. Rivers run in multiple directions at once, and in every colour you can imagine. Rainbows form bridges between mountains, allowing the Fae to pass unseen overhead, while also forming portals in their arc, so that the Giants may move from place to place and avoid crushing the world below their feet while walking.    
 No one is certain how old or how large this land is. All expeditions sent to map it have returned with completely unique maps, observations, and scientific results. Most trusted has become that of the work of Willomena WanderWeave, Chief Cartographer of the University of the Unseen, whose first expedition was thought to have failed as her ship finally drifted home after years at sea, empty of crew, but holding a library of tattered journals that, among other entries suggested they had indeed made landfall on the Mythical Meadows. Her opening entry read, ”I believe I have left this world and travelled to another entirely. What we have found here is all but impossible to comprehend…am I at home in Frays End and in my bed, asleep and dreaming?” 
-WanderWeave’s journal aside, rumours, speculation, and tall tales inform most of the information on this mysterious land. What everyone does agree on however, is that the Meadows are alive in a way that the other regions of Threadbare are not. Not alive like an animal, or even a plant, but alive like a dream…and dreams, as any KnitWitch will tell you, have a life of their own.
+WanderWeave’s journals remain the most trusted account, though travellers' tales, and the occasional visitor from the Meadows themselves, add to them every year. What everyone does agree on, however, is that the Meadows are alive in a way that the other regions of Threadbare are not. Not alive like an animal, or even a plant, but alive like a dream…and dreams, as any KnitWitch will tell you, have a life of their own.
 
 # The Shape of Place
 
@@ -20,7 +20,7 @@ There are hills that are hollow and are said to be filled with all manner of mag
 
 # Life Imagined
 
-There is a theory that every folktale ever told, from every culture and every corner of every world, becomes real in the Mythical Meadows.
+Every folktale ever told, from every culture and every corner of every world, is real in the Mythical Meadows. That is why they are called the Mythical Meadows.
 Not retold. Not remembered. Real.
 The trickster spider who owns all the world's stories is there, and his web is larger than a cathedral, and some of the threads are still being spun. The moon rabbit who pounds medicine in a jade mortar, she's there too, and she is very busy, and she will ask for your help if you linger. Wander long enough and you’ll find the three old women arguing over the thread of a life, or the salmon of knowledge in his river, or the fabled minotaur wandering his prison maze. They say there’s even a city of gold and a fountain of youth, a room filled with soldiers turned to stone, a monkey king…and a big bad wolf too.
 
