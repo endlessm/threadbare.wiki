@@ -44,17 +44,17 @@ As printed in [[The Daily Yarn|Pleat Street#the-daily-yarn]]'s PrickleTuft Spott
 
 | | |
 |---|---|
-| **Size** | About a teacup. Larger if it has been near a sheep. |
-| **Shape** | Round, spiky, and always in a gentle hurry, though never in a straight line. |
+| **Size** | About the size of a small teacup. |
+| **Shape** | Round, spiky, and always in a gentle hurry, never in a straight line. |
 | **Tufts** | Whatever soft thing it last walked past, worn on its back like a hat. |
 | **Where to look** | Hedgerows, woodpiles, and any basket of knitting left unattended. |
 | **When to look** | Dusk. A PrickleTuft that is up at dawn has usually been up all night. |
 
-**Pincushion or PrickleTuft?** The two are easily confused, especially in a sewing basket. Pincushions do not sniff. If it sniffs, do not put pins in it.
+**Pincushion or PrickleTuft?** The two are easily confused, especially in a sewing basket. Pincushions do not snuffle. If it snuffles, do not put pins in it.
 
-**If one falls asleep in your lap**, stay still. You may dream of everywhere it has been.
+**If one falls asleep in your lap**, take a nap. You may dream of everywhere it has been.
 
-**Never brush one.** It took all summer to get like that.
+**Never brush one.** It took all summer to look that dishevelled.
 
 ---
 
