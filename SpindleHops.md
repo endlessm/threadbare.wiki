@@ -1,5 +1,7 @@
 SpindleHops are the rabbits of Threadbare. Quick and bouncing, they spin and hop across the meadows and hills.
 
+**A group is called:** A Scamper of SpindleHops
+
 > This page is a stub. Full details for this creature are in development.
 
 ---
