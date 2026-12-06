@@ -11,7 +11,7 @@ RagPies are mischievous birds made entirely of rags. They are found all over *Th
 |---|---|
 | **Core Thread** | Imagination, Memory and Spirit |
 | **Found** | All over *Threadbare*, most of all in [[Frays End]], [[LinenVille]] and [[WeaveWater]] |
-| **A group is called** | A mischief |
+| **A group is called** | A Rummage of RagPies |
 | **Known for** | Stealing buttons and washing, and heralding the arrival of [[Maud MendWell]]'s cottage |
 
 ---
@@ -28,9 +28,9 @@ RagPies love anything that shines, and buttons most of all. They also steal wash
 
 What makes RagPies such a nuisance is that they do not choose. A silver thimble and a darned sock are equal treasure to a RagPie. They steal whatever is nearest, brightest or least carefully pegged, and fly off with it before anyone can say "my good tea towel!"
 
-## A Mischief of RagPies
+## A Rummage of RagPies
 
-A gathering of RagPies is called a mischief, and a mischief on the rooftops is something every Threadling notices. In [[Frays End]] they say that when a mischief gathers, someone is about to lose something, and someone else is about to find something, and it is not always clear which of the two is the luckier.
+A gathering of RagPies is called a rummage, and a rummage on the rooftops is something every Threadling notices. In [[Frays End]] they say that when a rummage gathers, someone is about to lose something, and someone else is about to find something, and it is not always clear which of the two is the luckier.
 
 ## RagPie Nests
 
@@ -50,11 +50,11 @@ Unlike most creatures, RagPies belong to all three Core Threads at once, because
 
 RagPies gather wherever [[Maud MendWell]]'s cottage is about to appear. Those who call on Maud leave a single shiny button of indigo or azure on her step, and there is nothing a RagPie likes better than a doorstep full of buttons with no one watching them. A mending house is never short of cloth and loose thread either. Maud's wren, Weft, chases them off the washing line, but has never managed to keep them off the roof.
 
-No one knows how RagPies know where the cottage will turn up next, but they always seem to get there first. Threadlings have learned that when a mischief settles on the rooftops of a quiet lane, it is worth putting the kettle on, because a mender is on the way. On most mornings after the cottage arrives, a single RagPie can be found sitting on its chimney pot, keeping watch over the buttons.
+No one knows how RagPies know where the cottage will turn up next, but they always seem to get there first. Threadlings have learned that when a rummage settles on the rooftops of a quiet lane, it is worth putting the kettle on, because a mender is on the way. On most mornings after the cottage arrives, a single RagPie can be found sitting on its chimney pot, keeping watch over the buttons.
 
 ## RagPies and Bree ButtonBoon
 
-[[Bree ButtonBoon]] is fond of RagPies, which most of Frays End finds very suspicious in a button trader. To Bree, a button taken by a RagPie always has a story, because somebody missed it, and somebody went looking. She keeps such buttons in a pocket of their own, deep in the lining of her coat, which she calls the Mischief.
+[[Bree ButtonBoon]] is fond of RagPies, which most of Frays End finds very suspicious in a button trader. To Bree, a button taken by a RagPie always has a story, because somebody missed it, and somebody went looking. She keeps such buttons in a pocket of their own, deep in the lining of her coat, which she calls the Rummage.
 
 ## RagPies and the Void
 
@@ -67,7 +67,7 @@ That is why a town with no RagPies stealing its washing is a bad sign, not a goo
 ## Connections
 
 - [[Maud MendWell]] - whose cottage the RagPies herald
-- [[Bree ButtonBoon]] - who keeps RagPie buttons in the Mischief
+- [[Bree ButtonBoon]] - who keeps RagPie buttons in the Rummage
 - [[Frays End]] - where the RagPies are most at home
 - [[LinenVille]] - whose washing lines are never safe
 - [[WeaveWater]] - where RagPies nest on the mill wheels
