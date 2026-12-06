@@ -13,6 +13,8 @@ Tiny, microbial creatures of magic that live in the ink, deep in the InkWell. Wh
 
 Inklings swim in their billions through the depths of [[The InkWell]], and in every spring, bottle, and drop the [[InkKeepers]] carry out into *Threadbare*. No one has ever seen a single Inkling. Everyone who has ever written something has felt one.
 
+**A group is called:** An Intrigue of Inklings
+
 ---
 
 ## Nature
