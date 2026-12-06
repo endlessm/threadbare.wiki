@@ -4,7 +4,7 @@
 **Location:** West of Frays End, stretching to the Tattered Hem, where the sea frays into the deep currents of the Void <br>
 **Core Thread:** Imagination, with Memory in its depths <br>
 **Patron:** If, the Spinner of What Might Be, though Once is said to keep the seabed <br>
-**Notable Inhabitants:** The Tidetellers, the Tomewhales, ThimbleCrabs, Blurbfish <br>
+**Notable Inhabitants:** The Tidetellers, the TomeWhales, ThimbleCrabs, Blurbfish <br>
 **Notable Places:** The Last Lighthouse, the Hemline Harbour, the Port of Possibility, the Riddle Reef, the Cliffhangers, the Undercloth, the Tattered Hem, the Imagine Isles <br>
 **Themes:** Adventure, Epic, Voyage, Retelling, Wonder <br>
 
@@ -61,7 +61,7 @@ When a Weft Wind suddenly turns about without warning, sailors call it a *Plot T
 
 **The Cliffhangers** - A line of towering sea cliffs, their edges hanging impossibly far out over the water. Waves reaching the Cliffhangers rise to the very top and pause there, sometimes for days. Nobody has ever been able to wait long enough to see how they end.
 
-**The Undercloth** - The seabed. The sea's oldest sagas sink here when they grow too heavy to carry, and settle layer upon layer, like pages pressed together. The Elders say that where the surface of the sea belongs to If, the Undercloth belongs to Once, for nothing that settles there is ever truly lost. Only the Tomewhales dive deep enough to read it.
+**The Undercloth** - The seabed. The sea's oldest sagas sink here when they grow too heavy to carry, and settle layer upon layer, like pages pressed together. The Elders say that where the surface of the sea belongs to If, the Undercloth belongs to Once, for nothing that settles there is ever truly lost. Only the TomeWhales dive deep enough to read it.
 
 **The Tattered Hem** - The far western edge of the Sea of Sagas, where the sea's weave grows looser and looser until the waves themselves begin to fray. Past the Hem, the water thins into the deep currents of the [[Void|The Void]]. It is here, adrift on the border between the story-sea and the silence beyond it, that the Imagine Isles turn slowly around one another.
 
@@ -93,7 +93,7 @@ The most famous pirates on the Sea of Sagas are the **Plot Pirates**, who sail a
 
 ### Grand Adventures
 
-Between the monsters and the pirates there is always an adventure: a treasure map that redraws itself whenever someone looks away, a mutiny settled by a vote and a pie, a night becalmed on top of a Cliffhanger, an island that is not on any chart, a rescue by a passing pod of Tomewhales. The story always ends, and the ferry always arrives.
+Between the monsters and the pirates there is always an adventure: a treasure map that redraws itself whenever someone looks away, a mutiny settled by a vote and a pie, a night becalmed on top of a Cliffhanger, an island that is not on any chart, a rescue by a passing pod of TomeWhales. The story always ends, and the ferry always arrives.
 
 However long the story feels, and some passengers swear they were at sea for a year and a day, a Ferry of Fable always arrives at the Port of Possibility (or, for learners bound for the Dev Archipelago, the Selvedge Strand) on the evening tide of the day it set sail. Its passengers step ashore with salt in their hair and a story they have lived, and the Tidetellers write it into the ferry's logbook. The journey home is a different story again. No one is ever lost overboard, and no ferry ever sinks. The story always brings its passengers home.
 
@@ -128,7 +128,7 @@ The most famous of them is **Captain Careb CableKnit**, harbourmaster of the Hem
 
 The Sea of Sagas is full of life, and much of it is full of stories. Its creatures are cared for fiercely by the Tidetellers, and nothing in the sea is ever hunted, netted, or harmed. Sailors say you do not catch anything in the Sea of Sagas. You only meet it.
 
-**The Tomewhales** - Vast, slow, ancient whales whose hides are covered in barnacles shaped like letters. A Tomewhale's song is a single saga that takes a whole year to sing, and pods sing to one another across the sea, passing the oldest stories in *Threadbare* from one end of the water to the other. They are the only creatures who dive all the way to the Undercloth, and when they surface, they bring the old stories up with them.
+**The TomeWhales** - Vast, slow, ancient whales whose hides are covered in barnacles shaped like letters. A TomeWhale's song is a single saga that takes a whole year to sing, and pods sing to one another across the sea, passing the oldest stories in *Threadbare* from one end of the water to the other. They are the only creatures who dive all the way to the Undercloth, and when they surface, they bring the old stories up with them. A group of TomeWhales is called a Treasury.
 
 **ThimbleCrabs** - Tiny hermit crabs who make their homes in lost thimbles, washed-up buttons, and the occasional abandoned inkwell. They are fussy about their houses and will trade up whenever something better washes ashore. [[Bree ButtonBoon]] is known to visit the beaches of the Hemline Harbour, and is thought to be the only trader in *Threadbare* who has ever done business with a ThimbleCrab and come out even. A group of ThimbleCrabs is called a Tiptoe.
 
@@ -162,7 +162,7 @@ The Sea of Sagas is a playful, open setting for StoryQuests and LoreQuests alike
 - **Stories from every shore.** Because the sea carries stories from one land to another, it is a natural home for sea stories and seafaring folklore from every culture of Earth, retold in *Threadbare*'s own voice.
 - **Creatures of the deep are gentle.** The sea's creatures may be enormous, mysterious, mischievous, or a little bit spooky in the fog, but they are never cruel, and they are never hurt. Nothing is hunted, netted, or harmed. See the [[Content Guidelines]].
 - **No one is ever lost at sea.** Boats may be becalmed in the Slack, spun round by a Riddle, or stranded at the top of a Cliffhanger, but the sea always brings its travellers home. Boats may be taken by the Void, gently and in the world's own language, but never wrecked, sunk, or drowned.
-- **New creatures and new waves are welcome.** New creatures should follow the [[Naming Conventions]], pairing a story or craft word with a familiar sea creature (Blurbfish, Tomewhale, ThimbleCrab).
+- **New creatures and new waves are welcome.** New creatures should follow the [[Naming Conventions]], pairing a story or craft word with a familiar sea creature (Blurbfish, TomeWhale, ThimbleCrab).
 
 ---
 
