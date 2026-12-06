@@ -40,6 +40,22 @@ Scholars at [[The University of the Unseen]] have tried, many times, to read a w
 
 **3. The WonderWing.** When the story is ready to be told, the Manuscrysalis opens and the WonderWing unfolds its wings like the first page of a book.
 
+## Kinds of WonderWing
+
+Every WonderWing is woven by [[Whim]], and no two are ever alike, but WonderWings take after the places they call home. These are the kinds that have been seen and recorded so far, most of them during the WonderTide, when WonderWings from every corner of the Great Weave gather in their greatest numbers.
+
+| Kind | Home | Known for |
+|---|---|---|
+| **WindWings** | [[The WeaveWatch Wale]] | Floating down from the high ridges, their wings carrying stories of the cold North |
+| **SandSilks** | [[The SunSpun Sands]] | Silken wings that shimmer like heat over a dune |
+| **HemHovers** | The HemHaven, and the rivers of *Threadbare* | Skimming the water on wings of watered silk, leaving ripples that run upstream |
+| **SagaSails** | [[The Sea of Sagas]] | Crossing the sea in whole fleets, every pair of wings rigged like a ship, with a sea shanty sewn into each |
+| **IdleIfs** | [[The Imagine Isles]] | Only ever seen out of the corner of your eye. [[The EverLasting Library]] has offered huge rewards for just one in a jar |
+| **SongSilks** | [[The Song Sanctuaries]] | Humming a chord each time they open their wings |
+| **DreamDrapes** | [[The Drowsy Downs]] | Coming out only at dusk, and landing on eyelids |
+
+These are only the kinds that Threadlings have seen with their own eyes and written down. The Great Weave is vast, and Whim has never once planned a WonderWing, so there are surely countless other kinds fluttering through corners of *Threadbare* that no one has yet stood still long enough to notice. If you see one that is not on this list, write it down.
+
 ## WonderBlooms
 
 Wherever a WonderWing lands, tiny embroidered flowers stitch themselves into the fabric beneath it: daisies of every colour. These are WonderBlooms. One landing makes one flower. A whole Whimsy of WonderWings settling on a hillside leaves a meadow behind.
