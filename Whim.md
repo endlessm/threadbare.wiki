@@ -33,6 +33,10 @@ If named him Whim, for he had been woven on one. Once frowned and then laughed, 
 > "I've decided the sky is going to be purple on Tuesday. It hasn't agreed yet, but it's thinking about it."
 -- Whim
 
+## The Weaver of WonderWings
+
+Every [[WonderWings|WonderWing]] in *Threadbare* is woven by Whim, at the Eternal Loom. They were If's idea first, as most wonderful things are, but it is Whim who sits at the Loom and weaves them, one patchwork wing at a time, each with a world of its own written across it, and sends them out into the Great Weave. He says he never plans a single one. A group of WonderWings is called a Whimsy, after him, and nobody has ever needed to ask why.
+
 ## The Loss of the Spindle
 
 As the ages wheeled and passed, the LoomWardens kept the Eternal Loom turning, until Null returned and stole its three elements, the Gifts of the FirstSpun. Of the three, it is If's Spindle whose loss Whim feels most: the spindle with which If spun the first thread from nothing, and every thread thereafter, including the very thread Whim himself had come from.
@@ -63,6 +67,7 @@ For contributors, Whim is a voice for play, spontaneity and experiment, and a na
 ## Connections
 
 - [[If]] - the FirstSpun of Imagination, the Spinner
+- [[WonderWings]] - the butterflies of Threadbare, woven by Whim
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[The Eternal Loom]] - the heart of Frays End, which mends the Weave
 - [[Echo]] - LoomWarden of Memory, child of Once
