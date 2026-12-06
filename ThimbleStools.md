@@ -11,6 +11,7 @@ ThimbleStools are tiny toadstools whose caps are shaped exactly like thimbles, h
 |---|---|
 | **Core Thread** | Memory |
 | **Found** | The gardens and cellars of the [[Clothborn Coven]], [[Maud MendWell]]'s yard, and anywhere KnitWitches sew |
+| **A group is called** | A Tuck of ThimbleStools |
 | **Known for** | Catching raindrops for small creatures to drink |
 
 ---
