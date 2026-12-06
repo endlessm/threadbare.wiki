@@ -8,6 +8,7 @@
 | | |
 |---|---|
 | **Known as** | BookWorms; Dotlings (young) |
+| **A group is called** | A Bundle of BookWorms; a Doodle of Dotlings |
 | **Nature** | Sentient, gentle, woven into the Great Weave itself |
 | **Found** | Wherever books are kept, read or left unfinished |
 | **Feeds on** | Finished stories, read one line at a time |
@@ -74,7 +75,7 @@ The Threadbare keep a ledger of every reader known to be inside a book, and the 
 
 **Hatching.** A BookWorm hatches from the **full stop** at the end of a much-loved story. The more often a story has been read, the more likely it is that its final full stop will one day wobble, crack, and wriggle.
 
-**Dotlings.** Baby BookWorms are called Dotlings. They are about the size of a full stop, their spectacles are far too big for them, and they can only manage picture books. A Dotling's holes are only big enough to **peer** through, never to climb through, which makes picture books the safest of all for small Threadlings, and gives the librarians a great deal of tidying up.
+**Dotlings.** Baby BookWorms are called Dotlings. They are about the size of a full stop, their spectacles are far too big for them, and they can only manage picture books. A Dotling's holes are only big enough to **peer** through, never to climb through, which makes picture books the safest of all for small Threadlings, and gives the librarians a great deal of tidying up. A group of Dotlings is called a Doodle.
 
 **BookWorms.** A BookWorm grows a little with every story it reads, and its holes grow with it. A grown BookWorm leaves a WormHole wide enough for a Threadling to climb through, and can run its holes from one book to another, wherever in the world those books lie. Any book will do, but libraries are where books are kept, so BookWorms are famous above all for linking libraries.
 
