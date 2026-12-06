@@ -1,5 +1,7 @@
 CapyCorn are capybaras with a single unicorn horn. Calm, gentle, and friends to every creature in Threadbare.
 
+**A group is called:** A Calm of CapyCorns
+
 > This page is a stub. Full details for this creature are in development.
 
 ---
