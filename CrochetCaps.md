@@ -11,6 +11,7 @@ CrochetCaps are small white mushrooms whose caps are made of delicate, lacy croc
 |---|---|
 | **Core Thread** | Memory |
 | **Found** | [[The Forgotten Forests]], in the moss beneath the LoreLarches |
+| **A group is called** | A Cosy of CrochetCaps |
 | **Known for** | Lace patterns that are never repeated |
 
 ---
