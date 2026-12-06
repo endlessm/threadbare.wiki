@@ -11,6 +11,7 @@ PomPuffs are round, woolly fungi that look exactly like the pompoms on the top o
 |---|---|
 | **Core Thread** | Imagination |
 | **Found** | All over Threadbare, most of all in the grassy fields where the sheep play |
+| **A group is called** | A Plump of PomPuffs |
 | **Known for** | Puffing out clouds of stories |
 
 ---
