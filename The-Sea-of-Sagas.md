@@ -130,9 +130,9 @@ The Sea of Sagas is full of life, and much of it is full of stories. Its creatur
 
 **The Tomewhales** - Vast, slow, ancient whales whose hides are covered in barnacles shaped like letters. A Tomewhale's song is a single saga that takes a whole year to sing, and pods sing to one another across the sea, passing the oldest stories in *Threadbare* from one end of the water to the other. They are the only creatures who dive all the way to the Undercloth, and when they surface, they bring the old stories up with them.
 
-**ThimbleCrabs** - Tiny hermit crabs who make their homes in lost thimbles, washed-up buttons, and the occasional abandoned inkwell. They are fussy about their houses and will trade up whenever something better washes ashore. [[Bree ButtonBoon]] is known to visit the beaches of the Hemline Harbour, and is thought to be the only trader in *Threadbare* who has ever done business with a ThimbleCrab and come out even.
+**ThimbleCrabs** - Tiny hermit crabs who make their homes in lost thimbles, washed-up buttons, and the occasional abandoned inkwell. They are fussy about their houses and will trade up whenever something better washes ashore. [[Bree ButtonBoon]] is known to visit the beaches of the Hemline Harbour, and is thought to be the only trader in *Threadbare* who has ever done business with a ThimbleCrab and come out even. A group of ThimbleCrabs is called a Tiptoe.
 
-**Blurbfish** - Small, round fish that puff themselves up when startled and, while puffed, recite the most exciting parts of whatever story they swam through last, with none of the boring bits. Fishermen say you should never trust a Blurbfish's review.
+**Blurbfish** - Small, round fish that puff themselves up when startled and, while puffed, recite the most exciting parts of whatever story they swam through last, with none of the boring bits. Fishermen say you should never trust a Blurbfish's review. A group of Blurbfish is called a Blather.
 
 ---
 
