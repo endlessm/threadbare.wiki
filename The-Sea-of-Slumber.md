@@ -66,7 +66,7 @@ The Noddlings help, in their own way. They sail out across the sea in **Dreamboa
 
 **NightMares** - Silver-maned sea horses that gallop across the surface of the sea at night, their hooves never quite touching the water. Despite their name, the NightMares are gentle and kind. It is their work to carry bad dreams away from the Knotted Knolls and out to the middle of the sea, where the water slowly unties their knots. By morning, a bad dream carried by a NightMare is usually just a strange one, and sometimes a funny one. A group of NightMares is called a Nocturne.
 
-**Snoozlings** - Round, whiskery seals who spend their whole lives asleep, floating on their backs in the warm water with their flippers folded on their tummies. Their snores ripple across the sea in slow, soft rings. A Snoozling who is disturbed will open one eye, look at you with great disappointment, and go back to sleep.
+**Snoozlings** - Round, whiskery seals who spend their whole lives asleep, floating on their backs in the warm water with their flippers folded on their tummies. Their snores ripple across the sea in slow, soft rings. A Snoozling who is disturbed will open one eye, look at you with great disappointment, and go back to sleep. A group of Snoozlings is called a Snuggle.
 
 **Nightlights** - Tiny, softly glowing jellyfish that bob in the Shallows of Almost. They keep lost dreams company until someone comes to find them. Children of the Downs say that every Nightlight is keeping watch over a dream for someone special, and that if you find one glowing near you, it is keeping watch over yours.
 
