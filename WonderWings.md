@@ -36,7 +36,7 @@ Scholars at [[The University of the Unseen]] have tried, many times, to read a w
 
 **1. The Ploterpillar.** A WonderWing begins life as a Ploterpillar, a small, fuzzy, thread-spinning caterpillar that sets the plot long before the wings appear. It nibbles its way along the edges of leaves in looping paths, and every loop is a plot point: a beginning, a twist, a secret, a happy ending. Patchlings love to trace the nibbled edges of leaves and guess the story. A group of Ploterpillars is called a Premise.
 
-**2. The Manuscrysalis.** When its plot is ready, the Ploterpillar winds itself up in its own thread, round and round like a loaded bobbin, and becomes a Manuscrysalis. Inside, the plot is written out in full, stitch by stitch, into the wings that are slowly forming. Threadlings never disturb a Manuscrysalis. As the saying goes, you should never interrupt a writer.
+**2. The Manuscrysalis.** When its plot is ready, the Ploterpillar winds itself up in its own thread, round and round like a loaded bobbin, and becomes a Manuscrysalis. Inside, the plot is written out in full, stitch by stitch, into the wings that are slowly forming. Threadlings never disturb a Manuscrysalis. As the saying goes, you should never interrupt a writer. A group of Manuscrysalises is called a Mystery.
 
 **3. The WonderWing.** When the story is ready to be told, the Manuscrysalis opens and the WonderWing unfolds its wings like the first page of a book.
 
