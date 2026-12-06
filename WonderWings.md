@@ -9,9 +9,10 @@ WonderWings are the butterflies of Threadbare, and creations of [[If]], the Firs
 |---|---|
 | **Core Thread** | Imagination |
 | **Created by** | [[If]] |
+| **Woven by** | [[Whim]], LoomWarden of Imagination, at [[The Eternal Loom]] |
 | **Found** | [[The Mythical Meadows]], [[The Song Sanctuaries]], [[The Imagine Isles]], and anywhere the Weave is well loved. Rarely seen near [[The Fraying]], with one famous exception: [[HemsHollow]] |
 | **Life cycle** | Ploterpillar, Manuscrysalis, WonderWing |
-| **Collective noun** | A Bolt of WonderWings |
+| **A group is called** | A Whimsy of WonderWings |
 | **Known for** | WonderBlooms, Wonder Trails, and leaving Threadlings Wonderstruck |
 | **Can be caught** | Never |
 
@@ -33,7 +34,7 @@ Scholars at [[The University of the Unseen]] have tried, many times, to read a w
 
 ## Life Cycle
 
-**1. The Ploterpillar.** A WonderWing begins life as a Ploterpillar, a small, fuzzy, thread-spinning caterpillar that sets the plot long before the wings appear. It nibbles its way along the edges of leaves in looping paths, and every loop is a plot point: a beginning, a twist, a secret, a happy ending. Patchlings love to trace the nibbled edges of leaves and guess the story.
+**1. The Ploterpillar.** A WonderWing begins life as a Ploterpillar, a small, fuzzy, thread-spinning caterpillar that sets the plot long before the wings appear. It nibbles its way along the edges of leaves in looping paths, and every loop is a plot point: a beginning, a twist, a secret, a happy ending. Patchlings love to trace the nibbled edges of leaves and guess the story. A group of Ploterpillars is called a Premise.
 
 **2. The Manuscrysalis.** When its plot is ready, the Ploterpillar winds itself up in its own thread, round and round like a loaded bobbin, and becomes a Manuscrysalis. Inside, the plot is written out in full, stitch by stitch, into the wings that are slowly forming. Threadlings never disturb a Manuscrysalis. As the saying goes, you should never interrupt a writer.
 
@@ -41,7 +42,7 @@ Scholars at [[The University of the Unseen]] have tried, many times, to read a w
 
 ## WonderBlooms
 
-Wherever a WonderWing lands, tiny embroidered flowers stitch themselves into the fabric beneath it: daisies of every colour. These are WonderBlooms. One landing makes one flower. A whole Bolt of WonderWings settling on a hillside leaves a meadow behind.
+Wherever a WonderWing lands, tiny embroidered flowers stitch themselves into the fabric beneath it: daisies of every colour. These are WonderBlooms. One landing makes one flower. A whole Whimsy of WonderWings settling on a hillside leaves a meadow behind.
 
 A WonderBloom lasts only as long as someone remembers seeing it. Point one out to a friend, and it will last a little longer. Tell someone else about it, and longer still. Some WonderBlooms in Frays End are said to be centuries old, kept alive by nothing more than being talked about.
 
@@ -63,7 +64,7 @@ A WonderWing landing on your nose will make you laugh. Every time. No exceptions
 
 - **Reflections.** A WonderWing's reflection, in a mirror, a window or still water, is never a butterfly. It shows whatever the WonderWing imagines itself to be, at full size: a great soaring bird, a dragon, a whale swimming through the sky, a sailing ship with patchwork sails. Many a Threadling has looked into a pond in the Mythical Meadows and fallen straight over backwards.
 - **Shadows.** Their shadows are never butterfly-shaped either. A passing WonderWing might cast the shadow of a tiny teapot, a lighthouse, or a knight on horseback, depending on what it is daydreaming about.
-- **Floating Things.** When enough WonderWings gather, small things nearby begin to float. Hats drift off heads. Buttons rise out of pockets. Teacups hover just above their saucers until the Bolt moves on.
+- **Floating Things.** When enough WonderWings gather, small things nearby begin to float. Hats drift off heads. Buttons rise out of pockets. Teacups hover just above their saucers until the Whimsy moves on.
 - **Colour.** A WonderWing brushing past a grey, faded wall leaves a small patch of colour behind.
 - **Puddles.** A puddle a WonderWing has drunk from will, for a little while, show the reflection of somewhere else entirely.
 
@@ -77,10 +78,10 @@ The [[KnitWitches]] say a WonderWing can't be kept for the same reason imaginati
 
 ## Lore and Traditions
 
-- **Wing Day.** Once a year, a great Bolt of WonderWings crosses all of Threadbare, and every town and village they pass bursts into WonderBlooms. Threadlings leave out scraps of fabric, ribbons and buttons as gifts. [[Bree ButtonBoon]] swears the WonderWings trade back.
+- **Wing Day.** Once a year, a great Whimsy of WonderWings crosses all of Threadbare, and every town and village they pass bursts into WonderBlooms. Threadlings leave out scraps of fabric, ribbons and buttons as gifts. [[Bree ButtonBoon]] swears the WonderWings trade back.
 - **The First to Return.** WonderWings are the first creatures to come back to a place that has been rewoven after the Void. When they arrive, Threadlings say the place has "remembered how to wonder."
 - **A Mender's Blessing.** The KnitWitches often stitch a WonderWing pattern into a finished mend, as a blessing that the repair will hold.
-- **Coming Home.** It is said that when [[The LoomLight Festival]] is lit once more, the WonderWings will come home to [[Frays End]] in the greatest Bolt Threadbare has ever seen.
+- **Coming Home.** It is said that when [[The LoomLight Festival]] is lit once more, the WonderWings will come home to [[Frays End]] in the greatest Whimsy Threadbare has ever seen.
 - **Sayings.** "Leave a window open for wonder" (Threadlings leave their windows open in spring, in case a WonderWing wanders in). "Wait for the wings" (be patient, the good things come back).
 
 ## The WonderWings of HemsHollow
