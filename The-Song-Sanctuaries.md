@@ -1,7 +1,7 @@
 See also: [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned) · [The Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-Order-of-the-Humming-Hem) · [SongSmiths](https://github.com/endlessm/threadbare/wiki/SongSmiths) · [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers) · [Hushrooms](https://github.com/endlessm/threadbare/wiki/Hushrooms) · [The Musician](https://github.com/endlessm/threadbare/wiki/The-Musician) · [The Void](https://github.com/endlessm/threadbare/wiki/The-Void)
 
 > "We do not sing because the world is beautiful. The world is beautiful because we sing."  <br >
-- Melody MadeWell - Sister of the Humming Hem
+-- Melody MadeWell - Sister of the Humming Hem
 
 ---
 
