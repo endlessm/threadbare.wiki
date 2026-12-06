@@ -11,7 +11,7 @@ PrickleTufts are the hedgehogs of *Threadbare*: small, round and spiky, and alwa
 |---|---|
 | **Core Thread** | Memory |
 | **Found** | Hedgerows, gardens and meadows across *Threadbare*, most of all around [[Frays End]] and [[The Mythical Meadows]] |
-| **A group is called** | A bundle |
+| **A group is called** | A Pootle of PrickleTufts |
 | **Known for** | The tufts of wool, thread and fluff they gather on their backs |
 
 ---
