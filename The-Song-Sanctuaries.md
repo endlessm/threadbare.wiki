@@ -51,7 +51,7 @@ The bond between SongSmiths and [SeedSingers](https://github.com/endlessm/thread
 **SeedSingers**
 
 > "Anyone can bury a seed. SeedSingers sing seeds gently into the soil and ask them what they would like to become." <br >
--  Fi FurrowVerse - SeedSinger - To a visiting group of Frays End Yarnlings on a school trip
+--  Fi FurrowVerse - SeedSinger - To a visiting group of Frays End Yarnlings on a school trip
 
 The SeedSingers are the agriculturalists of the Attuned. Growers who raise plants, trees, foods, and medicines from the earth using nothing but sound, music, and voice. In their famed terraced song-gardens, nothing is dug, forced, or fertilised in the ordinary way. It is sung into being, coaxed upward, note by note, until the living thing answers the chorus and grows.
 
