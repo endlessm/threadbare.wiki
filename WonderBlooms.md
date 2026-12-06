@@ -1,7 +1,7 @@
 > "Point it out, and it stays a little longer." <br>
 -- A Threadling saying
 
-WonderBlooms are the tiny embroidered flowers that stitch themselves into the world wherever a [[WonderWing|WonderWings]] lands. One landing makes one flower. A whole Bolt of WonderWings settling on a hillside leaves a meadow behind.
+WonderBlooms are the tiny embroidered flowers that stitch themselves into the world wherever a [[WonderWing|WonderWings]] lands. One landing makes one flower. A whole Whimsy of WonderWings settling on a hillside leaves a meadow behind.
 
 ---
 
@@ -24,7 +24,7 @@ No two WonderBlooms are quite alike, but every one is stitched: a French-knot da
 
 A WonderBloom lasts only as long as someone remembers seeing it. Point one out to a friend, and it will last a little longer. Tell someone else about it, and longer still. Some WonderBlooms in [[Frays End]] are said to be centuries old, kept alive by nothing more than being talked about.
 
-On Wing Day, when a great Bolt of WonderWings crosses all of *Threadbare*, every town and village they pass bursts into WonderBlooms.
+On Wing Day, when a great Whimsy of WonderWings crosses all of *Threadbare*, every town and village they pass bursts into WonderBlooms.
 
 ## WonderBlooms and the Void
 
