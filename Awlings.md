@@ -11,7 +11,7 @@ Awlings are the master engineers of [[The InkWell]]. Small, mole-like creatures 
 |---|---|
 | **Core Thread** | Memory |
 | **Found** | Beneath [[The InkWell]] |
-| **A group is called** | A works |
+| **A group is called** | An Assembly of Awlings |
 | **Known for** | Finding ink, building the works that bring it to the surface, and carrying more brass than seems sensible |
 
 ---
@@ -20,7 +20,7 @@ Awlings are the master engineers of [[The InkWell]]. Small, mole-like creatures 
 
 An Awling is about the size of a teapot, round and low, with a coat of moleskin, the soft, brushed cloth that never quite shows a stain. Its front paws are broad as spades, and each ends in a single fine point, like the tip of an awl, for piercing the ground. Its eyes are small and dark, and it rarely trusts them, preferring to feel its way by its nose and whiskers.
 
-No Awling is ever seen without its kit. They go about hung with brass: surveying scopes with lenses stacked three or four deep, gauges and dials, plumb lines, valve-keys, coils of reed and pockets full of fittings. An Awling in full kit clinks like a cutlery drawer, and the InkKeepers say you can hear a works coming long before you see it.
+No Awling is ever seen without its kit. They go about hung with brass: surveying scopes with lenses stacked three or four deep, gauges and dials, plumb lines, valve-keys, coils of reed and pockets full of fittings. An Awling in full kit clinks like a cutlery drawer, and the InkKeepers say you can hear an assembly of Awlings coming long before you see it.
 
 ---
 
