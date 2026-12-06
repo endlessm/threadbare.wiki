@@ -1,5 +1,7 @@
 WishWisps are small, weightless lights that drift wherever there is still hope to be drifted on - bobbing in lanterns, perching on hat-brims, glowing softly in the cup of a cupped hand. Born of the Lucent Lakes in brighter days, they remember every wish ever whispered into the water, and they offer their company to StoryWeavers who carry a question worth answering. A Wisp rarely grants a wish, and never lightly, but it will lend its glow: passive powers, a clearer path, a steadier heart. Treat one kindly, and it will follow you through the Fraying itself.
 
+**A group is called:** A Whisper of WishWisps
+
 ## Wisps and Yearn
 
 The Wisps were born of the Lucent Lakes, and since the Lakes were lost to the Void, they have never been able to go home. Their longing for the Lakes draws them to the Elder [[Yearn]], who keeps that same longing at the water's edge in Frays End. Through this bond, the Wisps gift Yearn their wishes freely, whenever she asks, a power no other Elder holds, and she uses them to help Threadlings relive a story from their past once more.
