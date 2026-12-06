@@ -1,5 +1,7 @@
 BobbleBleats are the sheep of Threadbare. Round, woolly and unhurried, their fleece is the source of much of the wool in Threadbare, and it always grows back.
 
+**A group is called:** A Blanket of BobbleBleats
+
 > This page is a stub. Full details for this creature are in development.
 
 ---
