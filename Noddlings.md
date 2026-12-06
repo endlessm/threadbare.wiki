@@ -3,6 +3,7 @@
 **Habitat:** Inside sleep itself. Most often found in the dreams of those sleeping in or near the Drowsy Downs <br>
 **Core Thread:** Imagination, with a strong vein of Memory <br>
 **Temperament:** Gentle, drowsy, curious, and entirely harmless <br>
+**A group is called:** A Nap of Noddlings <br>
 **Themes:** Dreams, Record, Rest, Wonder, Care <br>
 
 ---
