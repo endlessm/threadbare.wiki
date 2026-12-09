@@ -1004,79 +1004,128 @@ Every region tile set uses the same naming, so a region's files are easy to find
 
 ## Buildings and Structures
 
-The buildings of the main game: houses, the inn, towers, temples and the Eternal Loom. Every building here is first-party art, drawn in the same style as the characters: Deep Ink outlines, patchwork and knitted wool, buttons for windows and wooden frames. Links open the files in the repo (main branch).
+The buildings of the main game: patchwork houses, wool houses, InkKeeps, towers, ruined towers, temples and the Eternal Loom. Every building is first-party art, drawn in the same style as the characters: Deep Ink outlines, patchwork and knitted wool, buttons for windows and wooden frames. Houses, InkKeeps and towers come in all five Loom Colourways (blue, yellow, red, purple and green); each set has its own card. Links to game files open them in the repo (main branch).
 
-![Buildings and Structures brand card: patchwork house, wool house, the inn, tower, ruined tower and the five temples](https://github.com/user-attachments/assets/72fc6929-22f0-40d1-a4b8-557649961d2d)
+![Buildings and Structures brand card: one of each set, and the five temples](https://github.com/user-attachments/assets/ca2b259e-7a32-4ce6-b9f7-b7632c0d7c3b)
 
-### Houses
+### Patchwork houses
 
-Two kinds of house, each 128 x 192. Blue comes in three front variants; red comes in three stages, from whole to damaged to ruined.
+Patchwork roofs over wooden walls, with button windows, 128 x 192. Every colourway comes in three states: whole, damaged and ruined. The game has blue (whole, in three front variants) and red (all three states); the rest are new. Recolouring done with AI: every colourway the game did not already have is a recolour of the existing art, matched to the [Loom Colourways](#loom-colourways). Wood, cream and Deep Ink keep their colours.
 
-#### Patchwork houses
+![Patchwork houses brand card: five colourways in three states](https://github.com/user-attachments/assets/09b041ee-93ff-425b-b05f-c43606fe4a29)
 
-![Patchwork houses brand card: blue in three variants, red in three stages](https://github.com/user-attachments/assets/6740382d-1c52-4a5c-819f-3d82fd08b038)
+| File | Colourway | State | Recolour of | Link |
+| --- | --- | --- | --- | --- |
+| `House_Patch_Blue_01.png` | Blue | whole (front variant 1) | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patch_Blue_01.png) |
+| `House_Patch_Blue_02.png` | Blue | whole (front variant 2) | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patch_Blue_02.png) |
+| `House_Patch_Blue_03.png` | Blue | whole (front variant 3) | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patch_Blue_03.png) |
+| `House_Patches_Yellow_Stage1.png` | Yellow | whole | `House_Patch_Blue_01.png` | [PNG](https://github.com/user-attachments/assets/a7ae8ea9-b8e1-4a65-a59d-43a0263ad50e) |
+| `House_Patches_Red_Stage1.png` | Red | whole | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patches_Red_Stage1.png) |
+| `House_Patches_Purple_Stage1.png` | Purple | whole | `House_Patch_Blue_01.png` | [PNG](https://github.com/user-attachments/assets/769dc558-3b1c-4660-9e85-aa57d73d62f1) |
+| `House_Patches_Green_Stage1.png` | Green | whole | `House_Patch_Blue_01.png` | [PNG](https://github.com/user-attachments/assets/97478e7b-89f5-40be-9105-77c5a6c01732) |
+| `House_Patches_Blue_Stage2.png` | Blue | damaged | `House_Patches_Red_Stage2.png` | [PNG](https://github.com/user-attachments/assets/cbcb45c2-4dd6-4406-b753-2e0eeda4dbb0) |
+| `House_Patches_Yellow_Stage2.png` | Yellow | damaged | `House_Patches_Red_Stage2.png` | [PNG](https://github.com/user-attachments/assets/be9e4779-4014-4cf1-b110-2f0703fcb745) |
+| `House_Patches_Red_Stage2.png` | Red | damaged | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patches_Red_Stage2.png) |
+| `House_Patches_Purple_Stage2.png` | Purple | damaged | `House_Patches_Red_Stage2.png` | [PNG](https://github.com/user-attachments/assets/33e879f6-3388-4e60-b889-51a65a4dcfd2) |
+| `House_Patches_Green_Stage2.png` | Green | damaged | `House_Patches_Red_Stage2.png` | [PNG](https://github.com/user-attachments/assets/0072e60f-1b07-4d97-8ad2-ae4b05b681cc) |
+| `House_Patches_Blue_Stage3.png` | Blue | ruined | `House_Patches_Red_Stage3.png` | [PNG](https://github.com/user-attachments/assets/b066177e-e2e2-4219-b16f-3c983e1a3342) |
+| `House_Patches_Yellow_Stage3.png` | Yellow | ruined | `House_Patches_Red_Stage3.png` | [PNG](https://github.com/user-attachments/assets/76734bdf-433a-4dfc-9c44-38326679b544) |
+| `House_Patches_Red_Stage3.png` | Red | ruined | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patches_Red_Stage3.png) |
+| `House_Patches_Purple_Stage3.png` | Purple | ruined | `House_Patches_Red_Stage3.png` | [PNG](https://github.com/user-attachments/assets/d8958874-6c99-4513-a922-6fc746403a9f) |
+| `House_Patches_Green_Stage3.png` | Green | ruined | `House_Patches_Red_Stage3.png` | [PNG](https://github.com/user-attachments/assets/2f2751d4-a465-466a-9627-47124bdd9450) |
 
-| File | What it is | Link |
-| --- | --- | --- |
-| `House_Patch_Blue_01.png` | Blue, variant 1 | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patch_Blue_01.png) |
-| `House_Patch_Blue_02.png` | Blue, variant 2 | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patch_Blue_02.png) |
-| `House_Patch_Blue_03.png` | Blue, variant 3 | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patch_Blue_03.png) |
-| `House_Patches_Red_Stage1.png` | Red, whole | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patches_Red_Stage1.png) |
-| `House_Patches_Red_Stage2.png` | Red, damaged | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patches_Red_Stage2.png) |
-| `House_Patches_Red_Stage3.png` | Red, ruined | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patches_Red_Stage3.png) |
+### Wool houses
 
-#### Wool houses
+Roofs of knitted wool, crowned with knitting needles, 128 x 192. Every colourway comes in three states: whole, damaged and ruined. The game has blue (whole, in three front variants) and red (all three states); the rest are new. The needles keep their own colour in every colourway. Recolouring done with AI: every colourway the game did not already have is a recolour of the existing art, matched to the [Loom Colourways](#loom-colourways). Wood, cream and Deep Ink keep their colours.
 
-![Wool houses brand card: blue in three variants, red in three stages](https://github.com/user-attachments/assets/37cd08ab-3df5-4316-b96c-a7862cd974bc)
+![Wool houses brand card: five colourways in three states](https://github.com/user-attachments/assets/3da7101e-4145-4678-a46c-32f5196b8e44)
 
-| File | What it is | Link |
-| --- | --- | --- |
-| `House_Wool_Blue_01.png` | Blue, variant 1 | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Blue_01.png) |
-| `House_Wool_Blue_02.png` | Blue, variant 2 | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Blue_02.png) |
-| `House_Wool_Blue_03.png` | Blue, variant 3 | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Blue_03.png) |
-| `House_Wool_Red_Stage1.png` | Red, whole | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Red_Stage1.png) |
-| `House_Wool_Red_Stage2.png` | Red, damaged | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Red_Stage2.png) |
-| `House_Wool_Red_Stage3.png` | Red, ruined | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Red_Stage3.png) |
+| File | Colourway | State | Recolour of | Link |
+| --- | --- | --- | --- | --- |
+| `House_Wool_Blue_01.png` | Blue | whole (front variant 1) | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Blue_01.png) |
+| `House_Wool_Blue_02.png` | Blue | whole (front variant 2) | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Blue_02.png) |
+| `House_Wool_Blue_03.png` | Blue | whole (front variant 3) | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Blue_03.png) |
+| `House_Wool_Yellow_Stage1.png` | Yellow | whole | `House_Wool_Blue_01.png` | [PNG](https://github.com/user-attachments/assets/f82a254d-7c51-4dda-8bc9-e1724074807f) |
+| `House_Wool_Red_Stage1.png` | Red | whole | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Red_Stage1.png) |
+| `House_Wool_Purple_Stage1.png` | Purple | whole | `House_Wool_Blue_01.png` | [PNG](https://github.com/user-attachments/assets/69cf8be4-b9be-495a-bd74-bcbf790d2d7e) |
+| `House_Wool_Green_Stage1.png` | Green | whole | `House_Wool_Blue_01.png` | [PNG](https://github.com/user-attachments/assets/dc240802-59fe-4baf-8b0f-9ea778ed4cfe) |
+| `House_Wool_Blue_Stage2.png` | Blue | damaged | `House_Wool_Red_Stage2.png` | [PNG](https://github.com/user-attachments/assets/9661eb3b-1180-4c3a-aa60-21ad96484c53) |
+| `House_Wool_Yellow_Stage2.png` | Yellow | damaged | `House_Wool_Red_Stage2.png` | [PNG](https://github.com/user-attachments/assets/0255fde8-3840-4266-94be-6244d721f674) |
+| `House_Wool_Red_Stage2.png` | Red | damaged | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Red_Stage2.png) |
+| `House_Wool_Purple_Stage2.png` | Purple | damaged | `House_Wool_Red_Stage2.png` | [PNG](https://github.com/user-attachments/assets/38933e1b-797c-41a1-b52f-9fbae64adcc9) |
+| `House_Wool_Green_Stage2.png` | Green | damaged | `House_Wool_Red_Stage2.png` | [PNG](https://github.com/user-attachments/assets/c6284481-c773-4dce-a865-c47c5670daea) |
+| `House_Wool_Blue_Stage3.png` | Blue | ruined | `House_Wool_Red_Stage3.png` | [PNG](https://github.com/user-attachments/assets/dbac6315-0416-45d9-9e1f-a884d55e8556) |
+| `House_Wool_Yellow_Stage3.png` | Yellow | ruined | `House_Wool_Red_Stage3.png` | [PNG](https://github.com/user-attachments/assets/c5d34883-d680-48fa-976d-34f30313d7de) |
+| `House_Wool_Red_Stage3.png` | Red | ruined | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Red_Stage3.png) |
+| `House_Wool_Purple_Stage3.png` | Purple | ruined | `House_Wool_Red_Stage3.png` | [PNG](https://github.com/user-attachments/assets/596f4bb2-be5f-42d8-a6d4-20d5eacfeb44) |
+| `House_Wool_Green_Stage3.png` | Green | ruined | `House_Wool_Red_Stage3.png` | [PNG](https://github.com/user-attachments/assets/b40d1228-9d4d-43c2-a4ae-264de1b552ab) |
 
-### The inn
+### InkKeeps
 
-A patchwork-roofed inn with a hanging sign and a round lit window, 256 x 192.
+The InkKeepers' Keeps: part workshop, part shop and part inn, with a hanging sign and a round lit window, 256 x 192. The game has one InkKeep, in blue (`inn.png`); the other four colourways are new. Recolouring done with AI: every colourway the game did not already have is a recolour of the existing art, matched to the [Loom Colourways](#loom-colourways). Wood, cream and Deep Ink keep their colours.
 
-![The inn brand card](https://github.com/user-attachments/assets/f1943d37-b146-41d5-b229-3c2fa39d2350)
+![InkKeeps brand card: five colourways](https://github.com/user-attachments/assets/b4a18079-c09b-4896-98c9-7669dd2a27aa)
 
-| File | What it is | Link |
-| --- | --- | --- |
-| `inn.png` | The inn | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/inn/components/inn.png) |
+| File | Colourway | State | Recolour of | Link |
+| --- | --- | --- | --- | --- |
+| `inn.png` | Blue | whole | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/inn/components/inn.png) |
+| `inn_yellow.png` | Yellow | whole | `inn.png` | [PNG](https://github.com/user-attachments/assets/cfd85f81-31e3-426d-8658-8cb56fb71a4e) |
+| `inn_red.png` | Red | whole | `inn.png` | [PNG](https://github.com/user-attachments/assets/23a28f06-2b94-4156-84e0-284f2355b599) |
+| `inn_purple.png` | Purple | whole | `inn.png` | [PNG](https://github.com/user-attachments/assets/8062ce4f-3468-44c8-8077-42ffd2ca5374) |
+| `inn_green.png` | Green | whole | `inn.png` | [PNG](https://github.com/user-attachments/assets/6ae5e08d-0f7b-451a-912b-ccce5fd53d02) |
 
 ### Towers
 
-A patchwork tower with a wooden lookout, whole and in two ruined stages, each 128 x 192.
+A patchwork tower with stone battlements and a wooden lookout, 128 x 192. The game has the blue tower; the other four colourways are new. Recolouring done with AI: every colourway the game did not already have is a recolour of the existing art, matched to the [Loom Colourways](#loom-colourways). Wood, cream and Deep Ink keep their colours.
 
-![Towers brand card: whole, and ruined in two stages](https://github.com/user-attachments/assets/dd573b5f-dac8-4384-87ce-53a9610bdf09)
+![Towers brand card: five colourways](https://github.com/user-attachments/assets/2f0a0674-980a-4711-bb0f-945a7c6c15e8)
 
-| File | What it is | Link |
-| --- | --- | --- |
-| `Tower.png` | Tower, whole | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/tower/components/Tower.png) |
-| `Tower_Patchwork_Ruined1.png` | Tower, ruined stage 1 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/towers/Tower_Patchwork_Ruined1.png) |
-| `Tower_Patchwork_Ruined2.png` | Tower, ruined stage 2 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/towers/Tower_Patchwork_Ruined2.png) |
+| File | Colourway | State | Recolour of | Link |
+| --- | --- | --- | --- | --- |
+| `Tower.png` | Blue | whole | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/tower/components/Tower.png) |
+| `Tower_Yellow.png` | Yellow | whole | `Tower.png` | [PNG](https://github.com/user-attachments/assets/aaa550db-970a-4165-9b75-974478b315aa) |
+| `Tower_Red.png` | Red | whole | `Tower.png` | [PNG](https://github.com/user-attachments/assets/783006a9-20c4-4467-8576-b14a5e09c793) |
+| `Tower_Purple.png` | Purple | whole | `Tower.png` | [PNG](https://github.com/user-attachments/assets/7fdf47ee-e1b8-4fa3-9f6d-894f69d46c36) |
+| `Tower_Green.png` | Green | whole | `Tower.png` | [PNG](https://github.com/user-attachments/assets/8db18e4f-ce47-47de-8ab1-800aef9b0800) |
+
+### Ruined towers
+
+The patchwork tower ruined, in two stages: crumbling, then collapsed, 128 x 192. The game has both stages in blue; the other four colourways are new. Recolouring done with AI: every colourway the game did not already have is a recolour of the existing art, matched to the [Loom Colourways](#loom-colourways). Wood, cream and Deep Ink keep their colours.
+
+![Ruined towers brand card: five colourways in two stages](https://github.com/user-attachments/assets/d6d1f044-8a6d-4395-bf3a-00649887a081)
+
+| File | Colourway | State | Recolour of | Link |
+| --- | --- | --- | --- | --- |
+| `Tower_Patchwork_Ruined1.png` | Blue | ruined, stage 1 | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/towers/Tower_Patchwork_Ruined1.png) |
+| `Tower_Patchwork_Ruined1_Yellow.png` | Yellow | ruined, stage 1 | `Tower_Patchwork_Ruined1.png` | [PNG](https://github.com/user-attachments/assets/89378c64-6b63-47c9-8711-55bf43af6412) |
+| `Tower_Patchwork_Ruined1_Red.png` | Red | ruined, stage 1 | `Tower_Patchwork_Ruined1.png` | [PNG](https://github.com/user-attachments/assets/f32e88e8-82e9-4cd1-a49c-a283d650b454) |
+| `Tower_Patchwork_Ruined1_Purple.png` | Purple | ruined, stage 1 | `Tower_Patchwork_Ruined1.png` | [PNG](https://github.com/user-attachments/assets/43026edc-63f6-47b9-9daa-6b2869199c52) |
+| `Tower_Patchwork_Ruined1_Green.png` | Green | ruined, stage 1 | `Tower_Patchwork_Ruined1.png` | [PNG](https://github.com/user-attachments/assets/6a971be0-aa35-401a-97b9-fbbf916b1e37) |
+| `Tower_Patchwork_Ruined2.png` | Blue | ruined, stage 2 | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/towers/Tower_Patchwork_Ruined2.png) |
+| `Tower_Patchwork_Ruined2_Yellow.png` | Yellow | ruined, stage 2 | `Tower_Patchwork_Ruined2.png` | [PNG](https://github.com/user-attachments/assets/cf41166b-a61f-46c6-b6f0-b52c3cb864b0) |
+| `Tower_Patchwork_Ruined2_Red.png` | Red | ruined, stage 2 | `Tower_Patchwork_Ruined2.png` | [PNG](https://github.com/user-attachments/assets/a2c35869-f594-4594-abca-2109e1791f36) |
+| `Tower_Patchwork_Ruined2_Purple.png` | Purple | ruined, stage 2 | `Tower_Patchwork_Ruined2.png` | [PNG](https://github.com/user-attachments/assets/ebb168ac-2ca6-4b32-8600-1d6e15c23662) |
+| `Tower_Patchwork_Ruined2_Green.png` | Green | ruined, stage 2 | `Tower_Patchwork_Ruined2.png` | [PNG](https://github.com/user-attachments/assets/9043144b-08b9-4fc8-97d9-06cc459670c8) |
 
 ### Temples
 
-Five stacked-stone temples, each animated (256 x 256 frames, 6 frames in a 3 x 2 sheet). A has a rain cloud, B moss, C flowering vines, D lit torches and E a glowing door.
+Five stacked-stone temples, each animated (256 x 256 frames, 6 frames in a 3 x 2 sheet). The stone is shared; each temple has a door in one Loom Colourway. They are shown as they are in the game, with no recolours.
 
-![Temples brand card: the five temples at frame 1](https://github.com/user-attachments/assets/d7ef5713-a55c-42e6-98b1-8f8e07e0246a)
+![Temples brand card: the five temples at frame 1, with their stone and door colours](https://github.com/user-attachments/assets/f87b66d0-15c6-42fd-b0b1-427894af6cd3)
 
-![The five temples animated](https://github.com/user-attachments/assets/4b614ef5-b915-4b13-afcf-99f38a5d2c4a)
+![The five temples animated](https://github.com/user-attachments/assets/9691f7fd-764d-4e38-8262-2d8eb022a2be)
 
-**Animation file:** [GIF](https://github.com/user-attachments/assets/4b614ef5-b915-4b13-afcf-99f38a5d2c4a)
+**Animation file:** [GIF](https://github.com/user-attachments/assets/9691f7fd-764d-4e38-8262-2d8eb022a2be)
 
-| File | What it is | Link |
-| --- | --- | --- |
-| `temple_a.png` | Temple A | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_a.png) |
-| `temple_b.png` | Temple B | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_b.png) |
-| `temple_c.png` | Temple C | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_c.png) |
-| `temple_d.png` | Temple D | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_d.png) |
-| `temple_e.png` | Temple E | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_e.png) |
+| File | Door | Door colours | Also features | Link |
+| --- | --- | --- | --- | --- |
+| `temple_a.png` | Blue | `#448E9F`, `#485884` | A rain cloud | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_a.png) |
+| `temple_b.png` | Green | `#3D7C4C`, `#3C6458` | Moss | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_b.png) |
+| `temple_c.png` | Purple | `#846EC1`, `#7270AC`, `#4F5483` | Flowering vines | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_c.png) |
+| `temple_d.png` | Red | `#B55F5F`, `#8F495F`, `#CE8470` | Lit torches | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_d.png) |
+| `temple_e.png` | Yellow | `#E5D550`, `#A5895D`, `#FFFBD8` | A glowing door | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_e.png) |
+
+The shared stone: `#538989`, `#50777E` and `#4D6665`, with `#99D5D6` and `#8CC3C4` highlights.
 
 ### The Eternal Loom
 
