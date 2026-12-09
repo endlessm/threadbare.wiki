@@ -15,10 +15,11 @@ This page covers the brand as a whole. For the detail of making game assets, see
 4. [Colour](#colour)
 5. [Character and creature colours](#character-and-creature-colours)
 6. [Tile Sets - Regions and Biomes](#tile-sets---regions-and-biomes)
-7. [Typography](#typography)
-8. [Image styles](#image-styles)
-9. [Voice](#voice)
-10. [*Threadbare* and Endless Access](#threadbare-and-endless-access)
+7. [Buildings and Structures](#buildings-and-structures)
+8. [Typography](#typography)
+9. [Image styles](#image-styles)
+10. [Voice](#voice)
+11. [*Threadbare* and Endless Access](#threadbare-and-endless-access)
 
 ## Brand essence
 
@@ -1000,6 +1001,88 @@ Every region tile set uses the same naming, so a region's files are easy to find
 - **How it works in the game:** levels paint with TileSets, not images. Each region gets its own copy of each TileSet, pointing at its own sheets. Region sheets keep the exact size and tile layout of the originals, so terrains, collisions and physics carry over unchanged. A level switches region by switching TileSet; the standard files are never touched.
 - **The standard set keeps its current names.** It is the default (Frays End), and renaming it would touch every scene that uses it.
 - **Water and foam** are recolours of the third-party Tiny Swords art: they can live in the regions folder, but keep their Tiny Swords licence annotation.
+
+## Buildings and Structures
+
+The buildings of the main game: houses, the inn, towers, temples and the Eternal Loom. Every building here is first-party art, drawn in the same style as the characters: Deep Ink outlines, patchwork and knitted wool, buttons for windows and wooden frames. Links open the files in the repo (main branch).
+
+![Buildings and Structures brand card: patchwork house, wool house, the inn, tower, ruined tower and the five temples](https://github.com/user-attachments/assets/72fc6929-22f0-40d1-a4b8-557649961d2d)
+
+### Houses
+
+Two kinds of house, each 128 x 192. Blue comes in three front variants; red comes in three stages, from whole to damaged to ruined.
+
+#### Patchwork houses
+
+![Patchwork houses brand card: blue in three variants, red in three stages](https://github.com/user-attachments/assets/6740382d-1c52-4a5c-819f-3d82fd08b038)
+
+| File | What it is | Link |
+| --- | --- | --- |
+| `House_Patch_Blue_01.png` | Blue, variant 1 | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patch_Blue_01.png) |
+| `House_Patch_Blue_02.png` | Blue, variant 2 | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patch_Blue_02.png) |
+| `House_Patch_Blue_03.png` | Blue, variant 3 | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patch_Blue_03.png) |
+| `House_Patches_Red_Stage1.png` | Red, whole | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patches_Red_Stage1.png) |
+| `House_Patches_Red_Stage2.png` | Red, damaged | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patches_Red_Stage2.png) |
+| `House_Patches_Red_Stage3.png` | Red, ruined | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patches_Red_Stage3.png) |
+
+#### Wool houses
+
+![Wool houses brand card: blue in three variants, red in three stages](https://github.com/user-attachments/assets/37cd08ab-3df5-4316-b96c-a7862cd974bc)
+
+| File | What it is | Link |
+| --- | --- | --- |
+| `House_Wool_Blue_01.png` | Blue, variant 1 | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Blue_01.png) |
+| `House_Wool_Blue_02.png` | Blue, variant 2 | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Blue_02.png) |
+| `House_Wool_Blue_03.png` | Blue, variant 3 | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Blue_03.png) |
+| `House_Wool_Red_Stage1.png` | Red, whole | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Red_Stage1.png) |
+| `House_Wool_Red_Stage2.png` | Red, damaged | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Red_Stage2.png) |
+| `House_Wool_Red_Stage3.png` | Red, ruined | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Red_Stage3.png) |
+
+### The inn
+
+A patchwork-roofed inn with a hanging sign and a round lit window, 256 x 192.
+
+![The inn brand card](https://github.com/user-attachments/assets/f1943d37-b146-41d5-b229-3c2fa39d2350)
+
+| File | What it is | Link |
+| --- | --- | --- |
+| `inn.png` | The inn | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/inn/components/inn.png) |
+
+### Towers
+
+A patchwork tower with a wooden lookout, whole and in two ruined stages, each 128 x 192.
+
+![Towers brand card: whole, and ruined in two stages](https://github.com/user-attachments/assets/dd573b5f-dac8-4384-87ce-53a9610bdf09)
+
+| File | What it is | Link |
+| --- | --- | --- |
+| `Tower.png` | Tower, whole | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/tower/components/Tower.png) |
+| `Tower_Patchwork_Ruined1.png` | Tower, ruined stage 1 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/towers/Tower_Patchwork_Ruined1.png) |
+| `Tower_Patchwork_Ruined2.png` | Tower, ruined stage 2 | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/towers/Tower_Patchwork_Ruined2.png) |
+
+### Temples
+
+Five stacked-stone temples, each animated (256 x 256 frames, 6 frames in a 3 x 2 sheet). A has a rain cloud, B moss, C flowering vines, D lit torches and E a glowing door.
+
+![Temples brand card: the five temples at frame 1](https://github.com/user-attachments/assets/d7ef5713-a55c-42e6-98b1-8f8e07e0246a)
+
+![The five temples animated](https://github.com/user-attachments/assets/4b614ef5-b915-4b13-afcf-99f38a5d2c4a)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/4b614ef5-b915-4b13-afcf-99f38a5d2c4a)
+
+| File | What it is | Link |
+| --- | --- | --- |
+| `temple_a.png` | Temple A | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_a.png) |
+| `temple_b.png` | Temple B | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_b.png) |
+| `temple_c.png` | Temple C | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_c.png) |
+| `temple_d.png` | Temple D | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_d.png) |
+| `temple_e.png` | Temple E | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_e.png) |
+
+### The Eternal Loom
+
+The Eternal Loom in its five Loom Colourways (320 x 256 frames, 12 frames each). Its card, animation and sprite sheets are under [Loom Colourways](#loom-colourways); its floor and thread tiles are under [Tile Sets - Regions and Biomes](#the-eternal-loom).
+
+![The Eternal Loom animation in its five colourways](https://github.com/user-attachments/assets/53d9c2f2-f4e6-43f8-bd0e-50091931de60)
 
 ## Typography
 
