@@ -1004,7 +1004,7 @@ Every region tile set uses the same naming, so a region's files are easy to find
 
 ## Buildings and Structures
 
-The buildings of the main game: patchwork houses, wool houses, InkKeeps, towers, ruined towers, temples and the Eternal Loom. Every building is first-party art, drawn in the same style as the characters: Deep Ink outlines, patchwork and knitted wool, buttons for windows and wooden frames. Houses, InkKeeps and towers come in all five Loom Colourways (blue, yellow, red, purple and green); each set has its own card. Links to game files open them in the repo (main branch).
+The buildings of the main game: patchwork houses, wool houses, InkKeeps, towers, ruined towers, the Sacred Sewing Machine, temples and the Eternal Loom. Every building is first-party art, drawn in the same style as the characters: Deep Ink outlines, patchwork and knitted wool, buttons for windows and wooden frames. Houses, InkKeeps and towers come in all five Loom Colourways (blue, yellow, red, purple and green); each set has its own card. Links to game files open them in the repo (main branch).
 
 ![Buildings and Structures brand card: one of each set, and the five temples](https://github.com/user-attachments/assets/ca2b259e-7a32-4ce6-b9f7-b7632c0d7c3b)
 
@@ -1106,6 +1106,34 @@ The patchwork tower ruined, in two stages: crumbling, then collapsed, 128 x 192.
 | `Tower_Patchwork_Ruined2_Red.png` | Red | ruined, stage 2 | `Tower_Patchwork_Ruined2.png` | [PNG](https://github.com/user-attachments/assets/a2c35869-f594-4594-abca-2109e1791f36) |
 | `Tower_Patchwork_Ruined2_Purple.png` | Purple | ruined, stage 2 | `Tower_Patchwork_Ruined2.png` | [PNG](https://github.com/user-attachments/assets/ebb168ac-2ca6-4b32-8600-1d6e15c23662) |
 | `Tower_Patchwork_Ruined2_Green.png` | Green | ruined, stage 2 | `Tower_Patchwork_Ruined2.png` | [PNG](https://github.com/user-attachments/assets/9043144b-08b9-4fc8-97d9-06cc459670c8) |
+
+### The Sacred Sewing Machine
+
+The machine in [WeaveWater](WeaveWater#the-sacred-sewing-machine) that sews every StoryWeaver, while the KnitWitch keeps watch through the night. Three animations: idle (20 frames), sewing (4 frames) and the drawer opening (7 frames), all with 320 x 320 frames. The original art is blue, from the team's shared Drive; it is not yet in the game repo. Yellow, red, purple and green are new: recolouring done with AI, matched to the [Loom Colourways](#loom-colourways). Wood, cream, metal and Deep Ink keep their colours.
+
+![The Sacred Sewing Machine brand card: idle, sewing and drawer open, in five colourways](https://github.com/user-attachments/assets/362e7809-9daa-4be2-834d-1035a707c72e)
+
+![The Sacred Sewing Machine animated in five colourways: idle, sewing, then the drawer opening](https://github.com/user-attachments/assets/eb5e2dd2-204a-447e-8d0a-484368c6bb11)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/eb5e2dd2-204a-447e-8d0a-484368c6bb11)
+
+| File | Colourway | Animation | Frames | Recolour of | Link |
+| --- | --- | --- | --- | --- | --- |
+| `SewingMachine_Idle.png` | Blue | idle | 20 | Original | [PNG](https://github.com/user-attachments/assets/511038f3-feb7-45d7-9c08-23041ffa341d) |
+| `SewingMachine_Idle_Yellow.png` | Yellow | idle | 20 | `SewingMachine_Idle.png` | [PNG](https://github.com/user-attachments/assets/d4e6b2a9-23a9-42b9-b313-6269f19a631d) |
+| `SewingMachine_Idle_Red.png` | Red | idle | 20 | `SewingMachine_Idle.png` | [PNG](https://github.com/user-attachments/assets/a68e1724-7854-498d-940a-3b9bef784ade) |
+| `SewingMachine_Idle_Purple.png` | Purple | idle | 20 | `SewingMachine_Idle.png` | [PNG](https://github.com/user-attachments/assets/da24fb42-dc70-46eb-8124-38ab55c20d68) |
+| `SewingMachine_Idle_Green.png` | Green | idle | 20 | `SewingMachine_Idle.png` | [PNG](https://github.com/user-attachments/assets/72c36fde-a538-46e6-8324-fa4fcc5e4a9a) |
+| `SewingMachine_Sewing.png` | Blue | sewing | 4 | Original | [PNG](https://github.com/user-attachments/assets/8b2652fc-ac62-4ae4-8dd3-fcbb6bae5352) |
+| `SewingMachine_Sewing_Yellow.png` | Yellow | sewing | 4 | `SewingMachine_Sewing.png` | [PNG](https://github.com/user-attachments/assets/c18c4646-6cb7-4769-a1e5-e2532023e261) |
+| `SewingMachine_Sewing_Red.png` | Red | sewing | 4 | `SewingMachine_Sewing.png` | [PNG](https://github.com/user-attachments/assets/2328381e-1b14-489f-b5cb-402290dbd21a) |
+| `SewingMachine_Sewing_Purple.png` | Purple | sewing | 4 | `SewingMachine_Sewing.png` | [PNG](https://github.com/user-attachments/assets/0cc1a268-5b44-46aa-b47e-86cc8a5f1c45) |
+| `SewingMachine_Sewing_Green.png` | Green | sewing | 4 | `SewingMachine_Sewing.png` | [PNG](https://github.com/user-attachments/assets/4f6a81e0-0410-4cbd-bcbc-4558be243692) |
+| `SewingMachine_Drawer.png` | Blue | drawer | 7 | Original | [PNG](https://github.com/user-attachments/assets/04660e6d-fe84-4371-b737-36723c3eacd5) |
+| `SewingMachine_Drawer_Yellow.png` | Yellow | drawer | 7 | `SewingMachine_Drawer.png` | [PNG](https://github.com/user-attachments/assets/7f4b9886-3c2a-4cf6-933e-b5988e52d1da) |
+| `SewingMachine_Drawer_Red.png` | Red | drawer | 7 | `SewingMachine_Drawer.png` | [PNG](https://github.com/user-attachments/assets/0fc2c1a6-53e3-4309-b5ee-767ae091b83c) |
+| `SewingMachine_Drawer_Purple.png` | Purple | drawer | 7 | `SewingMachine_Drawer.png` | [PNG](https://github.com/user-attachments/assets/4c5adb45-ad0a-4bf1-a046-2382ab39b9a2) |
+| `SewingMachine_Drawer_Green.png` | Green | drawer | 7 | `SewingMachine_Drawer.png` | [PNG](https://github.com/user-attachments/assets/7c13450e-3975-4d17-a7ae-4eb41be7f3ba) |
 
 ### Temples
 
