@@ -120,6 +120,17 @@ Quick and subtle deformations are allowed (again not a pixel-perfect game):
 
 Existing character animations need a specific amount of frames. For example, the player character walk cycle requires 6 frames. This is because they are played along with other things being animated, like sound effects. This doesn’t mean you need to provide 6 different drawings! For instance, the player template has 3 drawings, and they are reused like this: 123123.
 
+#### Enemy animation names
+
+Enemies use the same animation names in their SpriteFrames, so they are interchangeable:
+
+- `idle`: looping. The enemy stays in place.
+- `walk`: looping. The enemy moves around.
+- `attack anticipation`: not looping. The enemy gets ready to attack. Play it before `attack once`.
+- `attack once`: not looping. It starts at the frame where the attack actually happens, for example when an InkDrinker throws an ink blob or a Storyvore bites.
+- `attack`: looping. The frames of `attack anticipation` followed by the ones of `attack once`.
+- `defeated`: not looping. The enemy is defeated. Storyvores don't have it.
+
 ### Threadbare Aspect Ratio
 
 Threadbare's base resolution is [720p](https://en.wikipedia.org/wiki/720p) which has an aspect ratio of 16:9. And it's configured to expand to cover the available space. This means that in wider monitors there won't be [letterboxing](https://en.wikipedia.org/wiki/Letterboxing_(filming)) (black bars at the left and right sides) in fullscreen. Same in web, the available space can be wider depending on how much of the browser space is taken by the user interface (address bar, tabs row, etc). Also when windowed, the user could resize the window to their liking.
