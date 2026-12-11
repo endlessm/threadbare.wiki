@@ -9,17 +9,18 @@ This page covers the brand as a whole. For the detail of making game assets, see
 
 ## Contents
 
-1. [Brand essence](#brand-essence)
-2. [The five brand themes](#the-five-brand-themes)
-3. [Logo](#logo)
-4. [Colour](#colour)
-5. [Character and creature colours](#character-and-creature-colours)
-6. [Tile Sets - Regions and Biomes](#tile-sets---regions-and-biomes)
-7. [Buildings and Structures](#buildings-and-structures)
-8. [Typography](#typography)
-9. [Image styles](#image-styles)
-10. [Voice](#voice)
-11. [*Threadbare* and Endless Access](#threadbare-and-endless-access)
+Jump straight to a section:
+
+| Section | Jump to |
+| --- | --- |
+| **The brand** | [Brand essence](#brand-essence) · [The five brand themes](#the-five-brand-themes) · [Typography](#typography) · [Image styles](#image-styles) · [Voice](#voice) · [*Threadbare* and Endless Access](#threadbare-and-endless-access) |
+| **[Logos](#logo)** | [The logo](#logo) · [Logo colourways](#logo-colourways) · [Logo animation](#logo-animation) |
+| **[Colour](#colour)** | [Primary colour](#primary-colour-confirmed) · [Logo colourway colours](#logo-colourway-colours) · [Core palette](#core-palette-from-the-logo) · [The Core Threads](#the-core-threads) · [Loom Colourways](#loom-colourways) |
+| **[Characters](#character-and-creature-colours)** | [The StoryWeaver](#the-storyweaver) · [Elders](#elders) · [KnitWitches](#knitwitches) · [Moss MothBane](#moss-mothbane) · [The Musician](#the-musician) · [Bree ButtonBoon](#bree-buttonboon) · [The Frays End cat](#the-frays-end-cat) |
+| **[Enemies](#enemies)** | [Storyvores](#storyvores) · [Storyvores - Lantern](#storyvores---lantern) · [InkDrinkers](#inkdrinkers) · [MemoryMoths](#memorymoths) |
+| **[Creatures](#wildlife)** | [SpindleHops](#spindlehops) · [WonderWings](#wonderwings) · [CapyCorn](#capycorn) · [BobbleBleats](#bobblebleats) |
+| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [Naming region tile sets](#naming-region-tile-sets) |
+| **[Structures](#buildings-and-structures)** | [Patchwork houses](#patchwork-houses) · [Wool houses](#wool-houses) · [InkKeeps](#inkkeeps) · [Towers](#towers) · [Ruined towers](#ruined-towers) · [The Sacred Sewing Machine](#the-sacred-sewing-machine) · [Temples](#temples) · [The Eternal Loom](#the-eternal-loom-1) |
 
 ## Brand essence
 
