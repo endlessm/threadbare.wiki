@@ -21,6 +21,7 @@ How the KnitWitches manage the continuity of time in Threadbare
 ## Connections
 
 - [[Milly MinuteMender]] - Horologist of the Observatory of the Unseen
+- [[The NeverEnding Echo]] - the clock tower of Frays End, whose three bells chime for the past, present and future
 - [[Once]] - the FirstSpun of Memory, the Weaver
 - [[The Observatory of the Unseen]] - the University's observatory, before Null took it
 - [[The Void]] - the existential threat to Threadbare
