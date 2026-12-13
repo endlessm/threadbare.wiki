@@ -75,3 +75,4 @@ For contributors, Echo is the right voice for oral histories, songs, spoken trad
 - [[Frith FrayWalker]] - Elder lost to the Void
 - [[Threadbare Plot]] - the main story of the game
 - [[Null]] - the Dark Elder and enduring antagonist
+- [[The NeverEnding Echo]] - the clock tower of Frays End, named for Echo
