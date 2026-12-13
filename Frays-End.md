@@ -12,7 +12,7 @@ Frays End is the last bastion of hope against the ever-encroaching Void - the fi
 - [[The Full Stop]] - the oldest Keep of the InkKeepers, at the end of Pleat Street, where Dot DipWell mixes inks that work like magic
 - [[The Patchwork Plaza]] - the great market square of Frays End, laid out like a quilt, where anything and everything is bought and sold
 - [[The WildWeave Gardens]] - the botanical gardens of Frays End, home to the most wonderous flora from across the Great Weave
-- [[Rana RootRoamer]] - Chief Botanist of the WildWeave Gardens
+- [[Sable SeedKeeper]] - Chief Botanist of the WildWeave Gardens
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
 - [[Pippa PatchWork]] - Architect of Frays End
