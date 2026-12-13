@@ -49,3 +49,4 @@ The Mythical Meadows awaits.
 - [[The Observatory of the Obscure]] - Null's lair, formerly the Observatory of the Unseen
 - [[Noria NeedleNest]] - High KnitWitch of the Clothborn Coven
 - [[FableFerns]] and [[ParchmentPines]] - the ferns and wandering trees of the Meadows
+- [[The Tidal Teapot]] - the tea shop on the quay, kept by the Moon Rabbit and the Dragon of the Eastern Sea
