@@ -13,6 +13,7 @@ Frays End is the last bastion of hope against the ever-encroaching Void - the fi
 - [[The Patchwork Plaza]] - the great market square of Frays End, laid out like a quilt, where anything and everything is bought and sold
 - [[The WildWeave Gardens]] - the botanical gardens of Frays End, home to the most wonderous flora from across the Great Weave
 - [[Sable SeedKeeper]] - Chief Botanist of the WildWeave Gardens
+- [[The NeverEnding Echo]] - the clock tower of Frays End, whose three bells chime for the past, present and future
 - [[The Elders]] - the Elders of the Eternal Loom
 - [[The Imagine Isles]] - the learning and practice ground, including the Dev Archipelago
 - [[Pippa PatchWork]] - Architect of Frays End
