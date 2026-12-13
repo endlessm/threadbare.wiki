@@ -130,6 +130,7 @@ Some KnitWitches, like [[Maud MendWell]], belong to no coven at all.
 - [[Elsa EverPurl]] - Eldest of the Clothborn Coven, Keeper of Purl Power
 - [[Echo]] and [[Vigil]] - the Two Needles, the Elders closest to the coven
 - [[Scarf]] - Echo's scarf, knitted from the loose ends of rewoven StoryWeavers
+- [[The NeverEnding Echo]] - the clock tower of Frays End, whose three bells chime for the past, present and future, which only they and Milly MinuteMender understand
 
 ---
 
