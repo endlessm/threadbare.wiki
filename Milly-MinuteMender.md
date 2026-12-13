@@ -158,5 +158,6 @@ In conversation she also uses homelier measures: a kettle, a yawn, a sigh, a lon
 - [[The EverLasting Library]] - the eternal repository of story at Frays End
 - [[The Void]] - the existential threat to Threadbare
 - [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
+- [[The NeverEnding Echo]] - the clock tower of Frays End, whose three bells chime for the past, present and future, which only she and the KnitWitches understand
 - [[The Obscurists]] - Null's followers
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
