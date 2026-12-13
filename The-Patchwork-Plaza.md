@@ -21,7 +21,7 @@ It is a place where magic and everyday needs sit side by side on the same trestl
 
 ## Laid Out Like a Quilt
 
-The Plaza was once a scatter of odd-shaped lots in the middle of Frays End, each left empty by a different story. [[Pippa PatchWork]], who believes a city is strongest where it has been mended, stitched them together into one great square. She laid it out as a quilt. The Plaza is divided into patches, each one a square of stalls with its own trade and its own colour of awning, and from the top of the clock tower it looks exactly like a patchwork bedspread thrown over the town. The Plaza has carried her name ever since.
+The Plaza was once a scatter of odd-shaped lots in the middle of Frays End, each left empty by a different story. [[Pippa PatchWork]], who believes a city is strongest where it has been mended, stitched them together into one great square. She laid it out as a quilt. The Plaza is divided into patches, each one a square of stalls with its own trade and its own colour of awning, and from the top of [[The NeverEnding Echo]], the town's clock tower, it looks exactly like a patchwork bedspread thrown over the town. The Plaza has carried her name ever since.
 
 Every patch is joined to the next by a seam: a narrow lane of stalls that sell a little of both. Threadlings give directions by patch and seam ("two seams past the Pantry Patch, left at the cheese"), and new visitors are lost within minutes.
 
@@ -101,6 +101,7 @@ The Plaza is crowded, noisy and full of people looking after one another, and th
 - [[ParchmentPines]] - a wandering grove that decided to stay
 - [[RagPies]] - who would very much like the buttons
 - [[Woeverns]] - who cannot settle where people gather
+- [[The NeverEnding Echo]] - the clock tower of Frays End, whose three bells chime for the past, present and future
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 
 ---
