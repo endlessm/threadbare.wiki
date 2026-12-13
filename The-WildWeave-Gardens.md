@@ -1,12 +1,12 @@
 **Type:** Botanical gardens <br>
 **City:** [[Frays End]] <br>
-**Chief Botanist:** [[Rana RootRoamer]] <br>
+**Chief Botanist:** [[Sable SeedKeeper]] <br>
 **Known for:** The most wonderous flora from across the Great Weave, gathered in one place <br>
 **Core Threads:** Memory, Imagination and Spirit, growing side by side <br>
 **Status:** Open from first light to last bloom <br>
 
 > *"Every plant here came a very long way to be looked after. So look after it."* <br>
--- Sign at the gate, in Rana RootRoamer's hand
+-- Sign at the gate, in Sable SeedKeeper's hand
 
 ---
 
@@ -41,13 +41,13 @@ Plants in *Threadbare* are never only plants. A flower that is tended, talked to
 
 ## The Remembering Bed
 
-At the very centre of the Gardens is a small bed with nothing growing in it. Its labels read [[LanternLace]] and [[StarWeave]], two of the luminescent flowers of [[The Lucent Lakes]], lost with the Lakes to the Void. The bed is weeded every morning and watered every evening. Rana RootRoamer says it is waiting, and that she would rather a bed be ready than a flower be forgotten.
+At the very centre of the Gardens is a small bed with nothing growing in it. Its labels read [[LanternLace]] and [[StarWeave]], two of the luminescent flowers of [[The Lucent Lakes]], lost with the Lakes to the Void. The bed is weeded every morning and watered every evening. Sable SeedKeeper says it is waiting, and that she would rather a bed be ready than a flower be forgotten.
 
 ---
 
 ## The Seed Library
 
-Beneath the glasshouses is the Seed Library, where seeds from every corner of the Weave are kept in tiny stitched packets, each labelled in Rana's hand with where it was found, who found it, and what song it likes. Like the books of [[The EverLasting Library]], the seeds may be borrowed. Every seed lent must be returned as a seed, grown from the one that was borrowed.
+Beneath the glasshouses is the Seed Library, where seeds from every corner of the Weave are kept in tiny stitched packets, each labelled in Sable's hand with where it was found, who found it, and what song it likes. Like the books of [[The EverLasting Library]], the seeds may be borrowed. Every seed lent must be returned as a seed, grown from the one that was borrowed.
 
 ---
 
@@ -72,7 +72,7 @@ Beneath the glasshouses is the Seed Library, where seeds from every corner of th
 ## Connections
 
 - [[Frays End]] - the city it grows in
-- [[Rana RootRoamer]] - Chief Botanist of the WildWeave Gardens
+- [[Sable SeedKeeper]] - Chief Botanist of the WildWeave Gardens
 - [[The Patchwork Plaza]] - the market square, where the Gardens show their finest plants at the Flora Festival
 - [[SeedSingers]] - who sing the Singing Terraces into harmony
 - [[WonderBlooms]] - kept talking all year round
