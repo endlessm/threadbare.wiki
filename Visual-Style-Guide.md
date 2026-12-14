@@ -62,7 +62,7 @@ Please note that they are squares, even if the drawing inside is in a top-down p
 
 ### Size of Characters and Props
 
-Open [res://scenes/game_elements/components/elements_scale_museum.tscn](https://play.threadbare.game/branches/endlessm/main/#game_elements/components/elements_scale_museum) in the project for the interactive version.
+Open [res://scenes/dev/basics/sprites_museum/components/elements_scale_museum.tscn](https://play.threadbare.game/branches/endlessm/main/#dev/basics/sprites_museum/components/elements_scale_museum) in the project for the interactive version.
 
 When drawing an asset, consider its size and proportions in relation with the other elements and entities in the world. Here is the height in pixels of some of them:
 
