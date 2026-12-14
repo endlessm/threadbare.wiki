@@ -1,5 +1,5 @@
 Generated with `tools/show_quest_scene_graph.gd`.
-StoryQuests as of main at [ed66d2edf](https://github.com/endlessm/threadbare/commit/ed66d2edf6dd0ae05818396fe67e4b2ff10d3c98).
+StoryQuests as of main at [3f1616862](https://github.com/endlessm/threadbare/commit/3f161686264211a90f3ece439c96a6effa403f8c).
 
 ### After The Tremor
 
