@@ -13,7 +13,7 @@ You usually hear Bree before you see her. She moves through the world with a sof
 
 She is small, quick, and slightly stooped, as if permanently leaning in to listen. Her coat is the first thing anyone remembers: a long, patched greatcoat covered in pockets, hundreds of them, pockets on top of and inside other pockets, each one fastened with a different button. Nobody, Bree included, has ever counted them.
 
-She wears buttons as jewellery, with a button ring on every finger of her left hand, and pulls a small, overloaded handcart known affectionately as The Rattler, an old trading cart, filled with bits and bobs, trinkets, buttons (mostly), and bottles and scrolls, etc. Worn and well travelled. To be placed near her when she appears in the game. Bree is a wandering Button Trader.
+She wears buttons as jewelry, with a button ring on every finger of her left hand, and pulls a small, overloaded handcart known affectionately as The Rattler, an old trading cart, filled with bits and bobs, trinkets, buttons (mostly), and bottles and scrolls, etc. Worn and well traveled. To be placed near her when she appears in the game. Bree is a wandering Button Trader.
 
 ## The Button Trade
 
@@ -57,7 +57,7 @@ Bree is fond of [[RagPies]], which most of Frays End finds very suspicious in a 
 
 ## The Scholar
 
-Dr. Hester HookenEye, researcher at the [University of the Unseen](https://github.com/endlessm/threadbare/wiki/The-University-of-the-Unseen), has committed her entire life's work to cataloguing the origin of every button Bree has ever held. Her dissertation, A Taxonomy of the ButtonBoon Collection, Volume One, is currently several hundred years in progress and has not yet finished its introduction.
+Dr. Hester HookenEye, researcher at the [University of the Unseen](https://github.com/endlessm/threadbare/wiki/The-University-of-the-Unseen), has committed her entire life's work to cataloging the origin of every button Bree has ever held. Her dissertation, A Taxonomy of the ButtonBoon Collection, Volume One, is currently several hundred years in progress and has not yet finished its introduction.
 
 > "Don't show me the button. Tell me about the coat." <br >
 -- Bree ButtonBoon
@@ -80,7 +80,7 @@ Dr. Hester HookenEye, researcher at the [University of the Unseen](https://githu
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "Brought her a sack of forty buttons I'd found on the road. She asked where each one came from. I told her I'd found them on the road. She said that wasn't much of a story and walked away." <br >
--- Gus GrommetGrab, traveller. <br >
+-- Gus GrommetGrab, traveler. <br >
 
 <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /><img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/4de318c2-dc35-4255-8a04-46ffd78a3366" /> <br >
 "Told her a made-up story about a pirate's button. She handed it back and said 'Lovely. Now the real one.' The real one was that I found it in my soup. She gave me two potions." <br >
