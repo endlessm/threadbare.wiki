@@ -29,7 +29,7 @@ A heyday is a time at its very best, and it is the only kind of time she has eve
 
 Before the arrival of Null and the Obscurists, Halcyon kept her study high in the Observatory of the Unseen, the University's crowning campus in the WeaveWatch Wale. While the Observists around her aimed their telescopes at the soft blank places where stories used to be, Halcyon built one that looked the other way: backwards. 
 
-The Looking-Back Glass was her life's great work, and the most famous instrument ever made at the Observatory. Through its eyepiece, a patient historian could watch the past as it happened: a coronation, a harvest dance, the first lantern of a festival long gone. Scholars travelled from every corner of *Threadbare* to take a turn at it, and came away with tears in their eyes.
+The Looking-Back Glass was her life's great work, and the most famous instrument ever made at the Observatory. Through its eyepiece, a patient historian could watch the past as it happened: a coronation, a harvest dance, the first lantern of a festival long gone. Scholars traveled from every corner of *Threadbare* to take a turn at it, and came away with tears in their eyes.
 
 Famously, the lenses of the Glass were ground from glass tinted with an ethereal glitter, a very subtle pink that most never noticed at all. Halcyon has never said where the glitter came from. Very few of those who have looked through the Glass have stopped to wonder whether it might be the reason the past always seemed so much brighter through it than it ever was in truth. Halcyon, if she knows, has never said that either.
 
@@ -39,7 +39,7 @@ When Null and the Obscurists came to the Observatory of the Unseen, and it becam
 
 Halcyon is close to the [[KnitWitches]], closer than any historian has a reason to be. Maud MendWell's cottage finds her more often than it finds anyone else, and she takes tea with the High KnitWitch, Noria NeedleNest, on the first day of every season. She knits through her own lectures and never once drops a stitch.
 
-Rumour has it that she may in fact be a KnitWitch herself. The KnitWitches' deepest discipline is Seam Sight, the reading of the joins where past meets present, and some point out that this is exactly what the Looking-Back Glass does. Others point to the glitter in its lenses, which looks, they say, remarkably like Mend Magic. Asked directly, Halcyon laughs and changes the subject. Asked, the KnitWitches only smile.
+Rumor has it that she may in fact be a KnitWitch herself. The KnitWitches' deepest discipline is Seam Sight, the reading of the joins where past meets present, and some point out that this is exactly what the Looking-Back Glass does. Others point to the glitter in its lenses, which looks, they say, remarkably like Mend Magic. Asked directly, Halcyon laughs and changes the subject. Asked, the KnitWitches only smile.
 
 ## Halcyon and the Void
 
