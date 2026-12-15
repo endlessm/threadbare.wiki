@@ -28,7 +28,7 @@ At each spout, the Awlings roll their corked barrels down a reed ramp and into h
 
 ## Elin EverEbb
 
-Elin EverEbb is the skipper of the FirstFont Ferry, and has poled her round for longer than most InkKeepers have been alive. She is tall, weathered and unhurried, with a long ferry pole worn smooth by her hands, and she reads the tides of the InkWell the way a scholar reads a page. She can tell from the colour of the mist whether the spouts will run full, and from the sound of the water how deep the channel is.
+Elin EverEbb is the skipper of the FirstFont Ferry, and has poled her round for longer than most InkKeepers have been alive. She is tall, weathered and unhurried, with a long ferry pole worn smooth by her hands, and she reads the tides of the InkWell the way a scholar reads a page. She can tell from the color of the mist whether the spouts will run full, and from the sound of the water how deep the channel is.
 
 The Awlings trust her, which is rare. Elin never asks how their works are built, and never rushes them, and that is more than enough. She is a quiet presence at the Ferry Keep, where she leaves the loudest singing to Elspeth EbonDrop.
 
@@ -46,7 +46,7 @@ Elin still runs the round. Every day, on every tide, she poles from spout to sil
 
 - **The pulse of the ink trade.** The FirstFont Ferry is how ink moves through the InkWell. If the ink is flowing, she is full. If something is wrong, she is the first to know.
 - **Tides, not timetables.** Lean on the strange, moonless tides of the InkWell. The ferry is never late, only waiting for the ink.
-- **A quiet guide.** Elin knows every channel, spout and Keep in the swamp, which makes her a natural guide, rumour-carrier and source of LoreQuests.
+- **A quiet guide.** Elin knows every channel, spout and Keep in the swamp, which makes her a natural guide, rumor-carrier and source of LoreQuests.
 
 ---
 
