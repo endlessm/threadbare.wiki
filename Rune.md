@@ -14,17 +14,17 @@
 
 ## Identity
 
-Rune is a child of Once, and the Elder who keeps the LoreQuests: the canonical story of *Threadbare*, and of the StoryWeaver's journey through the unravelling world. Where his sister [[Echo]] keeps memory in the voice, Rune keeps it in the mark. He cut the first marks ever made in stone, and he wrote the first story ever set down in ink, and he has spent every age since making sure that what matters is kept in both.
+Rune is a child of Once, and the Elder who keeps the LoreQuests: the canonical story of *Threadbare*, and of the StoryWeaver's journey through the unraveling world. Where his sister [[Echo]] keeps memory in the voice, Rune keeps it in the mark. He cut the first marks ever made in stone, and he wrote the first story ever set down in ink, and he has spent every age since making sure that what matters is kept in both.
 
 He is slow, deliberate, and practically immovable once he has decided on something, which is rarely. He speaks in short sentences, as though each word costs him a chisel stroke. He is also careful, precise, and deeply kind, and he checks every recovered story twice before he will let it be stitched back into the Weave.
 
-Rune is a traveller, and an artisan before anything else. He keeps his base at the EverLasting Library in Frays End, where his desk of solid stone holds the LoreQuests and every recovered story comes to be read, but he is rarely at it for long. He wanders the world with a chisel in his hand, carving new Waystones and tending the ancient ones, recording the world in stone, and finding the stories, old and new, that the stones have kept. He is a friend of the earth, of stone and rock, and the ridges of the WeaveWatch Wale, where the first threads ever spun rise into the sky, hold his oldest waymarks of all. He never comes back from his travels without a stone, and he never sets out without a pen.
+Rune is a traveler, and an artisan before anything else. He keeps his base at the EverLasting Library in Frays End, where his desk of solid stone holds the LoreQuests and every recovered story comes to be read, but he is rarely at it for long. He wanders the world with a chisel in his hand, carving new Waystones and tending the ancient ones, recording the world in stone, and finding the stories, old and new, that the stones have kept. He is a friend of the earth, of stone and rock, and the ridges of the WeaveWatch Wale, where the first threads ever spun rise into the sky, hold his oldest waymarks of all. He never comes back from his travels without a stone, and he never sets out without a pen.
 
 ## The Waymarks of the Wale
 
-The peaks of the WeaveWatch Wale are said to be Once's own warp: the oldest threads in the world, grown so old they are brittle. Travellers who climb them lose small memories on the way up, a name, a tune, the reason they set out, and, if they are lucky, find them again on the way down.
+The peaks of the WeaveWatch Wale are said to be Once's own warp: the oldest threads in the world, grown so old they are brittle. Travelers who climb them lose small memories on the way up, a name, a tune, the reason they set out, and, if they are lucky, find them again on the way down.
 
-Rune decided long ago that luck was not good enough. He began to carve. Along every ridge and pass of the Wale he cut small, deep marks into the rock: a sign for *water here*, a sign for *the path turns*, a sign for *you came this way to find someone*. Each one was a memory that would not slip, left for those whose own memories might. The oldest are worn almost smooth now. Travellers still trace them with their fingers on the way down, and find, in the shape of a mark, the thing they had forgotten.
+Rune decided long ago that luck was not good enough. He began to carve. Along every ridge and pass of the Wale he cut small, deep marks into the rock: a sign for *water here*, a sign for *the path turns*, a sign for *you came this way to find someone*. Each one was a memory that would not slip, left for those whose own memories might. The oldest are worn almost smooth now. Travelers still trace them with their fingers on the way down, and find, in the shape of a mark, the thing they had forgotten.
 
 These marks are the first runes in *Threadbare*, and the Elder who carved them has carried their name ever since. Among those who have followed his marks North is the Elder [[Kindle]], who says she would have been lost a dozen times without them. She was young then, and very far from home, when she first found a mark cut low on a ridge of the Wale: *you came this way to find someone*. She sat beside it until the fear passed, and then she followed it down. She has never told Rune which mark it was. Rune has never needed her to.
 
@@ -53,7 +53,7 @@ He works beside the Chief Librarian of the EverLasting Library, [[Page PaperPlea
 
 ## Rune and Kindle
 
-Rune and [[Kindle]] could hardly be less alike. She is bright, loud, and forever halfway to the next gathering. He is slow, quiet, and rarely moves at all. Rune keeps knowledge in stone. Kindle keeps it in people. Both are wandering Elders, and they have travelled the ages together, Rune cutting the waymarks and Kindle gathering whoever follows them. Each has always trusted the other to do the half they cannot.
+Rune and [[Kindle]] could hardly be less alike. She is bright, loud, and forever halfway to the next gathering. He is slow, quiet, and rarely moves at all. Rune keeps knowledge in stone. Kindle keeps it in people. Both are wandering Elders, and they have traveled the ages together, Rune cutting the waymarks and Kindle gathering whoever follows them. Each has always trusted the other to do the half they cannot.
 
 Rune has carved and written for longer than anyone, but he has always known what he could not make: a reader. A mark no one can read is a mark made for no one. Across *Threadbare*, his oldest waymarks and the stitch-script of the ReedKin still stand, but fewer Threadlings each year can read what they say. The stories are not going anywhere. It is the readers who are disappearing. For a long time, that was a quiet sorrow he carried alone.
 
@@ -66,11 +66,11 @@ Rune does not say much about it. But those who have seen him watch a Stitchling 
 
 ## Depictions
 
-Rune is bowed like all Elders, and more than most, for his book is not a book at all, but a set of carved stone tablets bound together with thick cord and slung across his back. Pressed between the first two tablets is the very first leaf, brittle and brown, and he never lets anyone else turn it. He wears the colours of the order beneath a mason's leather apron, grey with stone dust and stained with ink at the cuffs. There is always a chisel in his hand, and a reed pen tucked behind his ear.
+Rune is bowed like all Elders, and more than most, for his book is not a book at all, but a set of carved stone tablets bound together with thick cord and slung across his back. Pressed between the first two tablets is the very first leaf, brittle and brown, and he never lets anyone else turn it. He wears the colors of the order beneath a mason's leather apron, gray with stone dust and stained with ink at the cuffs. There is always a chisel in his hand, and a reed pen tucked behind his ear.
 
 ## Rune and the Void
 
-The Void has always been hungriest for the written word. Where it spreads, ink fades from the page, whole books go blank, and whole shelves of the EverLasting Library's furthest stacks stand half-empty, paged through by the Void. The InkDrinkers that swarm out of the dark drain whatever writing they can find. Even stone forgets where the Void has been: ridges where Rune's waymarks once guided travellers home now lead only into the dark.
+The Void has always been hungriest for the written word. Where it spreads, ink fades from the page, whole books go blank, and whole shelves of the EverLasting Library's furthest stacks stand half-empty, paged through by the Void. The InkDrinkers that swarm out of the dark drain whatever writing they can find. Even stone forgets where the Void has been: ridges where Rune's waymarks once guided travelers home now lead only into the dark.
 
 This is Null's second denial, *None*: *nothing remains*. Nothing written is ever truly kept, the Obscurists say. Ink fades, paper tears, fabric deteriorates, and even stone wears. The cruellest wound is in the WeaveWatch Wale itself, where Null has made a lair in the Observatory of the Obscure, above the Absurdity Abyss. The Void has come to rest in the most brittle memory in the world.
 
