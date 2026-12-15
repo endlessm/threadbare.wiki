@@ -1,7 +1,7 @@
 > *"We get all the credit, love, but every drop we've ever sold came up an Awling pipe first."* <br>
 -- Ossian OakGall - InkKeeper of the Lower Keep
 
-Awlings are the master engineers of [[The InkWell]]. Small, mole-like creatures in coats of soft moleskin, they dig down through the peat and mud beneath the swamp until they strike ink, then build whole works around it: tunnels, reed piping, pumps, valves and levers that carry the ink up to the surface. There it is barrelled and shipped to the [[InkKeepers]], who refine it, mix it and trade it across *Threadbare*. Every drop of ink in the world began its journey in an Awling's pipe.
+Awlings are the master engineers of [[The InkWell]]. Small, mole-like creatures in coats of soft moleskin, they dig down through the peat and mud beneath the swamp until they strike ink, then build whole works around it: tunnels, reed piping, pumps, valves and levers that carry the ink up to the surface. There it is barreled and shipped to the [[InkKeepers]], who refine it, mix it and trade it across *Threadbare*. Every drop of ink in the world began its journey in an Awling's pipe.
 
 ---
 
@@ -32,7 +32,7 @@ A works begins with a survey. An Awling will spend days on a single patch of swa
 
 What comes next is the clever part. Around the vein the Awlings build a works: a tangle of tunnels and chambers, lined and braced, threaded through with piping cut from the hollow [[RiffleReeds]], and fitted with treadle pumps, brass valves and long rows of levers. Pumped up through the reeds, the ink rises to a spout at the surface, where the Awlings cork it into barrels to be collected by [[The FirstFont Ferry]] and carried to the InkKeepers. No two works are ever the same, and no Awling will explain how theirs works to anyone, least of all another Awling.
 
-The springs of the swamp's edges are Awling work too. The coloured springs of the InkWell rise where an old works once ran, and the InkKeepers say that every red, gold or violet spring began as an Awling's tunnel, where the ink has seeped through the peat for so long that its colours have woken.
+The springs of the swamp's edges are Awling work too. The colored springs of the InkWell rise where an old works once ran, and the InkKeepers say that every red, gold or violet spring began as an Awling's tunnel, where the ink has seeped through the peat for so long that its colors have woken.
 
 ---
 
