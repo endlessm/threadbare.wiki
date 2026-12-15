@@ -8,7 +8,7 @@ Member of the EverAfters of HemsHollow. Tolly TellTwice is the teller of every t
 
 ## Connections
 
-- [[The EverAfters]] - the travelling storytellers who stayed in HemsHollow
+- [[The EverAfters]] - the traveling storytellers who stayed in HemsHollow
 - [[HemsHollow]] - the border town they will never leave
 - [[The Battle of HemsHollow]] - the night the town outwitted the Storyvores
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
