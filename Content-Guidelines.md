@@ -1,4 +1,4 @@
-Threadbare contribution is a process open to all, but our learning programmes are aimed at learners aged 13 and older. We hope for it to be experienced, enjoyed, and extended at home, in the classroom, and beyond, and the content of the game reflects this goal. This page is the framework for what kinds of content, style, and themes may be included in Threadbare.
+Threadbare contribution is a process open to all, but our learning programs are aimed at learners aged 13 and older. We hope for it to be experienced, enjoyed, and extended at home, in the classroom, and beyond, and the content of the game reflects this goal. This page is the framework for what kinds of content, style, and themes may be included in Threadbare.
 
 There are two kinds of quests in the game:
 
@@ -18,11 +18,11 @@ While we have tried to make these guidelines clear, with firm lines drawn where 
 | | ✅ Welcome | ⚠️ Talk to us first | ❌ Not allowed |
 |---|---|---|---|
 | **Peril and fear** | Excitement, suspense, mild scares, being chased | Sustained horror, jump scares, dark StoryQuest themes | Gore, body horror, disturbing or graphic imagery |
-| **Conflict** | Cartoon or fantastical combat (ink blobs, water pistols, cartoon dynamite) | Weapons that look close to real ones, even when stylised | Realistic violence or harm, blood, knives, guns, torture |
-| **Defeat** | Unravelling into thread, a shocked pose, a "try again" | Characters who are permanently lost as part of the story | Realistic injury or death animations |
-| **Loss** | Being unwoven, unravelled, or taken by the Void; grief, missing someone, remembrance | Characters permanently lost to the Void as part of the story | Death, dying, killing, dead bodies, and euphemisms for death (including sleep) |
+| **Conflict** | Cartoon or fantastical combat (ink blobs, water pistols, cartoon dynamite) | Weapons that look close to real ones, even when stylized | Realistic violence or harm, blood, knives, guns, torture |
+| **Defeat** | Unraveling into thread, a shocked pose, a "try again" | Characters who are permanently lost as part of the story | Realistic injury or death animations |
+| **Loss** | Being unwoven, unraveled, or taken by the Void; grief, missing someone, remembrance | Characters permanently lost to the Void as part of the story | Death, dying, killing, dead bodies, and euphemisms for death (including sleep) |
 | **Animals** | Animals and creatures being cared for, rescued, protected, or simply living their lives; Null's creatures (the Fray) being repelled, outwitted or evaded | Animals or creatures lost to the Void as part of the story | Any harm to animals, in visuals, text, or sound |
-| **Language** | Gentle, character-driven humour and wordplay | Invented in-world exclamations that sound like real swearing | Swearing, profanity, slurs, innuendo, insults aimed at groups of people |
+| **Language** | Gentle, character-driven humor and wordplay | Invented in-world exclamations that sound like real swearing | Swearing, profanity, slurs, innuendo, insults aimed at groups of people |
 | **Mature topics** | Loss, grief, fear, loneliness, courage, friendship | Illness, family conflict, difficult real-world history | Drugs, alcohol, smoking, sex, nudity, self-harm |
 | **Real world** | Myths, folktales, and traditions from cultures around the world, told respectfully | Real religions, real public figures, real places | Real-world politics, hate, stereotypes, gambling mechanics |
 
@@ -32,7 +32,7 @@ While we have tried to make these guidelines clear, with firm lines drawn where 
 
 These apply to every quest, LoreQuest or StoryQuest.
 
-1. **Made for 13 and up, welcoming to all.** Content should suit a young teen audience playing at home or in a classroom, alongside a teacher, parent, or mentor. As a benchmark, Threadbare aims to sit comfortably within the kind of content allowed by the PEGI 7 to PEGI 12 or ESRB Everyone 10+ age ratings: non-realistic violence towards fantasy characters, and scenes that may be mildly frightening.
+1. **Made for 13 and up, welcoming to all.** Content should suit a young teen audience playing at home or in a classroom, alongside a teacher, parent, or mentor. As a benchmark, Threadbare aims to sit comfortably within the kind of content allowed by the PEGI 7 to PEGI 12 or ESRB Everyone 10+ age ratings: non-realistic violence toward fantasy characters, and scenes that may be mildly frightening.
 2. **Imagination over imitation.** Stories and characters should be original. Inspiration from myths, folklore, and public domain tales is encouraged; copying characters, music, art, or names from other games, films, or books is not. See [[Licensing]].
 3. **Everyone belongs here.** Threadbare is made by and for a global community of learners. Content must not demean anyone because of who they are, and must respect our community code of conduct. See [[Community and Governance]].
 4. **Challenge without cruelty.** It's OK for a quest to be difficult, surprising, or a little scary. It should never feel mean-spirited, humiliating, or hopeless.
@@ -48,10 +48,10 @@ LoreQuests are the heart of Threadbare. Because they tell the shared story of on
 
 #### Narrative tone and voice
 
-* The tone is **cute, cosy, warm, imaginative, and often whimsical**, with real emotional weight. Think of a story told around a fire: mildly scary in places, never bleak, horror, or terror.
+* The tone is **cute, cozy, warm, imaginative, and often whimsical**, with real emotional weight. Think of a story told around a fire: mildly scary in places, never bleak, horror, or terror.
 * Characters speak in a slightly heightened, literary register: thoughtful and considered, but not archaic.
-* Humour is gentle and character-driven, not sarcastic.
-* The weaving metaphor shapes the world: breaking is "unravelling", building is "weaving", the world is the Great Weave, and destruction is the Void. Use it naturally; don't force it.
+* Humor is gentle and character-driven, not sarcastic.
+* The weaving metaphor shapes the world: breaking is "unraveling", building is "weaving", the world is the Great Weave, and destruction is the Void. Use it naturally; don't force it.
 * Leave room for imagination. Hint and suggest rather than over-explain.
 * Connect lore to the Core Threads of Memory, Imagination, and Spirit wherever possible. See [[Core Threads]].
 * Names draw on textile vocabulary (bobbin, needle, loom, thread, fray, seam, hem). Avoid modern references and anachronisms.
@@ -97,7 +97,7 @@ The main narrative tells the story of a fantasy world that has fallen into ruin 
 
 #### Peril and fear
 
-It's OK for the game to be exciting or mildly scary in places. For instance, in one scene, StoryWeaver must outrun an all-consuming void or be unravelled by it; this is an intentionally challenging sequence and the appearance of the void may startle the player. LoreQuests should not go further than this: no sustained horror, and nothing designed mainly to shock.
+It's OK for the game to be exciting or mildly scary in places. For instance, in one scene, StoryWeaver must outrun an all-consuming void or be unraveled by it; this is an intentionally challenging sequence and the appearance of the void may startle the player. LoreQuests should not go further than this: no sustained horror, and nothing designed mainly to shock.
 
 #### Violence
 
@@ -117,9 +117,9 @@ But loss sits at the very heart of *Threadbare*. The Void is the existential thr
 
 | Instead of... | Use... |
 |---|---|
-| died, was killed | was unwoven, was unravelled, was taken by the Void, was lost to the Void |
+| died, was killed | was unwoven, was unraveled, was taken by the Void, was lost to the Void |
 | the dead | the unwoven, the lost, those the Void has taken |
-| death, dying | unweaving, unravelling, being taken |
+| death, dying | unweaving, unraveling, being taken |
 | a town was destroyed, its people died | its threads were pulled; it was lost to the Void |
 | an elderly character died of old age | was fully woven in *(use sparingly; see [[Threadlings]])* |
 | a grave, a funeral | a remembrance: a name stitched into a lantern, a story retold, a patch sewn into a quilt |
@@ -134,10 +134,10 @@ But loss sits at the very heart of *Threadbare*. The Void is the existential thr
 
 **Guidance for contributors:**
 
-* Being taken by the Void should feel like a loss, not a horror. Show fading, unravelling, and absence, never pain or suffering.
+* Being taken by the Void should feel like a loss, not a horror. Show fading, unraveling, and absence, never pain or suffering.
 * Keep the moment of loss gentle, fantastical, or off-screen. Let the story dwell on what is left behind.
 * Leave room for hope wherever you can.
-* The StoryWeaver's own defeat is always a "try again": unravelling into a pile of thread, never a loss.
+* The StoryWeaver's own defeat is always a "try again": unraveling into a pile of thread, never a loss.
 * Never use sleep as a euphemism for death. The Void can still take sleepers, as it takes anyone, but sleep itself always means rest and renewal (see [[The Drowsy Downs]]).
 
 #### Harm to animals
@@ -146,11 +146,11 @@ We do not accept, and will not publish, any depiction of harm to animals, whethe
 
 This sits alongside our stance on death and loss. Like people, animals and creatures may be taken by the Void, or lost to it, as part of a story, told gently and in the world's own language (see *Death, loss, and the Void*). But direct harm is never acceptable.
 
-The Fray, such as InkDrinkers and Storyvores, are a different matter: they are Null's creations, woven to hasten the Void, not animals, and may be repelled, evaded, or cartoonishly defeated under the rules for violence. Like everything in *Threadbare*, they can also be unravelled or taken by the Void, told gently and in the world's own language. Even then, keep it fantastical and never cruel. Where the world's ordinary animals are in danger, the story should be about helping them: protecting, rescuing, and bringing them home.
+The Fray, such as InkDrinkers and Storyvores, are a different matter: they are Null's creations, woven to hasten the Void, not animals, and may be repelled, evaded, or cartoonishly defeated under the rules for violence. Like everything in *Threadbare*, they can also be unraveled or taken by the Void, told gently and in the world's own language. Even then, keep it fantastical and never cruel. Where the world's ordinary animals are in danger, the story should be about helping them: protecting, rescuing, and bringing them home.
 
 #### Language
 
-Threadbare does not contain strong language, swearing, profanity, or innuendo. Jokes and humour are encouraged, but should not be insulting to particular groups of people. All dialogue in the game should respect our community code of conduct.
+Threadbare does not contain strong language, swearing, profanity, or innuendo. Jokes and humor are encouraged, but should not be insulting to particular groups of people. All dialogue in the game should respect our community code of conduct.
 
 #### Not included
 
@@ -236,7 +236,7 @@ The same rules apply as in LoreQuests (see 1.2). StoryQuests must not depict har
 
 #### Language
 
-The same rules apply as in LoreQuests. No strong language, swearing, profanity, or innuendo. Humour is encouraged, but must not insult particular groups of people. Invented exclamations are fine as long as they don't read as stand-ins for real swear words.
+The same rules apply as in LoreQuests. No strong language, swearing, profanity, or innuendo. Humor is encouraged, but must not insult particular groups of people. Invented exclamations are fine as long as they don't read as stand-ins for real swear words.
 
 #### Not included
 
@@ -250,7 +250,7 @@ As with the whole game, StoryQuests do not depict or make references to drugs, a
 
 ---
 
-## Grey areas and how to decide
+## Gray areas and how to decide
 
 When you're not sure, ask yourself:
 
@@ -267,7 +267,7 @@ If any answer gives you pause, mention it in your submission or ask a reviewer. 
 
 These guidelines draw on the practice of other games and creative communities made for young audiences, adapted for Threadbare:
 
-* **PEGI and ESRB age ratings.** PEGI 7 allows non-realistic violence towards fantasy characters and mildly frightening scenes; ESRB Everyone 10+ allows cartoon, fantasy, or mild violence and mild language. Threadbare deliberately stays at the gentler end of this range, and draws a firmer line on language than the ratings do.
+* **PEGI and ESRB age ratings.** PEGI 7 allows non-realistic violence toward fantasy characters and mildly frightening scenes; ESRB Everyone 10+ allows cartoon, fantasy, or mild violence and mild language. Threadbare deliberately stays at the gentler end of this range, and draws a firmer line on language than the ratings do.
 * **Minecraft Community Standards.** Minecraft is "for everyone", with zero tolerance for hate and for player creations that portray hate or extreme bias. We adopt the same principle for contributed content.
 * **Scratch Community Guidelines.** Scratch asks creators to keep the community friendly for all ages and to respect and credit others' work. Threadbare's emphasis on original work and credit follows the same spirit.
 * **Threadbare's own style guides.** [[Narrative Style Guide]], [[Visual Style Guide]], and [[Audio Style Guide]].
@@ -276,10 +276,10 @@ These guidelines draw on the practice of other games and creative communities ma
 
 ## To be developed
 
-* [ ] Region-by-region ambience, colour, and music notes for LoreQuests
+* [ ] Region-by-region ambience, color, and music notes for LoreQuests
 * [ ] Sound and music style guidance (mood, instrumentation, references)
 * [ ] Content note labels for StoryQuests
 * [ ] Guidance on real people, places, religions, and history
 * [ ] Guidance on AI-generated content
 * [ ] Worked examples: accepted and rejected ideas, with reasons
-* [ ] Accessibility guidance (flashing effects, text readability, colour contrast, audio cues)
+* [ ] Accessibility guidance (flashing effects, text readability, color contrast, audio cues)
