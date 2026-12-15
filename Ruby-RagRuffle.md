@@ -35,9 +35,9 @@ Ruby insists she has no special gift, only good shoes and the habit of going whe
 
 To those who know her only through her bylines, Ruby can seem all noise: the flapping notebook, the pencil behind each ear, the enormous ruffled collar that gives her surname a second meaning and gives her rivals something to mock. But Ruby's loudness is not vanity. It is a method.
 
-She is fond of saying that the Void was not born from something done, but from something no longer passed on. A story that nobody reads, nobody repeats, and nobody argues about over breakfast is already growing thin. A story printed at the top of the front page, shouted from the corner by a newsboy, and quarrelled over in every kitchen in Frays End is a story that has been passed on a thousand times before lunch. In Ruby's view, sensation is simply Spirit with the volume turned up.
+She is fond of saying that the Void was not born from something done, but from something no longer passed on. A story that nobody reads, nobody repeats, and nobody argues about over breakfast is already growing thin. A story printed at the top of the front page, shouted from the corner by a newsboy, and quarreled over in every kitchen in Frays End is a story that has been passed on a thousand times before lunch. In Ruby's view, sensation is simply Spirit with the volume turned up.
 
-It is said, though never by Ruby, that she learned this the hard way. Early in her career she wrote a small, careful, perfectly accurate piece about a quiet hamlet a few days' walk beyond Frays End, where the lamps had begun to flicker and the neighbours had begun to forget each other's names. It ran on page nine. Almost no one read it. Within the month, the hamlet was gone, and hardly anyone in the city could remember it had ever been there. Ruby has never written a small headline since.
+It is said, though never by Ruby, that she learned this the hard way. Early in her career she wrote a small, careful, perfectly accurate piece about a quiet hamlet a few days' walk beyond Frays End, where the lamps had begun to flicker and the neighbors had begun to forget each other's names. It ran on page nine. Almost no one read it. Within the month, the hamlet was gone, and hardly anyone in the city could remember it had ever been there. Ruby has never written a small headline since.
 
 > "Tidy stories are for tidy worlds. Ours is fraying at the hems, pet, and a fraying world needs a story it can't possibly sleep through." <br >
 -- Ruby RagRuffle - Senior Correspondent, the Daily Rag
@@ -60,7 +60,7 @@ This has not slowed Ruby down in the least. If anything, she seems to find a sil
 - [[The Void]] - the existential threat to Threadbare
 - [[KnitWitches]] - the needle-and-purl magic-workers of Threadbare
 - [[Maud MendWell]] - solitary KnitWitch
-- [[Perrin PageSpun]] - cataloguer of the EverLasting Library
+- [[Perrin PageSpun]] - cataloger of the EverLasting Library
 - [[The Order of the Humming Hem]] - the monastic order of the Song Sanctuaries
 - [[Moss MothBane]] - Sister of the Order of the Humming Hem
 - [[StoryWeaver]] - the player, sewn in WeaveWater when a community calls for help
