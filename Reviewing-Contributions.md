@@ -27,7 +27,7 @@ other people's work helps everybody:
 ## Giving and receiving feedback
 
 This GDC talk is a good reference:
-* [Maximising Artistic Critique: Improving Communication for Everyone Involved in Critical Feedback](https://www.youtube.com/watch?v=5ZDls8L5ONE)
+* [Maximizing Artistic Critique: Improving Communication for Everyone Involved in Critical Feedback](https://www.youtube.com/watch?v=5ZDls8L5ONE)
 
 ## Playtesting
 
@@ -45,7 +45,7 @@ In general, a contribution should broadly improve or add to the game.
 It's fine for a contribution to need further work in future; for example, a
 StoryQuest may have only one challenge implemented, or a larger change to the
 game's base resolution may need further testing and follow-up changes. Use your
-judgement.
+judgment.
 
 ## Style, legal, and attribution
 
