@@ -20,7 +20,7 @@ Reverie lives in the Drowsy Downs, at the edge of the Quiet Quilt: the vast patc
 
 He is almost never encountered standing. Wherever you might meet him, whether in the EverLasting Library or in the Drowsy Downs themselves, he is most often found lying down and fast asleep, curled up in front of a fire, or leaning, heavy head in hands, on a desk, mid-nap. In conversation, one might mistake Reverie for not listening, and you'd be right. But it is on the other side of sleep that Reverie works, listening and watching intently as your dreams unfold, and gathering the stories he stitches into the Downs.
 
-He wears the colours of the dreamer, soft and fading blues with whites, and a patchwork shawl made from the dreams too small to stitch into the fields. His notebook floats idly beside him, written in handwriting that changes from page to page, because he only ever writes in it while half asleep. No page has ever been finished. Each trails off in a tail of ink.
+He wears the colors of the dreamer, soft and fading blues with whites, and a patchwork shawl made from the dreams too small to stitch into the fields. His notebook floats idly beside him, written in handwriting that changes from page to page, because he only ever writes in it while half asleep. No page has ever been finished. Each trails off in a tail of ink.
 
 > *"Lie down for a moment. No, I'm serious. The answer is so much easier to find when you're not looking for it."* <br>
 -- Reverie RestWell
