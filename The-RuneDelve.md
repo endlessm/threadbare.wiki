@@ -32,7 +32,7 @@ Most of it is Rune thinking aloud in stone. A single line about the way frost ho
 
 ## The Waystones
 
-When a thought is finished, a stone comes free. Every Waystone that Rune sets out across *Threadbare* began as a piece of the RuneDelve, loosened by a meditation that had run its course. Wherever a traveller finds one, on a ridge, in a forest or beside a road, they are touching a small piece of the Delve, and of the thought that set it free. Some say the Waystones remember where they came from, and quietly point the way home.
+When a thought is finished, a stone comes free. Every Waystone that Rune sets out across *Threadbare* began as a piece of the RuneDelve, loosened by a meditation that had run its course. Wherever a traveler finds one, on a ridge, in a forest or beside a road, they are touching a small piece of the Delve, and of the thought that set it free. Some say the Waystones remember where they came from, and quietly point the way home.
 
 ## Rune's Second Home
 
