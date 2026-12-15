@@ -15,11 +15,11 @@ ShimmerStitch was one of the three luminescent flowers of [[The Lucent Lakes]], 
 
 ## Appearance
 
-ShimmerStitch was the smallest of the three festival flowers, and the most changeable. Its petals were sewn with fine, iridescent running stitches that caught the light and shifted colour as you moved around them, from rose to green to violet and back again. On the water, a single ShimmerStitch petal could make a whole mosaic seem to ripple.
+ShimmerStitch was the smallest of the three festival flowers, and the most changeable. Its petals were sewn with fine, iridescent running stitches that caught the light and shifted color as you moved around them, from rose to green to violet and back again. On the water, a single ShimmerStitch petal could make a whole mosaic seem to ripple.
 
 ## The LoomLight Festival
 
-Before every festival, the petals of [[LanternLace]], [[StarWeave]] and ShimmerStitch were harvested and laid on the surface of the lakes, where they drifted into ever-shifting mosaics of light and colour. In the years of [[Bobbin Blench]]'s neglect the petals went unharvested, and the mosaics grew thinner each year (see [[The Legacy of Bobbin Blench]]).
+Before every festival, the petals of [[LanternLace]], [[StarWeave]] and ShimmerStitch were harvested and laid on the surface of the lakes, where they drifted into ever-shifting mosaics of light and color. In the years of [[Bobbin Blench]]'s neglect the petals went unharvested, and the mosaics grew thinner each year (see [[The Legacy of Bobbin Blench]]).
 
 ## Lost to the Void
 
