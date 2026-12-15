@@ -1,4 +1,4 @@
-MordantMaples are among the most useful trees in [[The InkWell]]. Their bark makes colour hold fast to thread, and their smoke keeps the [[InkDrinkers]] away.
+MordantMaples are among the most useful trees in [[The InkWell]]. Their bark makes color hold fast to thread, and their smoke keeps the [[InkDrinkers]] away.
 
 ---
 
@@ -11,9 +11,9 @@ MordantMaples are among the most useful trees in [[The InkWell]]. Their bark mak
 
 ---
 
-## Fast Colour
+## Fast Color
 
-The MordantMaple takes its name from the dyer's word: a mordant is what makes a colour bite into thread and hold. Steeped into ink, its bark makes the colour hold fast for good, which is why the KnitWitches of the [[Clothborn Coven]], and every dyer in *Threadbare*, buy their colours from the [[InkKeepers]].
+The MordantMaple takes its name from the dyer's word: a mordant is what makes a color bite into thread and hold. Steeped into ink, its bark makes the color hold fast for good, which is why the KnitWitches of the [[Clothborn Coven]], and every dyer in *Threadbare*, buy their colors from the [[InkKeepers]].
 
 ## Maple-Smoke
 
@@ -26,7 +26,7 @@ Burned in the maple-smoke lanterns that hang along the punt routes of the InkWel
 - [[The InkWell]] - the swamp where they grow
 - [[InkKeepers]] - who use them for dye and smoke
 - [[InkDrinkers]] - who cannot abide their smoke
-- [[WardWort]] - the InkWell's other defence
+- [[WardWort]] - the InkWell's other defense
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 
 ---
