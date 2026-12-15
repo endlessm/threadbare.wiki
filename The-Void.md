@@ -5,7 +5,7 @@
 > *"The Void is not the beast at the gate, but the gate left unlocked, the watch unkept, the beacon unlit, the alarm unsung."*
 > - Frith FrayWalker
 
-The Void is the central threat of Threadbare. It is not a monster, a storm, a thief, or a tyrant. It is the **absence of culture, community, and care** - the loss of memory, the fading of imagination, the unravelling of spirit.
+The Void is the central threat of Threadbare. It is not a monster, a storm, a thief, or a tyrant. It is the **absence of culture, community, and care** - the loss of memory, the fading of imagination, the unraveling of spirit.
 
 The Void does not think, feel, or plan. It does not hunt or scheme. It simply fills the spaces left by forgetting, indifference, and disconnection, and once it takes hold, it is nearly impossible to stop.
 
@@ -31,22 +31,22 @@ Scientific study of The Void (see [[Observing the Unseen]]) has identified three
 
 | Stage | Description |
 |---|---|
-| **Void Creep** | Thin filaments spreading through the world-fabric, desaturating and unravelling matter |
+| **Void Creep** | Thin filaments spreading through the world-fabric, desaturating and unraveling matter |
 | **Void Blisters** | Bulbous swellings along Creep lines, filled with ink-black substance; rupture to spread new Creep |
 | **Void Bloom** | Catastrophic petal-like expansions from a central rupture; areas are voided within minutes |
 
-Statistical analysis shows a correlation of 0.93 between cultural abandonment and Void growth velocity. The Void appears to be drawn towards living mass, particularly people and creatures. The Elders put it more simply: the Void is drawn to absence. Wherever Memory, Imagination or Spirit go missing, wherever culture, stories, connection, community and care are no longer passed on, the Void follows. It is this absence that Null's creatures, [[The Fray]], were woven to hasten.
+Statistical analysis shows a correlation of 0.93 between cultural abandonment and Void growth velocity. The Void appears to be drawn toward living mass, particularly people and creatures. The Elders put it more simply: the Void is drawn to absence. Wherever Memory, Imagination or Spirit go missing, wherever culture, stories, connection, community and care are no longer passed on, the Void follows. It is this absence that Null's creatures, [[The Fray]], were woven to hasten.
 
-Nothing is beyond the Void's reach. Not Elders, not Threadlings, not plants, buildings or landscapes, and not the Children of Null. Anything that passes into the Void is unravelled.
+Nothing is beyond the Void's reach. Not Elders, not Threadlings, not plants, buildings or landscapes, and not the Children of Null. Anything that passes into the Void is unraveled.
 
 ---
 
 ## What The Void Does to People
 
-Contact with The Void causes progressive unravelling - the physical and metaphysical undoing of a person, erasing their body, their memory, and even others' memories of them.
+Contact with The Void causes progressive unraveling - the physical and metaphysical undoing of a person, erasing their body, their memory, and even others' memories of them.
 
 Cases documented in [[When Fabric Fades]]:
-- **Void Creep contact** - Desaturation, transparency, numbness, unravelling within 72 hours
+- **Void Creep contact** - Desaturation, transparency, numbness, unraveling within 72 hours
 - **Void Blister exposure** - Memory loss, progressive neurological fading
 - **Void Bloom proximity** - Complete severance from Memory, Imagination, and Spirit; total erasure
 
@@ -57,7 +57,7 @@ Cases documented in [[When Fabric Fades]]:
 The Void is not invincible. Evidence from field reports suggests it can be slowed, halted, or even reversed through acts of memory, connection, and creativity:
 
 - Reading to patients appears to slow deterioration
-- Storytelling, song circles, and communal weaving have shown localised reversals of Creep activity
+- Storytelling, song circles, and communal weaving have shown localized reversals of Creep activity
 - "Reverse Bloom" events - in which collective remembrance reignites extinguished light - have been reported but remain unverified
 
 *"The very act of writing these words is one of defiance... To care, to connect, to create - these are the tenets of rebellion."* - Frith FrayWalker
@@ -79,7 +79,7 @@ These primary sources provide different perspectives on The Void - personal, his
 
 ## The Void in the Game
 
-- The **Void Runner** (introduced in [[The Void Pack]]) is a tense gameplay sequence in which the StoryWeaver must outrun The Void. Being caught means unravelling.
+- The **Void Runner** (introduced in [[The Void Pack]]) is a tense gameplay sequence in which the StoryWeaver must outrun The Void. Being caught means unraveling.
 - **InkDrinkers** are creatures woven by Null that swarm along the Void's edge to drain ink from books, hastening its spread. Nothing comes out of the Void itself (see [[The Fray]]).
 - The **void_chromakey.tres** TileSet creates The Void's distinctive starfield backdrop in levels (see [[TileMapLayers and TileSets]]).
 
