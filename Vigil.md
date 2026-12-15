@@ -16,7 +16,7 @@
 
 Vigil is a child of Ever, and one of the three LoomWardens: the Elders set apart to keep the Eternal Loom at Frays End. He keeps the Loom's spirit: its will to go on turning, night after night, whatever the Void takes. Where Whim keeps its wonder and Echo its memory, Vigil keeps its hope.
 
-Vigil is steady, dry-humoured and immovable, a presence other Elders lean on without noticing. He speaks little and listens much, and in Frays End it is said that as long as there is a light burning at the Loom, Vigil is the one who lit it.
+Vigil is steady, dry-humored and immovable, a presence other Elders lean on without noticing. He speaks little and listens much, and in Frays End it is said that as long as there is a light burning at the Loom, Vigil is the one who lit it.
 
 ## The Longest Watch
 
@@ -28,7 +28,7 @@ Vigil's particular charge is the empty socket where Ever's Shuttle once sat: the
 
 ## Depictions
 
-Vigil is bowed like all Elders, and is almost always pictured beside a lamp. He wears the colours of the order under a heavy night-watchman's coat. His book is the most worn of the LoomWardens', its spine cracked and mended many times over, because he reads it aloud to the Loom each night.
+Vigil is bowed like all Elders, and is almost always pictured beside a lamp. He wears the colors of the order under a heavy night-watchman's coat. His book is the most worn of the LoomWardens', its spine cracked and mended many times over, because he reads it aloud to the Loom each night.
 
 ## Narrative Function
 
