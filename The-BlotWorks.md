@@ -22,7 +22,7 @@ The BlotWorks is *Not* made into machinery. Its purpose is to pump the ink out o
 
 ## The Rig
 
-The BlotWorks rises out of the ink on iron stilts blackened by ink, a grim echo of the InkKeepers' own stilt-houses. It is a place of catwalks and gantries, ladders and platforms; of pipes, thick and dented and sweating ink at every joint; of levers, valves, stopcocks and pressure gauges whose needles never rest. Pump jacks shaped like giant dip pens nod endlessly into the swamp. Pipelines snake out from the rig across the swamp, over reed beds and under mangrove roots, to every coloured spring they can reach. Waste pipes spew bright splashes of hollow ink across the reeds, the only vivid colour for miles.
+The BlotWorks rises out of the ink on iron stilts blackened by ink, a grim echo of the InkKeepers' own stilt-houses. It is a place of catwalks and gantries, ladders and platforms; of pipes, thick and dented and sweating ink at every joint; of levers, valves, stopcocks and pressure gauges whose needles never rest. Pump jacks shaped like giant dip pens nod endlessly into the swamp. Pipelines snake out from the rig across the swamp, over reed beds and under mangrove roots, to every colored spring they can reach. Waste pipes spew bright splashes of hollow ink across the reeds, the only vivid color for miles.
 
 Everything is blue, purple and blue-black, slick with an oily sheen of violet and green where the light catches it. The rig is never quiet. It clanks, hisses and groans; ink bubbles in its pipes and drips from every rail; and over it all, rising and falling, comes the whine of InkDrinkers.
 
@@ -92,21 +92,21 @@ Every Inkling freed joins the StoryWeaver's ink, so the more they rescue, the st
 
 ### Gameplay Notes: The Piping Puzzle
 
-The rescue is built around a piping puzzle that runs through the whole rig, growing more complex stage by stage. Each puzzle is a network of pipework that must carry Inklings from a holding vat, through the machinery of the BlotWorks, to a BookWorm Portal. Inklings are too small to see, so in the pipes they show as a shimmer or glow in the ink, coloured by their temper.
+The rescue is built around a piping puzzle that runs through the whole rig, growing more complex stage by stage. Each puzzle is a network of pipework that must carry Inklings from a holding vat, through the machinery of the BlotWorks, to a BookWorm Portal. Inklings are too small to see, so in the pipes they show as a shimmer or glow in the ink, colored by their temper.
 
 **Parts of the network**
 
 | Part | What it does | What the StoryWeaver does with it |
 |---|---|---|
-| **Holding vats** | The source. Each shows the colour and number of Inklings inside | Wakes dull Inklings by writing a word or telling a story into the vat, so they will move |
+| **Holding vats** | The source. Each shows the color and number of Inklings inside | Wakes dull Inklings by writing a word or telling a story into the vat, so they will move |
 | **Pipes** | Carry the flow from part to part | Rotates, swaps and slides sections into place, draws missing sections in ink (which fade after a while), and caps open pipes against InkDrinkers |
 | **Valves** | Open, close and divert the flow. Some run on timers; some are linked, so opening one closes another | Sets each valve to send each batch the right way at the right time |
 | **Pressure gauges** | Warn when a section is over-full | Balances the pressure before opening a line. Too much, and a joint bursts and the Inklings scatter back into their vat, to try again |
 | **Separators** | The great spinning drums that pull Inklings out of the ink | Jams a drum with a lever or a written wedge, reverses it to return its Inklings to the flow, or times a batch to pass between spins |
-| **Filters** | Mesh screens. Some are clogged with Smudger sludge; some are colour-keyed, letting only one colour of Inkling through | Washes clogged filters with water (without washing the Inklings away), and swaps colour filters to sort a mixed batch onto separate routes |
+| **Filters** | Mesh screens. Some are clogged with Smudger sludge; some are color-keyed, letting only one color of Inkling through | Washes clogged filters with water (without washing the Inklings away), and swaps color filters to sort a mixed batch onto separate routes |
 | **BookWorm Portal** | The exit. A book on a lectern at the end of the line, with a BookWorm waiting inside | Writes the ending of the book's story in ink. The BookWorm reads it with enormous satisfaction and opens a WormHole, framed like a glowing golden capital letter, and every Inkling that reaches it is carried home |
 
-**Tempers on the line.** Each colour of Inkling travels differently, so a route must suit the batch:
+**Tempers on the line.** Each color of Inkling travels differently, so a route must suit the batch:
 
 - **Red Inklings** are restless. They rush, so their route must be short and fast, often a timed run through pulsing valves.
 - **Gold Inklings** are generous. Their glow lights dark pipework, revealing hidden sections, and powers dead machinery along the way.
@@ -117,14 +117,14 @@ The rescue is built around a piping puzzle that runs through the whole rig, grow
 **A worked example.** In the first puzzle of the Holding Vats, a vat holds a mixed batch of red and blue Inklings, and a BookWorm Portal waits at the far end of the hall:
 
 1. The StoryWeaver writes a word into the vat, and the sleeping Inklings wake.
-2. They open the main valve, and the batch flows out, straight towards a spinning separator. They jam the drum with a lever, and the batch passes safely.
-3. The line reaches a colour filter that splits the batch. The red Inklings take a short, timed pipe that the StoryWeaver must pulse open at just the right moment. The blue Inklings take a long, quiet pipe beside a pump, which the StoryWeaver must shut off before the blue batch will move.
+2. They open the main valve, and the batch flows out, straight toward a spinning separator. They jam the drum with a lever, and the batch passes safely.
+3. The line reaches a color filter that splits the batch. The red Inklings take a short, timed pipe that the StoryWeaver must pulse open at just the right moment. The blue Inklings take a long, quiet pipe beside a pump, which the StoryWeaver must shut off before the blue batch will move.
 4. Both lines meet at a filter clogged with Smudger sludge. A bottle of water washes it clean.
 5. The Inklings pour into the book on the lectern. The StoryWeaver writes the story's ending, the BookWorm opens its WormHole, and the Inklings are carried home. The rescue tally ticks up.
 
 **Design reference: the Mudokon rescues of *Oddworld: Abe's Oddysee*.** The rescue loop borrows several proven ideas from Abe's rescues of the enslaved Mudokons, adapted to *Threadbare*:
 
-- **The rescue tally.** Abe's Oddysee counts every Mudokon saved, and the total shapes the ending. The BlotWorks shows Inklings rescued out of the total at every stage. A high tally brings a richer reward, such as stronger ink for the rest of the game and the InkWell's colours fully restored in the Finale. A low tally never blocks the way forward.
+- **The rescue tally.** Abe's Oddysee counts every Mudokon saved, and the total shapes the ending. The BlotWorks shows Inklings rescued out of the total at every stage. A high tally brings a richer reward, such as stronger ink for the rest of the game and the InkWell's colors fully restored in the Finale. A low tally never blocks the way forward.
 - **Simple commands.** Abe leads Mudokons with a few words of GameSpeak, such as *hello*, *follow me* and *wait*. The StoryWeaver guides loose Inklings the same way, by writing simple marks in ink on a nearby surface: *come*, *wait* and *go*.
 - **Portals in batches.** Abe opens bird portals with a chant and sends Mudokons through in groups. A BookWorm Portal opens when the StoryWeaver writes the story's ending, and stays open long enough to send each batch home.
 - **Hidden rescues.** Abe's Oddysee hides Mudokons in secret areas. The BlotWorks hides vats behind redaction bars that only water will wash away, for players who look closely.
@@ -144,7 +144,7 @@ The rescue is built around a piping puzzle that runs through the whole rig, grow
 
 The guardian of the BlotWorks is the **BlotQueen**: a huge, bloated InkDrinker, heavy with everything the rig has drained, coiled around the InkWheel at the summit of the Blotted Spire. She has not one trunk but many, and every one of them spits ink. She can fire single drops of ink at the StoryWeaver, or fire and hold whole lines of ink right across the chamber. Wherever her ink lands it stays, in sticky puddles that slow the StoryWeaver to a crawl, so the summit grows harder to cross the longer the fight goes on. The StoryWeaver's grapple is their best friend here: swinging over the puddles and out of the path of her lines keeps them moving.
 
-She cannot be beaten by force, only diluted. Bottle by bottle, the StoryWeaver thins her, and as she thins the ink in her chamber drops and the fight changes around her: she moves from the pool to the feed channels to the nib slit, changing her tactics each time, and calling in Splugs, Sploads, Splats and Smudgers as she goes. When at last she runs clear, all the stolen ink pours out of her and back into the swamp, the coloured springs at the swamp's edge run again, and she shrinks to an ordinary InkDrinker and whines away into the mist. The InkWheel slows and stops.
+She cannot be beaten by force, only diluted. Bottle by bottle, the StoryWeaver thins her, and as she thins the ink in her chamber drops and the fight changes around her: she moves from the pool to the feed channels to the nib slit, changing her tactics each time, and calling in Splugs, Sploads, Splats and Smudgers as she goes. When at last she runs clear, all the stolen ink pours out of her and back into the swamp, the colored springs at the swamp's edge run again, and she shrinks to an ordinary InkDrinker and whines away into the mist. The InkWheel slows and stops.
 
 Then the StoryWeaver destroys the Not Loom, which unravels back to loose fibre, and takes If's Spindle home to the Eternal Loom.
 
@@ -159,7 +159,7 @@ The BlotWorks ends the arc for the Not Loom in Act Two of the [[Threadbare Plot]
 ## For Contributors
 
 - **An industrial nightmare in a quiet place.** The InkWell is hushed, patient and old. The BlotWorks is loud, mechanical and new. The contrast is the point.
-- **Blues, purples and oil.** Keep the palette to indigo, violet and blue-black, with oily sheens. The only bright colours are the splashes of hollow ink.
+- **Blues, purples and oil.** Keep the palette to indigo, violet and blue-black, with oily sheens. The only bright colors are the splashes of hollow ink.
 - **Every puzzle is a rescue.** Wherever possible, a puzzle in the BlotWorks should free Inklings and send them home through a BookWorm Portal, so the player always knows what they are fighting for.
 - **The Fray are driven off, never harmed.** InkDrinkers, Smudgers and the guardian are diluted, outwitted and sent away. See [[Content Guidelines]].
 
