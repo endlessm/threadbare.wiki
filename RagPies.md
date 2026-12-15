@@ -34,7 +34,7 @@ A gathering of RagPies is called a rummage, and a rummage on the rooftops is som
 
 ## RagPie Nests
 
-RagPies build their nests high up, in chimney pots, bell towers, the tops of the mill wheels in [[WeaveWater]] and the rigging of the ships in the Hemline Harbour. Each nest is woven from stolen washing (stockings, tea towels, ribbons and the occasional pair of long johns) and studded all over with buttons, so that on a sunny day it glitters like a crown.
+RagPies build their nests high up, in chimney pots, bell towers, the tops of the mill wheels in [[WeaveWater]] and the rigging of the ships in the Hemline Harbor. Each nest is woven from stolen washing (stockings, tea towels, ribbons and the occasional pair of long johns) and studded all over with buttons, so that on a sunny day it glitters like a crown.
 
 Most Threadlings who lose something to a RagPie end up sending a Patchling up after it, and most Patchlings come back down with more than they went up for. A RagPie nest never holds only your things. Tucked between your sock and your button there might be a key that opens nothing in town, a letter addressed to someone no one has heard of, or a scrap of map with a cross on it. More than one grand adventure in *Threadbare* began with a Patchling climbing a chimney to fetch back a tea towel.
 
@@ -58,9 +58,9 @@ No one knows how RagPies know where the cottage will turn up next, but they alwa
 
 ## RagPies and the Void
 
-Near the Void, RagPies lose interest in shiny things. Their feathers fade to grey, their button eyes go dull, and the chatter stops. They sit on the rooftops of the border towns without stealing a single thing.
+Near the Void, RagPies lose interest in shiny things. Their feathers fade to gray, their button eyes go dull, and the chatter stops. They sit on the rooftops of the border towns without stealing a single thing.
 
-That is why a town with no RagPies stealing its washing is a bad sign, not a good one. The Threadlings of the Fraying count their socks every morning, and are glad to find one missing. A single bright button left out on a windowsill is said to be enough to bring a grey RagPie back to its colours, and back to its mischief.
+That is why a town with no RagPies stealing its washing is a bad sign, not a good one. The Threadlings of the Fraying count their socks every morning, and are glad to find one missing. A single bright button left out on a windowsill is said to be enough to bring a gray RagPie back to its colors, and back to its mischief.
 
 ---
 
