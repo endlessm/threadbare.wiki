@@ -16,7 +16,7 @@
 
 Muse is a child of If, and the Elder who keeps the StoryQuests: stories brought into the world of *Threadbare* from all the other worlds, which live alongside the main tale of the StoryWeaver's journey. Where Rune keeps the canon of the world, Muse keeps its endless new arrivals, and welcomes every one of them.
 
-Muse wears the colours of earthy reds, like the clay of the first bowl, though they are usually hidden under the borrowed apron of a potter, baker, or glass blower, a painter's smock, or a lab coat, with a tailor's measuring tape draped round their neck. They also carry a sketchbook, thick with the first sketches of the creations they see manifest, on its first page a sketch of a bowl.
+Muse wears the colors of earthy reds, like the clay of the first bowl, though they are usually hidden under the borrowed apron of a potter, baker, or glass blower, a painter's smock, or a lab coat, with a tailor's measuring tape draped round their neck. They also carry a sketchbook, thick with the first sketches of the creations they see manifest, on its first page a sketch of a bowl.
 
 They have spent most of a very long life among the people who make things: painters, builders, songwriters, tailors, tinkers, playwrights and cooks. They do not teach them their crafts, and have no great skill in most of them. What they offer is smaller and harder to find. They sit with a maker at the moment the maker is about to give up on an idea, and ask them, quietly, what it might have been.
 
