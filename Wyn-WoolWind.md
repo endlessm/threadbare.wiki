@@ -13,9 +13,9 @@
 
 ## Identity
 
-Wyn WoolWind is a kind old Threadling who lives on the edge of [[Frays End]]. For many an age she has collected scraps of wool: odd ends from the [[KnitWitches]], unravelled jumpers, the last few inches left on a skein, the fluff from the bottom of a basket. She ties every scrap to the last, and rolls it on, onto a single ball.
+Wyn WoolWind is a kind old Threadling who lives on the edge of [[Frays End]]. For many an age she has collected scraps of wool: odd ends from the [[KnitWitches]], unraveled jumpers, the last few inches left on a skein, the fluff from the bottom of a basket. She ties every scrap to the last, and rolls it on, onto a single ball.
 
-That ball is now the largest in *Threadbare*. It outgrew her parlour, then her shed, and now fills an outsized barn of its own. Wyn has never thought of it as a collection. She simply cannot bear to see good wool thrown away.
+That ball is now the largest in *Threadbare*. It outgrew her parlor, then her shed, and now fills an outsized barn of its own. Wyn has never thought of it as a collection. She simply cannot bear to see good wool thrown away.
 
 Wyn is gentle, unhurried and endlessly patient. She is always the first to offer a cup of tea, and the last to notice that anything remarkable is going on. Her pockets are always full of loose ends, and most Threadlings in Frays End have, at one time or another, handed her a scrap on their way past.
 
@@ -25,7 +25,7 @@ To wind wool is to gather it in, turn by turn, until a tangle becomes something 
 
 ## The Ball
 
-Nobody knows how many miles of wool are in Wyn's ball, and Wyn has never tried to count. Every colour in *Threadbare* is in there somewhere, along with a good many colours nobody can name. Some say that if you could unwind it all the way to the middle, you would find the very first scrap Wyn ever saved.
+Nobody knows how many miles of wool are in Wyn's ball, and Wyn has never tried to count. Every color in *Threadbare* is in there somewhere, along with a good many colors nobody can name. Some say that if you could unwind it all the way to the middle, you would find the very first scrap Wyn ever saved.
 
 The ball has a mind of its own. In the early hours of one Sunday, the barn door gave way and the ball rolled out, down the lane and through the streets of Frays End, unwinding as it went. Strangest of all, it does not seem to get any smaller, however far it rolls. *The Daily Yarn* reported the whole affair, see [[Pleat Street]].
 
@@ -37,7 +37,7 @@ Every scrap in the ball once belonged to something: a scarf, a blanket, a sock, 
 
 Wyn is a warm, comic character for stories about small things adding up to something big. She shows that patience and care, a little at a time, can make something remarkable, and that nothing is too small to keep.
 
-For contributors, Wyn is the right voice for gentle, cosy humour, and for any story about collecting, saving, reusing or mending. The runaway ball makes a natural setting for chases, tangles and lost-and-found quests across Frays End, and every scrap in it can carry a small story of its own.
+For contributors, Wyn is the right voice for gentle, cozy humor, and for any story about collecting, saving, reusing or mending. The runaway ball makes a natural setting for chases, tangles and lost-and-found quests across Frays End, and every scrap in it can carry a small story of its own.
 
 ---
 
