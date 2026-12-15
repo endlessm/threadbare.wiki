@@ -9,11 +9,11 @@ Woeverns are among the Children of [[Null]], woven on the Never Loom, one of [[t
 
 ## Appearance
 
-A Woevern is a long, low, wyvern-like creature of drooping grey felt, with ragged wings like wet washing and a tail that drags in the dust. It moves slowly, sighing as it goes, and where it settles, colour drains from the cloth around it.
+A Woevern is a long, low, wyvern-like creature of drooping gray felt, with ragged wings like wet washing and a tail that drags in the dust. It moves slowly, sighing as it goes, and where it settles, color drains from the cloth around it.
 
 ## Hunger
 
-Like all the Fray, Woeverns will eat any of the three gifts of the FirstSpun, but they favour Spirit: the warmth, hope and togetherness that keep a community passing things on. A Woevern does not snatch or bite. It breathes out a grey, drizzling mist of woe, and anyone caught in it starts to feel that nothing is worth the bother: why light the lamps, why finish the story, why turn up at all. As the mist settles, gatherings thin out, songs go unsung and fires go unlit, and the Woevern feeds on everything that is no longer shared.
+Like all the Fray, Woeverns will eat any of the three gifts of the FirstSpun, but they favor Spirit: the warmth, hope and togetherness that keep a community passing things on. A Woevern does not snatch or bite. It breathes out a gray, drizzling mist of woe, and anyone caught in it starts to feel that nothing is worth the bother: why light the lamps, why finish the story, why turn up at all. As the mist settles, gatherings thin out, songs go unsung and fires go unlit, and the Woevern feeds on everything that is no longer shared.
 
 ## Keeping Them Away
 
@@ -25,7 +25,7 @@ Woeverns cannot be ended for good, not while the Never Loom still stands to weav
 
 Still in development, for review:
 
-- Appearance, hunger and behaviour above are a draft.
+- Appearance, hunger and behavior above are a draft.
 - Where Woeverns have been seen, beyond the tellings of HemsHollow.
 - How the StoryWeaver meets them in the game.
 
