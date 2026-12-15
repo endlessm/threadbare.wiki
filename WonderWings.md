@@ -20,15 +20,15 @@ WonderWings are the butterflies of Threadbare, and creations of [[If]], the Firs
 
 A WonderWing's wings are pieced together from scraps of fabric, each one different: a corner of gingham, a sliver of velvet, a patch of faded floral, joined by fine contrasting stitches that run through the wings like veins. Its body is small and soft, like a tightly wound thread, and its antennae curl at the tips like loose ends.
 
-When it lands, a WonderWing folds its wings flat and looks for all the world like a small swatch of cloth, which makes it very easy to miss. Look closer, through a jeweller's loupe if you have one (Bree ButtonBoon recommends it), and the patchwork turns out not to be pattern at all. It is writing. Tiny scenes. Whole worlds.
+When it lands, a WonderWing folds its wings flat and looks for all the world like a small swatch of cloth, which makes it very easy to miss. Look closer, through a jeweler's loupe if you have one (Bree ButtonBoon recommends it), and the patchwork turns out not to be pattern at all. It is writing. Tiny scenes. Whole worlds.
 
-Near the Void, a WonderWing's colours fade, just as the world around it does.
+Near the Void, a WonderWing's colors fade, just as the world around it does.
 
 ## The Stories on Their Wings
 
 Every WonderWing carries an entire library of fiction on its wings. Tiny kingdoms rise and fall across a single patch. Voyages set sail along a seam. Heroes, villains, families, feasts and quests play out in microscopic detail, each one a story that never happened anywhere else, imagined into being and lived out in full on the wing.
 
-The stories never stop. As a WonderWing flies, it gathers new chapters from whatever it passes. Flutter past a storyteller and new scenes appear. Rest near a choir and a musical kingdom springs up on one wing. Spend an afternoon by a bakery and an entire civilisation of bread will be thriving by sunset. Every WonderWing is a flying scrapbook of everything it has ever imagined.
+The stories never stop. As a WonderWing flies, it gathers new chapters from whatever it passes. Flutter past a storyteller and new scenes appear. Rest near a choir and a musical kingdom springs up on one wing. Spend an afternoon by a bakery and an entire civilization of bread will be thriving by sunset. Every WonderWing is a flying scrapbook of everything it has ever imagined.
 
 Scholars at [[The University of the Unseen]] have tried, many times, to read a whole wing from beginning to end. None has finished. The WonderWing always flies off at the best part. WonderWings cannot be caught, so the scholars must follow them in the field and hope for a rest long enough to read a whole wing, which of course never happens.
 
@@ -58,7 +58,7 @@ These are only the kinds that Threadlings have seen with their own eyes and writ
 
 ## WonderBlooms
 
-Wherever a WonderWing lands, tiny embroidered flowers stitch themselves into the fabric beneath it: daisies of every colour. These are WonderBlooms. One landing makes one flower. A whole Whimsy of WonderWings settling on a hillside leaves a meadow behind.
+Wherever a WonderWing lands, tiny embroidered flowers stitch themselves into the fabric beneath it: daisies of every color. These are WonderBlooms. One landing makes one flower. A whole Whimsy of WonderWings settling on a hillside leaves a meadow behind.
 
 A WonderBloom lasts only as long as someone remembers seeing it. Point one out to a friend, and it will last a little longer. Tell someone else about it, and longer still. Some WonderBlooms in Frays End are said to be centuries old, kept alive by nothing more than being talked about.
 
@@ -81,7 +81,7 @@ A WonderWing landing on your nose will make you laugh. Every time. No exceptions
 - **Reflections.** A WonderWing's reflection, in a mirror, a window or still water, is never a butterfly. It shows whatever the WonderWing imagines itself to be, at full size: a great soaring bird, a dragon, a whale swimming through the sky, a sailing ship with patchwork sails. Many a Threadling has looked into a pond in the Mythical Meadows and fallen straight over backwards.
 - **Shadows.** Their shadows are never butterfly-shaped either. A passing WonderWing might cast the shadow of a tiny teapot, a lighthouse, or a knight on horseback, depending on what it is daydreaming about.
 - **Floating Things.** When enough WonderWings gather, small things nearby begin to float. Hats drift off heads. Buttons rise out of pockets. Teacups hover just above their saucers until the Whimsy moves on.
-- **Colour.** A WonderWing brushing past a grey, faded wall leaves a small patch of colour behind.
+- **Color.** A WonderWing brushing past a gray, faded wall leaves a small patch of color behind.
 - **Puddles.** A puddle a WonderWing has drunk from will, for a little while, show the reflection of somewhere else entirely.
 
 ## They Cannot Be Caught
@@ -104,9 +104,9 @@ The [[KnitWitches]] say a WonderWing can't be kept for the same reason imaginati
 
 WonderWings are rarely seen near the Fraying, with one famous exception. In [[HemsHollow]], the small, shabby border town whose East Wall holds back the Void, WonderWings are seen more often than almost anywhere else in *Threadbare*. They drift over the patched rooftops, dance above the wagon stage of [[The EverAfters]], and gather in Bolts around the town square whenever a story is being told, which in HemsHollow is always.
 
-Stranger still, the EverAfters are rumoured to be able to still them, and even to speak with them. A WonderWing that would never let a Patchling within arm's reach has been seen to settle on an EverAfter's shoulder, fold its wings, and rest there, sometimes for the length of a whole story. No one else in *Threadbare* has ever seen a WonderWing stay still for anyone. They are not caught. They simply choose to stay. Of all the troupe, it happens most often to [[Winn WellWhisper]], who is said to whisper to the WonderWings, and to be whispered back to.
+Stranger still, the EverAfters are rumored to be able to still them, and even to speak with them. A WonderWing that would never let a Patchling within arm's reach has been seen to settle on an EverAfter's shoulder, fold its wings, and rest there, sometimes for the length of a whole story. No one else in *Threadbare* has ever seen a WonderWing stay still for anyone. They are not caught. They simply choose to stay. Of all the troupe, it happens most often to [[Winn WellWhisper]], who is said to whisper to the WonderWings, and to be whispered back to.
 
-[[The University of the Unseen]] has sent scholar after scholar to HemsHollow, notebooks and jeweller's loupes at the ready, desperate to learn how it is done. Every one of them has come home with nothing to report. The EverAfters only smile and say that they are good listeners.
+[[The University of the Unseen]] has sent scholar after scholar to HemsHollow, notebooks and jeweler's loupes at the ready, desperate to learn how it is done. Every one of them has come home with nothing to report. The EverAfters only smile and say that they are good listeners.
 
 Many in HemsHollow believe this is where the troupe's never-ending supply of fresh stories comes from. Every WonderWing carries a library of imagined worlds on its wings, and a WonderWing that rests a while on a storyteller's shoulder, they say, always leaves a story or two behind.
 
