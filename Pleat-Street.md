@@ -45,7 +45,7 @@ At the weekend, the Press also turns out *The Tapestry*, a magazine of longer st
 
 *The Daily Yarn* is not the only paper pressed on Pleat Street, only the most reliable.
 
-- ***The Loose Thread*** - a scandal sheet pressed after dark, full of rumours that are never quite finished.
+- ***The Loose Thread*** - a scandal sheet pressed after dark, full of rumors that are never quite finished.
 - ***The Weekly Weave*** - a sensible round-up of the week's news. Thanks to KnitWitch Standard Time, it arrives every morning, and nobody on Pleat Street can explain that either.
 - ***The Snagged Stitch*** - a paper of complaints, mishaps and grumbles, where every story is about something that has gone wrong. Its letters page is the longest in *Threadbare*.
 
@@ -55,8 +55,8 @@ At the weekend, the Press also turns out *The Tapestry*, a magazine of longer st
 
 - **The home of news.** Any newspaper, pamphlet, poster or broadsheet in *Threadbare* can be traced back to Pleat Street.
 - **Pressed, not printed.** Lean on ironing, steam, starch, creases and pleats rather than ordinary printing.
-- **Rags and records.** *The Daily Yarn* is the paper of record. The other rags can be unreliable, gossipy or simply wrong, which makes them useful for misunderstandings and rumours.
-- **Quest hooks.** Missing headlines, misprints, deadlines, runaway pages and rumours that need checking all start here.
+- **Rags and records.** *The Daily Yarn* is the paper of record. The other rags can be unreliable, gossipy or simply wrong, which makes them useful for misunderstandings and rumors.
+- **Quest hooks.** Missing headlines, misprints, deadlines, runaway pages and rumors that need checking all start here.
 
 ---
 
