@@ -25,28 +25,28 @@ There is no single show; the Playa reinvents itself nightly, drawing its acts fr
 
 The Playa is not one show but a whole city of them. Every art of performance that *Threadbare* remembers has a home here: drama and comedy, opera and song, dance, puppetry, shadow play, storytelling, magic and acrobatics, from every time and every tradition.
 
-From the seats, it is the most opulent spectacle in *Threadbare*. Theatres rise out of the dunes like palaces. Chandeliers blaze over velvet seating for a thousand. Silk banners the length of streets snap in the desert wind, and fountains dance in time to the band. At night, the whole Playa glows so brightly that travellers crossing the SunSpun Sands can steer by it from three days away.
+From the seats, it is the most opulent spectacle in *Threadbare*. Theaters rise out of the dunes like palaces. Chandeliers blaze over velvet seating for a thousand. Silk banners the length of streets snap in the desert wind, and fountains dance in time to the band. At night, the whole Playa glows so brightly that travelers crossing the SunSpun Sands can steer by it from three days away.
 
 ## Held Up With String
 
 Up close, the Playa is almost entirely made of things the rest of the world threw away.
 
-The velvet is old theatre curtains, turned inside out. The gold is button thread, painstakingly re-wound. The chandeliers are lost buttons, spoons and broken spectacles, strung on fishing line and lit from behind. The grand arches are scaffolding wrapped in the outgrown coats of half of Frays End.
+The velvet is old theater curtains, turned inside out. The gold is button thread, painstakingly re-wound. The chandeliers are lost buttons, spoons and broken spectacles, strung on fishing line and lit from behind. The grand arches are scaffolding wrapped in the outgrown coats of half of Frays End.
 
-None of it should work. All of it does, because of [[Rook RagRavel]], His Tattered Majesty, the Rag King of the Performance Playa, and his ragtag company of castoffs, the Tattered Troupe, who wear that name as a badge of honour. Nobody decides what the Playa will be each night. The Playa decides for itself, in If's honour. What Rook decides is that it will be ready. Whatever the Playa dreams up, however impossible, the Troupe rigs it, lights it, and holds it together until the last bow, and not a single member of the audience ever sees the seams.
+None of it should work. All of it does, because of [[Rook RagRavel]], His Tattered Majesty, the Rag King of the Performance Playa, and his ragtag company of castoffs, the Tattered Troupe, who wear that name as a badge of honor. Nobody decides what the Playa will be each night. The Playa decides for itself, in If's honor. What Rook decides is that it will be ready. Whatever the Playa dreams up, however impossible, the Troupe rigs it, lights it, and holds it together until the last bow, and not a single member of the audience ever sees the seams.
 
 ## The Venues
 
 Most of the Playa's tents appear for a single night and are gone by morning. But some venues return again and again, in a different place and a slightly different shape each time, and the Playa's regulars know them by name.
 
 - **The Canopy of Curiosity** - The Playa's great big top, and its fixed heart. The one tent on the Playa that never changes shape, where stories from every culture of every world are performed. See [[The Canopy of Curiosity]].
-- **The Velvet Proscenium** - The grandest theatre on the Playa, all gilt balconies and crimson velvet, where plays and operas from every age are staged. Its curtain is said to be the largest single piece of cloth in *Threadbare* after the Great Weave itself. It is, in fact, four hundred old curtains, very carefully stitched.
+- **The Velvet Proscenium** - The grandest theater on the Playa, all gilt balconies and crimson velvet, where plays and operas from every age are staged. Its curtain is said to be the largest single piece of cloth in *Threadbare* after the Great Weave itself. It is, in fact, four hundred old curtains, very carefully stitched.
 - **The Shadow Loom** - A hall of lit screens of stretched linen, where shadow plays and silhouette tales are performed. Audiences sit on cushions in the dark, and the stories are told entirely in light and outline.
 - **The Marionette Mile** - A winding lane of puppet stages, from tabletop shows to marionettes taller than a house. Every performer here works a thread, and the Threadlings of the Playa consider it the most honest art of all.
 - **The Pleated Pavilion** - An open-sided pavilion of folded silk, given over to dance. Its pleated walls open and close in time with the music, so that the building itself seems to dance.
 - **The Tassel Hall** - A rowdy, glittering variety hall of comedians, magicians, jugglers and song-and-dance acts, with a new bill every night and an audience that joins in whether invited or not.
 - **The Tale Hearths** - Rings of cushions around low fires on the quieter edge of the Playa, where storytellers tell the old tales in the old way: no stage, no costume, only a voice. Anyone may sit, and anyone may tell.
-- **The Sunfold Amphitheatre** - A great open-air bowl cut into a dune, used for the Playa's largest spectacles: pageants, epics, and the grand processions that open its festival nights.
+- **The Sunfold Amphitheater** - A great open-air bowl cut into a dune, used for the Playa's largest spectacles: pageants, epics, and the grand processions that open its festival nights.
 - **The Motley Mile** - The Playa's main avenue, crowded day and night with street performers, stilt-walkers, ribbon-dancers, living statues and musicians. Every other venue on the Playa can be reached from it, and every visitor walks it first.
 - **The Rag Yards** - Behind the scenes, and never on any map, the sprawling workshops where the Tattered Troupe build every set, costume and chandelier on the Playa from salvaged scraps.
 
@@ -68,15 +68,15 @@ A clockwork ballet whose dancers are wound, not woken. Each is a figure of brass
 
 ### The Moonlight Menagerie
 
-A gentle travelling circus of stitched fantastical beasts: tasselled tigers, knitted elephants and lions with manes of yarn, each as soft as a pillow and very nearly as brave.
+A gentle traveling circus of stitched fantastical beasts: tasseled tigers, knitted elephants and lions with manes of yarn, each as soft as a pillow and very nearly as brave.
 
 ### The Greatest Muddle on the Weave
 
 One Thursday, the Silhouette Society, the Clockwork Cloth and the Moonlight Menagerie all arrived at the same tent, at the same hour, each with a genuine signed bill, dated a hundred years apart. Rook RagRavel had a whispered word with each troupe leader, and by curtain-up the three shows had been stitched into one, with the Origami Orchestra playing all three overtures at once. The box office still cannot explain it. Reported in *The Daily Yarn* by Simi StageSeam, Playa Correspondent (see [[Pleat Street]]).
 
-## The Playa and its Neighbours
+## The Playa and its Neighbors
 
-The Playa is the loudest of the SunSpun Sands' gathering places, but not the only one. The tales of the [[Diwan Dunes|The Diwan Dunes]] have their own home nearby, and songs sung in reverence belong further afield, to the [[Song Sanctuaries|The Song Sanctuaries]] and the [[Order of the Humming Hem|The Order of the Humming Hem]]. Performers from all of them are honoured guests on the Playa's stages, but the Playa does not replace them.
+The Playa is the loudest of the SunSpun Sands' gathering places, but not the only one. The tales of the [[Diwan Dunes|The Diwan Dunes]] have their own home nearby, and songs sung in reverence belong further afield, to the [[Song Sanctuaries|The Song Sanctuaries]] and the [[Order of the Humming Hem|The Order of the Humming Hem]]. Performers from all of them are honored guests on the Playa's stages, but the Playa does not replace them.
 
 ## Narrative Function
 
@@ -95,7 +95,7 @@ The Playa is the loudest of the SunSpun Sands' gathering places, but not the onl
 - [[Rook RagRavel]] - Rag King and impresario of the Playa
 - [[The Canopy of Curiosity]] - the Playa's fixed heart
 - [[The SunSpun Sands]] - the region around the Playa
-- [[If]] - in whose honour the tents change shape each night
+- [[If]] - in whose honor the tents change shape each night
 - [[Ever]] - "Ever Onward"
 - [[Muse]] - often found among the audience
 - [[Pleat Street]] - where *The Daily Yarn* reports on the Playa
