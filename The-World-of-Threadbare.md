@@ -7,7 +7,7 @@
 > "To care, to connect, to create - these are the tenets of rebellion." <br>
 -- Frith FrayWalker, Elder of the Eternal Loom
 
-Threadbare is set in a world unravelling at the seams. A creeping, invisible force known as [[The Void]] - born of forgetting, indifference, and the slow collapse of culture and community - is draining the fabric of reality itself. Memory fades. Stories vanish. People are unmade.
+Threadbare is set in a world unraveling at the seams. A creeping, invisible force known as [[The Void]] - born of forgetting, indifference, and the slow collapse of culture and community - is draining the fabric of reality itself. Memory fades. Stories vanish. People are unmade.
 
 The StoryWeaver - that's you - must journey through this fraying world, recovering lost knowledge, weaving new stories, and rebuilding what has been lost. The weapons of this world are not swords and shields, but **Memory, Imagination,** and **Spirit**.
 
@@ -33,11 +33,11 @@ What remains is the world of Threadbare.
 
 A worn and tattered world of scattered settlements and frayed ruins, the last remnant of the once-glorious Weave. Its landscape is divided into regions, each shaped by the elemental fabric of its nature - some woven from dense, ancient fibres that hold memory like stone holds heat; others gossamer-thin, near-translucent places where imagination bleeds through the world like light through silk; still others rough and raw, bound together by sheer stubborn spirit. These regions do not end cleanly, neatly sewn to the next, and the next again. Their borders are frayed. Torn, shredded, shifting and drifting. No map has ever fully captured them. No cartographer ever will.
 
-At the centre of what remains stands Frays End: the last bastion of hope against the ever-encroaching Void. Here, the Elders, ancient keepers of the world's history and knowledge, keep watch over the Eternal Loom - the eternal engine at the heart of all creation, still turning, reweaving what has been lost. But the Elders grow few as the Void consumes ever more land. The Loom requires more than hands. It requires stories. And stories require StoryWeavers.
+At the center of what remains stands Frays End: the last bastion of hope against the ever-encroaching Void. Here, the Elders, ancient keepers of the world's history and knowledge, keep watch over the Eternal Loom - the eternal engine at the heart of all creation, still turning, reweaving what has been lost. But the Elders grow few as the Void consumes ever more land. The Loom requires more than hands. It requires stories. And stories require StoryWeavers.
 
 The Void does not rest. In the outer regions, whole settlements have gone quiet without warning - not destroyed, not abandoned, simply unremembered and disappeared, as though they never existed at all. The frayed ruins that dot the landscape are its monuments: the hollow settings of great stories that no one can now recall, standing like empty frames where paintings once hung.
 
-The world came by its name in the long ages after Knot abandoned the Eternal Loom, when it grew, and was loved, and wore so thin that Threadlings began to call it *Threadbare*. But the Loom still turns, and somewhere in the unravelling, powerful threads remain - Memory, Imagination, and Spirit - waiting to be gathered and woven into something that can restore the Weave.
+The world came by its name in the long ages after Knot abandoned the Eternal Loom, when it grew, and was loved, and wore so thin that Threadlings began to call it *Threadbare*. But the Loom still turns, and somewhere in the unraveling, powerful threads remain - Memory, Imagination, and Spirit - waiting to be gathered and woven into something that can restore the Weave.
 
 ---
 
@@ -77,8 +77,8 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 ## Geography of Threadbare
 
 ### Regions
-- [[The Fraying]] - Cold, barren, and colourless, the Fraying is the ever encroaching borderlands of Threadbare. As the Void creeps across the landscape this is all that remains. The frayed fabric and fibres of the world drifting into the nothing. Where Null sets loose the Fray, the creatures woven to hasten the Void's spread. 
-- [[The InkWell]] - A damp, dark region of Threadbare. At the centre of this glistening, oily swampland is the InkWell, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
+- [[The Fraying]] - Cold, barren, and colorless, the Fraying is the ever encroaching borderlands of Threadbare. As the Void creeps across the landscape this is all that remains. The frayed fabric and fibres of the world drifting into the nothing. Where Null sets loose the Fray, the creatures woven to hasten the Void's spread. 
+- [[The InkWell]] - A damp, dark region of Threadbare. At the center of this glistening, oily swampland is the InkWell, a fabled sanctuary for the earliest writers. The place where it is said that written language was born.
 - [[The Song Sanctuaries]] - Beautiful and fertile land where almost everything communicates in song. Plants, animals, and of course, people. Their earliest tribal stories told through rhyme and lyric.
 - [[The Mythical Meadows]] - A never-ending sprawl of flowering meadows and soft rolling hills, far beyond the shores of Frays End. Some say this land itself is a myth, while others say they've seen it. Stories abound of creatures even the KnitWitches could not imagine. They say that every folktale from every culture becomes real here.
 - [[The Drowsy Downs]] - A land of soft, rolling hills rumpled like a duvet, where dusk lingers longest and dreams go when they are dreamed. Home of the Noddlings and Reverie RestWell, Keeper of the Quiet Quilt, who stitches unfinished dreams into the great patchwork of the Quiet Quilt.
@@ -94,14 +94,14 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Memoir Mines]] - A vast system of forgotten tunnels, each the result of memory mining. Each tunnel now echoes with the lost fragments of a life story - personal histories and biographical tales. Haunted by MemoryMoths, Children of Null, floating on wings made of books, on drafts of whispering voices.
 
 ### Towns and Cities
-- [[Frays End]] - The last bastion of refuge from the Void, at the centre of the Great Weave, and the home hub of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
+- [[Frays End]] - The last bastion of refuge from the Void, at the center of the Great Weave, and the home hub of the StoryWeaver's journey. A recurring hub area where time passes and weather changes.
 - [[LoomLit]] - The lost island village of Lake Lucid, in the Lucent Lakes, and the origin of the Void itself. Consumed, and beyond reach.
-- [[HemsHollow]] - A small and shabby border town on the Fraying, its East Wall held against the Void by the EverAfters, travelling storytellers who stayed and have told stories in the town square, day and night, ever since.
+- [[HemsHollow]] - A small and shabby border town on the Fraying, its East Wall held against the Void by the EverAfters, traveling storytellers who stayed and have told stories in the town square, day and night, ever since.
 - [[LinenVille]] - A quiet, sun-bleached town of spinners and bleachers, where every history is folded neatly on the shelves of the Press, kept with great care and almost never told.
 - [[WeaveWater]] - A small, thriving river town of weavers and dyers, a few days' walk from Frays End, whose looms weave cloth for all of *Threadbare*. Home of the Summoning Square and the Sacred Sewing Machine, where every StoryWeaver is made, under the watch of its KnitWitch, Wist WishWeaver.
 
 ### Oceans, Seas, and Rivers
-- [[The Odyssey Ocean]] - A vast ocean to the East, beyond and bordering the SunSpun Sands, stretching past the edge of every map. The Sea of Sagas will tell you a story. The Odyssey Ocean will make you one. It has never kept a traveller, only kept them waiting.
+- [[The Odyssey Ocean]] - A vast ocean to the East, beyond and bordering the SunSpun Sands, stretching past the edge of every map. The Sea of Sagas will tell you a story. The Odyssey Ocean will make you one. It has never kept a traveler, only kept them waiting.
 - [[The Sea of Sagas]] - A vast sea to the West of Frays End. A seemingly endless expanse of water on which every wave is a unique story, carrying boats, and the occasional swimmer. Home to the mysterious Imagine Isles, and the Dev Archipelago within them.
 - [[The Sea of Slumber]] - A small, quiet sea within the Drowsy Downs, where every dream forgotten on waking rolls downhill to rest, glittering beneath the surface like stars.
 
@@ -119,12 +119,12 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Keepsake]] - A ruined watchtower in the Forgotten Village, deep in the Memoir Mines beneath the Remnant Realms, whose lantern once guided the Delvers home and whose bell called every shift. Fortress of the None Loom.
 - [[The Lost Library]] - A ruined library of unknown builders, half-buried in the deep desert of the SunSpun Sands. Not the EverLasting Library. Fortress of the Never Loom.
 - [[The Dev Archipelago]] - A specific and separate group of islands within the Imagine Isles, dedicated to game development education, and Threadbare's learning and exploration zone for game development learners. Reached only aboard the Ferries of Fable across the Sea of Sagas, like the rest of the Isles, living through an entire story on the way. Each island holds practice quests and working templates that can be opened, studied, copied and changed.
-- [[The Port of Possibility]] - The great harbour of the Imagine Isles, drifting with whichever islands need it most, where the Ferries of Fable dock and the barrels of ink from the InkWell are unloaded.
+- [[The Port of Possibility]] - The great harbor of the Imagine Isles, drifting with whichever islands need it most, where the Ferries of Fable dock and the barrels of ink from the InkWell are unloaded.
 - [[Pleat Street]] - The heart of news, printing and journalism in *Threadbare*. A steam-wreathed, folded lane of presses in Frays End, where *The Daily Yarn*, the broadsheet of record, and a good many lesser rags are pressed, starched and folded, hot off the iron.
-- [[The Full Stop]] - The oldest Keep of the InkKeepers in all of *Threadbare*. A trading house for ink and ideas at the very end of Pleat Street in Frays End, with rooms for travellers, and a hive of thinkers, writers and traders in ink, where Dot DipWell mixes inks that work like magic.
+- [[The Full Stop]] - The oldest Keep of the InkKeepers in all of *Threadbare*. A trading house for ink and ideas at the very end of Pleat Street in Frays End, with rooms for travelers, and a hive of thinkers, writers and traders in ink, where Dot DipWell mixes inks that work like magic.
 
 ### Key Artefacts
-- [[Scarf]] - Echo's long black scarf, knitted by the KnitWitches of the Clothborn Coven from the loose ends left each time a StoryWeaver is unravelled and rewoven. Unfinished, and always will be.
+- [[Scarf]] - Echo's long black scarf, knitted by the KnitWitches of the Clothborn Coven from the loose ends left each time a StoryWeaver is unraveled and rewoven. Unfinished, and always will be.
 - [[The Unbound Book]] - Knot's own book, its pages torn from their binding and scattered across *Threadbare*. Null carries the empty binding.
 - [[WhipStitch]] - Rook RagRavel's ringmaster's whip, braided from a single, unbroken strand of pure Spirit thread.
 - [[Frith FrayWalker's Letter]] - Frith FrayWalker's personal letter on the Void, and the absence of community and care.
@@ -135,7 +135,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Undoing of Knot]] - How Knot, the first Elder, made to bind the world, became Not and then Null, through the Three Denials.
 - [[The LoomLight Festival]] - The Threadbare-wide festival of light. A celebration of the world's diversity. Held in the home of the WishWisps - Creatures made of light and magic. Infamous as the origin of The Void.
 - [[Void Birth]] - The first frayed edge. The night the LoomLight Festival went dark and the Void became a presence in the world.
-- [[The Fraying]] - The slow, spreading unravelling of the world's edges as the Void advances.
+- [[The Fraying]] - The slow, spreading unraveling of the world's edges as the Void advances.
 - [[The Unweaving]] - The doctrine of Null and the Obscurists, who believe they are unpicking a flawed world so that Null can weave it again, perfectly.
 - [[The Fall of the Observatory of the Unseen]] - The day Null took the University of the Unseen's summit campus, tearing open the Absurdity Abyss around it, and it became the Observatory of the Obscure.
 - [[The Battle of HemsHollow]] - The night Peg PomPocket and the townsfolk of HemsHollow lured a pack of Storyvores into a cage of PomPuffs and lowered them into the Void, where they faded away, saving the town and its Lending Library without a single story lost.
@@ -150,7 +150,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[WishWisps]] - Ethereal creatures that emit light and grant wishes. Companions of the StoryWeaver who can grant passive powers and abilities.
 - [[Hushrooms]] - Sentient fungi that warn the StoryWeaver of danger nearby.
 - [[InkDrinkers]] - Mosquito-like creatures, woven by Null, that swarm in from the Fraying to drain the ink from books, leaving them blank and empty - starving the Imagination of the world.
-- [[Storyvores]] - Savage, goblin-like creatures, woven by Null, made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories in any form, and unravelling any StoryWeaver they catch.
+- [[Storyvores]] - Savage, goblin-like creatures, woven by Null, made almost entirely of mouth and belly, that hunt Threadbare in packs, devouring stories in any form, and unraveling any StoryWeaver they catch.
 - [[MemoryMoths]] - Plush, moth-like creatures with pages for wings, woven by Null on the None Loom, that feed on memory. Enemies of the StoryWeaver.
 - [[Smudgers]] - Oily, slug-like creatures, woven by Null on the Not Loom, that lurk in the sumps of the BlotWorks and leap at passers-by to smudge them out. Driven off by clean water from the InkKeepers. Enemies of the StoryWeaver.
 - [[Noddlings]] - Small, soft, sleepy creatures who live inside sleep itself, stitching the dreams they visit onto patches that are sewn into the Quiet Quilt of the Drowsy Downs.
@@ -172,7 +172,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[PinCushion Prickles]] - Velvet cacti of the SunSpun Sands, with glass-headed pins for spines and the only shade for miles.
 - [[LanternLace]] - Lacy, lantern-gold flower of the Lucent Lakes, whose petals lit the LoomLight Festival. Lost to the Void.
 - [[StarWeave]] - Star-shaped, silver-blue flower of the Lucent Lakes, woven like a basket. Lost to the Void.
-- [[ShimmerStitch]] - Small, iridescent flower of the Lucent Lakes that shifted colour as you moved. Lost to the Void.
+- [[ShimmerStitch]] - Small, iridescent flower of the Lucent Lakes that shifted color as you moved. Lost to the Void.
 - [[RiffleReeds]] - Straight, hollow reeds of the InkWell that riffle like turning pages in the wind, and gave the ReedKin, and the world, their first pens.
 - [[GatherGrass]] - Ruffled, singing grass of the Song Sanctuaries that trills at every footstep and gathers many footsteps into one song.
 - [[GinghamGrass]] - Soft, silent grass of the Drowsy Downs, grown in checks of light and dark green like a picnic blanket.
@@ -184,7 +184,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[ButtonBerries]] - Small, round fruits of LoomLit, baked into the ButtonBerry pies of Thread Crumbs.
 - [[FoldFlax]] - The blue-flowering flax of LinenVille, which folds itself down each evening and is spun into its famous white linen.
 - [[ThimbleStools]] - Tiny thimble-shaped toadstools of KnitWitch gardens, holes and dents and all, which catch raindrops for small creatures to drink.
-- [[PomPuffs]] - Woolly pompom fungi of the Imagine Isles that puff out giggle-making clouds of coloured fluff. The sheep's favourite football.
+- [[PomPuffs]] - Woolly pompom fungi of the Imagine Isles that puff out giggle-making clouds of colored fluff. The sheep's favorite football.
 - [[CrochetCaps]] - Lacy white mushrooms of the Forgotten Forests, whose crochet patterns are never repeated.
 
 ### Factions and Houses
@@ -197,7 +197,7 @@ The Elders of the Eternal Loom, the first of all Threadlings, woven on the Etern
 - [[The Attuned]] - The term used for Threadlings of the Song Sanctuaries. Born into a world of sound and song as natural to them as the air they breathe.
 - [[The Order of the Humming Hem]] - An ancient and hallowed order of the Attuned, in the Song Sanctuaries. Keepers of sound, music, and song as the pillars of storytelling, and wardens of the Weave's fraying edges as it threatens the very existence of the Song Sanctuaries.
 - [[ReedKin]] - The first writers of Threadbare, who raised the standing stones of the InkWell and wrote the world's first words upon them. Ancestors of the InkKeepers.
-- [[The EverAfters]] - A troupe of ten travelling storytellers who came to HemsHollow for a single night and stayed forever, telling stories day and night from their wagon stage to hold the Void back from the East Wall. Members: [[Craw CrowdCaller]], [[Luve LimeLight]], [[Winn WellWhisper]], [[Petti PlotPatch]], [[Milla MoonMime]], [[Tolly TellTwice]], [[Horis HeckleHush]], [[Tillet TumbleTale]], [[Clem CurtainCall]] and [[Endil EncoresEdge]].
+- [[The EverAfters]] - A troupe of ten traveling storytellers who came to HemsHollow for a single night and stayed forever, telling stories day and night from their wagon stage to hold the Void back from the East Wall. Members: [[Craw CrowdCaller]], [[Luve LimeLight]], [[Winn WellWhisper]], [[Petti PlotPatch]], [[Milla MoonMime]], [[Tolly TellTwice]], [[Horis HeckleHush]], [[Tillet TumbleTale]], [[Clem CurtainCall]] and [[Endil EncoresEdge]].
 
 ### [[WeftBorn]] - _Threadlings born to a calling - an innate gift, in service of the Great Weave in all its complex, subtly balanced functions._
 - [[SongSmiths]] - WeftBorn architects of music, who bind Spirit into lasting Song.
