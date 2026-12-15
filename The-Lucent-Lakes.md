@@ -38,11 +38,11 @@ Once a year, the people and creatures of every region crossed the Lakes by boat,
 
 The Lucent Lakes were not destroyed in a single night. They were let go.
 
-When the keeping of the LoomLight Festival passed to **[[Bobbin Blench]]**, it passed to a young man who would rather have been fishing. He hurried through the Hand Binding, stuffed the ancient luminous string into his fishing sack, and left the work of the festival undone. On the night it began, he was fishing from a quiet pier on a neighbouring isle. And in the bleak depths of Lake Lucid, a single stitch caught on the hook of his rod, pulled, and parted.
+When the keeping of the LoomLight Festival passed to **[[Bobbin Blench]]**, it passed to a young man who would rather have been fishing. He hurried through the Hand Binding, stuffed the ancient luminous string into his fishing sack, and left the work of the festival undone. On the night it began, he was fishing from a quiet pier on a neighboring isle. And in the bleak depths of Lake Lucid, a single stitch caught on the hook of his rod, pulled, and parted.
 
 No one noticed. The festival came and went, a little dimmer than before. But the carelessness spread, year on year, from one keeper to a whole village. Stairs went unswept, gardens untended, songs unsung, stories untold. The Song Circles dwindled to one. The storytelling campfires were banned. The festival was ticketed, its streets closed and guarded, and signs went up across the island: *Private Property - Keep Out. No Ball Games. No Sparklers. No Children. No Wisps.*
 
-All the while, beneath the placid surface of Lake Lucid, a shadow stirred and grew from that first parted stitch. Within ten years, a collective forgetting had taken hold of LoomLit. Its people forgot the names of their storytellers, the words of their songs, and at last the names of their neighbours. The library closed. Everything was measured in coin. Even the Wisps came to be viewed with suspicion, and so they left.
+All the while, beneath the placid surface of Lake Lucid, a shadow stirred and grew from that first parted stitch. Within ten years, a collective forgetting had taken hold of LoomLit. Its people forgot the names of their storytellers, the words of their songs, and at last the names of their neighbors. The library closed. Everything was measured in coin. Even the Wisps came to be viewed with suspicion, and so they left.
 
 The Lakes descended into an almost eternal darkness. The water turned black, the earth vanished, and the air could no longer be breathed. So was born the Void.
 
