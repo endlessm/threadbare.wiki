@@ -63,7 +63,7 @@ If you are a contributor interested in building toward an upcoming Development P
 **Threadbare Canon**
 
 LoreQuests introduced through Development Packs are canonical. They form part of the permanent, official story of Threadbare and should be treated as fixed lore. Future contributions set within the lore of the world of Threadbare.
-StoryQuests set within a Development Pack's new content are non-canonical - they exist alongside the main story, enriching the world without binding it. They are no less valued for that. The canonical story is the skeleton. The StoryQuests are the fabric stretched across it, giving it colour and texture and life.
+StoryQuests set within a Development Pack's new content are non-canonical - they exist alongside the main story, enriching the world without binding it. They are no less valued for that. The canonical story is the skeleton. The StoryQuests are the fabric stretched across it, giving it color and texture and life.
 
 ---
 
@@ -73,7 +73,7 @@ When a new Development Pack is announced, a dedicated wiki section will be creat
 
 Read the Pack's lore pages thoroughly before beginning
 Check the canonical character and location pages for any fixed details
-Flag any lore questions in [GitHub Discussions](https://github.com/endlessm/threadbare/discussions) before canonising new details in a StoryQuest
+Flag any lore questions in [GitHub Discussions](https://github.com/endlessm/threadbare/discussions) before canonizing new details in a StoryQuest
 Follow the standard [StoryQuest submission](https://github.com/endlessm/threadbare/wiki/StoryQuest-submission) process.
 
 - [[The Void Pack]]
