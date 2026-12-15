@@ -1,4 +1,4 @@
-Beyond the Bleaching Greens of [[LinenVille]], the FoldFlax fields ripple blue in flower season, the only real colour for miles, and the Linenvillians rather wish they didn't.
+Beyond the Bleaching Greens of [[LinenVille]], the FoldFlax fields ripple blue in flower season, the only real color for miles, and the Linenvillians rather wish they didn't.
 
 ---
 
