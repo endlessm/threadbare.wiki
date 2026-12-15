@@ -2,7 +2,7 @@ See also: [[KnitWitches]] · [[Clothborn Coven]] · [[The SunSpun Sands]]
 
 **Type:** KnitWitch coven <br>
 **Home:** [[The SunSpun Sands]] <br>
-**Known for:** Mending the dunes, and travelling in great caravans of hot air balloons <br>
+**Known for:** Mending the dunes, and traveling in great caravans of hot air balloons <br>
 **Themes:** Endurance, Song, Travel, Mending <br>
 
 ---
@@ -12,7 +12,7 @@ See also: [[KnitWitches]] · [[Clothborn Coven]] · [[The SunSpun Sands]]
 
 ## Overview
 
-The DuneDarners are a coven of [[KnitWitches]] from [[The SunSpun Sands]]. They are travellers by nature, and they travel in style: great caravans of hot air balloons, each one knitted by hand, drifting slowly across the desert in long, singing lines.
+The DuneDarners are a coven of [[KnitWitches]] from [[The SunSpun Sands]]. They are travelers by nature, and they travel in style: great caravans of hot air balloons, each one knitted by hand, drifting slowly across the desert in long, singing lines.
 
 ## The Craft
 
