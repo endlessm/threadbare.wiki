@@ -2,13 +2,13 @@ Member of the EverAfters of HemsHollow. Luve LimeLight is the stealer of the sta
 
 ## Story Magic
 
-**The Limelight.** Wherever Luve points, a warm beam of light follows, and whatever it falls on becomes, for as long as it lasts, the most fascinating thing in *Threadbare*: a teller, a teacup, a frightened Patchling, a single word. No one can look away from the Limelight, and no one has ever wanted to. When the Void creeps close and the colour starts to drain from the square, Luve turns it on the East Wall, and the grey backs away from the light.
+**The Limelight.** Wherever Luve points, a warm beam of light follows, and whatever it falls on becomes, for as long as it lasts, the most fascinating thing in *Threadbare*: a teller, a teacup, a frightened Patchling, a single word. No one can look away from the Limelight, and no one has ever wanted to. When the Void creeps close and the color starts to drain from the square, Luve turns it on the East Wall, and the gray backs away from the light.
 
 ---
 
 ## Connections
 
-- [[The EverAfters]] - the travelling storytellers who stayed in HemsHollow
+- [[The EverAfters]] - the traveling storytellers who stayed in HemsHollow
 - [[HemsHollow]] - the border town they will never leave
 - [[The Battle of HemsHollow]] - the night the town outwitted the Storyvores
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
