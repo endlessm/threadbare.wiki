@@ -10,7 +10,7 @@ CapyCorn are capybaras with a single unicorn horn. Calm, gentle, and friends to 
 
 TBC
 
-## Behaviour and Habitat
+## Behavior and Habitat
 
 TBC
 
