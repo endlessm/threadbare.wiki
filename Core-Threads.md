@@ -17,7 +17,7 @@ Which plants hurt and which heal. Where a river floods in spring. How to read th
 
 **Memory is Identity**
 
-Identity, personal and collective, is the story of our journey through the world, each individual a chapter in our generational continuity. Without memory, we have no sense of self. Without shared memory, we have no anchor to community. Collective amnesia is destabilising and devastating to any society. Communities that lose their stories lose their coherence, their collectiveness, and their culture. 
+Identity, personal and collective, is the story of our journey through the world, each individual a chapter in our generational continuity. Without memory, we have no sense of self. Without shared memory, we have no anchor to community. Collective amnesia is destabilizing and devastating to any society. Communities that lose their stories lose their coherence, their collectiveness, and their culture. 
 The world of Threadbare lies in the shadow of this very threat. 
 
 **Memory is Education**
@@ -41,7 +41,7 @@ New content should feel like a recovery or celebration of something worth rememb
 ### 💡 Imagination
 *"The very act of creating is an act of defiance."*
 
-Imagination is the spark that resists The Void. Where The Void is absence and emptiness, Imagination is presence and possibility. Stories, art, music, humour, invention - these are the tools of rebellion.
+Imagination is the spark that resists The Void. Where The Void is absence and emptiness, Imagination is presence and possibility. Stories, art, music, humor, invention - these are the tools of rebellion.
 
 **In the narrative:** The StoryWeaver doesn't fight The Void with weapons, but by weaving new stories. StoryQuests are proof that Imagination can push back the darkness.
 
@@ -68,7 +68,7 @@ Spirit is community, connection, and care. The Void is not just the absence of m
 
 The Three Sacred Threads are not separate - they are intertwined, like threads in a weave:
 
-- **Memory without Imagination** is nostalgia without creation - looking backwards without building forwards.
+- **Memory without Imagination** is nostalgia without creation - looking backwards without building forward.
 - **Imagination without Memory** is creativity without roots - building without knowing what has been lost.
 - **Spirit without Memory or Imagination** is warmth without substance - community that forgets what it stands for.
 
@@ -92,7 +92,7 @@ The Three Core Threads reflect values shared across cultures all over the world.
 
 
 🎨 Imagination
-"A wall is only a wall until someone asks what's on the other side." - Fennick Grey, The Unwalled City
+"A wall is only a wall until someone asks what's on the other side." - Fennick Gray, The Unwalled City
 
 Imagination is not fantasy. It is architecture, drafted before there is ground to build on. Before tools, before craft, before even memory could be put to use, someone had to picture a thing that didn't yet exist. It is the oldest and most dangerous technology we have ever possessed.
 
