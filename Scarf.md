@@ -13,13 +13,13 @@
 
 ## Overview
 
-[Scarf] is the long, black scarf worn by Echo, LoomWarden of Memory. It is knitted entirely from loose ends: one for every StoryWeaver who has ever been unravelled and rewoven by the KnitWitches. It has been growing since the first StoryWeaver came undone, and it has never been finished.
+[Scarf] is the long, black scarf worn by Echo, LoomWarden of Memory. It is knitted entirely from loose ends: one for every StoryWeaver who has ever been unraveled and rewoven by the KnitWitches. It has been growing since the first StoryWeaver came undone, and it has never been finished.
 
 Echo wears it wound many times about her neck and shoulders, and still it trails behind her to the floor. Threadlings in Frays End like to say that if it were ever unwound, it would reach from the Eternal Loom to the Coven's hearth and back again. No one has tested this. Echo would not allow it.
 
 ## The Loose Ends
 
-When a StoryWeaver is unravelled, caught by the Void, eaten by a Storyvore, or undone in any other way, the KnitWitches gather up the thread and reweave them, so that they can try again. A reweaving is always whole, but it is never quite tidy. One loose end is always left over: the thread of the attempt that did not succeed. It cannot be woven back in, because that story has already been told.
+When a StoryWeaver is unraveled, caught by the Void, eaten by a Storyvore, or undone in any other way, the KnitWitches gather up the thread and reweave them, so that they can try again. A reweaving is always whole, but it is never quite tidy. One loose end is always left over: the thread of the attempt that did not succeed. It cannot be woven back in, because that story has already been told.
 
 The coven does not throw it away. A loose end is a story, and stories belong with Echo. So the thread is carried to the Eternal Loom, and a KnitWitch knits it onto the end of the scarf, one more row. Then Echo tells the story of that row back to the StoryWeaver, word for word: where they were, what undid them, and how they got up again.
 
@@ -37,7 +37,7 @@ Echo holds that a story told once is a single strand, and a story told and retol
 
 [Scarf] connects the StoryWeaver's failures to the world's memory: no attempt is wasted, and every one is kept. It makes the bond between Echo and the KnitWitches visible, as one of the Two Needles (see [[KnitWitches]]).
 
-*Gameplay note (proposal):* the scarf could grow visibly with each time the player is unravelled, and Echo could retell the player's own past attempts on request.
+*Gameplay note (proposal):* the scarf could grow visibly with each time the player is unraveled, and Echo could retell the player's own past attempts on request.
 
 For contributors, [Scarf] is the right touchstone for perseverance, learning from failure, and the idea that trying again is part of the story, not a break in it.
 
@@ -46,7 +46,7 @@ For contributors, [Scarf] is the right touchstone for perseverance, learning fro
 ## Connections
 
 - [[Echo]] - LoomWarden of Memory, keeper of the scarf
-- [[KnitWitches]] - who reweave every unravelled StoryWeaver and knit each loose end on
+- [[KnitWitches]] - who reweave every unraveled StoryWeaver and knit each loose end on
 - [[Clothborn Coven]] - the house of the High KnitWitches
 - [[StoryWeaver]] - whose every attempt the scarf remembers
 - [[Null]] - whose third Denial, *Never*, the scarf quietly answers
