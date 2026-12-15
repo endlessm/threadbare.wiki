@@ -39,7 +39,7 @@ The NeverEnding Echo does not strike the hours. Only the [[KnitWitches]], who ma
 
 ## The Name
 
-The tower is named for [[Echo]], the Elder and LoomWarden of Memory, whose gift is to hear a story once and tell it back for ever after. An echo is a sound made in the past, heard in the present and still travelling on, and so is every chime of the tower.
+The tower is named for [[Echo]], the Elder and LoomWarden of Memory, whose gift is to hear a story once and tell it back for ever after. An echo is a sound made in the past, heard in the present and still traveling on, and so is every chime of the tower.
 
 > "People think an echo is just a sound repeated. It isn't though, it's so much more. The true nature of an echo is the world saying 'I heard you'." <br>
 -- Echo
