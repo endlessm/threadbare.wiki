@@ -12,7 +12,7 @@
 
 Every weaver who has ever made something worth keeping, first made something worth throwing away.
 
-The Imagine Isles are a scattered archipelago adrift in the Sea of Sagas, far to the West of Frays End. No two travellers describe them alike. The islands shift to the shape of whatever a wandering mind dares to dream: castles spun from cloud, beasts of impossible feather and scale, rivers that flow uphill. Wishes spoken on their banks have been known to grow legs and walk away.
+The Imagine Isles are a scattered archipelago adrift in the Sea of Sagas, far to the West of Frays End. No two travelers describe them alike. The islands shift to the shape of whatever a wandering mind dares to dream: castles spun from cloud, beasts of impossible feather and scale, rivers that flow uphill. Wishes spoken on their banks have been known to grow legs and walk away.
 
 Every region of *Threadbare* is woven from a fabric of its own. The Memoir Mines are dense with Memory. The Song Sanctuaries hum with Spirit. The Imagine Isles are the thinnest and least settled cloth in the world: gossamer Imagination, still loose on the loom. That makes them unlike anywhere else, and makes them a place of wonder, adventure, and the occasional terrible idea.
 
@@ -24,7 +24,7 @@ Among the Isles lies one small, separate group of islands with a purpose all of 
 
 Sailors call the Isles *If's Scraps*. They say the islands are the offcuts of a world If is still deciding on: pieces of the Great Weaving that were spun but never set as warp, and so never fixed in place. The Tidetellers of the Sea of Sagas say they must have washed out to the Tattered Hem on some great tide at the very beginning of everything.
 
-The Elders of the Eternal Loom prefer a weaver's word. Before any weaver begins a great cloth, they weave a *swatch*: a small, rough square to test a pattern, a colour or a tension. A swatch is not meant to last. It is meant to be pulled, stretched, unpicked and tried again, so that the real cloth comes out right. The Elders say each of the Imagine Isles is one of If's swatches, and that If left them adrift on purpose, so that everyone who came after would have somewhere to try things out.
+The Elders of the Eternal Loom prefer a weaver's word. Before any weaver begins a great cloth, they weave a *swatch*: a small, rough square to test a pattern, a color or a tension. A swatch is not meant to last. It is meant to be pulled, stretched, unpicked and tried again, so that the real cloth comes out right. The Elders say each of the Imagine Isles is one of If's swatches, and that If left them adrift on purpose, so that everyone who came after would have somewhere to try things out.
 
 Spinners in Frays End still teach apprentices the same way. *Weave a swatch first. Nobody minds if the swatch goes wrong.*
 
@@ -34,13 +34,13 @@ Spinners in Frays End still teach apprentices the same way. *Weave a swatch firs
 
 The Isles do not keep still. They drift on the far western edge of the Sea of Sagas, where the Void's deep currents run beneath the waves, turning slowly around one another like leaves in an eddy. An island seen to the east at dawn may lie south by dusk. Willomena WanderWeave, Chief Cartographer of the University of the Unseen, charted them three times and got three different maps. She kept all three, on the grounds that each was correct when she drew it.
 
-Reaching the Isles is a voyage in itself. The Ferries of Fable set out from the Hemline Harbour of Frays End and sail west across the Sea of Sagas to the Port of Possibility, and the old sailors' rule still holds: the Isles can only be reached by a captain who can hold a single, unwavering thought in mind long enough to arrive. Captains who let their minds wander tend to find themselves somewhere else entirely, which on the Isles is not always a bad thing.
+Reaching the Isles is a voyage in itself. The Ferries of Fable set out from the Hemline Harbor of Frays End and sail west across the Sea of Sagas to the Port of Possibility, and the old sailors' rule still holds: the Isles can only be reached by a captain who can hold a single, unwavering thought in mind long enough to arrive. Captains who let their minds wander tend to find themselves somewhere else entirely, which on the Isles is not always a bad thing.
 
-Every ship bound for the Isles makes for **[[The Port of Possibility]]**, the great harbour of the Imagine Isles. The Ferries of Fable dock there, the Islanders' own ships set out from there to trade with the mainland, and the barrels of ink from the InkWell are unloaded there for the Isles' writers and dreamers. The Port is moored to no island in particular, and drifts with whichever islands need it most. Learners bound for the Dev Archipelago land instead at the Selvedge Strand.
+Every ship bound for the Isles makes for **[[The Port of Possibility]]**, the great harbor of the Imagine Isles. The Ferries of Fable dock there, the Islanders' own ships set out from there to trade with the mainland, and the barrels of ink from the InkWell are unloaded there for the Isles' writers and dreamers. The Port is moored to no island in particular, and drifts with whichever islands need it most. Learners bound for the Dev Archipelago land instead at the Selvedge Strand.
 
 The charted Isles include:
 
-- **Maybe** - An island that is only there if you are not quite sure it is. Sail towards it with great confidence and it vanishes. Wonder aloud whether it might be there, and it appears, looking pleased with itself. At its heart stands **Maybe Manor**, a rambling house of might-have-beens, where every door opens onto a different room depending on who is wondering.
+- **Maybe** - An island that is only there if you are not quite sure it is. Sail toward it with great confidence and it vanishes. Wonder aloud whether it might be there, and it appears, looking pleased with itself. At its heart stands **Maybe Manor**, a rambling house of might-have-beens, where every door opens onto a different room depending on who is wondering.
 - **Cloudspun Keep** - A tall, towering castle spun entirely from cloud, and home to the Isles' most ambitious dreamers. The castle has a different number of towers every morning, depending on how hard its residents imagined overnight.
 - **Turvy** - A steep, green island where the rivers flow uphill, the rain falls up, and the waterfalls spill into the sky. Visitors are advised to tie down their hats, and their tea.
 - **Wishwalk** - The island where wishes spoken aloud grow legs and walk away. Its hills are dotted with small, wandering wishes, grazing, dozing, or looking for the Threadlings who made them. Catching your own wish is harder than it sounds. They are very quick.
@@ -53,7 +53,7 @@ The charted Isles are not a complete list, and are not meant to be. When somethi
 
 The Isles answer imagination the way the rest of *Threadbare* answers memory. Where a Threadling of Frays End might remember a lantern back into light, a Threadling on the Isles can imagine a bridge where there was only cliff, or a meadow where there was only sand, and watch the cloth obey.
 
-This makes the Isles joyful, and it makes them dangerous in their own, peculiar way. The Isles give imagination its shape, and they do not ask whether that imagination is kind. *Imagine too greedily, or too carelessly, and the islands may imagine you right back*, unmaking you into something new and unrecognisable.
+This makes the Isles joyful, and it makes them dangerous in their own, peculiar way. The Isles give imagination its shape, and they do not ask whether that imagination is kind. *Imagine too greedily, or too carelessly, and the islands may imagine you right back*, unmaking you into something new and unrecognizable.
 
 The KnitWitches still tell of one young Threadling who came to the Isles and imagined himself a kingdom. It was a very fine kingdom, with a castle, a crown, and a great many flags. But he imagined it so hard, and for so long, that he forgot, entirely, that he had ever been anything other than its king. A whole circle of KnitWitches had to sail out to remind him. The Elders teach that the cure is the same as it is for any weaver: care, patience, and a willingness to unpick what isn't right.
 
@@ -81,7 +81,7 @@ The Isles are not beyond the Void's reach, and their creatures feel it first. Wh
 
 It surprises many Threadlings that anything survives so close to the Void at all. The Observatory of the Unseen has a theory. Professor Alfeus AllPatch holds that the Void feeds on what is abandoned and forgotten, and that the Isles are almost never either. Every idea tried, every island given its first shape, and every StoryWeaver who comes to learn or play adds a fresh thread to the drift. The Isles last because they are always being imagined again.
 
-That also means the Isles are only as safe as the imagination that keeps them. An island no one imagines any more begins to fade at the edges, its colours thinning like old cloth, until it drifts out past the charted isles and is gone. The Islanders say the saddest sight on the Isles is an island that everyone has simply stopped thinking about.
+That also means the Isles are only as safe as the imagination that keeps them. An island no one imagines any more begins to fade at the edges, its colors thinning like old cloth, until it drifts out past the charted isles and is gone. The Islanders say the saddest sight on the Isles is an island that everyone has simply stopped thinking about.
 
 ---
 
@@ -100,7 +100,7 @@ Venture created the Dev Archipelago in one small corner of the Isles, inviting l
 
 Unlike the rest of the Isles, the Dev Archipelago does not drift free. It is held in place by the **Selvedge Strand**, the sandy shore at its heart. A selvedge is the finished edge of a cloth, woven so that it will not fray. The Strand is the one edge of the Isles that holds its shape, so learners arrive there, return there, and set out from there.
 
-Like every part of the Imagine Isles, the Dev Archipelago can only be reached by boat. The Ferries of Fable set out from the Hemline Harbour of Frays End and sail west across the Sea of Sagas to the Selvedge Strand, and every passenger lives through an entire story on the way (see [[The Sea of Sagas]]). Because the Strand holds its shape, it is the one landing on the Isles that every captain can find, however far the rest of the Isles have drifted. A signpost at the end of its jetty points the way home.
+Like every part of the Imagine Isles, the Dev Archipelago can only be reached by boat. The Ferries of Fable set out from the Hemline Harbor of Frays End and sail west across the Sea of Sagas to the Selvedge Strand, and every passenger lives through an entire story on the way (see [[The Sea of Sagas]]). Because the Strand holds its shape, it is the one landing on the Isles that every captain can find, however far the rest of the Isles have drifted. A signpost at the end of its jetty points the way home.
 
 Some journeys begin on the Dev Archipelago itself, with Frays End still far off across the sea. On those journeys the Archipelago is home, the place where every quest begins and ends.
 
@@ -111,7 +111,7 @@ From the Strand, rope bridges and stepping-stone shoals lead out to the islands 
 - **Firstknot** - The gentlest of the Archipelago's islands, kept by the Basics Keeper. Here a StoryWeaver learns the first things: how the world is layered so that some things stand in front of others, how light and shadow make a flat place feel deep, and how the Threadways (teleporters) stitch one place to another, or one point of a place to another point of the same place.
 - **Needlepoint** - Kept by the Grapple Keeper, and studded with great hookable needles standing up from the sand. StoryWeavers learn to cast a thread, cross a gap, chain needle to needle, and discover that a thread can catch on far more than needles.
 - **Rebound Reach** - Kept by the Rebound Keeper, where anything thrown can be sent right back. Barrels, balls and ink all get repelled here, and the InkDrinker arena tests how well a StoryWeaver has learned it. The Rebound Keeper's sheep have been playing volleyball for hours and show no sign of stopping.
-- **Patchwork Isle** - Kept by the Level Design Keeper and the largest of the Archipelago's islands. This is where StoryWeavers learn to build a place worth adventuring in: growing a forest in a moment, peopling a town with townies of every kind, hanging doors and levers, and turning the sky from noon to night and from sun to storm. A small museum of time and weather stands at its centre.
+- **Patchwork Isle** - Kept by the Level Design Keeper and the largest of the Archipelago's islands. This is where StoryWeavers learn to build a place worth adventuring in: growing a forest in a moment, peopling a town with townies of every kind, hanging doors and levers, and turning the sky from noon to night and from sun to storm. A small museum of time and weather stands at its center.
 - **Wrangler's Shoal** - Kept by the Enemy Interaction Keeper. Here the StoryWeaver learns how *Threadbare*'s creatures move and behave, including the Storyvore, the InkDrinker and the MemoryMoth, and how to slip past what cannot be befriended. Creatures from harder regions of *Threadbare* are kept here so that StoryWeavers can learn their ways somewhere safe before meeting them somewhere that isn't.
 - **The Tangle** - A small, windswept isle where the lessons of the others are knotted together, and a StoryWeaver learns to grapple and repel at once.
 
@@ -137,7 +137,7 @@ The Imagine Isles are a real place in *Threadbare*, and should be written as one
 
 **The Imagine Isles** as a whole are a region of the wider game and its lore. Like every other region, they hold stories, dangers and wonders to be explored and restored, and they are open to LoreQuests and StoryQuests alike. They carry If's temperament more than any other region, and the StoryWeaver's allies of Imagination feel most at home there. They are reached by sea, across the Sea of Sagas. In the [[Threadbare Plot]], the StoryWeaver sails to the Isles at the start of the arc for the Not Loom, where they find [[Venture]], with [[Rune]] and [[Kindle]], who answered her call, defending the fading Isles from swarms of [[InkDrinkers]], and Venture sets them on the trail to the InkWell. The Dev Archipelago is not part of the main plot.
 
-**The Dev Archipelago** is a specific, separate group of islands within the Isles, with its own purpose: game development education. It is *Threadbare*'s practice ground, where players and contributors learn how the game is built, and are invited to build anything they can imagine with it. In the language of the world, the other regions are the cloth. The Dev Archipelago is the swatch. It sits outside the main narrative, as an optional destination reached aboard the Ferries of Fable from the Hemline Harbour of Frays End: a place a StoryWeaver can visit at any time to learn, relearn, or simply play.
+**The Dev Archipelago** is a specific, separate group of islands within the Isles, with its own purpose: game development education. It is *Threadbare*'s practice ground, where players and contributors learn how the game is built, and are invited to build anything they can imagine with it. In the language of the world, the other regions are the cloth. The Dev Archipelago is the swatch. It sits outside the main narrative, as an optional destination reached aboard the Ferries of Fable from the Hemline Harbor of Frays End: a place a StoryWeaver can visit at any time to learn, relearn, or simply play.
 
 ---
 
@@ -186,7 +186,7 @@ A Threadling who lives on the Isles is an **Imagine Islander**. The cheerful loc
 - [[Core Threads]] - Imagination
 - [[The Sea of Sagas]] - the sea the Isles drift upon, far to the West
 - [[Frays End]] - whose Ferries of Fable sail out to the Port of Possibility and the Selvedge Strand
-- [[The Port of Possibility]] - the great harbour of the Isles
+- [[The Port of Possibility]] - the great harbor of the Isles
 - [[The Fraying]] - whose tattered hem runs out to sea as the Tattered Hem
 - [[The Void]] - whose deep currents run beneath the drift
 - [[The Mythical Meadows]] - the Isles' dreaming cousin on the mainland
