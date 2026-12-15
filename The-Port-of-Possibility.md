@@ -1,4 +1,4 @@
-**Type:** Harbour <br>
+**Type:** Harbor <br>
 **Region:** [[The Imagine Isles]] <br>
 **Location:** Adrift among the Isles, in the [[Sea of Sagas|The Sea of Sagas]], far to the West of [[Frays End]] <br>
 **Known for:** The Ferries of Fable, the Islanders' ships, and the ink barrels of the InkWell <br>
@@ -11,13 +11,13 @@
 
 ## Overview
 
-The Port of Possibility is the great harbour of the Imagine Isles, and the one place on the drift where every ship bound for the Isles makes landfall. The [[Ferries of Fable|The-Sea-of-Sagas#the-ferries-of-fable]] dock here at the end of their crossing from the Hemline Harbour of Frays End. The Islanders' own ships set out from here to trade with the mainland. And the barrels of ink from [[The InkWell]], which every writer and dreamer on the Isles depends on to set down new stories, are unloaded on its quays.
+The Port of Possibility is the great harbor of the Imagine Isles, and the one place on the drift where every ship bound for the Isles makes landfall. The [[Ferries of Fable|The-Sea-of-Sagas#the-ferries-of-fable]] dock here at the end of their crossing from the Hemline Harbor of Frays End. The Islanders' own ships set out from here to trade with the mainland. And the barrels of ink from [[The InkWell]], which every writer and dreamer on the Isles depends on to set down new stories, are unloaded on its quays.
 
 Like the Isles themselves, the Port does not keep still. It is moored to no island in particular, and drifts with whichever islands need it most, so that a ship which sails in at dawn may find a different island beside the quay by evening. Learners bound for the Dev Archipelago are the one exception: their ferries land at the Selvedge Strand instead.
 
 ---
 
-## The Harbour
+## The Harbor
 
 The Port is built the way everything on the Isles is built: from whatever someone imagined, and then improved. Its quays are stitched from driftwood and old sail, its warehouses are patched with the covers of books, and its cranes swing barrels ashore on lines of spun story. No two visitors agree on how many piers it has, because there is usually one more than there was the last time anyone counted.
 
@@ -41,7 +41,7 @@ In **Port in a Storm**, [[Venture]] asks the StoryWeaver to sneak into the Port,
 
 ## For Contributors
 
-- **A harbour of possibilities.** The Port should feel busy, inventive and slightly improbable, a place where anything might be unloaded next.
+- **A harbor of possibilities.** The Port should feel busy, inventive and slightly improbable, a place where anything might be unloaded next.
 - **The Port drifts.** It is never in quite the same place twice, which makes it a natural starting point for quests across the Isles.
 - **Ink is the lifeline.** The Port is where the link between the Isles and the InkWell can be seen and felt. When the ink stops, everything on the Isles is affected.
 - **No one is harmed.** The InkDrinkers who take the Port are driven off, never harmed. See [[Content Guidelines]].
@@ -52,7 +52,7 @@ In **Port in a Storm**, [[Venture]] asks the StoryWeaver to sneak into the Port,
 
 - [[The Imagine Isles]] - the drifting archipelago the Port serves
 - [[The Sea of Sagas]] - the sea the Ferries of Fable cross to reach it
-- [[Frays End]] - whose Hemline Harbour the Ferries of Fable sail from
+- [[Frays End]] - whose Hemline Harbor the Ferries of Fable sail from
 - [[The InkWell]] and [[InkKeepers]] - where the Isles' ink comes from
 - [[InkDrinkers]] - who have overrun the Port
 - [[Venture]] - Elder of the Isles
