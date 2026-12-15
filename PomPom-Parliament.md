@@ -16,7 +16,7 @@ The PomPom Parliament is the most ceremonial coven of [[KnitWitches]] in *Thread
 
 ## The Craft
 
-The Parliament make pompoms: thousands of them, in every colour, for every occasion. A green pompom raised means aye, a red one means no, and a purple one means "I should like to speak again". Votes are counted by bounce. Their hats are magnificent.
+The Parliament make pompoms: thousands of them, in every color, for every occasion. A green pompom raised means aye, a red one means no, and a purple one means "I should like to speak again". Votes are counted by bounce. Their hats are magnificent.
 
 For all their arguing, the Parliament's pompoms carry real magic. A pompom made in agreement can settle a quarrel, and one thrown in celebration can brighten a whole street.
 
