@@ -21,7 +21,7 @@ The Sea of Sagas, in the West, carries stories on every wave. The Odyssey Ocean 
 
 ## Everyone Comes Home
 
-The first and oldest thing every Threadling learns about the Odyssey Ocean is this: it has never kept a single traveller. It has only ever kept them waiting.
+The first and oldest thing every Threadling learns about the Odyssey Ocean is this: it has never kept a single traveler. It has only ever kept them waiting.
 
 Deep beneath the waves runs the **Homeward Current**, the great warm current that Ever is said to have woven through the ocean at the very beginning, so that no one who set out across it would ever be lost for good. However far a ship sails, however long it wanders, the Homeward Current will find it in the end and carry it home.
 
@@ -34,9 +34,9 @@ It does not always take the quickest route. Sometimes it takes years. Sailors wh
 
 ## Geography
 
-**FareWell** - The great harbour town on the eastern edge of the SunSpun Sands, and the last settlement before the open ocean. Its name is a blessing: *fare well*, travel well. Every voyage from FareWell begins with a farewell on the quay, and every return ends with a welcome on the same stones. The town's famous **Welcome Wall** is covered from top to bottom with the stories of sailors who have come home, pinned there on scraps of sailcloth for everyone to read. Not a single space on the wall has ever been left empty for long.
+**FareWell** - The great harbor town on the eastern edge of the SunSpun Sands, and the last settlement before the open ocean. Its name is a blessing: *fare well*, travel well. Every voyage from FareWell begins with a farewell on the quay, and every return ends with a welcome on the same stones. The town's famous **Welcome Wall** is covered from top to bottom with the stories of sailors who have come home, pinned there on scraps of sailcloth for everyone to read. Not a single space on the wall has ever been left empty for long.
 
-**The Glass Coast** - Where the eternal sunshine of the SunSpun Sands meets the ocean, the sand grows so hot that it spins itself into glass. The shore here glitters for miles with smooth, coloured glass beads, and every wave that rolls onto the Glass Coast leaves behind a tiny piece of sea glass. Hold one up to the sun, Threadlings say, and you will catch a glimpse of a journey someone has taken.
+**The Glass Coast** - Where the eternal sunshine of the SunSpun Sands meets the ocean, the sand grows so hot that it spins itself into glass. The shore here glitters for miles with smooth, colored glass beads, and every wave that rolls onto the Glass Coast leaves behind a tiny piece of sea glass. Hold one up to the sun, Threadlings say, and you will catch a glimpse of a journey someone has taken.
 
 **The Long Way Round** - A vast, lazy current that circles the whole ocean. A ship that catches it will visit every island, every reef, and every wonder the ocean has to offer before it gets anywhere at all. Sailors in a hurry avoid it. Sailors who want a good story aim straight for it.
 
@@ -46,7 +46,7 @@ It does not always take the quickest route. Sometimes it takes years. Sailors wh
 
 ## Creatures of the Ocean
 
-The creatures of the Odyssey Ocean are travellers too, and nearly every one of them helps other travellers on their way. The Wayfarers care for them in return, and nothing on the ocean is ever hunted, netted, or harmed.
+The creatures of the Odyssey Ocean are travelers too, and nearly every one of them helps other travelers on their way. The Wayfarers care for them in return, and nothing on the ocean is ever hunted, netted, or harmed.
 
 The ocean's creatures are still waiting to be imagined. New creatures for the Odyssey Ocean are welcome, and should be added to the Species list on [[The World of Threadbare]] as well as here.
 
@@ -64,7 +64,7 @@ Many of the acts that end up on the stages of the [[Performance Playa]] first ar
 
 ## The Odyssey Ocean and the Void
 
-Far out on the open ocean, where fewer ships now sail, the Wayfarers have begun to meet the **Forgetting Fog**. It rolls in grey and silent across the water, and it does not feel cold or wet. It simply feels like nothing. A crew caught inside the Forgetting Fog begin to forget where they are going, and then why they set sail, and last of all, where home is. Their Homeward Threads go slack, and the Homeward Current can no longer find them.
+Far out on the open ocean, where fewer ships now sail, the Wayfarers have begun to meet the **Forgetting Fog**. It rolls in gray and silent across the water, and it does not feel cold or wet. It simply feels like nothing. A crew caught inside the Forgetting Fog begin to forget where they are going, and then why they set sail, and last of all, where home is. Their Homeward Threads go slack, and the Homeward Current can no longer find them.
 
 The cure comes from both ends of the thread. At sea, a crew in the Fog must talk about home: the smell of the kitchen, the creak of the stairs, the name of the cat. In FareWell, those waiting must keep remembering the ones who are away, and keep a lantern lit in the window every night until they return. When both ends are held at once, the Homeward Thread pulls tight again, the Fog thins, and the Current carries the ship home.
 
@@ -85,7 +85,7 @@ In the main narrative, the Odyssey Ocean suits voyages, island-hopping adventure
 
 - **Every voyage is a story.** A quest on the Odyssey Ocean begins with a departure and ends with a homecoming. What happens in between is the story.
 - **Voyaging stories from every culture.** The ocean is a natural home for seafaring and voyaging traditions from every culture of Earth, from the great wayfinding voyages of the Pacific to the sea tales of the Thousand and One Nights, retold in *Threadbare*'s own voice. As with all cultural material, research carefully and represent it respectfully.
-- **Everyone comes home.** No one is ever lost at sea for good, and no ship is ever wrecked, sunk, or drowned. Travellers may be becalmed, blown off course, or caught in the Forgetting Fog, and ships may be taken by the Void, gently and in the world's own language, but the ocean itself never keeps anyone. See [[Content Guidelines]].
+- **Everyone comes home.** No one is ever lost at sea for good, and no ship is ever wrecked, sunk, or drowned. Travelers may be becalmed, blown off course, or caught in the Forgetting Fog, and ships may be taken by the Void, gently and in the world's own language, but the ocean itself never keeps anyone. See [[Content Guidelines]].
 - **Creatures are helpers.** The ocean's creatures may be vast, mysterious, or a little bit noisy, but they are never cruel and are never harmed. New creatures should follow the [[Naming Conventions]], pairing a craft or story word with a familiar sea creature, and be added to the Species list on [[The World of Threadbare]].
 - **The Far Shore stays a mystery.** Contributors may tell stories *about* the Far Shore, but no one in *Threadbare* should ever reach it.
 
