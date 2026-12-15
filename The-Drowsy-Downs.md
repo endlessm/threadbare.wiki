@@ -20,8 +20,8 @@ The name holds two meanings, and the Noddlings who live here enjoy both. Downs a
 
 ## Geography
 
-- **The Yawning Yonder** - Springy, feather-soft slopes that give gently underfoot. Travellers who lie down to rest here find it very hard to get up again, and very easy to forget why they wanted to.
-- **The Quiet Quilt** - A vast patchwork of fields, laid out like a quilt across the heart of the Downs. Each patch holds a different dream. Stepping from one patch to the next can change the weather, the colours of the sky, and sometimes the rules of the world itself. The Quiet Quilt is tended by Reverie RestWell, who stitches new patches into it from dreams that would otherwise be lost.
+- **The Yawning Yonder** - Springy, feather-soft slopes that give gently underfoot. Travelers who lie down to rest here find it very hard to get up again, and very easy to forget why they wanted to.
+- **The Quiet Quilt** - A vast patchwork of fields, laid out like a quilt across the heart of the Downs. Each patch holds a different dream. Stepping from one patch to the next can change the weather, the colors of the sky, and sometimes the rules of the world itself. The Quiet Quilt is tended by Reverie RestWell, who stitches new patches into it from dreams that would otherwise be lost.
 - **The Snoring Stones** - A ring of ancient standing stones that rumble softly all night long. No one knows what they are dreaming, and the Noddlings consider it very rude to wake them and ask.
 - **The Waking Edge** - The border of the Downs, where dreams fade as their dreamers wake. It is here that unfinished dreams drift loose, and here that Reverie walks each dawn to gather them.
 - **The Knotted Knolls** - These small hills are said to be hollow and hold the creatures that might haunt the dreamer. Unsettling dreams originate here, but Noddlings are quick to point out that there are valuable messages in bad dreams too. 
@@ -29,7 +29,7 @@ The name holds two meanings, and the Noddlings who live here enjoy both. Downs a
 
 ## Nature
 
-The Downs answer to sleep the way the Imagine Isles answer to imagination. Here, the line between waking and dreaming is thin, and a traveller may find the same hillside quite different depending on whether they are awake to see it. Paths appear in dreams that are not there by day. Creatures seen in waking hours curl up and vanish by night.
+The Downs answer to sleep the way the Imagine Isles answer to imagination. Here, the line between waking and dreaming is thin, and a traveler may find the same hillside quite different depending on whether they are awake to see it. Paths appear in dreams that are not there by day. Creatures seen in waking hours curl up and vanish by night.
 
 The Downs are gentle, and they are generous. A night's sleep here is said to be the most restful in *Threadbare*, and Threadlings from every region have made the journey simply to sleep well once in their lives, and to wake with an idea they did not have before.
 
@@ -39,13 +39,13 @@ The Downs are gentle, and they are generous. A night's sleep here is said to be 
 
 ## Creatures
 
-**[[Noddlings]]** - Small, soft, sleepy creatures who live inside sleep itself. No one has ever seen a Noddling awake. They drift from one sleeper's dream to the next the way a moth drifts between lanterns, and in every dream they visit, they stitch a small record of what they find onto a patch of cloth: a colour, a shape, a single bright moment. When a patch is full, they carry it out through the Waking Edge at dawn, and it is sewn into the Quiet Quilt. The Drowsy Downs, the Noddlings like to say, are made entirely of other people's dreams, and they should know, because they stitched them. See [[Noddlings]].
+**[[Noddlings]]** - Small, soft, sleepy creatures who live inside sleep itself. No one has ever seen a Noddling awake. They drift from one sleeper's dream to the next the way a moth drifts between lanterns, and in every dream they visit, they stitch a small record of what they find onto a patch of cloth: a color, a shape, a single bright moment. When a patch is full, they carry it out through the Waking Edge at dawn, and it is sewn into the Quiet Quilt. The Drowsy Downs, the Noddlings like to say, are made entirely of other people's dreams, and they should know, because they stitched them. See [[Noddlings]].
 
 **[[Hushrooms]]** grow thickly here: drowsy, faintly perfumed, and watchful. A grove of Hushrooms falling suddenly silent is as sure a warning in the Downs as anywhere.
 
 ## The Downs and the Void
 
-Where the Void touches the Downs, a thin, pale veil settles over the sleepers. It is beautiful, in its way: it shimmers in the moonlight like gauze. But beneath it, dreams fade, and reshape themselves into a chorus of whispers. Colours fade to the pale of moonlight, and the Noddlings find the dreams they were stitching gone pale and murmuring around them. The sleeper wakes having dreamed nothing, and rested not at all. The Noddlings call it **Whispering Wane**, and it is spreading.
+Where the Void touches the Downs, a thin, pale veil settles over the sleepers. It is beautiful, in its way: it shimmers in the moonlight like gauze. But beneath it, dreams fade, and reshape themselves into a chorus of whispers. Colors fade to the pale of moonlight, and the Noddlings find the dreams they were stitching gone pale and murmuring around them. The sleeper wakes having dreamed nothing, and rested not at all. The Noddlings call it **Whispering Wane**, and it is spreading.
 
 A people who no longer dream have stopped imagining anything new. It is no surprise that the Obscurists find the Whispering Wane so useful, or that the Downs are where Null's first denial, *Not*, is felt most keenly.
 
@@ -59,7 +59,7 @@ In gameplay, the Downs suit a waking and dreaming mechanic: the same space shift
 
 - The Downs welcome StoryQuests of lullabies, bedtime stories, and dream lore from cultures around the world. As with all cultural material, research carefully and represent it respectfully.
 - **A note of caution:** *Threadbare* does not talk about death, and sleep has long been used as a euphemism for it. In the Drowsy Downs, sleep must always mean rest, renewal, and imagination. Never write sleep as a way of saying someone has died, and never describe anyone as sleeping forever or never waking up.
-- The Void can still take sleepers, as it takes anyone. Being unwoven, unravelled, or taken by the Void is acceptable language; only sleep itself must never stand in for death. See [[Content Guidelines]].
+- The Void can still take sleepers, as it takes anyone. Being unwoven, unraveled, or taken by the Void is acceptable language; only sleep itself must never stand in for death. See [[Content Guidelines]].
 - Bad dreams belong in the Knotted Knolls, and should stay gentle: unsettling at most, never frightening, and always with a knot that can be untied.
 
 ---
@@ -70,7 +70,7 @@ In gameplay, the Downs suit a waking and dreaming mechanic: the same space shift
 - [[Reverie RestWell]] - Keeper of the Quiet Quilt
 - [[Hushrooms]] - native to the Downs
 - [[The Imagine Isles]] - the remote archipelago of the Sea of Sagas
-- [[The Mythical Meadows]] - the Downs' waking neighbour in spirit, home to the myths of other worlds
+- [[The Mythical Meadows]] - the Downs' waking neighbor in spirit, home to the myths of other worlds
 - [[Noddlings]] - who live inside sleep, and stitch the Quiet Quilt's patches
 - [[The Sea of Slumber]] - the small sea of forgotten dreams at the heart of the Downs
 - [[Null]] - and the denial *Not*, felt in the Whispering Wane
