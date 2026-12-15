@@ -20,7 +20,7 @@ No one quite agrees on where it came from. Rook says he spun it himself, from th
 
 The crack of WhipStitch sounds like a whole audience gasping at once.
 
-- **To a crowd, it is a call home.** Frightened, scattered or lost, people turn towards its crack and find their way back to their seats, and to each other.
+- **To a crowd, it is a call home.** Frightened, scattered or lost, people turn toward its crack and find their way back to their seats, and to each other.
 - **To the Fray, it is unbearable.** Spirit thread is togetherness, and nothing woven by Null can stand it. A Storyvore caught by its crack is driven back, and one struck true unravels into loose thread.
 
 ---
