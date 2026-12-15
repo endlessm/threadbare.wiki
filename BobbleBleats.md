@@ -10,7 +10,7 @@ BobbleBleats are the sheep of Threadbare. Round, woolly and unhurried, their fle
 
 TBC
 
-## Behaviour and Habitat
+## Behavior and Habitat
 
 TBC
 
