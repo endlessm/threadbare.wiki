@@ -17,11 +17,11 @@ It is where *Threadbare* first showed what it could become: a world capable of s
 
 ### The Void Runner
 
-A tense gameplay sequence in which the StoryWeaver must outrun [[The Void]]. Being caught means unravelling. [[The Fraying]], the frayed borderlands where the Void pushes hardest at the edges of the world, is its natural home.
+A tense gameplay sequence in which the StoryWeaver must outrun [[The Void]]. Being caught means unraveling. [[The Fraying]], the frayed borderlands where the Void pushes hardest at the edges of the world, is its natural home.
 
 ### The Grappling Hook
 
-The StoryWeaver casts a thread, catches it, and swings across gaps that could never be crossed on foot. Learners practise it on Needlepoint, the Grapple Keeper's island in [[The Dev Archipelago]], where they learn to cast a thread, cross a gap, and chain hook to hook. It has been part of the StoryWeaver's journey ever since, from the BlotWorks to the floating ruins of the Remnant Realms.
+The StoryWeaver casts a thread, catches it, and swings across gaps that could never be crossed on foot. Learners practice it on Needlepoint, the Grapple Keeper's island in [[The Dev Archipelago]], where they learn to cast a thread, cross a gap, and chain hook to hook. It has been part of the StoryWeaver's journey ever since, from the BlotWorks to the floating ruins of the Remnant Realms.
 
 ## The Lore of the Void
 
