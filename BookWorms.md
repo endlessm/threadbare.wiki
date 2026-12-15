@@ -27,7 +27,7 @@ Look through a WormHole and you will not see the page beneath. You will see the 
 
 ## Appearance
 
-- **Bodies like book cloth.** BookWorms are plump and softly segmented, with a velvety nap in the colours of old bindings: oxblood, bottle green, faded navy and mustard. Fine gold tooling runs along their backs, like the lettering on a book's spine.
+- **Bodies like book cloth.** BookWorms are plump and softly segmented, with a velvety nap in the colors of old bindings: oxblood, bottle green, faded navy and mustard. Fine gold tooling runs along their backs, like the lettering on a book's spine.
 - **Reading glasses.** Every BookWorm wears a pair of tiny round spectacles, perched on what passes for a nose. They polish them constantly, peer over them at anyone talking too loudly, and push them up with the tip of their tail whenever they reach a good bit.
 - **Ribbon tails.** A silk bookmark ribbon trails from every BookWorm's tail, tucked into whatever it is reading so it never loses its place.
 - **Page-turner antennae.** Two delicate feelers, perfect for turning one page at a time without ever creasing a corner.
@@ -39,7 +39,7 @@ BookWorms are polite, curious, bookish, and just a little bit pompous. They have
 
 - **They never spoil an ending.** This is the one law every BookWorm keeps. A BookWorm would sooner climb back into its full stop than tell you how a story ends.
 - **They hum while they read.** A soft, contented sound, a little faster during the exciting parts.
-- **They gossip about characters** as if they were neighbours, which, to a BookWorm, they are. *"She should never have trusted the fox. I said so. I said so on page four."*
+- **They gossip about characters** as if they were neighbors, which, to a BookWorm, they are. *"She should never have trusted the fox. I said so. I said so on page four."*
 - **They adore being read to.** Any Threadling reading aloud by the fire will soon find a row of small, spectacled faces peeping over the arm of their chair.
 
 ## WormHoles
@@ -50,11 +50,11 @@ A WormHole is the tunnel a BookWorm leaves as it reads, running through the book
 
 **How they look.** From the outside, a WormHole is a small round hole framed like an **illuminated capital letter**, the opening letter of the story, glowing faintly gold around the edge. Put your eye to it and the book's world spills out in light and sound. The older the BookWorm, the wider the hole.
 
-**Peering and portalling.** Most Threadlings only ever **peer**: an eye to the hole, watching a story unfold as if through a keyhole. Some step through, and **portal** into the book itself. A reader inside a story can walk its roads, talk with its characters, and even change its course, though a BookWorm will have something to say about that.
+**Peering and portaling.** Most Threadlings only ever **peer**: an eye to the hole, watching a story unfold as if through a keyhole. Some step through, and **portal** into the book itself. A reader inside a story can walk its roads, talk with its characters, and even change its course, though a BookWorm will have something to say about that.
 
 **The way out.** There are only two ways out of a book. The first is back through the WormHole you came in by. The second is to **reach the ending**: when a story is finished, it sets its readers gently down on the last page, and the book closes softly around them. This is why BookWorms will only bore through a book that has an ending. A door with no way out is no door at all.
 
-**Book to book.** A WormHole does not only lead into a book's world and back out again. It can also join one book to another, so that a reader who climbs in through one book climbs out of a second book somewhere else entirely. Anywhere there is a book, a BookWorm can make a door to it, whether that is a single volume on a shelf in a ruined observatory or a library full of them. Libraries are where BookWorms specialise, and their best-known roads run between them: from a small town library to the EverLasting Library, or from the Lost Library home to Frays End. For anyone a BookWorm is willing to help, there is no faster way across *Threadbare*.
+**Book to book.** A WormHole does not only lead into a book's world and back out again. It can also join one book to another, so that a reader who climbs in through one book climbs out of a second book somewhere else entirely. Anywhere there is a book, a BookWorm can make a door to it, whether that is a single volume on a shelf in a ruined observatory or a library full of them. Libraries are where BookWorms specialize, and their best-known roads run between them: from a small town library to the EverLasting Library, or from the Lost Library home to Frays End. For anyone a BookWorm is willing to help, there is no faster way across *Threadbare*.
 
 **Manners.** You do not climb through a stranger's WormHole without asking. The proper price is a story: read one aloud to the BookWorm, and it will happily hold the door open for you.
 
@@ -65,7 +65,7 @@ A WormHole is the tunnel a BookWorm leaves as it reads, running through the book
 
 A WormHole stays open for as long as its book lies open. Close the book, and the hole closes with it. Some Threadlings have been known to go into a book and never return, **by choice or otherwise**. Threadlings say they have been **lost between the lines**, and the Library calls them the **Bookbound**.
 
-**By choice.** Some readers simply love a story too much to leave it. They settle in a cottage by the sea of their favourite book, or take up a post in a castle they first read about as a Patchling, and they make a new life there. Readers sometimes find them years later, written into the story as a new character who was never there before: a baker in chapter three, or a lighthouse keeper's apprentice who waves from the margins.
+**By choice.** Some readers simply love a story too much to leave it. They settle in a cottage by the sea of their favorite book, or take up a post in a castle they first read about as a Patchling, and they make a new life there. Readers sometimes find them years later, written into the story as a new character who was never there before: a baker in chapter three, or a lighthouse keeper's apprentice who waves from the margins.
 
 **Or otherwise.** Others never meant to stay. A book closed by a careless hand, a WormHole that healed over while its reader was still inside, or a story whose last page has gone missing, leaving no ending to carry its readers home. These Bookbound are not harmed. They are still there, living and well, inside a story that will not let them go. They can only be found, and brought home, by someone willing to go in after them.
 
@@ -115,7 +115,7 @@ Open threads to settle as the entry firms up:
 
 - **Dotlings** replaces *Inklings* as the name for young BookWorms, because Inklings are already canon as the microbial creatures of the InkWell. Alternatives: *Commas*, *Bookmites*.
 - **The Bookbound.** Confirm the name for Threadlings lost inside books (alternatives: *the Well-Read*, *the Shelved*), and whether the Listeners are the right order to send in after them, or a new order of the Threadbare is needed.
-- **BookWorms and world travel.** BookWorms link book to book, anywhere there are books, and specialise in linking libraries. In the [[Threadbare Plot]], the BookWorm of the Lost Library carries the StoryWeaver back to the EverLasting Library in Act Two, and in Act Three the BookWorm beneath the EverLasting Library carries them home from the Observatory of the Obscure, whose shelves still hold the books of the University of the Unseen. There are no Grand BookWorms: every grown BookWorm can do this.
+- **BookWorms and world travel.** BookWorms link book to book, anywhere there are books, and specialize in linking libraries. In the [[Threadbare Plot]], the BookWorm of the Lost Library carries the StoryWeaver back to the EverLasting Library in Act Two, and in Act Three the BookWorm beneath the EverLasting Library carries them home from the Observatory of the Obscure, whose shelves still hold the books of the University of the Unseen. There are no Grand BookWorms: every grown BookWorm can do this.
 - **The BookWorm beneath the EverLasting Library** needs a name. Candidates: *Marginalia*, *Errata*, *Quarto*.
 - **The StoryWeaver's companion BookWorm** needs a name. Candidates: *Spectacle*, *Dog-Ear*, *Pip* (for the full stop it hatched from).
 - **Core Thread and patron.** Imagination is proposed, as every WormHole opens onto a world someone imagined. A link to [[If]] or to [[Muse]], Keeper of the StoryQuests, is worth considering.
