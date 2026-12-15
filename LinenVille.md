@@ -22,11 +22,11 @@ Nowhere in *Threadbare* keeps its stories more carefully. Nowhere tells them les
 
 You smell LinenVille before you see it: hot cotton, clean water, and lavender, carried a long way on a dry wind. Then the white arrives all at once. White walls, white roofs, white lanes pressed so flat and so pale that visitors squint as if walking out onto fresh snow.
 
-The town is laid out like a well-kept linen cupboard. Streets run straight, corners are square, and every house faces the same way, towards the sun. Washing-lines are strung between the rooftops in long, orderly rows, and on a bright day the whole town seems to breathe as the sheets lift and settle together.
+The town is laid out like a well-kept linen cupboard. Streets run straight, corners are square, and every house faces the same way, toward the sun. Washing-lines are strung between the rooftops in long, orderly rows, and on a bright day the whole town seems to breathe as the sheets lift and settle together.
 
-Beyond the last houses lie the Bleaching Greens, wide pressed-flat fields where freshly woven linen is laid out on the grass to whiten in the sun. From a distance the Greens look like a patchwork with every patch the same colour. Further out still, the FoldFlax fields ripple blue in flower season, the only real colour for miles, and the Linenvillians rather wish they didn't.
+Beyond the last houses lie the Bleaching Greens, wide pressed-flat fields where freshly woven linen is laid out on the grass to whiten in the sun. From a distance the Greens look like a patchwork with every patch the same color. Further out still, the FoldFlax fields ripple blue in flower season, the only real color for miles, and the Linenvillians rather wish they didn't.
 
-Acres of white linen left out on the grass make the Bleaching Greens the favourite haunt of the [[RagPies]], and no town in *Threadbare* loses more pillowcases to them. The Linenvillians keep a careful tally of every one, which only makes it worse.
+Acres of white linen left out on the grass make the Bleaching Greens the favorite haunt of the [[RagPies]], and no town in *Threadbare* loses more pillowcases to them. The Linenvillians keep a careful tally of every one, which only makes it worse.
 
 ---
 
@@ -65,11 +65,11 @@ The Elders of the Eternal Loom are said to find Airing Day quietly moving. They 
 
 For a long time, LinenVille believed itself safe from the [Void](The-Void). Nothing here was forgotten, after all. Everything was kept.
 
-But any weaver will tell you that linen always wears through first along its folds. A crease pressed in the same place for a hundred years grows thin, then pale, then weak, until one day it simply parts. The Linenvillians have begun to find exactly this on the oldest shelves of the Press: histories that have come apart along their fold lines, and faint grey filaments of Void Creep threading out from the gaps.
+But any weaver will tell you that linen always wears through first along its folds. A crease pressed in the same place for a hundred years grows thin, then pale, then weak, until one day it simply parts. The Linenvillians have begun to find exactly this on the oldest shelves of the Press: histories that have come apart along their fold lines, and faint gray filaments of Void Creep threading out from the gaps.
 
 Worse, something has been getting into the Press. Small, neat holes have appeared in squares that nobody has aired in years. The lavender no longer seems to help. The [MemoryMoths](MemoryMoths) of the [Memoir Mines](The-Memoir-Mines) are drawn to memory that has gone quiet and thin, and a building full of stories kept but never told is, to a MemoryMoth, a banquet laid out on white cloth.
 
-The Observists of the [University of the Unseen](The-University-of-the-Unseen) would recognise the pattern at once. The Void is not only born of forgetting. It also grows wherever memory stops being passed on. LinenVille remembers everything. It has simply stopped sharing it.
+The Observists of the [University of the Unseen](The-University-of-the-Unseen) would recognize the pattern at once. The Void is not only born of forgetting. It also grows wherever memory stops being passed on. LinenVille remembers everything. It has simply stopped sharing it.
 
 ---
 
@@ -94,7 +94,7 @@ The Linenvillians are not sure what to make of her. She hums constantly, which t
 
 LinenVille is a Memory settlement with a Spirit problem. Where [LoomLit](LoomLit) shows what happens when a community stops caring, LinenVille shows something quieter: a community that cares enormously, but keeps everything to itself. It is a gentle lesson in the idea at the heart of [Ever](Ever): lasting is not holding still, lasting is passing on.
 
-- **For the StoryWeaver,** LinenVille is a place of trust to be earned rather than a place to be rescued. Its [LoreQuests](LoreQuests) centre on persuading families to unfold and share a single history, repairing squares split along their creases, and helping Moss MothBane drive the MemoryMoths from the Press.
+- **For the StoryWeaver,** LinenVille is a place of trust to be earned rather than a place to be rescued. Its [LoreQuests](LoreQuests) center on persuading families to unfold and share a single history, repairing squares split along their creases, and helping Moss MothBane drive the MemoryMoths from the Press.
 - **Beneath the town** lies the main entrance to [The Memoir Mines](The-Memoir-Mines). In the [Threadbare Plot](Threadbare-Plot), the arc for the None Loom takes place in the Mines' oldest shafts, far away beneath [The Remnant Realms](The-Remnant-Realms), but the MemoryMoths of the None Loom have found their way up to LinenVille's Press all the same.
 - **Airing Day** is a natural set piece: a once-a-year event where the whole town's history is briefly visible, and where a StoryWeaver who has earned enough trust might convince LinenVille to keep one story out on the line.
 - **For contributors,** a Folded History is an ideal first piece of lore, much like one of Bree's buttons: a single short family story, stitched white on white, small, low-stakes, and immediately canon on the shelves of the Press.
