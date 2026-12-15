@@ -23,7 +23,7 @@ Throughout every Quest, you gather the three life threads that hold the world to
 Threadbare has two types of quest:
 
 ### LoreQuests
-The main narrative of Threadbare. LoreQuests are crafted by the Threadbare development team and form the canonical heart of the world. LoreQuests form the core canon story of the StoryWeaver's journey through the unravelling world. While LoreQuests are created and maintained by the core team, anyone is welcome to offer a contribution that could become a part of the Lore of Threadbare.
+The main narrative of Threadbare. LoreQuests are crafted by the Threadbare development team and form the canonical heart of the world. LoreQuests form the core canon story of the StoryWeaver's journey through the unraveling world. While LoreQuests are created and maintained by the core team, anyone is welcome to offer a contribution that could become a part of the Lore of Threadbare.
 
 ➡️ [[LoreQuests]]
 
@@ -94,7 +94,7 @@ Combat in Threadbare is fantastical and cartoonish in nature. Enemies like InkDr
 Some LoreQuest sequences involve stealth challenges where the StoryWeaver must avoid detection.
 
 ### The Void Runner
-Introduced in [[The Void Pack]] - a tense sequence where the StoryWeaver must outrun an all-consuming Void. Being caught means being unravelled.
+Introduced in [[The Void Pack]] - a tense sequence where the StoryWeaver must outrun an all-consuming Void. Being caught means being unraveled.
 
 ### The Grappling Hook
 Also introduced in [[The Void Pack]] - a traversal mechanic allowing the StoryWeaver to cross gaps and reach new areas.
