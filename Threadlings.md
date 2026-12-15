@@ -36,7 +36,7 @@ Threadlings are distinguished from the world's other creatures not by physical s
 
 ## Threadlings Across the Regions
 
-Threadlings are found in every region of Threadbare, adapted in culture, custom, and tradition to the particular fabric of the world they inhabit. The Threadlings of the Song Sanctuaries communicate as much through music as through speech - their stories take melodic form, their histories are sung rather than written, their relationship to the Great Weave is expressed in harmony and rhythm. The Threadlings of the InkWell region have built their entire culture around written language - they are the world's most prolific writers, scribes, and record-keepers, and regard the act of writing as sacred. The Threadlings of the Remnant Realms live among the ruins of stories that were never finished, and have developed a culture of archaeological reconstruction - piecing together the histories of civilisations the Void has tried to erase.
+Threadlings are found in every region of Threadbare, adapted in culture, custom, and tradition to the particular fabric of the world they inhabit. The Threadlings of the Song Sanctuaries communicate as much through music as through speech - their stories take melodic form, their histories are sung rather than written, their relationship to the Great Weave is expressed in harmony and rhythm. The Threadlings of the InkWell region have built their entire culture around written language - they are the world's most prolific writers, scribes, and record-keepers, and regard the act of writing as sacred. The Threadlings of the Remnant Realms live among the ruins of stories that were never finished, and have developed a culture of archaeological reconstruction - piecing together the histories of civilizations the Void has tried to erase.
 What unites them, across all this variation, is the same fundamental nature: they are story-making creatures in a world where story is the substance of reality. The form their stories take differs. The necessity of telling them does not.
 
 ---
@@ -63,7 +63,7 @@ Patchlings do not yet generate story in the way older Threadlings do - their con
 ## Stitchlings - Children and young people
 
 As a Threadling grows and begins forming their first connections - to family, to community, to the stories they are given and the ones they tentatively begin to make - they become a Stitchling. They are learning, in the most fundamental sense, how to connect. How to bind one thing to another. How to hold.
-The stitch is the basic unit of Threadbare's magic and meaning - the action that joins, that secures, that makes two separate things part of one coherent whole. A Stitchling is a person in the process of learning this: practising the joins, testing the bonds, sometimes pulling loose and starting again. The stitches are not yet load-bearing. But the intention - the deep, growing understanding that they are part of something larger than themselves - is forming.
+The stitch is the basic unit of Threadbare's magic and meaning - the action that joins, that secures, that makes two separate things part of one coherent whole. A Stitchling is a person in the process of learning this: practicing the joins, testing the bonds, sometimes pulling loose and starting again. The stitches are not yet load-bearing. But the intention - the deep, growing understanding that they are part of something larger than themselves - is forming.
 Stitchlings are considered the particular responsibility of the whole community. A Stitchling learning to connect needs people worth connecting to - stories worth inheriting, elders worth listening to, a world that demonstrates, through its own coherence, that the joining is worthwhile. When a community is healthy, its Stitchlings thrive. When the Void is advancing, it is often the Stitchlings who show the damage first - children losing the thread of stories they were only just beginning to learn.
 
 ## Yarnlings - Young adults and those coming of age
@@ -83,7 +83,7 @@ The transition from Yarnling to Threadling is not a formal ceremony in most cult
 
 Those who have lived long enough that their life has become part of the world's deep pattern - whose memories reach back far enough to be irreplaceable, whose presence teaches the shape of the Weave to everyone around them simply by existing within it - become Weavelings.
 A Weaveling is not a Threadling who has slowed down or withdrawn. They are a Threadling whose thread has gone so deep into the fabric that it is now foundational - present in layers of the pattern that younger threads have not yet reached, connected to parts of the Weave's history that would otherwise be inaccessible. They do not hold less. They hold more - and differently, in ways that take a whole life to learn how to do.
-The transition from Threadling to Weaveling is never self-declared. It is recognised - by community, by KnitWitches who feel the change in the quality of the thread, sometimes by the Eternal Loom itself in ways that even the Elders cannot fully explain. A Weaveling knows they have become one not because they have been told but because the world begins to treat their stories differently: with a particular quality of attention, a leaning-in, a sense that what this person remembers is something the world cannot afford to lose.
+The transition from Threadling to Weaveling is never self-declared. It is recognized - by community, by KnitWitches who feel the change in the quality of the thread, sometimes by the Eternal Loom itself in ways that even the Elders cannot fully explain. A Weaveling knows they have become one not because they have been told but because the world begins to treat their stories differently: with a particular quality of attention, a leaning-in, a sense that what this person remembers is something the world cannot afford to lose.
 When a Weaveling dies, it is not spoken of as a death in most Threadling cultures. It is said that they have been fully woven in - that their thread has passed entirely into the fabric of the Great Weave, present now in the pattern itself rather than as a separate, walking person. They are not gone. They are everywhere the fabric holds.
 A Weaveling taken by the Void, by contrast, is among the most devastating losses the world can suffer. It is not one thread pulled. It is a section of the pattern - deep, foundational, irreplaceable - torn out entire. The surrounding fabric does not merely weaken. It loses its memory of its own shape.
 
@@ -93,9 +93,9 @@ A Weaveling taken by the Void, by contrast, is among the most devastating losses
 
 The generational framework is canonical and should be used consistently across all wiki pages, lore documents, and StoryQuest content. A few practical notes:
 
-Threadling (capitalised) refers to the species as a whole when used as a noun. "A group of Threadlings gathered at the Keep."
-The generational names are also capitalised when used as nouns. "She was a Yarnling when she first arrived in Frays End."
-When used as adjectives they remain capitalised. "The Patchling ward of Frays End hospital."
+Threadling (capitalized) refers to the species as a whole when used as a noun. "A group of Threadlings gathered at the Keep."
+The generational names are also capitalized when used as nouns. "She was a Yarnling when she first arrived in Frays End."
+When used as adjectives they remain capitalized. "The Patchling ward of Frays End hospital."
 Not every character's generational stage needs to be stated explicitly, but it should be known by the writer and should inform how the character is written.
 The Elders of the Eternal Loom are Weavelings, as are any other elderly figures of significance. The word Elder refers to their role; Weaveling refers to their stage of life. Both can be used, and both carry meaning.
 
