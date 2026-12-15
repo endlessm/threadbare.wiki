@@ -23,7 +23,7 @@ In the language of the world, the other regions are the cloth. The Dev Archipela
 
 Unlike the rest of the Isles, the Dev Archipelago does not drift free. It is held in place by the **Selvedge Strand**, the sandy shore at its heart. A selvedge is the finished edge of a cloth, woven so that it will not fray. The Strand is the one edge of the Isles that holds its shape, so learners arrive there, return there, and set out from there.
 
-Like every part of the Imagine Isles, the Dev Archipelago can only be reached by boat. The Ferries of Fable set out from the Hemline Harbour of Frays End and sail west across the Sea of Sagas to the Selvedge Strand, and every passenger lives through an entire story on the way (see [[The Sea of Sagas]]). Because the Strand holds its shape, it is the one landing on the Isles that every captain can find, however far the rest of the Isles have drifted. A signpost at the end of its jetty points the way home.
+Like every part of the Imagine Isles, the Dev Archipelago can only be reached by boat. The Ferries of Fable set out from the Hemline Harbor of Frays End and sail west across the Sea of Sagas to the Selvedge Strand, and every passenger lives through an entire story on the way (see [[The Sea of Sagas]]). Because the Strand holds its shape, it is the one landing on the Isles that every captain can find, however far the rest of the Isles have drifted. A signpost at the end of its jetty points the way home.
 
 Some journeys begin on the Dev Archipelago itself, with Frays End still far off across the sea. On those journeys the Archipelago is home, the place where every quest begins and ends.
 
@@ -34,7 +34,7 @@ From the Strand, rope bridges and stepping-stone shoals lead out to the islands 
 - **Firstknot** - The gentlest of the Archipelago's islands, kept by the Basics Keeper. Here a StoryWeaver learns the first things: how the world is layered so that some things stand in front of others, how light and shadow make a flat place feel deep, and how the Threadways (teleporters) stitch one place to another, or one point of a place to another point of the same place.
 - **Needlepoint** - Kept by the Grapple Keeper, and studded with great hookable needles standing up from the sand. StoryWeavers learn to cast a thread, cross a gap, chain needle to needle, and discover that a thread can catch on far more than needles.
 - **Rebound Reach** - Kept by the Rebound Keeper, where anything thrown can be sent right back. Barrels, balls and ink all get repelled here, and the InkDrinker arena tests how well a StoryWeaver has learned it. The Rebound Keeper's sheep have been playing volleyball for hours and show no sign of stopping.
-- **Patchwork Isle** - Kept by the Level Design Keeper and the largest of the Archipelago's islands. This is where StoryWeavers learn to build a place worth adventuring in: growing a forest in a moment, peopling a town with townies of every kind, hanging doors and levers, and turning the sky from noon to night and from sun to storm. A small museum of time and weather stands at its centre.
+- **Patchwork Isle** - Kept by the Level Design Keeper and the largest of the Archipelago's islands. This is where StoryWeavers learn to build a place worth adventuring in: growing a forest in a moment, peopling a town with townies of every kind, hanging doors and levers, and turning the sky from noon to night and from sun to storm. A small museum of time and weather stands at its center.
 - **Wrangler's Shoal** - Kept by the Enemy Interaction Keeper. Here the StoryWeaver learns how *Threadbare*'s creatures move and behave, including the Storyvore, the InkDrinker and the MemoryMoth, and how to slip past what cannot be befriended. Creatures from harder regions of *Threadbare* are kept here so that StoryWeavers can learn their ways somewhere safe before meeting them somewhere that isn't.
 - **The Tangle** - A small, windswept isle where the lessons of the others are knotted together, and a StoryWeaver learns to grapple and repel at once.
 
@@ -74,7 +74,7 @@ The Dev Archipelago is the in-world home of *Threadbare*'s game design templates
 - [[Venture]] - Elder of the Imagine Isles, Overseer of the Dev Archipelago
 - [[Muse]] - the StoryQuest Elder, who greets StoryWeavers returning to the Selvedge Strand
 - [[The Sea of Sagas]] - crossed aboard the Ferries of Fable to reach the Strand
-- [[Frays End]] - whose Hemline Harbour the Ferries of Fable sail from
+- [[Frays End]] - whose Hemline Harbor the Ferries of Fable sail from
 - [[StoryQuests]] and [[Creating a StoryQuest]] - the Archipelago is the home scene of the StoryQuest Kit
 - [[Translation Guide]] - the Archipelago's developer materials in Spanish
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
