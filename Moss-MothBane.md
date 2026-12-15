@@ -7,12 +7,12 @@ Moss MothBane belongs to the Order of the Humming Hem, a monastic line devoted t
 
 ## A Late and Quiet Calling
 
-Moss came to the Order later than most of her brothers and sisters, having spent her early years as a Threadling of few words and fewer songs. Threadlings born in the Sanctuaries are expected to hum before they can properly speak, so a silent Threadling was, by Sanctuary standards, something of a small scandal. The other novices of the Hem still bring it up with fondness, mostly because Moss has since travelled so completely in the opposite direction - the quiet child became a monk who is rarely found not humming, and has created some of the most powerful hymns of healing known across Threadbare.
+Moss came to the Order later than most of her brothers and sisters, having spent her early years as a Threadling of few words and fewer songs. Threadlings born in the Sanctuaries are expected to hum before they can properly speak, so a silent Threadling was, by Sanctuary standards, something of a small scandal. The other novices of the Hem still bring it up with fondness, mostly because Moss has since traveled so completely in the opposite direction - the quiet child became a monk who is rarely found not humming, and has created some of the most powerful hymns of healing known across Threadbare.
 She herself talks only of listening, and that a hum has to be earned by first knowing exactly what needs mending.
 
 ## The Discipline
 
-The humming is a time-served art form. The Order teaches that certain old songs, sung correctly, can coax a fraying place back toward wholeness the way a familiar tune can coax a forgotten memory back to the surface. Sung correctly is the key however, and Moss has become known even among her peers for the particular tenderness of her humming at the fraying edges of the world, places where the Weave grows thin and the boundary between what is and what has been unravelled starts to blur. It is unglamorous, patient work, more focused darning by candlelight than wild heroics under a blinding sun, and she seems to prefer it that way.
+The humming is a time-served art form. The Order teaches that certain old songs, sung correctly, can coax a fraying place back toward wholeness the way a familiar tune can coax a forgotten memory back to the surface. Sung correctly is the key however, and Moss has become known even among her peers for the particular tenderness of her humming at the fraying edges of the world, places where the Weave grows thin and the boundary between what is and what has been unraveled starts to blur. It is unglamorous, patient work, more focused darning by candlelight than wild heroics under a blinding sun, and she seems to prefer it that way.
 
 ## The Name She Was Given
 
@@ -30,7 +30,7 @@ Within the Order, a Hymn of Healing is a humming composed for the purposes of he
 
 In recent years Moss has taken a quiet, consuming interest in the history of the Void, poring over any and all writings she can find at the EverLasting Library or the University of the Unseen. It's said she is composing a song meant to do something no single monk has managed before - restore the whole world at once, rather than one fraying edge at a time. She calls this unfinished piece, Hurry Home.
 
-Whether such a song is possible is a subject of much disagreement within the Order. Moss doesn't seem troubled by the debate. She has learned more than any of her brothers and sisters that Hymns of Healing can repel the Void even as it creeps along your robes, its tendrils reaching for your heart, and those hymns come from knowing that waiting for certainty is to welcome your own unravelling. 
+Whether such a song is possible is a subject of much disagreement within the Order. Moss doesn't seem troubled by the debate. She has learned more than any of her brothers and sisters that Hymns of Healing can repel the Void even as it creeps along your robes, its tendrils reaching for your heart, and those hymns come from knowing that waiting for certainty is to welcome your own unraveling. 
 
 > "I was quiet for such a long time because to me, silence was the first and most important step. To hear the world hum in the beating of a bee's wings, the flapping of a sheet in the wind, the cry of a newly woven Patchling, or the breathy whisper of the Void, that is the key to learning how to hum back at it with any meaning or impact."  
 - Moss MothBane - Sister of the Order of the Humming Hem
