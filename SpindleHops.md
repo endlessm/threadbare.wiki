@@ -10,7 +10,7 @@ SpindleHops are the rabbits of Threadbare. Quick and bouncing, they spin and hop
 
 TBC
 
-## Behaviour and Habitat
+## Behavior and Habitat
 
 TBC
 
