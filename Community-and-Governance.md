@@ -2,7 +2,7 @@
 
 Threadbare is an open-source project built by the Endless Access team and a growing community of contributors from around the world - including learners, educators, artists, musicians, developers, and game designers.
 
-This Founding Fabric covers how the Threadbare community is organised, how we work together, and the rules and processes that keep contributions fair, legal, and high quality.
+This Founding Fabric covers how the Threadbare community is organized, how we work together, and the rules and processes that keep contributions fair, legal, and high quality.
 
 ---
 
@@ -38,7 +38,7 @@ All contributors and community members are expected to follow the Endless Access
 
 ➡️ [Code of Conduct](https://github.com/Endless-Access-Community/.github/blob/main/CODE_OF_CONDUCT.md)
 
-In brief: all dialogue in the game and all community interaction should be respectful, inclusive, and free from harassment, discrimination, and harmful content. Jokes and humour are encouraged but must not be insulting to particular groups of people.
+In brief: all dialogue in the game and all community interaction should be respectful, inclusive, and free from harassment, discrimination, and harmful content. Jokes and humor are encouraged but must not be insulting to particular groups of people.
 
 ---
 
@@ -66,9 +66,9 @@ Threadbare is a game for people aged **13 and older**, designed for use in homes
 
 ## Brand Guidelines
 
-How *Threadbare* looks, sounds and feels everywhere it appears: the logo, colours, typefaces, image styles, voice, and how *Threadbare* sits alongside the Endless Access brand. Early draft, November 2026.
+How *Threadbare* looks, sounds and feels everywhere it appears: the logo, colors, typefaces, image styles, voice, and how *Threadbare* sits alongside the Endless Access brand. Early draft, November 2026.
 
-➡️ [[Brand Guidelines]] - Brand essence and themes, logo use, colour palette, typography, image styles and voice
+➡️ [[Brand Guidelines]] - Brand essence and themes, logo use, color palette, typography, image styles and voice
 
 ---
 
@@ -101,7 +101,7 @@ All pull requests are merged using **Squash and merge**. The PR title and descri
 - All contributors must be credited, either as commit authors or with `Co-authored-by:` tags
 - Use `gh api` to generate no-reply email addresses for GitHub users without public emails (see [[Reviewing a StoryQuest submission]])
 
-### For Learning Programme Coordinators
+### For Learning Program Coordinators
 - Ensure learners understand their contributions will be public and attributed to their GitHub profile before they begin
 - Guide learners through the PR submission process at each milestone
 - Use [[Reviewing a StoryQuest submission]] to check PRs before escalating to maintainers
