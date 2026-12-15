@@ -22,7 +22,7 @@ The InkKeepers are no fighters. When the InkDrinkers come whining in from the Fr
 - [[The InkWell]] - the swamp where it is grown
 - [[InkKeepers]] - who grow it
 - [[InkDrinkers]] - whom it keeps away
-- [[MordantMaples]] - the InkWell's other defence
+- [[MordantMaples]] - the InkWell's other defense
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
 
 ---
