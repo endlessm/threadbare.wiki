@@ -16,19 +16,19 @@
 
 Venture is a child of If, and the Elder of the Imagine Isles. She is two things at once, and has never been able to choose between them - an adventurer who cannot stay still, and a teacher who cannot bear to be away from her learners too long. Every journey she makes, she takes for the learners waiting at home. Every lesson she teaches, she learned out in the wide and fraying world.
 
-She is bold, warm, and tirelessly generous, with scuffed boots, a sunburnt face, and a laugh that some say can be heard regions away. She is impatient with caution but endlessly patient with beginners. And though she is gone more often than she is home, not one learner on the Isles is forgotten by her.
+She is bold, warm, and tirelessly generous, with scuffed boots, a sunburned face, and a laugh that some say can be heard regions away. She is impatient with caution but endlessly patient with beginners. And though she is gone more often than she is home, not one learner on the Isles is forgotten by her.
 
 Venture believes that the art of learning is the greatest adventure, opening the world of Threadbare to those who might otherwise have stayed right where they were woven. While Venture is a child of If, this love of learning draws her close to the work of Once. Once's gift to the world was Memory, and among its oldest truths is that memory is education - the wisdom that lets each generation stand on the last, rather than paying the same price for the same lessons. Every lesson Venture brings back from her adventures is an act of that gift. She turns what she has lived through into something others can remember and build on, so that no learner has to be lost where she was once lost.
-The Elders say this makes Venture the rare child of If who looks both ways. With If's restlessness she runs towards what might be, and with a quiet devotion to Once she makes sure what she finds is never forgotten.
+The Elders say this makes Venture the rare child of If who looks both ways. With If's restlessness she runs toward what might be, and with a quiet devotion to Once she makes sure what she finds is never forgotten.
 
 Venture is bowed like all Elders, though less by the weight of her book than by the pack on her back, which is always full. She wears mixed purples, though these are faded by the sun and the dust of the open road. Her book is half journal and half lesson plan: every adventure on the left-hand page, and on the right, what was learned and how to teach it to others.
 
-## The Travelling Teacher
+## The Traveling Teacher
 
 > "I go first, so you don't have to go alone." <br>
 -- Venture
 
-In the earliest days, when the Elders were first woven, the three LoomWardens took their station at the Eternal Loom, and there they remained. Venture turned immediately towards the horizon. She was the first Elder to walk to the edges of the known world and come back with more than she left with - not treasure, but understanding. And the first thing she did with each discovery was to find someone and teach it to.
+In the earliest days, when the Elders were first woven, the three LoomWardens took their station at the Eternal Loom, and there they remained. Venture turned immediately toward the horizon. She was the first Elder to walk to the edges of the known world and come back with more than she left with - not treasure, but understanding. And the first thing she did with each discovery was to find someone and teach it to.
 
 ## Venture's Call
 
@@ -49,13 +49,13 @@ In one small collection of the Imagine Isles, Venture created the Dev Archipelag
 
 ## Venture and the Void
 
-The Imagine Isles drift on the Sea of Sagas, at the Tattered Hem where the Void's deep currents run beneath the waves, and Venture has lived closer to it than almost any other Elder. The Isles survive because they are never abandoned: every learner who practises there, every experiment tried, adds a fresh thread to the drift. But the Void has made her work harder in every other way. The edges she once crossed have been swallowed. Roads she walked are gone. And in the places the Void has touched, fewer Threadlings believe there is anything worth learning, or any world beyond the one they were woven into.
+The Imagine Isles drift on the Sea of Sagas, at the Tattered Hem where the Void's deep currents run beneath the waves, and Venture has lived closer to it than almost any other Elder. The Isles survive because they are never abandoned: every learner who practices there, every experiment tried, adds a fresh thread to the drift. But the Void has made her work harder in every other way. The edges she once crossed have been swallowed. Roads she walked are gone. And in the places the Void has touched, fewer Threadlings believe there is anything worth learning, or any world beyond the one they were woven into.
 
 Venture sees this as Null's second denial, *None*, turned against learning: *nothing remains*, so every lesson is already lost, and there is no point in teaching it. Venture's answer is her whole life's work. A lesson taught is a lesson that remains. Every learner who leaves the Isles carries what she found out there, and passes it on, and so nothing she has learned is ever truly lost.
 
 ## Narrative Function
 
-Venture is the resident Elder of the Imagine Isles, and the keeper of *Threadbare*'s templates and learning curriculum, including the Dev Archipelago. She is the Elder StoryWeavers meet when they sail aboard the Ferries of Fable from Frays End to learn, practise, and play, and she is the living reason the Isles exist - every island is an adventure turned into a lesson.
+Venture is the resident Elder of the Imagine Isles, and the keeper of *Threadbare*'s templates and learning curriculum, including the Dev Archipelago. She is the Elder StoryWeavers meet when they sail aboard the Ferries of Fable from Frays End to learn, practice, and play, and she is the living reason the Isles exist - every island is an adventure turned into a lesson.
 
 For contributors, Venture is the voice of every template, practice quest and learning module, and a model for how *Threadbare* teaches: learn it for real, then build a place where others can learn it safely. When a new mechanic or learning module arrives, it becomes a new island, and in the language of the world, it is one more of Venture's adventures brought home.
 
