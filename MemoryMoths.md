@@ -28,13 +28,13 @@ In the open world, they are a plague. When enough memory goes neglected at once,
 
 ## Attack and Encounter
 
-A lone MemoryMoth is a nuisance, quick to flee into the dark once disturbed, but a cornered one, or one defending a feeding site, will strike with a fast clawed swipe aimed at whoever intrudes. The wound is rarely physical in any lasting sense. What it costs a Threadling or StoryWeaver is a sliver of something remembered: a recently formed bond, a detail of a place just visited, a fragment of story not yet fully told. It is this that makes MemoryMoths unsettling even to seasoned travellers of Frays End. The damage they do does not always show up where you would expect it, and it does not always show up right away.
+A lone MemoryMoth is a nuisance, quick to flee into the dark once disturbed, but a cornered one, or one defending a feeding site, will strike with a fast clawed swipe aimed at whoever intrudes. The wound is rarely physical in any lasting sense. What it costs a Threadling or StoryWeaver is a sliver of something remembered: a recently formed bond, a detail of a place just visited, a fragment of story not yet fully told. It is this that makes MemoryMoths unsettling even to seasoned travelers of Frays End. The damage they do does not always show up where you would expect it, and it does not always show up right away.
 
 Swarms are far more dangerous, not because any single Moth grows stronger, but because a hundred small bites add up to the kind of wound no single healer can stitch closed in time.
 
 ## Wards and Countermeasures
 
-Threadbare's magic runs on the same logic as its threat: what the Void unravels, story, song, and communal memory can reweave. MemoryMoths are no exception. The Observatory's research notes that storytelling and communal weaving can produce localised reversals of Void growth, and travellers who work the Memoir Mines swear by the same principle at a smaller scale: told stories, sung names and shared memory are among the few things a MemoryMoth reliably avoids.
+Threadbare's magic runs on the same logic as its threat: what the Void unravels, story, song, and communal memory can reweave. MemoryMoths are no exception. The Observatory's research notes that storytelling and communal weaving can produce localized reversals of Void growth, and travelers who work the Memoir Mines swear by the same principle at a smaller scale: told stories, sung names and shared memory are among the few things a MemoryMoth reliably avoids.
 
 This is the reason behind Moss MothBane's Hem-name. A Sister of the Order of the Humming Hem, she once stood between a swarm of MemoryMoths and a small Sanctuary village and held them back by humming alone, with a set of rare, exact pitches the moths are said to find unbearable (see [[Moss MothBane]]). Moss is not part of the central plot, but her moth-deterring hum remains part of the lore.
 
@@ -62,7 +62,7 @@ Murmur is fought in **Moth to a Flame**, in the watch room of the Keepsake. Each
 
 ## The Forgotten Village
 
-Among the half-remembered stories told in Frays End is one about a settlement whose name nobody can quite agree on anymore. Most now place it deep in the Memoir Mines beneath the Remnant Realms, the village of the first Delvers, where the None Loom is hidden in [[The Keepsake]]. The story goes that its people stopped gathering to tell their own history long before the Void ever reached them, and by the time anyone noticed the Moths circling, there was already too little memory left to defend. Within a season the village was gone from every account of it, its name absent even from the road signs that once pointed travellers there. In the [[Threadbare Plot]], the StoryWeaver restores its name by retelling the stories of its people, and its gates open at last.
+Among the half-remembered stories told in Frays End is one about a settlement whose name nobody can quite agree on anymore. Most now place it deep in the Memoir Mines beneath the Remnant Realms, the village of the first Delvers, where the None Loom is hidden in [[The Keepsake]]. The story goes that its people stopped gathering to tell their own history long before the Void ever reached them, and by the time anyone noticed the Moths circling, there was already too little memory left to defend. Within a season the village was gone from every account of it, its name absent even from the road signs that once pointed travelers there. In the [[Threadbare Plot]], the StoryWeaver restores its name by retelling the stories of its people, and its gates open at last.
 
 ---
 
