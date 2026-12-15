@@ -17,9 +17,9 @@ Storyvores are savage, goblin-like creatures who hunt the frayed roads of *Threa
 
 ## Children of Null
 
-Storyvores were long believed to be creatures of the Void, bursting out of it to raid the edges of the world. They are not. Nothing comes out of the Void: it makes nothing, and anything that passes into it is unravelled forever.
+Storyvores were long believed to be creatures of the Void, bursting out of it to raid the edges of the world. They are not. Nothing comes out of the Void: it makes nothing, and anything that passes into it is unraveled forever.
 
-Storyvores are among the Children of [[Null]]. On the Never Loom, hidden in the Lost Library in the SunSpun Sands, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using Ever's Shuttle, torn from the Eternal Loom. Each one is spun to a hunger for story, and like all the Fray will take any of the three gifts, but it favours Spirit above all. Null wove an enemy for each of the gifts the FirstSpun gave the world, and Storyvores are the enemy of Ever's gift, Spirit. They eat the stories that already exist, so that no one can read them and be inspired to live a better, more informed life, or to hope for a better future. They are Null's third denial, *Never*, made all mouth and belly: *nothing lasts*. The Void is drawn to absence, and a people who no longer have their stories to carry them forward are the easiest in *Threadbare* for it to take. Null sets the packs loose along the Fraying, and they find their own way inward, following the smell of telling.
+Storyvores are among the Children of [[Null]]. On the Never Loom, hidden in the Lost Library in the SunSpun Sands, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using Ever's Shuttle, torn from the Eternal Loom. Each one is spun to a hunger for story, and like all the Fray will take any of the three gifts, but it favors Spirit above all. Null wove an enemy for each of the gifts the FirstSpun gave the world, and Storyvores are the enemy of Ever's gift, Spirit. They eat the stories that already exist, so that no one can read them and be inspired to live a better, more informed life, or to hope for a better future. They are Null's third denial, *Never*, made all mouth and belly: *nothing lasts*. The Void is drawn to absence, and a people who no longer have their stories to carry them forward are the easiest in *Threadbare* for it to take. Null sets the packs loose along the Fraying, and they find their own way inward, following the smell of telling.
 
 ---
 
@@ -79,7 +79,7 @@ Larger Storyvores that get about by bouncing, round and heavy as a full sack. A 
 
 ### Bloaters
 
-Bloaters cannot stop eating. They gorge on story after story until they swell up like balloons, then drift, wobbling, towards anyone with more stories to give. When a Bloater gets too close to an unwary StoryWeaver, it explodes with a great bang and is unwoven, bursting into fragments of cloth and a flurry of scattered pages: every book it has swallowed and every page it has consumed, along with half-eaten words and scraps of story, flung far and wide around the blast. A StoryWeaver caught in the blast unravels, and is rewoven by the KnitWitches to try again. A careful StoryWeaver keeps their distance, and a clever one lures a Bloater into exploding where the blast will do some good, such as knocking down a stuck bridge or blowing open a jammed door.
+Bloaters cannot stop eating. They gorge on story after story until they swell up like balloons, then drift, wobbling, toward anyone with more stories to give. When a Bloater gets too close to an unwary StoryWeaver, it explodes with a great bang and is unwoven, bursting into fragments of cloth and a flurry of scattered pages: every book it has swallowed and every page it has consumed, along with half-eaten words and scraps of story, flung far and wide around the blast. A StoryWeaver caught in the blast unravels, and is rewoven by the KnitWitches to try again. A careful StoryWeaver keeps their distance, and a clever one lures a Bloater into exploding where the blast will do some good, such as knocking down a stuck bridge or blowing open a jammed door.
 
 ### Gobblers
 
@@ -87,7 +87,7 @@ The biggest Storyvores of all. A Gobbler digs itself into the ground and waits, 
 
 ## The Defenders of the Lost Library
 
-The Never Loom, hidden in [[The Lost Library]] in [[The SunSpun Sands]], weaves every kind of Storyvore. Gnashers, Nippers, Gulpers, Bloaters and Gobblers all roam the dunes of the deep desert and defend the Library itself, and every kind has learned to hunt a traveller who crosses by grapple. The Library's guardian is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library. Its three heads, **Mash**, **Gnash** and **Lash**, each hunger for a different kind of story: Mash for stories spoken, Gnash for stories written, and Lash for stories told in pictures. See [[The Denial Looms]].
+The Never Loom, hidden in [[The Lost Library]] in [[The SunSpun Sands]], weaves every kind of Storyvore. Gnashers, Nippers, Gulpers, Bloaters and Gobblers all roam the dunes of the deep desert and defend the Library itself, and every kind has learned to hunt a traveler who crosses by grapple. The Library's guardian is **BookBelly**, a giant, three-headed Storyvore, swollen with every ending in the Library. Its three heads, **Mash**, **Gnash** and **Lash**, each hunger for a different kind of story: Mash for stories spoken, Gnash for stories written, and Lash for stories told in pictures. See [[The Denial Looms]].
 
 ## The Battle of HemsHollow
 
@@ -109,7 +109,7 @@ For contributors, Storyvores are the right enemy for any quest about a community
 - [[The Fray]] - the Children of Null, of whom they are one
 - [[The Fraying]] - the ever-encroaching borderland of the Void, where Null sets them loose
 - [[InkDrinkers]] - Null's creatures that drain ink
-- [[PomPuffs]] - their favourite food, and their undoing
+- [[PomPuffs]] - their favorite food, and their undoing
 - [[Peg PomPocket]] - who lured a pack of Storyvores into a cage of PomPuffs in the Battle of HemsHollow
 - [[The Battle of HemsHollow]] - the night a whole town outwitted the Storyvores
 - [[HemsHollow]] - the border town whose stories they hunted
