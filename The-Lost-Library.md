@@ -16,7 +16,7 @@
 
 ## Overview
 
-The Lost Library is a great library half-buried in the deep desert of [[The SunSpun Sands]], far beyond the [[Performance Playa]], where no road runs and no traveller has reason to go. No one knows who built it, or when. The dunes shift around it as they do everywhere in the Sands, burying one wing and uncovering another, so that it is never quite the same shape twice, and almost no one who has gone looking for it has ever found it. It is hidden, and very hard to reach, and it is where Null keeps the Never Loom.
+The Lost Library is a great library half-buried in the deep desert of [[The SunSpun Sands]], far beyond the [[Performance Playa]], where no road runs and no traveler has reason to go. No one knows who built it, or when. The dunes shift around it as they do everywhere in the Sands, burying one wing and uncovering another, so that it is never quite the same shape twice, and almost no one who has gone looking for it has ever found it. It is hidden, and very hard to reach, and it is where Null keeps the Never Loom.
 
 The Lost Library is *Never* made into a place: a library of stories that will never be finished.
 
@@ -38,7 +38,7 @@ No road reaches the Lost Library. Only the [[Obscurists|The Obscurists]] know th
 
 The Library's great dome has half fallen in, and sand pours through it in slow golden falls onto the stacks below. Many of its halls are filled to the ceiling with drifted sand. Others open onto staircases that sink into the dunes, or balconies that hang over nothing. Many of its shelves hold only empty covers, spines with nothing inside, eaten hollow by Storyvores.
 
-The StoryWeaver fights their way through it room by room and level by level: down sand-choked corridors, across reading rooms, up and down its stairways and balconies, towards the great reading room at its heart.
+The StoryWeaver fights their way through it room by room and level by level: down sand-choked corridors, across reading rooms, up and down its stairways and balconies, toward the great reading room at its heart.
 
 **The piles of last pages.** The Obscurists have made the Library their stronghold. The last pages they tear from books across *Threadbare*, from the EverLasting Library to the HemsHollow Lending Library, are carried here and heaped among the stacks: a library of endings no one is allowed to read. Wherever a last page is taken, a book loses its ending, and any reader still inside it is left [[lost between the lines|BookWorms]], with no way home.
 
@@ -48,7 +48,7 @@ The StoryWeaver fights their way through it room by room and level by level: dow
 
 ## Puzzles of the Library
 
-- **The scattered catalogue.** The Library's catalogue cards are strewn through its sand-filled halls. Recovering them and putting the stacks back in order unlocks each wing in turn.
+- **The scattered catalog.** The Library's catalog cards are strewn through its sand-filled halls. Recovering them and putting the stacks back in order unlocks each wing in turn.
 - **Reading the pictures.** Doors are sealed with symbols in the Library's unreadable script, and opened by matching them to the sketches and etchings found around the Library.
 - **Finishing what was started.** BookWorms wait beside unfinished books throughout the Library. Finishing a story opens a WormHole shortcut between the Library's wings.
 
@@ -95,7 +95,7 @@ The Lost Library ends the arc for the Never Loom in Act Two of the [[Threadbare 
 - **A library of endings.** Every corner should feel like a story stopped short: a book open at its last page, with the last page gone; a bookmark that never reached the end.
 - **Sand and ruin.** The Library is half-buried and always shifting. Halls fill with sand, and towers rise out of the dunes.
 - **Read through pictures.** The Library's script cannot be read, so clues come from sketches, etchings and symbols.
-- **Endings win.** Storyvores are driven off by finished stories, and BookBelly is unravelled, freeing every book it swallowed. See [[Content Guidelines]].
+- **Endings win.** Storyvores are driven off by finished stories, and BookBelly is unraveled, freeing every book it swallowed. See [[Content Guidelines]].
 
 ---
 
