@@ -29,7 +29,7 @@ Think: the warmth of a good story told around a fire. The game is mildly scary i
 
 ### Register
 - Characters speak in a **slightly heightened, literary register** - not archaic or Shakespearean, but thoughtful and considered. They use language carefully.
-- **Humour is welcome** and encouraged, but it should be gentle and character-driven rather than sarcastic or ironic.
+- **Humor is welcome** and encouraged, but it should be gentle and character-driven rather than sarcastic or ironic.
 - Characters do not use profanity, strong language, or innuendo.
 
 ### The Weaving Metaphor
@@ -102,8 +102,8 @@ Good Threadbare lore:
 ## US English
 
 Prefer **US English spellings** for in-game text, dialogue, and source code:
-- "Color" not "colour"
-- "Traveler" not "traveller"
+- "Color" not "color"
+- "Traveler" not "traveler"
 
 **Exception:** StoryQuests may use any language or spelling convention. Learners are encouraged to write in the language they are most comfortable with.
 
