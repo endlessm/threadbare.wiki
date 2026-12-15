@@ -15,7 +15,7 @@ At its heart is a question of perception: what perfection is, and who decides. K
 
 Knot was the first life on the Great Weave. They were woven on the First Loom, the loom of the FirstSpun, later called the Eternal Loom, by If, Once and Ever together, each giving an equal thread of Imagination, Memory and Spirit, tied fast where the three threads met. Knot is the only Elder ever woven by all three FirstSpun together. Every Elder since has been woven on the Eternal Loom too, but as the child of one.
 
-Knot was a beloved child. And Knot opened their eyes on a blank canvas. The Great Weave was new and empty: quiet, dark and still. Nothing rippled. Nothing frayed. Nothing needed mending. That first memory was imprinted on Knot more deeply than any other, and it never left them. Many Elders now believe it explains everything that followed: all the light, colour, noise and difference of the life that came after was measured, in Knot's mind, against that first stillness.
+Knot was a beloved child. And Knot opened their eyes on a blank canvas. The Great Weave was new and empty: quiet, dark and still. Nothing rippled. Nothing frayed. Nothing needed mending. That first memory was imprinted on Knot more deeply than any other, and it never left them. Many Elders now believe it explains everything that followed: all the light, color, noise and difference of the life that came after was measured, in Knot's mind, against that first stillness.
 
 ## The Charge
 
@@ -40,11 +40,11 @@ Knot's perception turned slowly. At first, the flaws simply made the world imper
 
 Knot tried to keep up. They mended, they unpicked, they undid. Neither fixing nor undoing could keep pace with the rapid and glorious growth of life. The FirstSpun saw them struggling and offered help. Knot refused it. A perfect thing should not need help, and a governor who needs help has failed. The tellings agree that pride and shame, not malice, were the root of the fall.
 
-And slowly, Knot's belief twisted towards a new ideal: a world where silence and emptiness were the only form of perfection.
+And slowly, Knot's belief twisted toward a new ideal: a world where silence and emptiness were the only form of perfection.
 
 ## The First Denial: Not
 
-Then came the Song Sanctuaries. No one had asked for them. They were woven on the Eternal Loom from a single new story, and they arrived all at once: a whole land that sang. The plants sang, the animals sang, the people sang, and every song came with colour, so that the land was as loud to the eye as it was to the ear. None of it was in tune with anything Knot had made. It was the most alive place *Threadbare* had ever seen, and it pushed Knot beyond what they could bear.
+Then came the Song Sanctuaries. No one had asked for them. They were woven on the Eternal Loom from a single new story, and they arrived all at once: a whole land that sang. The plants sang, the animals sang, the people sang, and every song came with color, so that the land was as loud to the eye as it was to the ear. None of it was in tune with anything Knot had made. It was the most alive place *Threadbare* had ever seen, and it pushed Knot beyond what they could bear.
 
 For the first time, Knot stood at the Eternal Loom and refused to weave the next story. Then they turned their back on it, and walked away.
 
@@ -83,7 +83,7 @@ The KnitWitches told Not the truth. There is no cast-off row. Ever wove the Grea
 
 Not asked them to cast it off anyway: to bind the Weave where it stood and let it rest. The KnitWitches refused. Continuity is what they keep, and they kept it, needles moving, while Not watched.
 
-This was the realisation that broke Not. They had understood Ever's *onward* as a promise. Now they heard it as *for ever*: life without end, growth without end, and imperfection flowing forward without end, carried row upon row into a future that would never stop arriving. In a world that goes on for ever, nothing can ever be finished, and so nothing can ever be made perfect. No perfect moment could last, because the next row would always come. And so the third denial was aimed at Ever: **Never**, *for nothing lasts*.
+This was the realization that broke Not. They had understood Ever's *onward* as a promise. Now they heard it as *for ever*: life without end, growth without end, and imperfection flowing forward without end, carried row upon row into a future that would never stop arriving. In a world that goes on for ever, nothing can ever be finished, and so nothing can ever be made perfect. No perfect moment could last, because the next row would always come. And so the third denial was aimed at Ever: **Never**, *for nothing lasts*.
 
 Not folded the three denials together, and named themselves by them: **Null**.
 
@@ -130,7 +130,7 @@ So Null re-emerged. They returned to Frays End, where the other Elders refused t
 
 The Three Denials are Null's own tenets, and their own drive. Null believes they are doing the right thing. They are still trying to build the perfect world, which is the reason they exist at all.
 
-What Null feels towards the FirstSpun is, above all, disappointment, and it takes a different shape for each.
+What Null feels toward the FirstSpun is, above all, disappointment, and it takes a different shape for each.
 
 - **If: resentment.** If's new ideas, new stories and new creations are what Null believes put the world beyond control.
 - **Once: betrayed kinship.** Once remembers the blank canvas and the quiet before the first thread, as Null does. Of all the FirstSpun, Once should have understood. Instead, Once chose to remember the noise.
@@ -140,7 +140,7 @@ What Null feels towards the FirstSpun is, above all, disappointment, and it take
 
 Any Threadling can become an Obscurist, not only the scholars of the University. The Obscurists follow Null because they believe Null knows how to build the perfect world, and they are right that Null is the original Elder sent to build one. They believe the Void is part of the solution: a tool Null deploys to fix parts of the Weave.
 
-They understand the Unweaving as a seamstress understands unpicking. When a seam is badly sewn, you unpick it, so that it can be sewn again properly. The Obscurists believe they are unpicking the flawed world, so that Null can weave it again, perfectly. Only Null knows there will be no second weaving. Null's perfect world is the nothing. What the Obscurists do not realise is that Null is aiding the Void to unravel the world entirely.
+They understand the Unweaving as a seamstress understands unpicking. When a seam is badly sewn, you unpick it, so that it can be sewn again properly. The Obscurists believe they are unpicking the flawed world, so that Null can weave it again, perfectly. Only Null knows there will be no second weaving. Null's perfect world is the nothing. What the Obscurists do not realize is that Null is aiding the Void to unravel the world entirely.
 
 ## Narrative Function
 
