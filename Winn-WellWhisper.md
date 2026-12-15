@@ -10,7 +10,7 @@ Of all the EverAfters, it is Winn the [[WonderWings]] love best. They come to re
 
 ## Connections
 
-- [[The EverAfters]] - the travelling storytellers who stayed in HemsHollow
+- [[The EverAfters]] - the traveling storytellers who stayed in HemsHollow
 - [[WonderWings]] - who come to rest on his shoulders while he whispers
 - [[HemsHollow]] - the border town they will never leave
 - [[The Battle of HemsHollow]] - the night the town outwitted the Storyvores
