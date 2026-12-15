@@ -20,7 +20,7 @@ A visitor can walk from a hillside that sings to a glasshouse full of velvet cac
 
 ## Why the Gardens Matter
 
-Plants in *Threadbare* are never only plants. A flower that is tended, talked to and remembered holds a little Memory, Imagination and Spirit in its petals, and a bed that is cared for is a bed the Void finds hard to touch. The WildWeave Gardens keep living cuttings, seeds and saplings from every region of *Threadbare*, including the places the Void is creeping towards. If a plant is ever lost from the wild, the Gardens hope to have kept a little of it safe, ready to grow again.
+Plants in *Threadbare* are never only plants. A flower that is tended, talked to and remembered holds a little Memory, Imagination and Spirit in its petals, and a bed that is cared for is a bed the Void finds hard to touch. The WildWeave Gardens keep living cuttings, seeds and saplings from every region of *Threadbare*, including the places the Void is creeping toward. If a plant is ever lost from the wild, the Gardens hope to have kept a little of it safe, ready to grow again.
 
 ---
 
@@ -31,7 +31,7 @@ Plants in *Threadbare* are never only plants. A flower that is tended, talked to
 - **The InkWell Beds.** A sunken water garden of [[RiffleReeds]], with [[MordantMaples]] around the edge and pots of [[WardWort]] to keep the [[InkDrinkers]] away from the ink-plants.
 - **The Meadow Walk.** Plants from [[The Mythical Meadows]]: foxgloves that ring like bells, poppies that open only for a lullaby, [[FableFerns]] that unfurl a new fable every day, and a vibrant lilac bloom made of half-remembered faces. A small grove of [[ParchmentPines]] is planted here too, and is usually found somewhere else.
 - **The Downs Lawn.** A soft, checked carpet of [[GinghamGrass]] from [[The Drowsy Downs]], where visitors are welcome to lie down. It never makes a sound, and nobody stays awake on it for long.
-- **The Blue Rows.** Neat rows of [[FoldFlax]] from [[LinenVille]], blooming blue, the one patch of colour the Linenvillians allow.
+- **The Blue Rows.** Neat rows of [[FoldFlax]] from [[LinenVille]], blooming blue, the one patch of color the Linenvillians allow.
 - **The Rooftops.** TasselTops from [[The WeaveWatch Wale]], planted along every roof and chimney in the Gardens, their bright tassels nodding in the wind.
 - **The Larch Grove.** A hush of [[LoreLarches]] from [[The Forgotten Forests]], whose leaves rustle with the tales once told beneath them.
 - **The Lichen Grotto.** A cool cave of [[LanternLichen]] from [[The Memoir Mines]], which glows only where a memory is still whole. Visitors tell a fond memory at the entrance, and the grotto lights the way in.
@@ -41,13 +41,13 @@ Plants in *Threadbare* are never only plants. A flower that is tended, talked to
 
 ## The Remembering Bed
 
-At the very centre of the Gardens is a small bed with nothing growing in it. Its labels read [[LanternLace]] and [[StarWeave]], two of the luminescent flowers of [[The Lucent Lakes]], lost with the Lakes to the Void. The bed is weeded every morning and watered every evening. Sable SeedKeeper says it is waiting, and that she would rather a bed be ready than a flower be forgotten.
+At the very center of the Gardens is a small bed with nothing growing in it. Its labels read [[LanternLace]] and [[StarWeave]], two of the luminescent flowers of [[The Lucent Lakes]], lost with the Lakes to the Void. The bed is weeded every morning and watered every evening. Sable SeedKeeper says it is waiting, and that she would rather a bed be ready than a flower be forgotten.
 
 ---
 
 ## The Seed Library
 
-Beneath the glasshouses is the Seed Library, where seeds from every corner of the Weave are kept in tiny stitched packets, each labelled in Sable's hand with where it was found, who found it, and what song it likes. Like the books of [[The EverLasting Library]], the seeds may be borrowed. Every seed lent must be returned as a seed, grown from the one that was borrowed.
+Beneath the glasshouses is the Seed Library, where seeds from every corner of the Weave are kept in tiny stitched packets, each labeled in Sable's hand with where it was found, who found it, and what song it likes. Like the books of [[The EverLasting Library]], the seeds may be borrowed. Every seed lent must be returned as a seed, grown from the one that was borrowed.
 
 ---
 
