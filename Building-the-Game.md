@@ -77,13 +77,13 @@ Threadbare levels are built from stacked TileMapLayer nodes. Each layer holds a 
 ## Asset Production
 
 ### Visual Assets
-➡️ [[Visual Style Guide]] - Full reference for art direction, pixel art conventions, character anatomy, colour palette, cel shading, perspective, and animation
+➡️ [[Visual Style Guide]] - Full reference for art direction, pixel art conventions, character anatomy, color palette, cel shading, perspective, and animation
 
 **Key specs:**
 - PNG format for all images
 - 64×64 pixel tiles
 - Characters drawn in 192×192 canvas with 2px outline
-- 3-colour cel shading (fill, light, dark) - no dithering, no soft shading
+- 3-color cel shading (fill, light, dark) - no dithering, no soft shading
 - Animations at 10fps; draw right-facing only and flip for left
 
 ### Audio Assets
