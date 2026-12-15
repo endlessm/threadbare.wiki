@@ -32,11 +32,11 @@ She says there is no such thing as a small story, only a story that has not foun
 
 ## Stitching Strangers into Kin
 
-Kindle is known across *Threadbare* for stitching strangers into kin. It began in the scattered settlements at the edges of the Fraying, where families driven from their homes by the Void arrived with nothing and no one. Kindle met them on the road, walked them into the nearest village, and did not leave until each had been given a place, a neighbour, and a story to share with them.
+Kindle is known across *Threadbare* for stitching strangers into kin. It began in the scattered settlements at the edges of the Fraying, where families driven from their homes by the Void arrived with nothing and no one. Kindle met them on the road, walked them into the nearest village, and did not leave until each had been given a place, a neighbor, and a story to share with them.
 
 ## Kindle and Rune
 
-Kindle is a wandering Elder, like [[Rune]], and the two have travelled the ages together. They could hardly be less alike. She is bright, loud, and forever halfway to the next gathering. He is slow, quiet, and would happily stand still for a century. Rune keeps knowledge in stone. Kindle keeps it in people. Each has always trusted the other to do the half they cannot.
+Kindle is a wandering Elder, like [[Rune]], and the two have traveled the ages together. They could hardly be less alike. She is bright, loud, and forever halfway to the next gathering. He is slow, quiet, and would happily stand still for a century. Rune keeps knowledge in stone. Kindle keeps it in people. Each has always trusted the other to do the half they cannot.
 
 Long before they ever met, Kindle followed Rune's waymarks North along the ridges of the WeaveWatch Wale. She was young then, and very far from home, when she found a mark cut low on a ridge: *you came this way to find someone*. She sat beside it until the fear passed, then followed it down, and she has been finding someone ever since. She has never told Rune which mark it was. Rune has never needed her to.
 
@@ -47,7 +47,7 @@ Across *Threadbare*, the oldest stones still stand, Rune's waymarks and the stit
 
 ## Depictions
 
-Kindle wears the colours of the order under a patchwork shawl, each patch given by a different community she has joined together. She carries a small lantern and a large cooking pot. Her book is a guest book, signed by thousands, and every signature has a story written beside it.
+Kindle wears the colors of the order under a patchwork shawl, each patch given by a different community she has joined together. She carries a small lantern and a large cooking pot. Her book is a guest book, signed by thousands, and every signature has a story written beside it.
 
 ## Narrative Function
 
