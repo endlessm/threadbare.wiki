@@ -52,7 +52,7 @@ Some of the scattered stones carry older marks than the ReedKin's own. Rune's wa
 
 The InkWell was the last swamp the ReedKin settled, and the only one they never left.
 
-At first it must have looked like any other: thick with tall, hollow reeds, and good for a long stay. But the water of the InkWell was not water. It was ink, black and blue and every colour at once, rising from a Well whose bottom no one has ever found. For a people who had always moved on when a swamp ran dry, here at last was a resource that never would.
+At first it must have looked like any other: thick with tall, hollow reeds, and good for a long stay. But the water of the InkWell was not water. It was ink, black and blue and every color at once, rising from a Well whose bottom no one has ever found. For a people who had always moved on when a swamp ran dry, here at last was a resource that never would.
 
 So the ReedKin stayed. Some say they were drawn deeper into the swamp by the Tangled Temple, which was already old when they arrived. Either way, they came to make a sanctuary, not a city: a place where anyone who wished to set down a thought could come, cut a reed, dip it, and be left in peace. They built low stone houses thatched with reed, and around the Well they raised the greatest ring of standing stones they had ever made.
 
@@ -62,7 +62,7 @@ The reeds of the InkWell gave the ReedKin their first pens, and some say their f
 
 ## From Chisel to Quill
 
-At the InkWell, the ReedKin realised that their reeds could do more than roof a house or float a boat. Cut at an angle and dipped in the Well, a hollow reed would carry ink. It was the first quill, and with it came the first writing in *Threadbare*. Everything before had been carved.
+At the InkWell, the ReedKin realized that their reeds could do more than roof a house or float a boat. Cut at an angle and dipped in the Well, a hollow reed would carry ink. It was the first quill, and with it came the first writing in *Threadbare*. Everything before had been carved.
 
 They began with the stones. The ReedKin carved their notches as they always had, then filled them with ink, so that the stitch-script stood out black against the rock. They painted the faces of the stones with new marks of every kind: needles and spools, thimbles and shears, crescents and discs, and a long-snouted swamp beast that no one has ever seen alive. The meanings of these glyphs have long been lost. It was on these stones that the first words in *Threadbare* were ever written.
 
@@ -97,7 +97,7 @@ It was a small thing, and it changed everything. Stone and walls could not trave
 
 The ReedKin filled the stones, then the walls of their houses, and then there was nowhere left to write. For the first time, it was not the reeds that ran out, but the room. So their children did something no ReedKin had done before. Instead of moving on together to find a new home, they went out, taking the ink into the world so that everyone else could write too. In doing so, they became the InkKeepers.
 
-No one in *Threadbare* today is ReedKin, and no one can say when the last Threadling called themselves by that name. The ReedKin did not end in a single moment. Their way of life faded slowly, as ways of life do. Each generation spent a little more time carrying ink to far-off places, and a little less by the stones. The InkKeepers built their Keeps out along the waterways and across the world, and fewer and fewer made their home at the heart of the InkWell. The old ways of the ReedKin, settling where the reeds grew, carving slowly, and moving on together, were practised less and less, until the name itself fell out of use. Children who grew up bottling ink called themselves InkKeepers, and in time, there was no one left who called themselves anything else.
+No one in *Threadbare* today is ReedKin, and no one can say when the last Threadling called themselves by that name. The ReedKin did not end in a single moment. Their way of life faded slowly, as ways of life do. Each generation spent a little more time carrying ink to far-off places, and a little less by the stones. The InkKeepers built their Keeps out along the waterways and across the world, and fewer and fewer made their home at the heart of the InkWell. The old ways of the ReedKin, settling where the reeds grew, carving slowly, and moving on together, were practiced less and less, until the name itself fell out of use. Children who grew up bottling ink called themselves InkKeepers, and in time, there was no one left who called themselves anything else.
 
 Ink, and the new ways of using it, had carried the InkKeepers forward. Something of the old ReedKin way was left behind.
 
@@ -107,9 +107,9 @@ Ink, and the new ways of using it, had carried the InkKeepers forward. Something
 
 The heart of the InkWell is no longer a place of living. It is a place of working.
 
-The old ReedKin houses still stand inside the ring of stones, but as ruins now. Their reed roofs are long gone, and green has crept over their walls, moss in the corners and vines across the doorways. Beneath the green, the ink is still there: lists, lullabies, recipes, arguments, names. Travellers still make the journey to see them, and to stand among the stones.
+The old ReedKin houses still stand inside the ring of stones, but as ruins now. Their reed roofs are long gone, and green has crept over their walls, moss in the corners and vines across the doorways. Beneath the green, the ink is still there: lists, lullabies, recipes, arguments, names. Travelers still make the journey to see them, and to stand among the stones.
 
-But the Well itself has never stopped working. It is still the source of all ink in *Threadbare*, and every day InkKeepers pole out through the mist to draw from it, filling barrels and bottles to carry back to the Keeps, and from the Keeps out to every corner of the world. They work quietly. At the Well, and among the stones, no one raises their voice, in honour of the ReedKin who once lived there. *By the stones, they whisper. At the Keep, they roar.*
+But the Well itself has never stopped working. It is still the source of all ink in *Threadbare*, and every day InkKeepers pole out through the mist to draw from it, filling barrels and bottles to carry back to the Keeps, and from the Keeps out to every corner of the world. They work quietly. At the Well, and among the stones, no one raises their voice, in honor of the ReedKin who once lived there. *By the stones, they whisper. At the Keep, they roar.*
 
 ---
 
@@ -140,7 +140,7 @@ Much of what the InkKeepers do, they do because the ReedKin did it first.
 - **The first reed.** Every apprentice begins at the Well, in silence, cutting their first reed from the same beds the ReedKin once cut.
 - **The first line.** Young writers across *Threadbare* still travel to the InkWell before beginning any serious work. The walls of the old houses have long been full, so they do as Rune once did, and write a single line on a pressed leaf or a scrap of cloth to carry home.
 - **The quiet at the stones.** No one raises their voice at the Well or among the stones.
-- **The unlabelled bottle.** The first bottle drawn from every new spring goes out unlabelled, in honour of the Unsigned.
+- **The unlabeled bottle.** The first bottle drawn from every new spring goes out unlabeled, in honor of the Unsigned.
 - **The punt routes.** The small reed boats that carry InkKeepers to and from the Well are the descendants of the ReedKin's canal boats.
 
 ---
