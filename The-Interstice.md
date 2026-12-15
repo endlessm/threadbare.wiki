@@ -10,7 +10,7 @@
 
 The Interstice is the name Threadlings give to the gaps in the fabric of the Great Weave: the small, empty spaces between every thread. Every cloth has them. They are essential to the make-up of the world, for without them no cloth could breathe, bend, stretch or move. In the middle of all the world's noise, they are little havens of quiet.
 
-The Interstice is the opposite of the surface of the world. Where the surface is light, colour, story and noise, the Interstice is dark, still and silent.
+The Interstice is the opposite of the surface of the world. Where the surface is light, color, story and noise, the Interstice is dark, still and silent.
 
 ## The Nothing Beneath the Weave
 
