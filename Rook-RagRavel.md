@@ -23,21 +23,21 @@ Both of them are Rook. He simply keeps one for the audience, and one for the fam
 
 ## His Tattered Majesty
 
-Rook is tall, broad and loose-limbed, with a slight limp from a fall off the high wire many years ago. He lets everyone believe it is a far better story than it is. His grey sideburns are enormous, his jaw is permanently unshaven, and his eyes are always moving, the quick sideways glance of a Threadling who clocks every exit, every pocket and every face in a room before he has finished saying hello.
+Rook is tall, broad and loose-limbed, with a slight limp from a fall off the high wire many years ago. He lets everyone believe it is a far better story than it is. His gray sideburns are enormous, his jaw is permanently unshaven, and his eyes are always moving, the quick sideways glance of a Threadling who clocks every exit, every pocket and every face in a room before he has finished saying hello.
 
-He has been torn, frayed and mended so many times that there is more patch than original left. The seams show on his knuckles, along his jaw and across the back of one hand, neat rows of stitching in a dozen different threads. Threadlings who try to unpick him find it cannot be done. Rook does not stay unravelled. He simply mends, and carries on. The KnitWitches say he has more of Ever's endurance in him than anyone they have met outside the Elders, and that he would scowl at them for saying so.
+He has been torn, frayed and mended so many times that there is more patch than original left. The seams show on his knuckles, along his jaw and across the back of one hand, neat rows of stitching in a dozen different threads. Threadlings who try to unpick him find it cannot be done. Rook does not stay unraveled. He simply mends, and carries on. The KnitWitches say he has more of Ever's endurance in him than anyone they have met outside the Elders, and that he would scowl at them for saying so.
 
 His coat is a ringmaster's tailcoat that has been patched so often that none of the first cloth remains. Every patch was cut from the costume of a performer he took in. His top hat is battered, re-stitched and never, under any circumstances, to be touched. Sewn around its brim is a small crown made of scraps: a strip of sequinned silk, a frayed ribbon, a square of velvet, a knot of plain brown string. Nobody gave Rook that crown. The Tattered Troupe made it for him, one scrap each, and he has worn it every day since.
 
 ## The Rag King of the Playa
 
-The Performance Playa is the most magnificent sight in *Threadbare*. It is not one show but a whole city of them: gilded theatres and opera houses, puppet stages and shadow screens, dance pavilions, variety halls, storytelling hearths, open-air amphitheatres, and a mile of street performers, with the great big top of the Canopy of Curiosity at its heart. Theatres rise out of the dunes like palaces. Chandeliers blaze over velvet seating for a thousand. Silk banners the length of streets snap in the desert wind, fountains dance in time to the band, and every night the whole Playa reinvents itself, with new tents, new stages and new shows, in If's honour.
+The Performance Playa is the most magnificent sight in *Threadbare*. It is not one show but a whole city of them: gilded theaters and opera houses, puppet stages and shadow screens, dance pavilions, variety halls, storytelling hearths, open-air amphitheaters, and a mile of street performers, with the great big top of the Canopy of Curiosity at its heart. Theaters rise out of the dunes like palaces. Chandeliers blaze over velvet seating for a thousand. Silk banners the length of streets snap in the desert wind, fountains dance in time to the band, and every night the whole Playa reinvents itself, with new tents, new stages and new shows, in If's honor.
 
 Up close, it is almost entirely made of rubbish.
 
-The velvet is old theatre curtains, turned inside out. The gold is button thread, painstakingly re-wound. The chandeliers are lost buttons, spoons and broken spectacles, strung on fishing line and lit from behind. The grand arches are scaffolding wrapped in the outgrown coats of half of Frays End. None of it should work. All of it does, because every night, Rook RagRavel and his ragtag crew of castoffs pull off the impossible, and hold it together until the last bow.
+The velvet is old theater curtains, turned inside out. The gold is button thread, painstakingly re-wound. The chandeliers are lost buttons, spoons and broken spectacles, strung on fishing line and lit from behind. The grand arches are scaffolding wrapped in the outgrown coats of half of Frays End. None of it should work. All of it does, because every night, Rook RagRavel and his ragtag crew of castoffs pull off the impossible, and hold it together until the last bow.
 
-Nobody decides what the Playa will be each night. The Playa decides for itself, drawing its acts from whichever stories most need telling. What Rook decides is that it will be ready. When a theatre appears overnight the size of a cathedral, it is the Tattered Troupe who hang its curtains and rig its lights. When three troupes arrive from three different centuries wanting the same stage at the same hour, it is Rook who talks all three of them into sharing it, and convinces each that it was their idea. When the lamps fail, the rain comes, or the Void creeps a little too close to the edge of the sand, it is Rook who steps into the light, lifts his hat, and keeps the audience from ever noticing.
+Nobody decides what the Playa will be each night. The Playa decides for itself, drawing its acts from whichever stories most need telling. What Rook decides is that it will be ready. When a theater appears overnight the size of a cathedral, it is the Tattered Troupe who hang its curtains and rig its lights. When three troupes arrive from three different centuries wanting the same stage at the same hour, it is Rook who talks all three of them into sharing it, and convinces each that it was their idea. When the lamps fail, the rain comes, or the Void creeps a little too close to the edge of the sand, it is Rook who steps into the light, lifts his hat, and keeps the audience from ever noticing.
 
 > *"The Playa dreams it. We build it. And nobody in those seats ever needs to know it's held up with string."* <br>
 -- Rook RagRavel, to a new member of the Tattered Troupe
@@ -119,17 +119,17 @@ Rook has given a stage to every castoff who has found their way to the Playa, ev
 
 ## Narrative Function
 
-- **The impresario of the Performance Playa.** Rook runs the whole Playa: every theatre, stage and venue, its crew, and its nightly impossible spectacle. The Playa still chooses its own shows. Rook makes them happen. He is ringmaster only in the Canopy of Curiosity. Everywhere else, he is the showman behind the curtain, making sure every troupe's show goes on.
+- **The impresario of the Performance Playa.** Rook runs the whole Playa: every theater, stage and venue, its crew, and its nightly impossible spectacle. The Playa still chooses its own shows. Rook makes them happen. He is ringmaster only in the Canopy of Curiosity. Everywhere else, he is the showman behind the curtain, making sure every troupe's show goes on.
 - **A host of the StoryQuests.** The StoryQuests are kept by Muse at the EverLasting Library in Frays End, and many are also performed at the Canopy of Curiosity. There, Rook calls "Ever Onward", the curtain opens, and the StoryWeaver is carried into another story's world. See [[The Canopy of Curiosity]].
 - **An ally, never a villain.** Rook is a rogue with a code and a soft heart. He bends rules and runs cons, but always for his people and against those who would unpick them. He should never be written as a threat to the StoryWeaver.
 - **An ally in the main plot.** In the arc for the Never Loom, guided by [[Vigil]], Rook's great show in [[The Canopy of Curiosity]] is broken up by Storyvores. In **The Show Must Go On**, he gives the StoryWeaver [[WhipStitch]], his ringmaster's whip of pure Spirit thread, to drive them off, and once the audience is safely back inside, a map to [[The Lost Library]], where his people have watched the Obscurists' caravans vanish into the deep desert. He is a natural presence at the LoomLight Festival in the finale.
-- **Voice.** Two registers. In the ring: warm, grand and playful, with a showman's patter. Backstage: short, gruff and kind. His humour is gentle and character-driven, in line with the [[Narrative Style Guide]], and never sarcastic or cruel.
+- **Voice.** Two registers. In the ring: warm, grand and playful, with a showman's patter. Backstage: short, gruff and kind. His humor is gentle and character-driven, in line with the [[Narrative Style Guide]], and never sarcastic or cruel.
 
 ## Notes for Contributors
 
 - **No violence.** Rook wins with wit, misdirection and nerve, never with his fists. His cons are harmless, funny and aimed upward.
 - **Opulence from scraps.** The Playa should always look breathtaking from the seats, and always be patched, strung and improvised behind the scenes. That contrast is the heart of Rook.
-- **Avoid cultural stereotypes.** Rook and the Tattered Troupe are not coded as any real-world travelling people. There are no wagons, fortune-tellers or other stock "circus folk" tropes.
+- **Avoid cultural stereotypes.** Rook and the Tattered Troupe are not coded as any real-world traveling people. There are no wagons, fortune-tellers or other stock "circus folk" tropes.
 - **Castoffs are people, not stories.** "Castoff" describes the performers and crew Rook has taken in because they needed a new home, for whatever reason. It is never used for the StoryQuests, or for the cultures they come from. All stories and cultures deserve to be heard.
 
 ## Connections
@@ -141,5 +141,5 @@ Rook has given a stage to every castoff who has found their way to the Playa, ev
 - [[Muse]] - old friend and front-row regular
 - [[Ruby RagRuffle]] - his most persistent chronicler
 - [[Ever]] - "Ever Onward"
-- [[The Obscurists]] - his favourite marks
+- [[The Obscurists]] - his favorite marks
 - [[StoryQuests]] - many are performed in the Canopy
