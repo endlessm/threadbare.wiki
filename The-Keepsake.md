@@ -33,7 +33,7 @@ The StoryWeaver opens the village by restoring its name, retelling the stories o
 
 The Keepsake rises from the middle of the village square to the roof of the cavern, built of old mine stone and braced with timber, like the pit-props of the tunnels below. Mine-cart rails run in at its foot, and the winding gear that once lowered the Delvers' cages still hangs rusted to its side. Its stairs have fallen away in places, its floors are cracked open, and the old Glims on every landing have long gone out.
 
-At the top is the watch room, open to the cavern on every side. The great lantern stands at its centre, dark and crusted with the dust of the Mines. The bell hangs above it. Around the gallery hang smaller Glims, where the keepers once trimmed and lit the lights. The None Loom stands among them, thick with nesting moths.
+At the top is the watch room, open to the cavern on every side. The great lantern stands at its center, dark and crusted with the dust of the Mines. The bell hangs above it. Around the gallery hang smaller Glims, where the keepers once trimmed and lit the lights. The None Loom stands among them, thick with nesting moths.
 
 The StoryWeaver climbs it floor by floor, relighting the Glims on each landing to sneak past, or fight, the moths nesting on the broken stairs. Every floor relit sends a little more light out into the village. The layout of each floor is still in development.
 
@@ -100,7 +100,7 @@ The Keepsake ends the arc for the None Loom in Act Two of the [[Threadbare Plot]
 - **Light is hope.** Every challenge in the Keepsake should turn on light and dark: what can be seen, what is drawn to it, and how long it lasts.
 - **Two tools.** Light gathers the moths, and the bell scatters them. The best puzzles and battles ask the StoryWeaver to use both.
 - **A working tower, forgotten.** The Keepsake was built for the Mines. Keep it in the language of the Delvers: pit-props, cages, rails, lamps and shift bells.
-- **Every moth has a counter.** New moth kinds need a colour, a behaviour, and a way that light or the bell drives them off.
+- **Every moth has a counter.** New moth kinds need a color, a behavior, and a way that light or the bell drives them off.
 - **Remembering is the victory.** The Keepsake is won by relighting the light that brought the Delvers home, not by force. Moths are driven off, never harmed. See [[Content Guidelines]].
 
 ---
