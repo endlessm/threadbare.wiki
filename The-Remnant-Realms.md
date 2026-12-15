@@ -11,7 +11,7 @@ The Remnant Realms are the remains of a fallen city, older than any record in *T
 | **Core Thread** | Memory |
 | **Residents** | Bygones, the Unnamed, [[BookWorms]], and now [[MemoryMoths]] |
 | **Notable places** | The Ruined Road, the Schoolhouse Drift, the Last Bench, the Half-Built Citadels, the Deep Seams of [[The Memoir Mines]], the Forgotten Village and [[The Keepsake]] |
-| **Themes** | Lost Civilisations, Memory, Forgetting, Unfinished Stories, Endings |
+| **Themes** | Lost Civilizations, Memory, Forgetting, Unfinished Stories, Endings |
 
 ---
 
@@ -26,7 +26,7 @@ What is left is a city in pieces. Its streets, squares, homes and halls have bro
 - a market stall with its awning still up and its shelves still stocked
 - a table set for supper, a teacup set down mid-sip
 - a child's toy left on a doorstep that leads nowhere
-- a bridge that reaches out towards the next chunk and stops in the air
+- a bridge that reaches out toward the next chunk and stops in the air
 
 Nothing in the city was ever finished. It is not a ruin of things that fell, but the remains of things that were never completed, by a people who did not last long enough to complete them.
 
