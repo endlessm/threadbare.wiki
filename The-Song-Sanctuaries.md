@@ -7,7 +7,7 @@ See also: [The Attuned](https://github.com/endlessm/threadbare/wiki/The-Attuned)
 
 ## A Land of Spirit
 
-The Song Sanctuaries are a lush, harmonising land found on the North Eastern borderlands of Threadbare. A land where every leaf, beast, and breath of wind hums with melody. Here the rivers carry choruses downstream, the grasses trill at the touch of a footstep, and the old tribes still sing their histories into the soil so that the earth itself might remember. It is said that no tale was ever written down in the Sanctuaries, only sung, passed mouth to mouth like a candle from hand to hand. When the Void began to creep through this land, songs faltered into hush, the wind barely dared to whisper, and entire forests went silent forever. The StoryWeaver who walks these lands must listen carefully: every fading note is a story slipping away.
+The Song Sanctuaries are a lush, harmonizing land found on the North Eastern borderlands of Threadbare. A land where every leaf, beast, and breath of wind hums with melody. Here the rivers carry choruses downstream, the grasses trill at the touch of a footstep, and the old tribes still sing their histories into the soil so that the earth itself might remember. It is said that no tale was ever written down in the Sanctuaries, only sung, passed mouth to mouth like a candle from hand to hand. When the Void began to creep through this land, songs faltered into hush, the wind barely dared to whisper, and entire forests went silent forever. The StoryWeaver who walks these lands must listen carefully: every fading note is a story slipping away.
 
 Of the three Core Threads, it is Spirit that runs richest through the Sanctuaries. Not to the exclusion of Memory or Imagination, which thread every region of the world, but in an abundance found nowhere else. Spirit here is the resonance in a held note, the relationship between a SeedSinger and a seed, the reason a crop will grow most abundant near voices it loves. The people of this land are born to feel the Spirit in the Weave, and they spend their lives learning to shape it into sound.
 
@@ -25,7 +25,7 @@ This is the deep expression of Spirit that defines their homeland. The Attuned a
 
 Like all Threadlings, the Attuned move through the five generational stages - Patchling, Stitchling, Yarnling, Threadling, and Weaveling. "Born singing" is a regional grace laid over that universal pattern, not a replacement for it. An Attuned Patchling is a Patchling still; they simply hum in the cradle. An Attuned Weaveling, whose thread has gone deep into the fabric of the Great Weave, is often the keeper of the oldest songs - melodies so ancient that to lose the singer is to lose the tune entire, and to lose the tune is to lose everything the tune remembered.
 
-Beyond their homeland, the Attuned are recognised at once: they are the ones who answer a question with a phrase of melody, who will not sign a thing they have not first sung, and who fall quiet - truly, carefully quiet - only when they fear the Void is near enough to hear.
+Beyond their homeland, the Attuned are recognized at once: they are the ones who answer a question with a phrase of melody, who will not sign a thing they have not first sung, and who fall quiet - truly, carefully quiet - only when they fear the Void is near enough to hear.
 
 ## The Three Callings
 
@@ -42,9 +42,9 @@ The [Order of the Humming Hem](https://github.com/endlessm/threadbare/wiki/The-O
 
 The SongSmiths are the true architects of music among the Attuned. They are the makers who bind Spirit into Song. Where a lesser talent might simply compose or sing what they feel, a SongSmith constructs, shaping raw Spirit into melody with the deliberate craft of a builder raising a house, so that the finished song will stand, and hold.
 
-Spirit runs abundant through the Sanctuaries, but abundance is not the same as form. Loosely bound Spirit is like the resonance of a struck bell, strong at first, then thinning towards silence. Felt, but fleeting. The SongSmith's calling is to give it structure: to take that resonance and bind it into a Song with an everlasting story - a beginning, a middle, and an end, with a hero, a villain, and a happy ever after.
+Spirit runs abundant through the Sanctuaries, but abundance is not the same as form. Loosely bound Spirit is like the resonance of a struck bell, strong at first, then thinning toward silence. Felt, but fleeting. The SongSmith's calling is to give it structure: to take that resonance and bind it into a Song with an everlasting story - a beginning, a middle, and an end, with a hero, a villain, and a happy ever after.
 
-Of course, Spirit, while most abundant, is not the only thread they work with - a SongSmith's work can hold a memory intact for generations, enthral a crowd with imagined delights, or lend a frightened Threadling the spirit to push through any darkness. The SongSmiths are among the finest artists in the world of Threadbare. SongSmiths keep workshops the way other trades keep forges - places of patient, repetitive, exacting labour, vibrant with fragments of half-finished melodies and unclaimed choruses. A single Song may take a SongSmith years to bind properly, tested and unpicked and rebuilt until it rings true to every ear. The great smiths are revered less as performers than as engineers, and their names are attached to their Songs the way a builder's is to a bridge.
+Of course, Spirit, while most abundant, is not the only thread they work with - a SongSmith's work can hold a memory intact for generations, enthral a crowd with imagined delights, or lend a frightened Threadling the spirit to push through any darkness. The SongSmiths are among the finest artists in the world of Threadbare. SongSmiths keep workshops the way other trades keep forges - places of patient, repetitive, exacting labor, vibrant with fragments of half-finished melodies and unclaimed choruses. A single Song may take a SongSmith years to bind properly, tested and unpicked and rebuilt until it rings true to every ear. The great smiths are revered less as performers than as engineers, and their names are attached to their Songs the way a builder's is to a bridge.
 
 The bond between SongSmiths and [SeedSingers](https://github.com/endlessm/threadbare/wiki/SeedSingers) is especially close: a SeedSinger's harvest is only ever as strong as the Song they are given to grow it with, and many a smith and singer work as lifelong pairs - one to build the melody, one to sing it into life.
 
@@ -53,7 +53,7 @@ The bond between SongSmiths and [SeedSingers](https://github.com/endlessm/thread
 > "Anyone can bury a seed. SeedSingers sing seeds gently into the soil and ask them what they would like to become." <br >
 --  Fi FurrowVerse - SeedSinger - To a visiting group of Frays End Yarnlings on a school trip
 
-The SeedSingers are the agriculturalists of the Attuned. Growers who raise plants, trees, foods, and medicines from the earth using nothing but sound, music, and voice. In their famed terraced song-gardens, nothing is dug, forced, or fertilised in the ordinary way. It is sung into being, coaxed upward, note by note, until the living thing answers the chorus and grows.
+The SeedSingers are the agriculturalists of the Attuned. Growers who raise plants, trees, foods, and medicines from the earth using nothing but sound, music, and voice. In their famed terraced song-gardens, nothing is dug, forced, or fertilized in the ordinary way. It is sung into being, coaxed upward, note by note, until the living thing answers the chorus and grows.
 
 **SongSeeds**
 
@@ -87,7 +87,7 @@ The Order of the Humming Hem is a hallowed order of the Attuned that keeps to th
 
 ## The Hem of the World
 
-The Weave, like any cloth, has an edge - and it is at the edge that a garment first comes apart. The world's frontier peoples have long known this frayed border by its fabric name: the Imagine Isles are said to drift on the Tattered Hem, where the Sea of Sagas frays into the Void. The Order takes both its name and its purpose from that same seam. They are the ones who tend the hem: who walk to the exact line where the world begins to unravel, and there do the one thing that slows the unravelling - they keep it in sound.
+The Weave, like any cloth, has an edge - and it is at the edge that a garment first comes apart. The world's frontier peoples have long known this frayed border by its fabric name: the Imagine Isles are said to drift on the Tattered Hem, where the Sea of Sagas frays into the Void. The Order takes both its name and its purpose from that same seam. They are the ones who tend the hem: who walk to the exact line where the world begins to unravel, and there do the one thing that slows the unraveling - they keep it in sound.
 
 For a hem monk, silence is not peace. Silence is the shape the world takes just before it is forgotten. So they hum - a low, continuous, deliberate tone, kept unbroken for as long as breath and relief allow - carrying rhythm into places where rhythm is failing, and keeping a fraying edge singing so that it does not fall still and slip away.
 
@@ -95,7 +95,7 @@ For a hem monk, silence is not peace. Silence is the shape the world takes just 
 
 The Order's discipline is one of motion and pulse. Its monks speak of running through the threads - moving along the lengthwise lines of the Weave to reach a failing edge before the hush sets in, arriving with a steadied breath and a held note. Their practice is built on heartbeat, footfall, and the long-carried tone: the rhythms of a living body set against the stillness the Void brings. Theirs is a walking, running, breathing devotion, never a still one.
 
-It is in this work that the Order harvests and harmonises Spirit. At the verges, where the fabric is thinnest, Spirit gathers loose and unclaimed, shaken free of the forms that once held it. A hem monk gathers it, harvests it, and sings it back into harmony, weaving the freed Spirit into their humming so that what the Void has loosened is, note by note, bound back into the world. To harvest is to catch what is coming undone. To harmonise is to make it part of the song again.
+It is in this work that the Order harvests and harmonizes Spirit. At the verges, where the fabric is thinnest, Spirit gathers loose and unclaimed, shaken free of the forms that once held it. A hem monk gathers it, harvests it, and sings it back into harmony, weaving the freed Spirit into their humming so that what the Void has loosened is, note by note, bound back into the world. To harvest is to catch what is coming undone. To harmonize is to make it part of the song again.
 
 **The Hum at the Edge**
 
