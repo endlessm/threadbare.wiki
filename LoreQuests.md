@@ -1,4 +1,4 @@
-LoreQuests are the main narrative of Threadbare. LoreQuests are crafted by the Threadbare development team and form the canonical heart of the world. LoreQuests form the core canon story of the StoryWeaver's journey through the unravelling world. While LoreQuests are created and maintained by the core team, anyone is welcome to offer a contribution that could become a part of the Lore of Threadbare.
+LoreQuests are the main narrative of Threadbare. LoreQuests are crafted by the Threadbare development team and form the canonical heart of the world. LoreQuests form the core canon story of the StoryWeaver's journey through the unraveling world. While LoreQuests are created and maintained by the core team, anyone is welcome to offer a contribution that could become a part of the Lore of Threadbare.
 
 ---
 
