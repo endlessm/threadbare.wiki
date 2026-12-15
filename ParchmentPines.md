@@ -14,7 +14,7 @@ ParchmentPines are the wandering trees of [[The Mythical Meadows]]. A grove that
 
 ## Appearance
 
-ParchmentPines are tall and pale, and their bark peels away in thin, cream-coloured sheets of parchment. Now and then a sheet comes away with a word or two already written on it, though no one has ever seen who wrote them.
+ParchmentPines are tall and pale, and their bark peels away in thin, cream-colored sheets of parchment. Now and then a sheet comes away with a word or two already written on it, though no one has ever seen who wrote them.
 
 ## Gathering the Parchment
 
