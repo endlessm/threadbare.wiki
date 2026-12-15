@@ -14,9 +14,9 @@ Jump straight to a section:
 | Section | Jump to |
 | --- | --- |
 | **The brand** | [Brand essence](#brand-essence) · [The five brand themes](#the-five-brand-themes) · [Typography](#typography) · [Image styles](#image-styles) · [Voice](#voice) · [*Threadbare* and Endless Access](#threadbare-and-endless-access) |
-| **[Logos](#logo)** | [The logo](#logo) · [Logo colourways](#logo-colourways) · [Logo animation](#logo-animation) |
-| **[Colour](#colour)** | [Primary colour](#primary-colour-confirmed) · [Logo colourway colours](#logo-colourway-colours) · [Core palette](#core-palette-from-the-logo) · [The Core Threads](#the-core-threads) · [Loom Colourways](#loom-colourways) |
-| **[Characters](#character-and-creature-colours)** | [The StoryWeaver](#the-storyweaver) · [Elders](#elders) · [KnitWitches](#knitwitches) · [Moss MothBane](#moss-mothbane) · [The Musician](#the-musician) · [Bree ButtonBoon](#bree-buttonboon) · [The Frays End cat](#the-frays-end-cat) |
+| **[Logos](#logo)** | [The logo](#logo) · [Logo colorways](#logo-colorways) · [Logo animation](#logo-animation) |
+| **[Color](#color)** | [Primary color](#primary-color-confirmed) · [Logo colorway colors](#logo-colorway-colors) · [Core palette](#core-palette-from-the-logo) · [The Core Threads](#the-core-threads) · [Loom Colorways](#loom-colorways) |
+| **[Characters](#character-and-creature-colors)** | [The StoryWeaver](#the-storyweaver) · [Elders](#elders) · [KnitWitches](#knitwitches) · [Moss MothBane](#moss-mothbane) · [The Musician](#the-musician) · [Bree ButtonBoon](#bree-buttonboon) · [The Frays End cat](#the-frays-end-cat) |
 | **[Enemies](#enemies)** | [Storyvores](#storyvores) · [Storyvores - Lantern](#storyvores---lantern) · [InkDrinkers](#inkdrinkers) · [MemoryMoths](#memorymoths) |
 | **[Creatures](#wildlife)** | [SpindleHops](#spindlehops) · [WonderWings](#wonderwings) · [CapyCorn](#capycorn) · [BobbleBleats](#bobblebleats) |
 | **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [Naming region tile sets](#naming-region-tile-sets) |
@@ -35,12 +35,12 @@ Any asset, post or screen should show at least two of these at a glance.
 | **Well-loved, not brand-new** | Worn edges, fuzz, loose ends and visible repairs are beautiful. Threadbare means loved, not broken. | Fuzzy outlines, darns and patches, a loose thread trailing off a shape | Glossy, slick, perfectly clean surfaces |
 | **Everything is fabric** | Land, water, trees, creatures and UI are made of cloth, yarn and haberdashery. | Knitted grounds, patchwork trees, cloth-swatch buttons, stitched seams | Materials with no fabric twist (chrome, glass, bare stone) |
 | **The thread connects** | One continuous thread ties things together, as in the logo's wordmark. | A single line that leads the eye, joins panels or spells words | Scattered layouts with nothing linking them |
-| **Cosy light against the nothing** | Warm, busy, handmade places hold back the cold, empty Void. Hope is the point. | Warm colours in front, starry Void gaps with stitched edges at the frame | Horror, gore, or the Void shown as a monster with intent |
+| **Cozy light against the nothing** | Warm, busy, handmade places hold back the cold, empty Void. Hope is the point. | Warm colors in front, starry Void gaps with stitched edges at the frame | Horror, gore, or the Void shown as a monster with intent |
 | **Made by many hands** | *Threadbare* is built in the open with its community, like a quilt with many makers. | Contributor credits, learner StoryQuests, "add your stitch" invitations | Presenting the game as a finished, closed product |
 
 ## Logo
 
-The logo is a worn spool of thread pierced by a needle, with the word *threadbare* written in one continuous thread. Use the files in [`assets/first_party/logo`](https://github.com/endlessm/threadbare/tree/main/assets/first_party/logo). Never redraw, recolour or retype them.
+The logo is a worn spool of thread pierced by a needle, with the word *threadbare* written in one continuous thread. Use the files in [`assets/first_party/logo`](https://github.com/endlessm/threadbare/tree/main/assets/first_party/logo). Never redraw, recolor or retype them.
 
 | Version | File | Use it for |
 | --- | --- | --- |
@@ -52,13 +52,13 @@ The logo is a worn spool of thread pierced by a needle, with the word *threadbar
 
 ![Threadbare logo](https://github.com/endlessm/threadbare/raw/main/assets/first_party/logo/threadbare-logo.png)
 
-### Logo colourways
+### Logo colorways
 
-The logo comes in five colourways. Only the spool flanges change; the thread, needle and outline stay the same in every one. **Blue is the primary logo** and uses Spool Teal `#217D94`. Use another colourway only when there is a reason: to give each item in a set its own colour, to match one of the Loom Colourways, or to stand out against a background the blue would sink into.
+The logo comes in five colorways. Only the spool flanges change; the thread, needle and outline stay the same in every one. **Blue is the primary logo** and uses Spool Teal `#217D94`. Use another colorway only when there is a reason: to give each item in a set its own color, to match one of the Loom Colorways, or to stand out against a background the blue would sink into.
 
-![Logo colourways brand card: the five colourways and their spool colours](https://github.com/user-attachments/assets/ed18b380-c392-4a83-9e9a-df157202374a)
+![Logo colorways brand card: the five colorways and their spool colors](https://github.com/user-attachments/assets/ed18b380-c392-4a83-9e9a-df157202374a)
 
-| Colourway | Spool colour | Full logo | Thread and text | Thread with TB | Thread, large | Thread, small |
+| Colorway | Spool color | Full logo | Thread and text | Thread with TB | Thread, large | Thread, small |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Blue (primary)** | `#217D94` | [PNG](https://github.com/endlessm/threadbare/raw/main/assets/first_party/logo/threadbare-logo.png) | [PNG](https://github.com/endlessm/threadbare/raw/main/assets/first_party/logo/thread-beside-text.png) | [PNG](https://github.com/endlessm/threadbare/raw/main/assets/first_party/logo/thread-256-tb.png) | [PNG](https://github.com/endlessm/threadbare/raw/main/assets/first_party/logo/thread-512-needle.png) | [PNG](https://github.com/endlessm/threadbare/raw/main/assets/first_party/logo/thread-256-needle.png) |
 | Purple | `#7C65DD` | [PNG](https://github.com/user-attachments/assets/fb851e3d-dd2a-4ba5-82ec-420491c0d812) | [PNG](https://github.com/user-attachments/assets/86fefc19-bc04-4914-a887-b9ae2842000d) | [PNG](https://github.com/user-attachments/assets/f774cb3a-8009-4218-ac84-30f74dd518b0) | [PNG](https://github.com/user-attachments/assets/27d1ebf1-6633-4560-b146-ee1221924755) | [PNG](https://github.com/user-attachments/assets/27601a5b-d104-4fa3-ab0f-edf167b1053a) |
@@ -66,30 +66,30 @@ The logo comes in five colourways. Only the spool flanges change; the thread, ne
 | Red | `#E54B4B` | [PNG](https://github.com/user-attachments/assets/440c2947-061b-4fcd-8d85-00ff240d0a65) | [PNG](https://github.com/user-attachments/assets/c69604eb-a9e1-48ce-bdec-32c0ca34db75) | [PNG](https://github.com/user-attachments/assets/e91b6b93-f8a3-48e8-96af-903b92a95f98) | [PNG](https://github.com/user-attachments/assets/baa84e2e-7f4c-46b6-8e4e-6bd8edc49278) | [PNG](https://github.com/user-attachments/assets/8d2e5340-2e4b-4463-9ad8-e2f61d896a53) |
 | Yellow | `#F7DF6A` | [PNG](https://github.com/user-attachments/assets/c860501f-a3a8-4f81-b624-c8ebb1191b4d) | [PNG](https://github.com/user-attachments/assets/9e11e8e8-6577-4286-bf46-dade6d4aed41) | [PNG](https://github.com/user-attachments/assets/5673175e-34e9-42ff-b1c2-494f46022bb3) | [PNG](https://github.com/user-attachments/assets/ad3c6e53-3c56-4b59-9318-028d984836f1) | [PNG](https://github.com/user-attachments/assets/34e9cd59-0b87-44d1-93eb-7657a67cb550) |
 
-The blue files live in the game repo ([`assets/first_party/logo`](https://github.com/endlessm/threadbare/tree/main/assets/first_party/logo)). The other four colourways are attached to this page; click a link to download the PNG.
+The blue files live in the game repo ([`assets/first_party/logo`](https://github.com/endlessm/threadbare/tree/main/assets/first_party/logo)). The other four colorways are attached to this page; click a link to download the PNG.
 
-![Logo lock-ups brand card: all five lock-ups in all five colourways](https://github.com/user-attachments/assets/cc8c5f3f-ce14-420d-a5ad-29edfd463209)
+![Logo lock-ups brand card: all five lock-ups in all five colorways](https://github.com/user-attachments/assets/cc8c5f3f-ce14-420d-a5ad-29edfd463209)
 
 **Rules**
 
 - **Clear space:** keep at least the height of one spool flange clear on every side.
 - **Minimum size:** full logo 240 px wide on screen (40 mm in print). Below that, use the spool and needle alone, at no less than 32 px.
-- **Backgrounds:** light cream, knitted yellow or a dark grey all work, because the logo carries its own outline. Do not place it straight onto a busy game scene; put it on a knitted panel instead.
-- **Pixel edges:** scale by whole numbers (2x, 3x) with nearest-neighbour scaling, so the pixels stay crisp.
-- **Use only the five colourways.** Do not make new ones or recolour the spool by hand.
-- **Do not** stretch, rotate, recolour the thread, add shadows or glows, swap the wordmark for a font, or separate the needle from the spool.
+- **Backgrounds:** light cream, knitted yellow or a dark gray all work, because the logo carries its own outline. Do not place it straight onto a busy game scene; put it on a knitted panel instead.
+- **Pixel edges:** scale by whole numbers (2x, 3x) with nearest-neighbor scaling, so the pixels stay crisp.
+- **Use only the five colorways.** Do not make new ones or recolor the spool by hand.
+- **Do not** stretch, rotate, recolor the thread, add shadows or glows, swap the wordmark for a font, or separate the needle from the spool.
 
 ### Logo animation
 
 The logo animates on the title screen: the thread winds onto the spool and the needle stitches the wordmark. It is a sprite sheet, `assets/first_party/logo/threadbare-logo-animation.png` (with its Aseprite source, `threadbare-logo-animation.aseprite`), played by `scenes/menus/title/components/logos/threadbare_logo_animation.tres`: 18 frames of 768 x 768 at 10 frames a second, with the last frame held for half a second, played once. The GIFs here loop so it can be watched.
 
-![The Threadbare logo animation in all five logo colourways](https://github.com/user-attachments/assets/a16bc1da-3a79-40b0-9bc3-2f1ee8d21f4b)
+![The Threadbare logo animation in all five logo colorways](https://github.com/user-attachments/assets/a16bc1da-3a79-40b0-9bc3-2f1ee8d21f4b)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/a16bc1da-3a79-40b0-9bc3-2f1ee8d21f4b)
 
-Only Blue is in the game. The other four colourways are made from it by swapping the four spool flange colours exactly as in the logo files (see [Logo colourway colours](#logo-colourway-colours)); Needle Teal, the highlight, the thread and the outline are unchanged. They are ready if a colourway logo ever needs to move.
+Only Blue is in the game. The other four colorways are made from it by swapping the four spool flange colors exactly as in the logo files (see [Logo colorway colors](#logo-colorway-colors)); Needle Teal, the highlight, the thread and the outline are unchanged. They are ready if a colorway logo ever needs to move.
 
-| Colourway | Animation (GIF) | Sprite sheet (18 frames, 768 x 768) | Note |
+| Colorway | Animation (GIF) | Sprite sheet (18 frames, 768 x 768) | Note |
 | --- | --- | --- | --- |
 | Blue (primary) | [GIF](https://github.com/user-attachments/assets/a80aa74b-cac9-41dc-b478-31fef16b2971) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/logo/threadbare-logo-animation.png) | Existing sheet, unchanged (`threadbare-logo-animation.png`) |
 | Purple | [GIF](https://github.com/user-attachments/assets/bde14049-e4be-47fd-8250-02f3a27f22b9) | [PNG](https://github.com/user-attachments/assets/8fd4f6f0-650c-4f67-aa09-9840b9445882) | Made from the Blue sheet |
@@ -101,21 +101,21 @@ Only Blue is in the game. The other four colourways are made from it by swapping
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/a80aa74b-cac9-41dc-b478-31fef16b2971)
 
-## Colour
+## Color
 
-### Primary colour (confirmed)
+### Primary color (confirmed)
 
 | Name | Hex | RGB | Use |
 | --- | --- | --- | --- |
-| **Spool Teal** | `#217D94` | 33, 125, 148 | The *Threadbare* brand colour: the mid teal of the spool flanges in the logo. Headers, buttons, key shapes. White text on Spool Teal is readable at body size (4.7:1). |
+| **Spool Teal** | `#217D94` | 33, 125, 148 | The *Threadbare* brand color: the mid teal of the spool flanges in the logo. Headers, buttons, key shapes. White text on Spool Teal is readable at body size (4.7:1). |
 
-![Spool Teal brand card: the primary colour shown in the logo, with the teal family from dark to light](https://github.com/user-attachments/assets/25b45f46-0587-4bd9-b78f-c673f6155f1a)
+![Spool Teal brand card: the primary color shown in the logo, with the teal family from dark to light](https://github.com/user-attachments/assets/25b45f46-0587-4bd9-b78f-c673f6155f1a)
 
-### Logo colourway colours
+### Logo colorway colors
 
-The other four logo colourways each have their own spool colour, the counterpart to Spool Teal. Spool Teal stays the primary colour; use these with their own logo colourway. Only the four spool flange colours change between colourways. Needle Teal `#6EBBBD` and the highlight `#7BF3C7` stay the same in all five.
+The other four logo colorways each have their own spool color, the counterpart to Spool Teal. Spool Teal stays the primary color; use these with their own logo colorway. Only the four spool flange colors change between colorways. Needle Teal `#6EBBBD` and the highlight `#7BF3C7` stay the same in all five.
 
-| Colourway | Spool colour | Deep flange shadow | Flange shade | Flange light | Text on it |
+| Colorway | Spool color | Deep flange shadow | Flange shade | Flange light | Text on it |
 | --- | --- | --- | --- | --- | --- |
 | Blue (primary) | Spool Teal `#217D94` | `#2E4153` | `#325A7A` | `#35A097` | White (4.7:1) |
 | Purple | Spool Purple `#7C65DD` | `#653E6E` | `#6F4DA7` | `#BF7EF1` | White, large text only (4.4:1) |
@@ -123,20 +123,20 @@ The other four logo colourways each have their own spool colour, the counterpart
 | Red | Spool Red `#E54B4B` | `#854D6C` | `#BB455C` | `#FBA984` | Deep Ink, large text only (4.4:1) |
 | Yellow | Spool Yellow `#F7DF6A` | `#927E6C` | `#CCB067` | `#FDFFCB` | Deep Ink (12.7:1) |
 
-![Spool Purple brand card: the purple logo colourway's spool colour and its family](https://github.com/user-attachments/assets/880c37f2-8f76-4b2d-9ebb-3ac247e44a30)
+![Spool Purple brand card: the purple logo colorway's spool color and its family](https://github.com/user-attachments/assets/880c37f2-8f76-4b2d-9ebb-3ac247e44a30)
 
-![Spool Green brand card: the green logo colourway's spool colour and its family](https://github.com/user-attachments/assets/f8645ccc-091e-420a-a4d7-0a40e09dd82b)
+![Spool Green brand card: the green logo colorway's spool color and its family](https://github.com/user-attachments/assets/f8645ccc-091e-420a-a4d7-0a40e09dd82b)
 
-![Spool Red brand card: the red logo colourway's spool colour and its family](https://github.com/user-attachments/assets/6578c578-a303-4e65-8e2a-a623c310d48f)
+![Spool Red brand card: the red logo colorway's spool color and its family](https://github.com/user-attachments/assets/6578c578-a303-4e65-8e2a-a623c310d48f)
 
-![Spool Yellow brand card: the yellow logo colourway's spool colour and its family](https://github.com/user-attachments/assets/4c3e27b1-bc1d-4690-99c7-64662450f756)
+![Spool Yellow brand card: the yellow logo colorway's spool color and its family](https://github.com/user-attachments/assets/4c3e27b1-bc1d-4690-99c7-64662450f756)
 
 
 ### Core palette (from the logo)
 
 | Name | Hex | Use |
 | --- | --- | --- |
-| Deep Ink | `#161C2E` | Outlines (the line colour on every sprite, see the [Visual Style Guide](Visual-Style-Guide)), dark backgrounds, text on light |
+| Deep Ink | `#161C2E` | Outlines (the line color on every sprite, see the [Visual Style Guide](Visual-Style-Guide)), dark backgrounds, text on light |
 | Line Light | `#364356` | Outlines on near-black fills (from the Visual Style Guide) |
 | Needle Teal | `#6EBBBD` | Highlights, links on dark backgrounds |
 | Thread Cream | `#E0D3BD` | Light backgrounds and panels |
@@ -146,15 +146,15 @@ The other four logo colourways each have their own spool colour, the counterpart
 
 ### The Core Threads
 
-Each Core Thread has its own colour. Use these only when you mean that thread, never as decoration. When all three appear together, show them as equal threads in the order Imagination, Memory, Spirit.
+Each Core Thread has its own color. Use these only when you mean that thread, never as decoration. When all three appear together, show them as equal threads in the order Imagination, Memory, Spirit.
 
-| Core Thread | FirstSpun | Colour (light, mid, dark) | Status |
+| Core Thread | FirstSpun | Color (light, mid, dark) | Status |
 | --- | --- | --- | --- |
-| Imagination | If | Yellow: `#EAC20C`, `#A29500`, `#836400` | Canon colour is canary yellow. Final hex to be agreed |
-| Memory | Once | Green: `#A1E517`, `#6FB713`, `#5C890F` | Canon colour is bright moss green. Final hex to be agreed |
-| Spirit | Ever | Red: `#EA3333`, `#A3292C`, `#821D1F` | Canon colour is raspberry red. Final hex to be agreed |
+| Imagination | If | Yellow: `#EAC20C`, `#A29500`, `#836400` | Canon color is canary yellow. Final hex to be agreed |
+| Memory | Once | Green: `#A1E517`, `#6FB713`, `#5C890F` | Canon color is bright moss green. Final hex to be agreed |
+| Spirit | Ever | Red: `#EA3333`, `#A3292C`, `#821D1F` | Canon color is raspberry red. Final hex to be agreed |
 
-The spool icons use the same colours as the threads players collect in the world, so the icon and the thread read as the same thing. Each spool's thread tones take its world thread's light, mid and dark by perceived lightness (CIE L*), with a highlight made from the light and a deep tone made from the dark. The wooden spool is unchanged, and the outline is Deep Ink `#161C2E`, as on the world threads. Tracked in [issue #3085](https://github.com/endlessm/threadbare/issues/3085).
+The spool icons use the same colors as the threads players collect in the world, so the icon and the thread read as the same thing. Each spool's thread tones take its world thread's light, mid and dark by perceived lightness (CIE L*), with a highlight made from the light and a deep tone made from the dark. The wooden spool is unchanged, and the outline is Deep Ink `#161C2E`, as on the world threads. Tracked in [issue #3085](https://github.com/endlessm/threadbare/issues/3085).
 
 ![Core Thread spools matched to the world threads brand card](https://github.com/user-attachments/assets/0847749b-c856-47f4-a72a-d048e3eca220)
 
@@ -172,11 +172,11 @@ The spool icons use the same colours as the threads players collect in the world
 
 Shared by all three: [highlight](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/thread_highlight.png) and [shadow](https://github.com/endlessm/threadbare/blob/main/assets/first_party/collectibles/shadow.png).
 
-### Loom Colourways
+### Loom Colorways
 
-Recolourable assets in the game share the same five colour pairs. The StoryWeaver's shield and the five versions of the Eternal Loom use them exactly (compare the StoryWeaver card under [Character and creature colours](#character-and-creature-colours)). New recolourable assets should use them too.
+Recolorable assets in the game share the same five color pairs. The StoryWeaver's shield and the five versions of the Eternal Loom use them exactly (compare the StoryWeaver card under [Character and creature colors](#character-and-creature-colors)). New recolorable assets should use them too.
 
-| Colourway | Main | Shade |
+| Colorway | Main | Shade |
 | --- | --- | --- |
 | Blue | `#4697AC` | `#485884` |
 | Green | `#43B566` | `#3F7F73` |
@@ -184,15 +184,15 @@ Recolourable assets in the game share the same five colour pairs. The StoryWeave
 | Red | `#E76161` | `#924159` |
 | Yellow | `#E5D550` | `#A5895D` |
 
-![Eternal Loom brand card: the five Loom Colourways](https://github.com/user-attachments/assets/6fd18a2b-d6b9-4bd7-b383-2a430faaafe5)
+![Eternal Loom brand card: the five Loom Colorways](https://github.com/user-attachments/assets/6fd18a2b-d6b9-4bd7-b383-2a430faaafe5)
 
-![The Eternal Loom animation in its five colourways](https://github.com/user-attachments/assets/53d9c2f2-f4e6-43f8-bd0e-50091931de60)
+![The Eternal Loom animation in its five colorways](https://github.com/user-attachments/assets/53d9c2f2-f4e6-43f8-bd0e-50091931de60)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/53d9c2f2-f4e6-43f8-bd0e-50091931de60)
 
-**Sprite sheets.** The Eternal Loom in its five colourways (320 x 256 frames, 12 frames each). Links open the files in the repo (main branch).
+**Sprite sheets.** The Eternal Loom in its five colorways (320 x 256 frames, 12 frames each). Links open the files in the repo (main branch).
 
-| Colourway | Sheet |
+| Colorway | Sheet |
 | --- | --- |
 | Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/eternal_loom/components/eternal_loom_blue.png) |
 | Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/eternal_loom/components/eternal_loom_green.png) |
@@ -200,32 +200,32 @@ Recolourable assets in the game share the same five colour pairs. The StoryWeave
 | Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/eternal_loom/components/eternal_loom_red.png) |
 | Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/eternal_loom/components/eternal_loom_yellow.png) |
 
-## Character and creature colours
+## Character and creature colors
 
-These cards record the colours of every character, enemy and creature in the LoreQuests, measured from the sprite sheets in the repo (main branch, 17 November 2026). Each card shows every colour variant of an asset, its five main colours and their share of the sprite, and the colours all its variants share. Use them when you recolour an asset, make a new variant, or draw a character outside the game.
+These cards record the colors of every character, enemy and creature in the LoreQuests, measured from the sprite sheets in the repo (main branch, 17 November 2026). Each card shows every color variant of an asset, its five main colors and their share of the sprite, and the colors all its variants share. Use them when you recolor an asset, make a new variant, or draw a character outside the game.
 
 Five rules hold across all of them:
 
 - **Deep Ink outlines.** Every sprite is outlined in Deep Ink `#161C2E`. It is left out of the percentages so it does not swamp them.
-- **Three-colour cel shading.** Each shape has a main colour, a light and a shade (see the [Visual Style Guide](Visual-Style-Guide)).
-- **Bright heroes, muted enemies.** The StoryWeaver, allies and wildlife use bright, soft colours. Enemies use dusty, muted mid-tones. Keep this contrast so players can read a scene at a glance.
-- **Paler animals.** Animals (wildlife such as SpindleHops, WonderWings, CapyCorn and BobbleBleats) are 30% paler than regular creatures (characters and enemies). When an animal takes its colours from a creature, such as the InkDrinker colourways, lighten each colour 30% of the way towards white. For each of red, green and blue: new = old + (255 - old) x 0.3. For example, InkDrinker blue `#3691A6` becomes `#72B2C1` on an animal. Outlines (Deep Ink), eyes and fixed details such as the CapyCorn horn are not lightened.
-- **A white animal.** Every animal has a White colourway that matches the original BobbleBleats wool: white `#FFFFFF`, cream `#E8D5BA` and shade `#C9AC9F`. These are already animal colours, so they are not lightened again.
-- **The animal colour standard.** Every animal uses the same 18 colourways, set by BobbleBleats: seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus White, Grey, Brown-Pale and Brown-Dark. See [BobbleBleats, the animal colour standard](#bobblebleats).
+- **Three-color cel shading.** Each shape has a main color, a light and a shade (see the [Visual Style Guide](Visual-Style-Guide)).
+- **Bright heroes, muted enemies.** The StoryWeaver, allies and wildlife use bright, soft colors. Enemies use dusty, muted mid-tones. Keep this contrast so players can read a scene at a glance.
+- **Paler animals.** Animals (wildlife such as SpindleHops, WonderWings, CapyCorn and BobbleBleats) are 30% paler than regular creatures (characters and enemies). When an animal takes its colors from a creature, such as the InkDrinker colorways, lighten each color 30% of the way toward white. For each of red, green and blue: new = old + (255 - old) x 0.3. For example, InkDrinker blue `#3691A6` becomes `#72B2C1` on an animal. Outlines (Deep Ink), eyes and fixed details such as the CapyCorn horn are not lightened.
+- **A white animal.** Every animal has a White colorway that matches the original BobbleBleats wool: white `#FFFFFF`, cream `#E8D5BA` and shade `#C9AC9F`. These are already animal colors, so they are not lightened again.
+- **The animal color standard.** Every animal uses the same 18 colorways, set by BobbleBleats: seven color families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus White, Gray, Brown-Pale and Brown-Dark. See [BobbleBleats, the animal color standard](#bobblebleats).
 
-Townsfolk are not shown. Their bodies and heads are drawn in placeholder colours and recoloured in the engine.
+Townsfolk are not shown. Their bodies and heads are drawn in placeholder colors and recolored in the engine.
 
 ### The StoryWeaver
 
-![The StoryWeaver brand card: five colourways](https://github.com/user-attachments/assets/8fb54ac4-dd7e-4778-a9b8-eb71722b3d26)
+![The StoryWeaver brand card: five colorways](https://github.com/user-attachments/assets/8fb54ac4-dd7e-4778-a9b8-eb71722b3d26)
 
-![The StoryWeaver idle animation, five colourways](https://github.com/user-attachments/assets/18022073-77a1-4003-8409-307f3dd2b309)
+![The StoryWeaver idle animation, five colorways](https://github.com/user-attachments/assets/18022073-77a1-4003-8409-307f3dd2b309)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/18022073-77a1-4003-8409-307f3dd2b309)
 
-**Sprite sheets.** The StoryWeaver in its five colourways. Links open the files in the repo (main branch).
+**Sprite sheets.** The StoryWeaver in its five colorways. Links open the files in the repo (main branch).
 
-| Colourway | Idle | Walk | Attack 1 | Attack 2 | Defeated |
+| Colorway | Idle | Walk | Attack 1 | Attack 2 | Defeated |
 | --- | --- | --- | --- | --- | --- |
 | Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_blue_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_blue_walk.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_blue_attack_01.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_blue_attack_02.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_blue_defeated.png) |
 | Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_green_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_green_walk.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_green_attack_01.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_green_attack_02.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/player/components/storyweaver_green_defeated.png) |
@@ -239,7 +239,7 @@ Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/g
 
 #### Elders
 
-![Elders brand card: two robed Elders and the juggling Elder in seven colourways](https://github.com/user-attachments/assets/dd27c0a8-6bef-4ec6-9a12-fcd918e32641)
+![Elders brand card: two robed Elders and the juggling Elder in seven colorways](https://github.com/user-attachments/assets/dd27c0a8-6bef-4ec6-9a12-fcd918e32641)
 
 ![Elders idle animation, every variant](https://github.com/user-attachments/assets/b7485e67-64f4-4f9a-b305-31bc7af4ad18)
 
@@ -261,21 +261,21 @@ Shared effects: [blow](https://github.com/endlessm/threadbare/blob/main/scenes/g
 
 #### KnitWitches
 
-The KnitWitches use the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). The robe and hat take each colourway's light, main and shade. The scarf and yarn ball take a contrasting colourway from the same tier, with its deepest tone mixed 45% towards Deep Ink. The outline, needles, face, hands and shadow are the same in every colourway. The five original colourways are on the [Brand Archive](Brand-Archive#knitwitches).
+The KnitWitches use the same 18 colorways as the [BobbleBleats animal color standard](#bobblebleats): seven color families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Gray, Brown-Pale and Brown-Dark). The robe and hat take each colorway's light, main and shade. The scarf and yarn ball take a contrasting colorway from the same tier, with its deepest tone mixed 45% toward Deep Ink. The outline, needles, face, hands and shadow are the same in every colorway. The five original colorways are on the [Brand Archive](Brand-Archive#knitwitches).
 
-![KnitWitches in the animal colour standard brand card](https://github.com/user-attachments/assets/973eca09-4993-4fc5-8d59-b5520aa2fb32)
+![KnitWitches in the animal color standard brand card](https://github.com/user-attachments/assets/973eca09-4993-4fc5-8d59-b5520aa2fb32)
 
-![KnitWitches idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/c88dbb4c-15a1-4936-b752-1ce997cedd87)
+![KnitWitches idle animation in the 18 animal color standard colorways](https://github.com/user-attachments/assets/c88dbb4c-15a1-4936-b752-1ce997cedd87)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/c88dbb4c-15a1-4936-b752-1ce997cedd87)
 
-![KnitWitches appear animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/691c96f1-aca3-4ef1-acd0-9363d6aa863d)
+![KnitWitches appear animation in the 18 animal color standard colorways](https://github.com/user-attachments/assets/691c96f1-aca3-4ef1-acd0-9363d6aa863d)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/691c96f1-aca3-4ef1-acd0-9363d6aa863d)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `Knitwitch_Idle.png` (6 frames) and `Knitwitch_Appear.png` (9 frames) sheets, 192 x 192 frames, so it can sit beside them or replace them directly. Every sheet is new; the original five are on the Brand Archive.
 
-| Colourway | Idle (6 frames) | Appear (9 frames) | Yarn |
+| Colorway | Idle (6 frames) | Appear (9 frames) | Yarn |
 | --- | --- | --- | --- |
 | Blue-Pale | [PNG](https://github.com/user-attachments/assets/6d0c4801-4f0d-4015-a2d0-74b133b077ca) | [PNG](https://github.com/user-attachments/assets/bed84964-919b-4565-9140-d4ca0ca89688) | Pink-Pale |
 | Green-Pale | [PNG](https://github.com/user-attachments/assets/3367610b-6d2a-4f1a-955b-19a4e55b305e) | [PNG](https://github.com/user-attachments/assets/c4ff2764-7908-4e9e-aa9f-cedfa0ed30e2) | Orange-Pale |
@@ -292,25 +292,25 @@ The KnitWitches use the same 18 colourways as the [BobbleBleats animal colour st
 | Pink-Dark | [PNG](https://github.com/user-attachments/assets/2f84d29a-64f2-4404-b843-81d6b2bc4ae4) | [PNG](https://github.com/user-attachments/assets/d5bc4c01-9763-4c4e-af4d-664bfa9dbc3c) | Blue-Dark |
 | Purple-Dark | [PNG](https://github.com/user-attachments/assets/5de9d507-1343-44d3-88c1-d02e3ec604b4) | [PNG](https://github.com/user-attachments/assets/ce632ed1-e024-4ed2-8b23-ef1e704e4591) | Yellow-Dark |
 | White | [PNG](https://github.com/user-attachments/assets/11e32611-0399-49d2-bf8b-26f586b7d598) | [PNG](https://github.com/user-attachments/assets/4c48cfd4-9048-4820-b342-cdd8f70568dc) | Blue-Dark |
-| Grey | [PNG](https://github.com/user-attachments/assets/130d5915-c997-4939-a703-be6d0145dc07) | [PNG](https://github.com/user-attachments/assets/68886c9e-a4d6-4065-bf55-4e15143347b5) | Yellow-Dark |
+| Gray | [PNG](https://github.com/user-attachments/assets/130d5915-c997-4939-a703-be6d0145dc07) | [PNG](https://github.com/user-attachments/assets/68886c9e-a4d6-4065-bf55-4e15143347b5) | Yellow-Dark |
 | Brown-Pale | [PNG](https://github.com/user-attachments/assets/9ce9cff5-e5ea-4d3e-b4c6-2bddeb03999c) | [PNG](https://github.com/user-attachments/assets/47adb08d-0bc5-496b-a701-7ebda6dce6c5) | Green-Pale |
 | Brown-Dark | [PNG](https://github.com/user-attachments/assets/c52d2366-94f9-47f1-8e90-d1408400f8a9) | [PNG](https://github.com/user-attachments/assets/76fb7835-322d-401b-a6b5-7c65b9d9f79d) | Green-Dark |
 
 ##### KnitWitches without the knitting
 
-A variant of the KnitWitches with the needles, scarf, thread and yarn ball removed, in the same 18 colourways. Nothing behind the knitting was redrawn: the original `Knitwitch.aseprite` keeps the knitting on its own layers (Ball, Left, Weave, Thread, Right) over a fully drawn robe, so these frames are built from the Shadow, Hair, Body and Hat layers only, then recoloured. The animation is unchanged. The first two Appear frames are empty, because the original Appear opens with only the needles. The witch's right hand is still in the knitting pose.
+A variant of the KnitWitches with the needles, scarf, thread and yarn ball removed, in the same 18 colorways. Nothing behind the knitting was redrawn: the original `Knitwitch.aseprite` keeps the knitting on its own layers (Ball, Left, Weave, Thread, Right) over a fully drawn robe, so these frames are built from the Shadow, Hair, Body and Hat layers only, then recolored. The animation is unchanged. The first two Appear frames are empty, because the original Appear opens with only the needles. The witch's right hand is still in the knitting pose.
 
-![KnitWitches without the knitting, idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/44af8b4d-fb40-4889-9ef4-87e1a4b96a09)
+![KnitWitches without the knitting, idle animation in the 18 animal color standard colorways](https://github.com/user-attachments/assets/44af8b4d-fb40-4889-9ef4-87e1a4b96a09)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/44af8b4d-fb40-4889-9ef4-87e1a4b96a09)
 
-![KnitWitches without the knitting, appear animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/2ba9bbb1-dce7-4c4d-8884-f3e4d5d171c7)
+![KnitWitches without the knitting, appear animation in the 18 animal color standard colorways](https://github.com/user-attachments/assets/2ba9bbb1-dce7-4c4d-8884-f3e4d5d171c7)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/2ba9bbb1-dce7-4c4d-8884-f3e4d5d171c7)
 
 **Sprite sheets.** Same size and frame layout as the KnitWitch sheets above (192 x 192 frames).
 
-| Colourway | Idle (6 frames) | Appear (9 frames) |
+| Colorway | Idle (6 frames) | Appear (9 frames) |
 | --- | --- | --- |
 | Blue-Pale | [PNG](https://github.com/user-attachments/assets/52bed5d2-a4f5-464c-92d5-3469e70b648d) | [PNG](https://github.com/user-attachments/assets/878e8fc8-01b1-41fa-a065-80824540cc48) |
 | Green-Pale | [PNG](https://github.com/user-attachments/assets/98e83208-b314-4977-8855-0afd92977531) | [PNG](https://github.com/user-attachments/assets/f3d46459-dd15-4f80-ac58-9cd45a8c1b2b) |
@@ -327,7 +327,7 @@ A variant of the KnitWitches with the needles, scarf, thread and yarn ball remov
 | Pink-Dark | [PNG](https://github.com/user-attachments/assets/3839bc9a-d107-41c5-b337-b5c576ec47ab) | [PNG](https://github.com/user-attachments/assets/6f0611bd-23e2-428d-9da5-a7a8f0d05ae5) |
 | Purple-Dark | [PNG](https://github.com/user-attachments/assets/4a98ff36-7917-41b6-98e7-ad0707f1f70a) | [PNG](https://github.com/user-attachments/assets/441bb3ca-b9b0-4ebb-a5b1-73de75381d3a) |
 | White | [PNG](https://github.com/user-attachments/assets/933219ff-1fc8-4706-996a-189d6da231cf) | [PNG](https://github.com/user-attachments/assets/6987f591-7c05-4de9-9b47-cd3d48008ffe) |
-| Grey | [PNG](https://github.com/user-attachments/assets/358f2847-6b39-4504-bd29-150a993ed1f8) | [PNG](https://github.com/user-attachments/assets/0f947591-2a4b-424d-9290-ac98bb309a29) |
+| Gray | [PNG](https://github.com/user-attachments/assets/358f2847-6b39-4504-bd29-150a993ed1f8) | [PNG](https://github.com/user-attachments/assets/0f947591-2a4b-424d-9290-ac98bb309a29) |
 | Brown-Pale | [PNG](https://github.com/user-attachments/assets/f6856885-34d4-4f32-b5a0-51cace691371) | [PNG](https://github.com/user-attachments/assets/95899924-49e2-4d9b-bef8-053510d6e120) |
 | Brown-Dark | [PNG](https://github.com/user-attachments/assets/eeaa2557-3f67-4b2e-b345-8a803c88365a) | [PNG](https://github.com/user-attachments/assets/32071a02-fa4d-441f-bc4c-e66a7ad84dcb) |
 
@@ -394,40 +394,40 @@ A variant of the KnitWitches with the needles, scarf, thread and yarn ball remov
 
 #### Storyvores
 
-The Storyvores take the same six colourways, in the same order: **Blue, Green, Yellow, Red, Purple, Grey**. Where a Storyvore colourway did not match its InkDrinker counterpart, it is remapped to the InkDrinker colours: the Storyvore main `#326E79`, shade `#394B59` and light `#4F968E` take the InkDrinker main, shade and light, role for role (see the table above). Blue, Green and Red are remapped, Yellow replaces Orange, and Purple is new. Grey keeps the existing Storyvore gray, which is also the InkDrinker Grey. The mouth, teeth, cloth and the Deep Ink outline are unchanged.
+The Storyvores take the same six colorways, in the same order: **Blue, Green, Yellow, Red, Purple, Gray**. Where a Storyvore colorway did not match its InkDrinker counterpart, it is remapped to the InkDrinker colors: the Storyvore main `#326E79`, shade `#394B59` and light `#4F968E` take the InkDrinker main, shade and light, role for role (see the table above). Blue, Green and Red are remapped, Yellow replaces Orange, and Purple is new. Gray keeps the existing Storyvore gray, which is also the InkDrinker Gray. The mouth, teeth, cloth and the Deep Ink outline are unchanged.
 
-![Storyvores brand card: Blue, Green, Yellow, Red, Purple and Grey](https://github.com/user-attachments/assets/b1e78004-4a42-426b-be4d-f182ad850772)
+![Storyvores brand card: Blue, Green, Yellow, Red, Purple and Gray](https://github.com/user-attachments/assets/b1e78004-4a42-426b-be4d-f182ad850772)
 
-![Storyvores idle animation in six colourways](https://github.com/user-attachments/assets/4a26871a-5865-4e57-b80a-de8678447b76)
+![Storyvores idle animation in six colorways](https://github.com/user-attachments/assets/4a26871a-5865-4e57-b80a-de8678447b76)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/4a26871a-5865-4e57-b80a-de8678447b76)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `storyvore_*.png` sheets (192 x 192 frames), so it can replace them directly.
 
-| Colourway | Idle (11 frames) | Move (6 frames) | Attack (6 frames) | Note |
+| Colorway | Idle (11 frames) | Move (6 frames) | Attack (6 frames) | Note |
 | --- | --- | --- | --- | --- |
 | Blue | [PNG](https://github.com/user-attachments/assets/1d3b68e7-d30e-4af5-98e9-193a29dcaa49) | [PNG](https://github.com/user-attachments/assets/838e63af-a871-4e7d-85c6-875d2518f965) | [PNG](https://github.com/user-attachments/assets/70714776-37d9-4719-90f8-1f282c54f3a6) | Replaces `storyvore_*_blue.png` |
 | Green | [PNG](https://github.com/user-attachments/assets/d76ecbf5-7c29-4030-bbbd-3d4ea80017a9) | [PNG](https://github.com/user-attachments/assets/55c5369d-2cf4-43a8-a4cc-730ad05eb552) | [PNG](https://github.com/user-attachments/assets/b5453500-0241-4393-a8c8-1dff3e0544d5) | Replaces `storyvore_*_green.png` |
 | Yellow | [PNG](https://github.com/user-attachments/assets/28b8277b-cf4b-4257-a078-999b196efa55) | [PNG](https://github.com/user-attachments/assets/d0e27d79-e019-43d2-a1d1-18e22628cd49) | [PNG](https://github.com/user-attachments/assets/b64cd08c-6de6-46bf-8f44-dbbb2df72077) | New, replaces Orange (`storyvore_*_orange.png`) |
 | Red | [PNG](https://github.com/user-attachments/assets/d3bb0493-db58-4678-9e09-c0e2579e4071) | [PNG](https://github.com/user-attachments/assets/12e55e7f-f441-4eb2-a590-61c572d91fca) | [PNG](https://github.com/user-attachments/assets/4deb6764-a383-4007-a27b-e2ede6c335c2) | Replaces `storyvore_*_red.png` |
 | Purple | [PNG](https://github.com/user-attachments/assets/64427796-96ac-4d00-90e1-102c8095178a) | [PNG](https://github.com/user-attachments/assets/bf221ac8-e921-4909-82d3-4e0a7deddc4c) | [PNG](https://github.com/user-attachments/assets/c538ac67-f553-4045-8dfa-a8d8043c8637) | New |
-| Grey | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_gray.png) | Existing sheets, unchanged (`storyvore_*_gray.png`) |
+| Gray | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_idle_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_move_gray.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvore_attack_gray.png) | Existing sheets, unchanged (`storyvore_*_gray.png`) |
 
-File names follow the Storyvore pattern, `storyvore_<animation>_<colourway>.png`. The Storyvores - Lantern use the same colours and would follow the same change.
+File names follow the Storyvore pattern, `storyvore_<animation>_<colorway>.png`. The Storyvores - Lantern use the same colors and would follow the same change.
 
 Shared by both Storyvores: [exclamation mark](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/exclamation_mark.png) and [field of view](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/field_of_view.png).
 
 #### Storyvores - Lantern
 
-![Storyvores - Lantern brand card: five colourways](https://github.com/user-attachments/assets/68ac4e6c-d628-4132-b5bc-cd131d45a992)
+![Storyvores - Lantern brand card: five colorways](https://github.com/user-attachments/assets/68ac4e6c-d628-4132-b5bc-cd131d45a992)
 
-![Storyvores - Lantern idle animation in five colourways](https://github.com/user-attachments/assets/8af534c6-6627-4f16-95c5-3c4de8e3dcb6)
+![Storyvores - Lantern idle animation in five colorways](https://github.com/user-attachments/assets/8af534c6-6627-4f16-95c5-3c4de8e3dcb6)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/8af534c6-6627-4f16-95c5-3c4de8e3dcb6)
 
-**Sprite sheets.** The Storyvores - Lantern in their five colourways ("storyvoretorch" in the files). Links open the files in the repo (main branch).
+**Sprite sheets.** The Storyvores - Lantern in their five colorways ("storyvoretorch" in the files). Links open the files in the repo (main branch).
 
-| Colourway | Idle | Move | Attack |
+| Colorway | Idle | Move | Attack |
 | --- | --- | --- | --- |
 | Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_blue.png) |
 | Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_idle_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_move_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/guard/components/storyvoretorch_attack_green.png) |
@@ -437,35 +437,35 @@ Shared by both Storyvores: [exclamation mark](https://github.com/endlessm/thread
 
 #### InkDrinkers
 
-The enemy colourways now run in one order for both enemy families: **Blue, Green, Yellow, Red, Purple, Grey**. The InkDrinker colours are the source for both families. Grey is new for the InkDrinkers, taken from the Storyvores: the body colours are swapped role for role, main `#3691A6` to `#586C74`, shade `#386889` to `#3D4A58` and light `#5FC0BF` to `#7B898A`. Wings, eyes, ink and the Deep Ink outline are unchanged.
+The enemy colorways now run in one order for both enemy families: **Blue, Green, Yellow, Red, Purple, Gray**. The InkDrinker colors are the source for both families. Gray is new for the InkDrinkers, taken from the Storyvores: the body colors are swapped role for role, main `#3691A6` to `#586C74`, shade `#386889` to `#3D4A58` and light `#5FC0BF` to `#7B898A`. Wings, eyes, ink and the Deep Ink outline are unchanged.
 
-| Colourway | Main | Shade | Light |
+| Colorway | Main | Shade | Light |
 | --- | --- | --- | --- |
 | Blue | `#3691A6` | `#386889` | `#5FC0BF` |
 | Green | `#639A75` | `#4E686D` | `#8BC089` |
 | Yellow | `#BEA27B` | `#936754` | `#D7CDA1` |
 | Red | `#AF6468` | `#764D57` | `#CD9382` |
 | Purple | `#7E70BB` | `#5F5479` | `#B691DB` |
-| Grey | `#586C74` | `#3D4A58` | `#7B898A` |
+| Gray | `#586C74` | `#3D4A58` | `#7B898A` |
 
-![InkDrinkers brand card: Blue, Green, Yellow, Red, Purple and Grey](https://github.com/user-attachments/assets/b73811c4-f08d-4308-a4eb-7edbed311e65)
+![InkDrinkers brand card: Blue, Green, Yellow, Red, Purple and Gray](https://github.com/user-attachments/assets/b73811c4-f08d-4308-a4eb-7edbed311e65)
 
-![InkDrinkers idle animation in six colourways](https://github.com/user-attachments/assets/634f54e3-a131-4517-9d77-af9127ef3654)
+![InkDrinkers idle animation in six colorways](https://github.com/user-attachments/assets/634f54e3-a131-4517-9d77-af9127ef3654)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/634f54e3-a131-4517-9d77-af9127ef3654)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `inkdrinker_*.png` sheets (192 x 192 frames).
 
-| Colourway | Idle (8 frames) | Move (6 frames) | Attack (8 frames) | Defeated (9 frames) | Note |
+| Colorway | Idle (8 frames) | Move (6 frames) | Attack (8 frames) | Defeated (9 frames) | Note |
 | --- | --- | --- | --- | --- | --- |
 | Blue | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_blue.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_blue.png) | Existing sheets, unchanged |
 | Green | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_green.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_green.png) | Existing sheets, unchanged |
 | Yellow | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_yellow.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_yellow.png) | Existing sheets, unchanged |
 | Red | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_red.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_red.png) | Existing sheets, unchanged |
 | Purple | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_idle_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_move_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_attack_purple.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/throwing_enemy/components/inkdrinker_defeated_purple.png) | Existing sheets, unchanged |
-| Grey | [PNG](https://github.com/user-attachments/assets/e6a15af5-1560-4759-ab4f-54ca4619ba25) | [PNG](https://github.com/user-attachments/assets/84b1aca7-89bd-44e8-8347-270071936438) | [PNG](https://github.com/user-attachments/assets/4655e7c6-577b-425c-81ef-d67a718a0da3) | [PNG](https://github.com/user-attachments/assets/b2ec07a1-0991-4dd6-bf55-36dc831ca9b9) | New, made from the blue sheets |
+| Gray | [PNG](https://github.com/user-attachments/assets/e6a15af5-1560-4759-ab4f-54ca4619ba25) | [PNG](https://github.com/user-attachments/assets/84b1aca7-89bd-44e8-8347-270071936438) | [PNG](https://github.com/user-attachments/assets/4655e7c6-577b-425c-81ef-d67a718a0da3) | [PNG](https://github.com/user-attachments/assets/b2ec07a1-0991-4dd6-bf55-36dc831ca9b9) | New, made from the blue sheets |
 
-File names follow the InkDrinker pattern, `inkdrinker_<animation>_<colourway>.png`, with Grey spelt `gray` as in the Storyvore files.
+File names follow the InkDrinker pattern, `inkdrinker_<animation>_<colorway>.png` as in the Storyvore files.
 
 #### MemoryMoths
 
@@ -473,48 +473,48 @@ File names follow the InkDrinker pattern, `inkdrinker_<animation>_<colourway>.pn
 
 **Sprite sheets.** The MemoryMoth as it is in the game ("mothsache" in the files). Links open the files in the repo (main branch).
 
-| Colourway | Idle | Move | Attack | Defeat |
+| Colorway | Idle | Move | Attack | Defeat |
 | --- | --- | --- | --- | --- |
 | Original | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_move.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_attack.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/characters/enemies/mothsache/components/mothsache_defeat.png) |
 
-##### MemoryMoths in six colourways from the InkDrinkers
+##### MemoryMoths in six colorways from the InkDrinkers
 
-The MemoryMoth recoloured into the six enemy colourways, in the order shared with the InkDrinkers and Storyvores: **Blue, Green, Yellow, Red, Purple, Grey**. Body, head and legs take each colourway's main, shade and light (see [InkDrinkers in six colourways](#inkdrinkers)). Fur and wings are soft tints of the same colourway. Antennae and muzzle take the InkDrinker eye yellows (`#E8D95D`, `#C7AC61`). The purple compound eye and the Deep Ink outline are unchanged. Grey is new: the Storyvore gray, main `#586C74`, shade `#3D4A58` and light `#7B898A`.
+The MemoryMoth recolored into the six enemy colorways, in the order shared with the InkDrinkers and Storyvores: **Blue, Green, Yellow, Red, Purple, Gray**. Body, head and legs take each colorway's main, shade and light (see [InkDrinkers in six colorways](#inkdrinkers)). Fur and wings are soft tints of the same colorway. Antennae and muzzle take the InkDrinker eye yellows (`#E8D95D`, `#C7AC61`). The purple compound eye and the Deep Ink outline are unchanged. Gray is new: the Storyvore gray, main `#586C74`, shade `#3D4A58` and light `#7B898A`.
 
-![MemoryMoths brand card: Blue, Green, Yellow, Red, Purple and Grey](https://github.com/user-attachments/assets/be384c46-d5b3-4b57-9a8e-b8fe64d838d2)
+![MemoryMoths brand card: Blue, Green, Yellow, Red, Purple and Gray](https://github.com/user-attachments/assets/be384c46-d5b3-4b57-9a8e-b8fe64d838d2)
 
-![MemoryMoths idle animation in six colourways](https://github.com/user-attachments/assets/39a16085-e9f6-4958-ace4-79c14eb15386)
+![MemoryMoths idle animation in six colorways](https://github.com/user-attachments/assets/39a16085-e9f6-4958-ace4-79c14eb15386)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/39a16085-e9f6-4958-ace4-79c14eb15386)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `mothsache_*.png` sheets (192 x 192 frames), so it can replace them directly.
 
-| Colourway | Idle (7 frames) | Move (6 frames) | Attack (8 frames) | Defeat (10 frames) | Note |
+| Colorway | Idle (7 frames) | Move (6 frames) | Attack (8 frames) | Defeat (10 frames) | Note |
 | --- | --- | --- | --- | --- | --- |
 | Blue | [PNG](https://github.com/user-attachments/assets/5dc40588-5cc6-4c9e-a17e-ef6cfeeea981) | [PNG](https://github.com/user-attachments/assets/26bfb9bc-b557-4c8a-9e0e-eb1ccb7136f5) | [PNG](https://github.com/user-attachments/assets/3e653484-79bb-4fb9-8cc1-dc7ff95c1d09) | [PNG](https://github.com/user-attachments/assets/0f7f7c99-f833-4e83-8a01-d47014748c1f) | |
 | Green | [PNG](https://github.com/user-attachments/assets/1c73af2a-781a-476c-9311-54661d46c9e0) | [PNG](https://github.com/user-attachments/assets/92f49a25-7b17-4f92-8c93-b9554359e695) | [PNG](https://github.com/user-attachments/assets/a90a09d0-3c83-491f-b270-be5ea42ac2dc) | [PNG](https://github.com/user-attachments/assets/152b72a8-68fa-4d90-ad37-4ff2000fce16) | |
 | Yellow | [PNG](https://github.com/user-attachments/assets/89484b2b-d26d-48e1-919e-0a18384f5d8e) | [PNG](https://github.com/user-attachments/assets/ef45782e-379c-4f93-98d6-b082759acd6f) | [PNG](https://github.com/user-attachments/assets/b7173a98-06f5-4af6-ab3f-6eef35cedbf1) | [PNG](https://github.com/user-attachments/assets/23ac4619-9172-430d-b562-7d498345b54d) | |
 | Red | [PNG](https://github.com/user-attachments/assets/855df6fd-c8e4-4bad-87c2-18ba5bb351fe) | [PNG](https://github.com/user-attachments/assets/058432f1-5ed3-4735-ba60-a025e074f570) | [PNG](https://github.com/user-attachments/assets/69f801ff-09af-4a5d-8c6b-b6d38f0ad5dd) | [PNG](https://github.com/user-attachments/assets/7d0fae81-770e-42be-ba92-740b80d12845) | |
 | Purple | [PNG](https://github.com/user-attachments/assets/e13755cc-b673-4090-8be0-6e6cb9135b86) | [PNG](https://github.com/user-attachments/assets/9a68c0be-3c0d-4f0a-a2b6-1774e5e30f46) | [PNG](https://github.com/user-attachments/assets/cb05bc07-03c7-4af4-931d-d7f961f816b3) | [PNG](https://github.com/user-attachments/assets/bcd39553-8025-4b7e-a873-6e65a4c2dceb) | |
-| Grey | [PNG](https://github.com/user-attachments/assets/d5787b07-1db8-43d9-8c6c-fc4c87d32edf) | [PNG](https://github.com/user-attachments/assets/fb6e011a-a42a-4af9-9bd2-e31ea68d8db0) | [PNG](https://github.com/user-attachments/assets/d11ae7d4-234d-4340-9e94-edcbe29c928c) | [PNG](https://github.com/user-attachments/assets/f9506d70-a966-45e7-ad81-1bff9f50d06c) | New |
+| Gray | [PNG](https://github.com/user-attachments/assets/d5787b07-1db8-43d9-8c6c-fc4c87d32edf) | [PNG](https://github.com/user-attachments/assets/fb6e011a-a42a-4af9-9bd2-e31ea68d8db0) | [PNG](https://github.com/user-attachments/assets/d11ae7d4-234d-4340-9e94-edcbe29c928c) | [PNG](https://github.com/user-attachments/assets/f9506d70-a966-45e7-ad81-1bff9f50d06c) | New |
 
-File names follow the InkDrinker pattern: `memorymoth_<animation>_<colourway>.png`, with Grey spelt `gray` as in the Storyvore files.
+File names follow the InkDrinker pattern: `memorymoth_<animation>_<colorway>.png`, as in the Storyvore files.
 
 ### Wildlife
 
 #### SpindleHops
 
-It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). Blue-Pale, Green-Pale, Yellow-Pale and Pink-Pale are the existing SpindleHops colourways, unchanged. The existing brown is retired. The fur takes each colourway's main, shade and light. White matches the original BobbleBleats wool.
+It uses the same 18 colorways as the [BobbleBleats animal color standard](#bobblebleats): seven color families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Gray, Brown-Pale and Brown-Dark). Blue-Pale, Green-Pale, Yellow-Pale and Pink-Pale are the existing SpindleHops colorways, unchanged. The existing brown is retired. The fur takes each colorway's main, shade and light. White matches the original BobbleBleats wool.
 
-![SpindleHops in the animal colour standard brand card](https://github.com/user-attachments/assets/951c5e4d-3185-4472-ac42-b6d91ba3c36c)
+![SpindleHops in the animal color standard brand card](https://github.com/user-attachments/assets/951c5e4d-3185-4472-ac42-b6d91ba3c36c)
 
-![SpindleHops idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/b658254e-cd6d-4557-9de5-62d9bad8493d)
+![SpindleHops idle animation in the 18 animal color standard colorways](https://github.com/user-attachments/assets/b658254e-cd6d-4557-9de5-62d9bad8493d)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/b658254e-cd6d-4557-9de5-62d9bad8493d)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `bunny_idle_*.png` sheets (128 x 128 frames), so it can sit beside them or replace them directly.
 
-| Colourway | Idle (14 frames) | Note |
+| Colorway | Idle (14 frames) | Note |
 | --- | --- | --- |
 | Blue-Pale | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_blue.png) | Existing sheet, unchanged (`bunny_idle_blue.png`) |
 | Green-Pale | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/bunny/bunny_idle_green.png) | Existing sheet, unchanged (`bunny_idle_green.png`) |
@@ -531,25 +531,25 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 | Pink-Dark | [PNG](https://github.com/user-attachments/assets/1b3c7409-2357-4fee-b50f-55ae8427a626) | |
 | Purple-Dark | [PNG](https://github.com/user-attachments/assets/20cbd3a8-372d-4af9-ba3b-743d384e8cc7) | |
 | White | [PNG](https://github.com/user-attachments/assets/51452bd0-7647-47e9-b0f7-2c3bef4bed15) | |
-| Grey | [PNG](https://github.com/user-attachments/assets/8f6c4733-37be-49d6-81b8-4c0892118010) | |
+| Gray | [PNG](https://github.com/user-attachments/assets/8f6c4733-37be-49d6-81b8-4c0892118010) | |
 | Brown-Pale | [PNG](https://github.com/user-attachments/assets/aeaf8bf8-c047-4f9a-ab3b-77b64b6b551c) | |
 | Brown-Dark | [PNG](https://github.com/user-attachments/assets/7a3ab06a-7c69-42ee-aec4-dfc75e48c1eb) | |
 
-File names follow the pattern `bunny_idle_<colourway>.png`, for example `bunny_idle_orange_pale.png`.
+File names follow the pattern `bunny_idle_<colorway>.png`, for example `bunny_idle_orange_pale.png`.
 
 #### WonderWings
 
-It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). All 18 are new. The wings take each colourway's main, light and shade; Deep Ink outlines and the flowers in the flower loops are unchanged. The five existing colourways (blue, green, orange, pink and red) are brighter than the [paler animals rule](#character-and-creature-colours) allows, so this set replaces them.
+It uses the same 18 colorways as the [BobbleBleats animal color standard](#bobblebleats): seven color families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Gray, Brown-Pale and Brown-Dark). All 18 are new. The wings take each colorway's main, light and shade; Deep Ink outlines and the flowers in the flower loops are unchanged. The five existing colorways (blue, green, orange, pink and red) are brighter than the [paler animals rule](#character-and-creature-colors) allows, so this set replaces them.
 
-![WonderWings in the animal colour standard brand card](https://github.com/user-attachments/assets/b2d60e24-ee4f-48e7-975e-c46be502a6dc)
+![WonderWings in the animal color standard brand card](https://github.com/user-attachments/assets/b2d60e24-ee4f-48e7-975e-c46be502a6dc)
 
-![WonderWings air loop in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/1a494c80-f74a-4eab-9531-5727fcbf78cf)
+![WonderWings air loop in the 18 animal color standard colorways](https://github.com/user-attachments/assets/1a494c80-f74a-4eab-9531-5727fcbf78cf)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/1a494c80-f74a-4eab-9531-5727fcbf78cf)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `butterfly_*.png` sheets (192 x 192 frames for the air loop, 128 x 128 for the flower loops), so it can sit beside them or replace them directly.
 
-| Colourway | Air loop (88 frames) | Flower loop 1 (4 frames) | Flower loop 2 (55 frames) |
+| Colorway | Air loop (88 frames) | Flower loop 1 (4 frames) | Flower loop 2 (55 frames) |
 | --- | --- | --- | --- |
 | Blue-Pale | [PNG](https://github.com/user-attachments/assets/37f00e7c-94e2-4e1a-88b7-1e86cfeb5c7d) | [PNG](https://github.com/user-attachments/assets/cca7da9f-aa20-4004-b922-fa16b3cc9b1c) | [PNG](https://github.com/user-attachments/assets/6008f327-999d-407d-bcd6-9495508381d5) |
 | Green-Pale | [PNG](https://github.com/user-attachments/assets/7a6afc4d-2ca4-439a-9bb1-c499356e1826) | [PNG](https://github.com/user-attachments/assets/2259d383-1277-4e03-a71a-5a9df7be7f95) | [PNG](https://github.com/user-attachments/assets/76331439-f6d5-4384-90c7-1179d2d88ba4) |
@@ -566,27 +566,27 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 | Pink-Dark | [PNG](https://github.com/user-attachments/assets/578b2522-0a58-4c8e-9f29-e75ef9d746ee) | [PNG](https://github.com/user-attachments/assets/8dbb1fb7-0364-401a-8d79-43df62f39183) | [PNG](https://github.com/user-attachments/assets/3f3588c9-6084-4c1b-8f21-5e0d599dfdde) |
 | Purple-Dark | [PNG](https://github.com/user-attachments/assets/5cdbfc82-8151-4c05-80e7-4002a2486709) | [PNG](https://github.com/user-attachments/assets/492026c7-9e17-4a8f-a8ba-251e9c143ee1) | [PNG](https://github.com/user-attachments/assets/0777de4f-ef82-4c2f-a2c2-8ff21b2d08d8) |
 | White | [PNG](https://github.com/user-attachments/assets/b6715ad8-d03d-4b80-bba6-a5a7730bfb52) | [PNG](https://github.com/user-attachments/assets/0aa81dbe-f6c8-46dc-8796-a5c92aba5377) | [PNG](https://github.com/user-attachments/assets/6b639b30-7908-4650-8d67-ad1b71a87f2c) |
-| Grey | [PNG](https://github.com/user-attachments/assets/1d3b9ef3-84c6-490a-a9e7-e494312c647f) | [PNG](https://github.com/user-attachments/assets/58240af7-1317-4ba2-aa24-f236b69661ca) | [PNG](https://github.com/user-attachments/assets/bf7acc08-c5c1-4127-8712-cbec0c931ffa) |
+| Gray | [PNG](https://github.com/user-attachments/assets/1d3b9ef3-84c6-490a-a9e7-e494312c647f) | [PNG](https://github.com/user-attachments/assets/58240af7-1317-4ba2-aa24-f236b69661ca) | [PNG](https://github.com/user-attachments/assets/bf7acc08-c5c1-4127-8712-cbec0c931ffa) |
 | Brown-Pale | [PNG](https://github.com/user-attachments/assets/18af337f-4e0e-4ca2-8ca5-7910bcee9f9b) | [PNG](https://github.com/user-attachments/assets/012ebcb6-b4c0-485c-8a52-d77ab300a0b4) | [PNG](https://github.com/user-attachments/assets/973bfa82-5d0c-402d-a4db-2e9f2fa12ecb) |
 | Brown-Dark | [PNG](https://github.com/user-attachments/assets/80980bba-5ee4-400d-a883-7fa605d1d284) | [PNG](https://github.com/user-attachments/assets/f6dd7b82-4b28-4355-97f2-692f76345b97) | [PNG](https://github.com/user-attachments/assets/c6c97c47-0ec1-436f-a4cf-59ce9abfa0fe) |
 
-File names follow the pattern `butterfly_<animation>_<colourway>.png`, for example `butterfly_air_loop_brown_pale.png`.
+File names follow the pattern `butterfly_<animation>_<colorway>.png`, for example `butterfly_air_loop_brown_pale.png`.
 
 The flowers in the flower loops: [flower 1](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_1.png), [flower 2](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_2.png), [flower 3](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_3.png), [flower 4](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/butterfly/flower_4.png).
 
 #### CapyCorn
 
-It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bobblebleats): seven colour families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Grey, Brown-Pale and Brown-Dark). Yellow-Dark, Pink-Dark, Grey and Brown-Dark are the existing CapyCorn colourways, unchanged. The existing light brown is retired. The body takes each colourway's main and shade, with a deep shade mixed 35% towards Deep Ink. The horn is unchanged. White matches the original BobbleBleats wool.
+It uses the same 18 colorways as the [BobbleBleats animal color standard](#bobblebleats): seven color families (Blue, Green, Yellow, Orange, Red, Pink, Purple), each with a Pale and a Dark, plus four neutrals (White, Gray, Brown-Pale and Brown-Dark). Yellow-Dark, Pink-Dark, Gray and Brown-Dark are the existing CapyCorn colorways, unchanged. The existing light brown is retired. The body takes each colorway's main and shade, with a deep shade mixed 35% toward Deep Ink. The horn is unchanged. White matches the original BobbleBleats wool.
 
-![CapyCorn in the animal colour standard brand card](https://github.com/user-attachments/assets/539cc415-9e6a-4b23-bc3f-b45ac7108493)
+![CapyCorn in the animal color standard brand card](https://github.com/user-attachments/assets/539cc415-9e6a-4b23-bc3f-b45ac7108493)
 
-![CapyCorn idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/a58504bb-e78b-46b5-b6ba-aa1d23c1c2e3)
+![CapyCorn idle animation in the 18 animal color standard colorways](https://github.com/user-attachments/assets/a58504bb-e78b-46b5-b6ba-aa1d23c1c2e3)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/a58504bb-e78b-46b5-b6ba-aa1d23c1c2e3)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `capycorn_idle_*.png` sheets (128 x 128 frames), so it can sit beside them or replace them directly.
 
-| Colourway | Idle (11 frames) | Note |
+| Colorway | Idle (11 frames) | Note |
 | --- | --- | --- |
 | Blue-Pale | [PNG](https://github.com/user-attachments/assets/53526be9-f444-4947-bb52-bd089735a2f0) | |
 | Green-Pale | [PNG](https://github.com/user-attachments/assets/7c11956c-29af-4340-9b4c-f2df08bbcc42) | |
@@ -603,31 +603,31 @@ It uses the same 18 colourways as the [BobbleBleats animal colour standard](#bob
 | Pink-Dark | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_purple.png) | Existing sheet, unchanged (`capycorn_idle_purple.png`) |
 | Purple-Dark | [PNG](https://github.com/user-attachments/assets/ad2d2438-9f93-4ca3-bd89-eb304939d673) | |
 | White | [PNG](https://github.com/user-attachments/assets/374a5db2-568e-4ccd-9459-63636d94fa8b) | |
-| Grey | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_gray.png) | Existing sheet, unchanged (`capycorn_idle_gray.png`) |
+| Gray | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_gray.png) | Existing sheet, unchanged (`capycorn_idle_gray.png`) |
 | Brown-Pale | [PNG](https://github.com/user-attachments/assets/db8d0a0e-922a-4328-9957-78d417d54470) | |
 | Brown-Dark | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/capycorn/capycorn_idle_dark_brown.png) | Existing sheet, unchanged (`capycorn_idle_dark_brown.png`) |
 
-File names follow the pattern `capycorn_idle_<colourway>.png`, for example `capycorn_idle_blue_dark.png`.
+File names follow the pattern `capycorn_idle_<colorway>.png`, for example `capycorn_idle_blue_dark.png`.
 
 #### BobbleBleats
 
-BobbleBleats sets the colour standard for every animal. There are seven colour families, each with a Pale and a Dark, plus four neutrals.
+BobbleBleats sets the color standard for every animal. There are seven color families, each with a Pale and a Dark, plus four neutrals.
 
 - **Pale:** Blue-Pale, Green-Pale, Yellow-Pale, Orange-Pale, Red-Pale, Pink-Pale, Purple-Pale.
 - **Dark:** Blue-Dark, Green-Dark, Yellow-Dark, Orange-Dark, Red-Dark, Pink-Dark, Purple-Dark.
-- **Neutral:** White (the original wool), Grey, Brown-Pale and Brown-Dark.
+- **Neutral:** White (the original wool), Gray, Brown-Pale and Brown-Dark.
 
-Blue is the model pair: Blue-Pale is the SpindleHops blue and Blue-Dark is the InkDrinker blue, 30% paler. Orange, Red-Dark and Purple-Pale are new colours, made with the same lightness and saturation step as the Blue pair. Hops brown and Capy light brown are retired. The wool takes each colourway's main, shade and light. The face, eyes, legs and the red annoyed face are unchanged.
+Blue is the model pair: Blue-Pale is the SpindleHops blue and Blue-Dark is the InkDrinker blue, 30% paler. Orange, Red-Dark and Purple-Pale are new colors, made with the same lightness and saturation step as the Blue pair. Hops brown and Capy light brown are retired. The wool takes each colorway's main, shade and light. The face, eyes, legs and the red annoyed face are unchanged.
 
-![BobbleBleats animal colour standard brand card](https://github.com/user-attachments/assets/fab5084e-4785-4c5f-87fe-6738e0b6675a)
+![BobbleBleats animal color standard brand card](https://github.com/user-attachments/assets/fab5084e-4785-4c5f-87fe-6738e0b6675a)
 
-![BobbleBleats idle animation in the 18 animal colour standard colourways](https://github.com/user-attachments/assets/ac760e4e-15f0-4a36-966f-91b10511e5b6)
+![BobbleBleats idle animation in the 18 animal color standard colorways](https://github.com/user-attachments/assets/ac760e4e-15f0-4a36-966f-91b10511e5b6)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/ac760e4e-15f0-4a36-966f-91b10511e5b6)
 
 **Sprite sheets.** Each sheet has the same size and frame layout as the original `sheep_idle.png` and `sheep_annoy.png` sheets (128 x 128 frames), so it can sit beside them.
 
-| Colourway | Made from | Idle (29 frames) | Annoyed (12 frames) | Note |
+| Colorway | Made from | Idle (29 frames) | Annoyed (12 frames) | Note |
 | --- | --- | --- | --- | --- |
 | Blue-Pale | Hops blue | [PNG](https://github.com/user-attachments/assets/b976b2a1-a319-4b56-819a-6563d824db72) | [PNG](https://github.com/user-attachments/assets/9c9414d2-d624-4ccc-b2eb-c7db10f9c630) | |
 | Green-Pale | Hops green | [PNG](https://github.com/user-attachments/assets/f6b3d006-94cd-4338-8235-559e442c6bc4) | [PNG](https://github.com/user-attachments/assets/e40043dd-d52f-4d2a-a7db-b3994b76d307) | |
@@ -643,18 +643,18 @@ Blue is the model pair: Blue-Pale is the SpindleHops blue and Blue-Dark is the I
 | Red-Dark | New | [PNG](https://github.com/user-attachments/assets/232658fb-4416-4c01-a11d-2f884f34ebca) | [PNG](https://github.com/user-attachments/assets/ba4a7e42-c3e6-449a-b242-40335aeb80f1) | |
 | Pink-Dark | Capy purple | [PNG](https://github.com/user-attachments/assets/85912a48-7e4a-4a18-a21d-4916f37593d6) | [PNG](https://github.com/user-attachments/assets/7321c397-a6fa-4cf0-9b9b-021d00dcb3ff) | |
 | Purple-Dark | Ink purple | [PNG](https://github.com/user-attachments/assets/fae230e2-06b9-4d70-9b78-1601a11e15d3) | [PNG](https://github.com/user-attachments/assets/5135266a-d9f6-44af-9c90-aded3fbaf0c4) | |
-| Grey | Capy gray | [PNG](https://github.com/user-attachments/assets/ec6a4126-9b02-4680-b8ba-ff168a8201a7) | [PNG](https://github.com/user-attachments/assets/84126a8a-e0cd-4bd4-adbf-1736a0756fb6) | |
+| Gray | Capy gray | [PNG](https://github.com/user-attachments/assets/ec6a4126-9b02-4680-b8ba-ff168a8201a7) | [PNG](https://github.com/user-attachments/assets/84126a8a-e0cd-4bd4-adbf-1736a0756fb6) | |
 | Brown-Pale | Ink yellow | [PNG](https://github.com/user-attachments/assets/a64ec212-b6ff-4222-9186-1995ec951daa) | [PNG](https://github.com/user-attachments/assets/7b67b6bc-17aa-4b40-92e1-de28278368d3) | |
 | Brown-Dark | Capy dark brown | [PNG](https://github.com/user-attachments/assets/8e1739d5-320b-42db-936a-0fe2eedf753c) | [PNG](https://github.com/user-attachments/assets/c77b3b2b-0d71-4202-a98a-2905a03b7b1b) | |
 | White | Original wool | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/sheep/sheep_idle.png) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/wildlife/sheep/sheep_annoy.png) | Existing sheets, unchanged (`sheep_idle.png`, `sheep_annoy.png`) |
 
-File names follow the pattern `sheep_<animation>_<colourway>.png`, for example `sheep_idle_red_dark.png`.
+File names follow the pattern `sheep_<animation>_<colorway>.png`, for example `sheep_idle_red_dark.png`.
 
-**About the files.** Every sheet has the same size and frame layout as the original it was made from (SpindleHops, CapyCorn and BobbleBleats 128 x 128 frames; WonderWings air loop 192 x 192, flower loops 128 x 128), so it can sit beside the existing sheets. Files for SpindleHops, CapyCorn and WonderWings take the standard colourway name, for example `bunny_idle_orange_pale.png`, `capycorn_idle_blue_dark.png` and `butterfly_air_loop_brown_pale.png`. The BobbleBleats files still carry the name of the colourway each was made from (see its table).
+**About the files.** Every sheet has the same size and frame layout as the original it was made from (SpindleHops, CapyCorn and BobbleBleats 128 x 128 frames; WonderWings air loop 192 x 192, flower loops 128 x 128), so it can sit beside the existing sheets. Files for SpindleHops, CapyCorn and WonderWings take the standard colorway name, for example `bunny_idle_orange_pale.png`, `capycorn_idle_blue_dark.png` and `butterfly_air_loop_brown_pale.png`. The BobbleBleats files still carry the name of the colorway each was made from (see its table).
 
 ## Tile Sets - Regions and Biomes
 
-The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recoloured sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale and the Drowsy Downs. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colours and their share of the sheet.
+The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale and the Drowsy Downs. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
 
 ### The standard tile sets
 
@@ -768,7 +768,7 @@ The Void is Deep Ink `#161C2E` with small light stars, always with a stitched or
 
 **TileSet:** [`tiles/void_chromakey.tres`](https://github.com/endlessm/threadbare/blob/main/tiles/void_chromakey.tres) · used in 22 main-game scenes
 
-![The Void brand card: Void tile colours](https://github.com/user-attachments/assets/7d1963a4-9297-4ba6-8926-41e8065f1103)
+![The Void brand card: Void tile colors](https://github.com/user-attachments/assets/7d1963a4-9297-4ba6-8926-41e8065f1103)
 
 ![The Void animated edges animation](https://github.com/user-attachments/assets/981d7069-19cd-47d8-8f2d-dc592a4da433)
 
@@ -802,7 +802,7 @@ The Void is Deep Ink `#161C2E` with small light stars, always with a stitched or
 | Void-affected, animated (left edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-left.png) |
 | Void-affected, animated (top left edge) | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/tiles/void_affected_tiles_animated/void_animated-top_left.png) |
 
-Red `#FF0000` is a chromakey stand-in, not a brand colour: it marks where the game draws the Void.
+Red `#FF0000` is a chromakey stand-in, not a brand color: it marks where the game draws the Void.
 
 #### The Eternal Loom
 
@@ -823,7 +823,7 @@ Red `#FF0000` is a chromakey stand-in, not a brand colour: it marks where the ga
 
 ### The InkWell
 
-The damp, dark and oily swampland around the Well ([The InkWell](The-InkWell)). The standard ground tiles recoloured to an oily blue-green, with an oil-on-water sheen, and a new oily ichor water in five interchangeable tiles. Not yet in the game: tracked in [issue #3092](https://github.com/endlessm/threadbare/issues/3092). Recolouring done with AI; the ichor water tiles were also generated with AI.
+The damp, dark and oily swampland around the Well ([The InkWell](The-InkWell)). The standard ground tiles recolored to an oily blue-green, with an oil-on-water sheen, and a new oily ichor water in five interchangeable tiles. Not yet in the game: tracked in [issue #3092](https://github.com/endlessm/threadbare/issues/3092). Recoloring done with AI; the ichor water tiles were also generated with AI.
 
 ![The InkWell tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/13cd1f61-b020-4b32-9bb5-299b0febea3a)
 
@@ -849,7 +849,7 @@ The damp, dark and oily swampland around the Well ([The InkWell](The-InkWell)). 
 
 **Files.** All in `assets/first_party/tiles/regions/inkwell/`.
 
-| File | Recolour of | Link |
+| File | Recolor of | Link |
 | --- | --- | --- |
 | `inkwell_grass_and_sand_tiles.png` | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/cc02a8b5-5d89-4de6-b63d-8a78ea80d432) |
 | `inkwell_grass_tiles_light.png` | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/e32e0bf6-20b0-475c-9a6a-874eb6360d3c) |
@@ -866,7 +866,7 @@ The five water tiles have identical edges (the outer 3 pixels on every side matc
 
 ### The SunSpun Sands
 
-The endless desert in eternal sunshine to the East ([The SunSpun Sands](The-SunSpun-Sands)). The standard ground tiles recoloured to dry scrub, baked clay and sandstone, with an oasis-blue sea, and the sand in six kinds: pale, golden and amber (the Sands run "gold-to-amber"), each plain and sparkling in the sun. Golden is the default. Not yet in the game: tracked in [issue #3093](https://github.com/endlessm/threadbare/issues/3093). Recolouring done with AI; the sand sparkle was also made with AI.
+The endless desert in eternal sunshine to the East ([The SunSpun Sands](The-SunSpun-Sands)). The standard ground tiles recolored to dry scrub, baked clay and sandstone, with an oasis-blue sea, and the sand in six kinds: pale, golden and amber (the Sands run "gold-to-amber"), each plain and sparkling in the sun. Golden is the default. Not yet in the game: tracked in [issue #3093](https://github.com/endlessm/threadbare/issues/3093). Recoloring done with AI; the sand sparkle was also made with AI.
 
 ![The SunSpun Sands tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/654e703e-42fd-4970-8af1-9a050ab4473c)
 
@@ -874,13 +874,13 @@ The endless desert in eternal sunshine to the East ([The SunSpun Sands](The-SunS
 
 ![SunSpun Sands: six sands brand card, plain on the top row and sparkling on the bottom row](https://github.com/user-attachments/assets/42eaf02c-e35f-45ca-a97d-ec2ea1ba0736)
 
-| Tone | Colour ramp (dark, mid, light) |
+| Tone | Color ramp (dark, mid, light) |
 | --- | --- |
 | Pale | `#E8C98C`, `#FAE3B0`, `#FFF4D6` |
 | Golden | `#D9A85C`, `#F0C77A`, `#FFE4A8` |
 | Amber | `#B87434`, `#D6944A`, `#ECB46A` |
 
-The sparkle is a light, subtle scatter of glints tinted from each sand's own lightest colour, with the odd tiny four-point star, only inside the sand, never on outlines, edges or grass. On the pale sand the glints are white and sit on its slightly darker grains, so they can be seen. A plain sheet and its sparkling sheet share the same layout, so they are drop-in alternatives of each other. The game's tiles are static; the previews show how a slow twinkle could look if it is ever animated.
+The sparkle is a light, subtle scatter of glints tinted from each sand's own lightest color, with the odd tiny four-point star, only inside the sand, never on outlines, edges or grass. On the pale sand the glints are white and sit on its slightly darker grains, so they can be seen. A plain sheet and its sparkling sheet share the same layout, so they are drop-in alternatives of each other. The game's tiles are static; the previews show how a slow twinkle could look if it is ever animated.
 
 | Pale | Golden | Amber |
 | --- | --- | --- |
@@ -914,7 +914,7 @@ The sparkle is a light, subtle scatter of glints tinted from each sand's own lig
 
 ### The WeaveWatch Wale
 
-The vast, cold mountain range crowning the very top of the Great Weave ([The WeaveWatch Wale](The-WeaveWatch-Wale)). The standard ground tiles recoloured to snow, ice, frosted grass, cold slate and blue-grey stone, with a cold northern sea. The tears in the snow and ice show a deeper ice-blue fabric. Not yet in the game: tracked in [issue #3096](https://github.com/endlessm/threadbare/issues/3096). Recolouring done with AI.
+The vast, cold mountain range crowning the very top of the Great Weave ([The WeaveWatch Wale](The-WeaveWatch-Wale)). The standard ground tiles recolored to snow, ice, frosted grass, cold slate and blue-gray stone, with a cold northern sea. The tears in the snow and ice show a deeper ice-blue fabric. Not yet in the game: tracked in [issue #3096](https://github.com/endlessm/threadbare/issues/3096). Recoloring done with AI.
 
 ![The WeaveWatch Wale tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/d8f5bcd2-4ec2-47f2-8537-217bd0d7a4bb)
 
@@ -934,7 +934,7 @@ The vast, cold mountain range crowning the very top of the Great Weave ([The Wea
 
 **Files.** All in `assets/first_party/tiles/regions/weavewatch_wale/`.
 
-| File | Recolour of | Link |
+| File | Recolor of | Link |
 | --- | --- | --- |
 | `weavewatch_wale_grass_and_sand_tiles.png` | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/8cdb26dd-0e94-4183-a905-580a8f9e3bea) |
 | `weavewatch_wale_grass_tiles_light.png` | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/5a0831bf-10e0-4592-abf5-dfac3df16ebd) |
@@ -943,11 +943,11 @@ The vast, cold mountain range crowning the very top of the Great Weave ([The Wea
 | `weavewatch_wale_water_1.png` | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/5554078c-e4cf-45b3-9738-2de96657330e) |
 | `weavewatch_wale_foam.png` | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/ff659181-440e-4d96-b821-6cd8da1dc868) |
 
-The leaf-litter tears and the wooden cliff scaffolding keep their original outlines; the scaffolding keeps its original wood colours.
+The leaf-litter tears and the wooden cliff scaffolding keep their original outlines; the scaffolding keeps its original wood colors.
 
 ### The Drowsy Downs
 
-Soft, rolling hills where dusk lingers longest ([The Drowsy Downs](The-Drowsy-Downs)). The standard ground tiles recoloured to periwinkle grass, lilac sand, violet light grass, dusky plum dirt and slate-blue cliffs. The water is new **dreamwater** for [The Sea of Slumber](The-Sea-of-Slumber): warm, deep indigo, smooth as satin, with a slow lilac sheen, in five interchangeable tiles. The tears in the grass and sand show a deeper blue and lilac fabric. Not yet in the game: tracked in [issue #3097](https://github.com/endlessm/threadbare/issues/3097). Recolouring done with AI; the dreamwater tiles were also generated with AI.
+Soft, rolling hills where dusk lingers longest ([The Drowsy Downs](The-Drowsy-Downs)). The standard ground tiles recolored to periwinkle grass, lilac sand, violet light grass, dusky plum dirt and slate-blue cliffs. The water is new **dreamwater** for [The Sea of Slumber](The-Sea-of-Slumber): warm, deep indigo, smooth as satin, with a slow lilac sheen, in five interchangeable tiles. The tears in the grass and sand show a deeper blue and lilac fabric. Not yet in the game: tracked in [issue #3097](https://github.com/endlessm/threadbare/issues/3097). Recoloring done with AI; the dreamwater tiles were also generated with AI.
 
 ![The Drowsy Downs tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/fae30063-d9dd-439d-88dd-c2d295683427)
 
@@ -971,7 +971,7 @@ Soft, rolling hills where dusk lingers longest ([The Drowsy Downs](The-Drowsy-Do
 
 **Files.** All in `assets/first_party/tiles/regions/drowsy_downs/`.
 
-| File | Recolour of | Link |
+| File | Recolor of | Link |
 | --- | --- | --- |
 | `drowsy_downs_grass_and_sand_tiles.png` | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/4a6e0aa8-46ce-4c03-a70a-147dcfae337d) |
 | `drowsy_downs_grass_tiles_light.png` | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/fd34fe61-0150-477a-8b10-aee645c636d5) |
@@ -1001,21 +1001,21 @@ Every region tile set uses the same naming, so a region's files are easy to find
 - **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `song_sanctuaries`, `forgotten_forests`. Lowercase with underscores, as Godot recommends.
 - **How it works in the game:** levels paint with TileSets, not images. Each region gets its own copy of each TileSet, pointing at its own sheets. Region sheets keep the exact size and tile layout of the originals, so terrains, collisions and physics carry over unchanged. A level switches region by switching TileSet; the standard files are never touched.
 - **The standard set keeps its current names.** It is the default (Frays End), and renaming it would touch every scene that uses it.
-- **Water and foam** are recolours of the third-party Tiny Swords art: they can live in the regions folder, but keep their Tiny Swords licence annotation.
+- **Water and foam** are recolors of the third-party Tiny Swords art: they can live in the regions folder, but keep their Tiny Swords license annotation.
 
 ## Buildings and Structures
 
-The buildings of the main game: patchwork houses, wool houses, InkKeeps, towers, ruined towers, the Sacred Sewing Machine, temples and the Eternal Loom. Every building is first-party art, drawn in the same style as the characters: Deep Ink outlines, patchwork and knitted wool, buttons for windows and wooden frames. Houses, InkKeeps and towers come in all five Loom Colourways (blue, yellow, red, purple and green); each set has its own card. Links to game files open them in the repo (main branch).
+The buildings of the main game: patchwork houses, wool houses, InkKeeps, towers, ruined towers, the Sacred Sewing Machine, temples and the Eternal Loom. Every building is first-party art, drawn in the same style as the characters: Deep Ink outlines, patchwork and knitted wool, buttons for windows and wooden frames. Houses, InkKeeps and towers come in all five Loom Colorways (blue, yellow, red, purple and green); each set has its own card. Links to game files open them in the repo (main branch).
 
 ![Buildings and Structures brand card: one of each set, and the five temples](https://github.com/user-attachments/assets/ca2b259e-7a32-4ce6-b9f7-b7632c0d7c3b)
 
 ### Patchwork houses
 
-Patchwork roofs over wooden walls, with button windows, 128 x 192. Every colourway comes in three states: whole, damaged and ruined. The game has blue (whole, in three front variants) and red (all three states); the rest are new. Recolouring done with AI: every colourway the game did not already have is a recolour of the existing art, matched to the [Loom Colourways](#loom-colourways). Wood, cream and Deep Ink keep their colours.
+Patchwork roofs over wooden walls, with button windows, 128 x 192. Every colorway comes in three states: whole, damaged and ruined. The game has blue (whole, in three front variants) and red (all three states); the rest are new. Recoloring done with AI: every colorway the game did not already have is a recolor of the existing art, matched to the [Loom Colorways](#loom-colorways). Wood, cream and Deep Ink keep their colors.
 
-![Patchwork houses brand card: five colourways in three states](https://github.com/user-attachments/assets/09b041ee-93ff-425b-b05f-c43606fe4a29)
+![Patchwork houses brand card: five colorways in three states](https://github.com/user-attachments/assets/09b041ee-93ff-425b-b05f-c43606fe4a29)
 
-| File | Colourway | State | Recolour of | Link |
+| File | Colorway | State | Recolor of | Link |
 | --- | --- | --- | --- | --- |
 | `House_Patch_Blue_01.png` | Blue | whole (front variant 1) | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patch_Blue_01.png) |
 | `House_Patch_Blue_02.png` | Blue | whole (front variant 2) | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Patch_Blue_02.png) |
@@ -1037,11 +1037,11 @@ Patchwork roofs over wooden walls, with button windows, 128 x 192. Every colourw
 
 ### Wool houses
 
-Roofs of knitted wool, crowned with knitting needles, 128 x 192. Every colourway comes in three states: whole, damaged and ruined. The game has blue (whole, in three front variants) and red (all three states); the rest are new. The needles keep their own colour in every colourway. Recolouring done with AI: every colourway the game did not already have is a recolour of the existing art, matched to the [Loom Colourways](#loom-colourways). Wood, cream and Deep Ink keep their colours.
+Roofs of knitted wool, crowned with knitting needles, 128 x 192. Every colorway comes in three states: whole, damaged and ruined. The game has blue (whole, in three front variants) and red (all three states); the rest are new. The needles keep their own color in every colorway. Recoloring done with AI: every colorway the game did not already have is a recolor of the existing art, matched to the [Loom Colorways](#loom-colorways). Wood, cream and Deep Ink keep their colors.
 
-![Wool houses brand card: five colourways in three states](https://github.com/user-attachments/assets/3da7101e-4145-4678-a46c-32f5196b8e44)
+![Wool houses brand card: five colorways in three states](https://github.com/user-attachments/assets/3da7101e-4145-4678-a46c-32f5196b8e44)
 
-| File | Colourway | State | Recolour of | Link |
+| File | Colorway | State | Recolor of | Link |
 | --- | --- | --- | --- | --- |
 | `House_Wool_Blue_01.png` | Blue | whole (front variant 1) | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Blue_01.png) |
 | `House_Wool_Blue_02.png` | Blue | whole (front variant 2) | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/house/components/House_Wool_Blue_02.png) |
@@ -1063,11 +1063,11 @@ Roofs of knitted wool, crowned with knitting needles, 128 x 192. Every colourway
 
 ### InkKeeps
 
-The InkKeepers' Keeps: part workshop, part shop and part inn, with a hanging sign and a round lit window, 256 x 192. The game has one InkKeep, in blue (`inn.png`); the other four colourways are new. Recolouring done with AI: every colourway the game did not already have is a recolour of the existing art, matched to the [Loom Colourways](#loom-colourways). Wood, cream and Deep Ink keep their colours.
+The InkKeepers' Keeps: part workshop, part shop and part inn, with a hanging sign and a round lit window, 256 x 192. The game has one InkKeep, in blue (`inn.png`); the other four colorways are new. Recoloring done with AI: every colorway the game did not already have is a recolor of the existing art, matched to the [Loom Colorways](#loom-colorways). Wood, cream and Deep Ink keep their colors.
 
-![InkKeeps brand card: five colourways](https://github.com/user-attachments/assets/b4a18079-c09b-4896-98c9-7669dd2a27aa)
+![InkKeeps brand card: five colorways](https://github.com/user-attachments/assets/b4a18079-c09b-4896-98c9-7669dd2a27aa)
 
-| File | Colourway | State | Recolour of | Link |
+| File | Colorway | State | Recolor of | Link |
 | --- | --- | --- | --- | --- |
 | `inn.png` | Blue | whole | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/inn/components/inn.png) |
 | `inn_yellow.png` | Yellow | whole | `inn.png` | [PNG](https://github.com/user-attachments/assets/cfd85f81-31e3-426d-8658-8cb56fb71a4e) |
@@ -1077,11 +1077,11 @@ The InkKeepers' Keeps: part workshop, part shop and part inn, with a hanging sig
 
 ### Towers
 
-A patchwork tower with stone battlements and a wooden lookout, 128 x 192. The game has the blue tower; the other four colourways are new. Recolouring done with AI: every colourway the game did not already have is a recolour of the existing art, matched to the [Loom Colourways](#loom-colourways). Wood, cream and Deep Ink keep their colours.
+A patchwork tower with stone battlements and a wooden lookout, 128 x 192. The game has the blue tower; the other four colorways are new. Recoloring done with AI: every colorway the game did not already have is a recolor of the existing art, matched to the [Loom Colorways](#loom-colorways). Wood, cream and Deep Ink keep their colors.
 
-![Towers brand card: five colourways](https://github.com/user-attachments/assets/2f0a0674-980a-4711-bb0f-945a7c6c15e8)
+![Towers brand card: five colorways](https://github.com/user-attachments/assets/2f0a0674-980a-4711-bb0f-945a7c6c15e8)
 
-| File | Colourway | State | Recolour of | Link |
+| File | Colorway | State | Recolor of | Link |
 | --- | --- | --- | --- | --- |
 | `Tower.png` | Blue | whole | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/tower/components/Tower.png) |
 | `Tower_Yellow.png` | Yellow | whole | `Tower.png` | [PNG](https://github.com/user-attachments/assets/aaa550db-970a-4165-9b75-974478b315aa) |
@@ -1091,11 +1091,11 @@ A patchwork tower with stone battlements and a wooden lookout, 128 x 192. The ga
 
 ### Ruined towers
 
-The patchwork tower ruined, in two stages: crumbling, then collapsed, 128 x 192. The game has both stages in blue; the other four colourways are new. Recolouring done with AI: every colourway the game did not already have is a recolour of the existing art, matched to the [Loom Colourways](#loom-colourways). Wood, cream and Deep Ink keep their colours.
+The patchwork tower ruined, in two stages: crumbling, then collapsed, 128 x 192. The game has both stages in blue; the other four colorways are new. Recoloring done with AI: every colorway the game did not already have is a recolor of the existing art, matched to the [Loom Colorways](#loom-colorways). Wood, cream and Deep Ink keep their colors.
 
-![Ruined towers brand card: five colourways in two stages](https://github.com/user-attachments/assets/d6d1f044-8a6d-4395-bf3a-00649887a081)
+![Ruined towers brand card: five colorways in two stages](https://github.com/user-attachments/assets/d6d1f044-8a6d-4395-bf3a-00649887a081)
 
-| File | Colourway | State | Recolour of | Link |
+| File | Colorway | State | Recolor of | Link |
 | --- | --- | --- | --- | --- |
 | `Tower_Patchwork_Ruined1.png` | Blue | ruined, stage 1 | Game file | [PNG](https://github.com/endlessm/threadbare/blob/main/assets/first_party/towers/Tower_Patchwork_Ruined1.png) |
 | `Tower_Patchwork_Ruined1_Yellow.png` | Yellow | ruined, stage 1 | `Tower_Patchwork_Ruined1.png` | [PNG](https://github.com/user-attachments/assets/89378c64-6b63-47c9-8711-55bf43af6412) |
@@ -1110,15 +1110,15 @@ The patchwork tower ruined, in two stages: crumbling, then collapsed, 128 x 192.
 
 ### The Sacred Sewing Machine
 
-The machine in [WeaveWater](WeaveWater#the-sacred-sewing-machine) that sews every StoryWeaver, while the KnitWitch keeps watch through the night. Three animations: idle (20 frames), sewing (4 frames) and the drawer opening (7 frames), all with 320 x 320 frames. The original art is blue, from the team's shared Drive; it is not yet in the game repo. Yellow, red, purple and green are new: recolouring done with AI, matched to the [Loom Colourways](#loom-colourways). Wood, cream, metal and Deep Ink keep their colours.
+The machine in [WeaveWater](WeaveWater#the-sacred-sewing-machine) that sews every StoryWeaver, while the KnitWitch keeps watch through the night. Three animations: idle (20 frames), sewing (4 frames) and the drawer opening (7 frames), all with 320 x 320 frames. The original art is blue, from the team's shared Drive; it is not yet in the game repo. Yellow, red, purple and green are new: recoloring done with AI, matched to the [Loom Colorways](#loom-colorways). Wood, cream, metal and Deep Ink keep their colors.
 
-![The Sacred Sewing Machine brand card: idle, sewing and drawer open, in five colourways](https://github.com/user-attachments/assets/362e7809-9daa-4be2-834d-1035a707c72e)
+![The Sacred Sewing Machine brand card: idle, sewing and drawer open, in five colorways](https://github.com/user-attachments/assets/362e7809-9daa-4be2-834d-1035a707c72e)
 
-![The Sacred Sewing Machine animated in five colourways: idle, sewing, then the drawer opening](https://github.com/user-attachments/assets/eb5e2dd2-204a-447e-8d0a-484368c6bb11)
+![The Sacred Sewing Machine animated in five colorways: idle, sewing, then the drawer opening](https://github.com/user-attachments/assets/eb5e2dd2-204a-447e-8d0a-484368c6bb11)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/eb5e2dd2-204a-447e-8d0a-484368c6bb11)
 
-| File | Colourway | Animation | Frames | Recolour of | Link |
+| File | Colorway | Animation | Frames | Recolor of | Link |
 | --- | --- | --- | --- | --- | --- |
 | `SewingMachine_Idle.png` | Blue | idle | 20 | Original | [PNG](https://github.com/user-attachments/assets/511038f3-feb7-45d7-9c08-23041ffa341d) |
 | `SewingMachine_Idle_Yellow.png` | Yellow | idle | 20 | `SewingMachine_Idle.png` | [PNG](https://github.com/user-attachments/assets/d4e6b2a9-23a9-42b9-b313-6269f19a631d) |
@@ -1138,15 +1138,15 @@ The machine in [WeaveWater](WeaveWater#the-sacred-sewing-machine) that sews ever
 
 ### Temples
 
-Five stacked-stone temples, each animated (256 x 256 frames, 6 frames in a 3 x 2 sheet). The stone is shared; each temple has a door in one Loom Colourway. They are shown as they are in the game, with no recolours.
+Five stacked-stone temples, each animated (256 x 256 frames, 6 frames in a 3 x 2 sheet). The stone is shared; each temple has a door in one Loom Colorway. They are shown as they are in the game, with no recolors.
 
-![Temples brand card: the five temples at frame 1, with their stone and door colours](https://github.com/user-attachments/assets/f87b66d0-15c6-42fd-b0b1-427894af6cd3)
+![Temples brand card: the five temples at frame 1, with their stone and door colors](https://github.com/user-attachments/assets/f87b66d0-15c6-42fd-b0b1-427894af6cd3)
 
 ![The five temples animated](https://github.com/user-attachments/assets/9691f7fd-764d-4e38-8262-2d8eb022a2be)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/9691f7fd-764d-4e38-8262-2d8eb022a2be)
 
-| File | Door | Door colours | Also features | Link |
+| File | Door | Door colors | Also features | Link |
 | --- | --- | --- | --- | --- |
 | `temple_a.png` | Blue | `#448E9F`, `#485884` | A rain cloud | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_a.png) |
 | `temple_b.png` | Green | `#3D7C4C`, `#3C6458` | Moss | [PNG](https://github.com/endlessm/threadbare/blob/main/scenes/game_elements/props/buildings/temple/components/temple_b.png) |
@@ -1158,9 +1158,9 @@ The shared stone: `#538989`, `#50777E` and `#4D6665`, with `#99D5D6` and `#8CC3C
 
 ### The Eternal Loom
 
-The Eternal Loom in its five Loom Colourways (320 x 256 frames, 12 frames each). Its card, animation and sprite sheets are under [Loom Colourways](#loom-colourways); its floor and thread tiles are under [Tile Sets - Regions and Biomes](#the-eternal-loom).
+The Eternal Loom in its five Loom Colorways (320 x 256 frames, 12 frames each). Its card, animation and sprite sheets are under [Loom Colorways](#loom-colorways); its floor and thread tiles are under [Tile Sets - Regions and Biomes](#the-eternal-loom).
 
-![The Eternal Loom animation in its five colourways](https://github.com/user-attachments/assets/53d9c2f2-f4e6-43f8-bd0e-50091931de60)
+![The Eternal Loom animation in its five colorways](https://github.com/user-attachments/assets/53d9c2f2-f4e6-43f8-bd0e-50091931de60)
 
 ## Typography
 
@@ -1179,19 +1179,19 @@ Pick one style per piece and do not mix them in the same frame.
 
 | Style | What it looks like | Use it for |
 | --- | --- | --- |
-| **Game pixel art** | Deep Ink outlines, three-colour cel shading, knitted ground, patchwork trees (see the [Visual Style Guide](Visual-Style-Guide)) | Screenshots, trailers, store pages |
+| **Game pixel art** | Deep Ink outlines, three-color cel shading, knitted ground, patchwork trees (see the [Visual Style Guide](Visual-Style-Guide)) | Screenshots, trailers, store pages |
 | **Embroidered patches** | Emblems stitched like badges, on clean white | Characters, factions, regions, Core Threads, merchandise, quote cards |
-| **Painted key art** *(to commission)* | Illustrated scenes in the game's colours and line weight, with visible weave | Posters, store capsules, banners |
+| **Painted key art** *(to commission)* | Illustrated scenes in the game's colors and line weight, with visible weave | Posters, store capsules, banners |
 
 **Textures and patterns:** knit (the title screen's stitch), running stitch or cross stitch for dividers and borders, cloth swatches for buttons and labels, patchwork for anything about community, and the single loose thread from the logo to link parts of a layout.
 
 ## Voice
 
-*Threadbare* sounds like a warm, slightly mischievous storyteller by the fire: cosy, curious and brave, with a craft pun never far away.
+*Threadbare* sounds like a warm, slightly mischievous storyteller by the fire: cozy, curious and brave, with a craft pun never far away.
 
 | We are | We are not |
 | --- | --- |
-| Cosy and kind | Twee or babyish |
+| Cozy and kind | Twee or babyish |
 | Playful with words (stitches, threads, yarns) | Pun-heavy to the point of noise |
 | Hopeful, even about the Void | Grim, scary or violent |
 | Inviting ("add your stitch") | Instructional or salesy |
@@ -1199,21 +1199,21 @@ Pick one style per piece and do not mix them in the same frame.
 
 **Writing rules**
 
-- UK spelling throughout (colour, cosy, unravelling).
-- No em-dashes. Use a comma, a single dash or a full stop.
+- American English is the standard for *Threadbare*. Use American spelling throughout the wiki, the game and all brand materials (color, cozy, center, traveler, unraveling, organize).
+- No em-dashes. Use a comma, a single dash or a period.
 - Write *Threadbare* in italics in running text. Not in logos or display type.
 - Keep canon names exactly as the wiki spells them (Frays End, StoryWeaver, KnitWitches, MemoryMoths, Core Threads). See [Naming Conventions](Naming-Conventions).
-- Follow the [Content Guidelines](Content-Guidelines): no death language (use unwoven, unravelled or taken by the Void), no gore, no harm to animals, no alcohol or drug references.
+- Follow the [Content Guidelines](Content-Guidelines): no death language (use unwoven, unraveled or taken by the Void), no gore, no harm to animals, no alcohol or drug references.
 
 ## *Threadbare* and Endless Access
 
-*Threadbare* is made by Endless Access. Use the *Threadbare* look for anything players see, and the Endless Access look for anything about the organisation, its mission or its partners.
+*Threadbare* is made by Endless Access. Use the *Threadbare* look for anything players see, and the Endless Access look for anything about the organization, its mission or its partners.
 
 | Context | Look | Endless Access presence |
 | --- | --- | --- |
-| In the game, store pages, trailers, social posts, merchandise | *Threadbare* colours, Jersey, knit and pixel art | The stitched Endless intro in the game. A small "An Endless Access game" line in credits and store pages |
+| In the game, store pages, trailers, social posts, merchandise | *Threadbare* colors, Jersey, knit and pixel art | The stitched Endless intro in the game. A small "An Endless Access game" line in credits and store pages |
 | Wiki, newsletters, lore updates | *Threadbare* logo and textures on a clean page, Figtree and Inter | Light |
-| Learning, partner and funder materials | Endless Access layout, typefaces and colours | Endless Access logo leads. *Threadbare* appears as the product |
+| Learning, partner and funder materials | Endless Access layout, typefaces and colors | Endless Access logo leads. *Threadbare* appears as the product |
 
 Endless Orange (`#FF6B00`) is not used inside *Threadbare* artwork, so it stays a clear signal of Endless Access.
 
