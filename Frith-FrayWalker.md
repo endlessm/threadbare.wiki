@@ -10,7 +10,7 @@
 
 ## Identity
 Of all the Elders who came to serve the Eternal Loom, Frith FrayWalker was never sent to stay. While her order tended the beating heart of the loom at Frays End, wrinkled hands deep in the weave, Frith left almost immediately for the wild places of this stitched and woven world. Wandering the land between the known and the unknown and eventually, as The Void began to spread, along the borderlands now called the Fraying. Carrying a crude crate, strapped to her back, containing her growing collection of ancient patchwork journals, the pages within filled with scribbled text and illustrations that detailed the many wonders of this strange land. She walked the edges of The Fraying with only a Wisp companion - dimmed with time yet ever loyal - and a staff of crooked Care Wood that had been gifted to her by the first queen of the Forgotten Forests.
-Her back was arched low, like all Elders, bowed by the weight of the journals she carried. Where her peers wore the deep reds and purples of the order, Frith wore the ash-grey colours of the well-walked road. She spoke rarely, choosing to listen first, though some say she knew the tongues of all creatures, and when she did speak she could converse with the land, plants, trees, creatures, and people of Threadbare.
+Her back was arched low, like all Elders, bowed by the weight of the journals she carried. Where her peers wore the deep reds and purples of the order, Frith wore the ash-gray colors of the well-walked road. She spoke rarely, choosing to listen first, though some say she knew the tongues of all creatures, and when she did speak she could converse with the land, plants, trees, creatures, and people of Threadbare.
 
 "The rocks of your own castle walls have told me you are afraid of the dark, and beg, weeping for the sun to rise each night." - Frith FrayWalker to the King of the Oddlings before the battle of  
 
@@ -27,7 +27,7 @@ She is the first Elder lost to the Void in living memory. She may not be the las
 
 ## Narrative function
 Frith is not met. She is read. Her letter is the player's first deep encounter with what the Void is, and what it is not - the thesis statement of the game's worldview, delivered by someone who was lost to the Void to learn its truth. Later artefacts - Noria's historical account, AllPatch's observations, ReWeaver's case reports - are all in dialogue with what Frith wrote first.
-She may surface elsewhere as a felt absence: a page from one of her journals found in a derelict camp; a Wisp who once travelled with her, dimming in a corner of an inn; a villager at Parable Pass who remembers a quiet, grey-clad Elder who asked one question and left.
+She may surface elsewhere as a felt absence: a page from one of her journals found in a derelict camp; a Wisp who once traveled with her, dimming in a corner of an inn; a villager at Parable Pass who remembers a quiet, gray-clad Elder who asked one question and left.
 
 ---
 
