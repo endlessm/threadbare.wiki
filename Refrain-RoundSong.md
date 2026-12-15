@@ -21,7 +21,7 @@ Refrain is gentle, playful and endlessly patient with beginners. He cannot hold 
 
 ## The Rounds
 
-Refrain did not invent the round, but no one in living memory has taught more of them. In a round, each voice begins the same melody a little after the one before, so that the song overlaps itself and never quite ends. Travellers hear his rounds sung across the Song Sanctuaries, begun by one singer and carried on by strangers, sometimes for days. That is why Threadlings call him RoundSong.
+Refrain did not invent the round, but no one in living memory has taught more of them. In a round, each voice begins the same melody a little after the one before, so that the song overlaps itself and never quite ends. Travelers hear his rounds sung across the Song Sanctuaries, begun by one singer and carried on by strangers, sometimes for days. That is why Threadlings call him RoundSong.
 
 His most famous round has no end at all. Refrain began it on the steps of the Order's hall when he was first made Cantor, and it has not stopped since. Somewhere in the Sanctuaries, at every hour, someone is singing it, and when they tire, someone else comes in behind them. No one knows how many voices have carried it. Refrain says that is the one number he never wants to know.
 
