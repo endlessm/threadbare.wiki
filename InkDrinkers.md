@@ -17,17 +17,17 @@ InkDrinkers are spindly, mosquito-like creatures that swarm in from the edges of
 
 ## Children of Null
 
-The old records of the Observatory of the Unseen called InkDrinkers Void-feeders, and for a long time Threadlings believed they were born of the Void itself. They are not. Nothing comes out of the Void: it makes nothing, and anything that passes into it is unravelled forever.
+The old records of the Observatory of the Unseen called InkDrinkers Void-feeders, and for a long time Threadlings believed they were born of the Void itself. They are not. Nothing comes out of the Void: it makes nothing, and anything that passes into it is unraveled forever.
 
-InkDrinkers are among the Children of [[Null]]. On the Not Loom, hidden in the BlotWorks deep in the InkWell, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using If's Spindle, torn from the Eternal Loom. Each InkDrinker is spun to a hunger for writing, and like all the Fray will take any of the three gifts, but it favours Imagination above all. Null wove an enemy for each of the gifts the FirstSpun gave the world, and InkDrinkers are the enemy of If's gift, Imagination. They drink the ink, and the [[Inklings]] living in it, so that no new idea can ever reach the page. They are Null's first denial, *Not*, given a needle: *nothing new*. The Void is drawn to absence, and a place that has stopped imagining anything new is the easiest place in *Threadbare* for it to take. Null sets them loose along the Fraying, and the swarms find their own way inward from there.
+InkDrinkers are among the Children of [[Null]]. On the Not Loom, hidden in the BlotWorks deep in the InkWell, Null weaves them from the last loose fibres that drift at the edge of the Fraying, using If's Spindle, torn from the Eternal Loom. Each InkDrinker is spun to a hunger for writing, and like all the Fray will take any of the three gifts, but it favors Imagination above all. Null wove an enemy for each of the gifts the FirstSpun gave the world, and InkDrinkers are the enemy of If's gift, Imagination. They drink the ink, and the [[Inklings]] living in it, so that no new idea can ever reach the page. They are Null's first denial, *Not*, given a needle: *nothing new*. The Void is drawn to absence, and a place that has stopped imagining anything new is the easiest place in *Threadbare* for it to take. Null sets them loose along the Fraying, and the swarms find their own way inward from there.
 
 ---
 
 ## Appearance
 
-An InkDrinker is no ordinary insect. Most are the size of a songbird, and the oldest and hungriest grow as long as a [[Threadling|Threadlings]]'s forearm. Their bodies are long and jointed, grey as Void Creep, with glassy, rattling wings and legs that dangle beneath them like loose threads. At the front of the head is the needle: a long, hollow mouth, sharp as a nib, that it drives into the page to drink.
+An InkDrinker is no ordinary insect. Most are the size of a songbird, and the oldest and hungriest grow as long as a [[Threadling|Threadlings]]'s forearm. Their bodies are long and jointed, gray as Void Creep, with glassy, rattling wings and legs that dangle beneath them like loose threads. At the front of the head is the needle: a long, hollow mouth, sharp as a nib, that it drives into the page to drink.
 
-A hungry InkDrinker is lean and pale. Once it has fed, it changes. Its body swells until it hangs heavy and glistening, and it takes on the colour of whatever it last drank: blue-black from the Well, red from a KnitWitch dye-house, gold from a Library binding, rose from a [[LinenVille]] ledger. No two swarms look quite alike, and a swarm that has fed in many places crosses the dusk sky like a scatter of coloured beads.
+A hungry InkDrinker is lean and pale. Once it has fed, it changes. Its body swells until it hangs heavy and glistening, and it takes on the color of whatever it last drank: blue-black from the Well, red from a KnitWitch dye-house, gold from a Library binding, rose from a [[LinenVille]] ledger. No two swarms look quite alike, and a swarm that has fed in many places crosses the dusk sky like a scatter of colored beads.
 
 Then there is the sound. Every InkDrinker whines, high and thin and constant, and those who know them say it is exactly the sound of a pen scratching across a page with no ink left in it. A whole swarm, heard across open water, is enough to set an InkKeeper's teeth on edge.
 
@@ -47,9 +47,9 @@ With the ink go the [[Inklings]] that lived in it. Whether they are destroyed, c
 
 ## The Squirt
 
-InkDrinkers guard what they feed on. When anyone comes near a swarm at its meal, the InkDrinkers turn and squirt the ink they have stolen, in big, wobbling blobs from the tip of the needle. Each blob is the colour of the ink that went into it, and a swarm that has fed widely will fill the air with blobs of every colour.
+InkDrinkers guard what they feed on. When anyone comes near a swarm at its meal, the InkDrinkers turn and squirt the ink they have stolen, in big, wobbling blobs from the tip of the needle. Each blob is the color of the ink that went into it, and a swarm that has fed widely will fill the air with blobs of every color.
 
-But the ink that comes out is not the ink that went in. The Inklings are gone from it, and so are the words. InkKeepers call it hollow ink: all the colour of a story, and none of the story. It cannot be written with, and it will not wash out. Wherever a blob lands it leaves a bright splatter, and a splatter across an open book turns every line it touches into a smear no one can read.
+But the ink that comes out is not the ink that went in. The Inklings are gone from it, and so are the words. InkKeepers call it hollow ink: all the color of a story, and none of the story. It cannot be written with, and it will not wash out. Wherever a blob lands it leaves a bright splatter, and a splatter across an open book turns every line it touches into a smear no one can read.
 
 A blob can be dodged, but a swarm has far more blobs than anyone has room to dodge. That is why those who know the InkWell never go near a feeding swarm if they can help it, and why every open page is covered long before dusk.
 
@@ -68,7 +68,7 @@ Ink is where the [[Inklings]] live, and Inklings are the oldest bargain in *Thre
 
 ## Swarms and Seasons
 
-InkDrinkers are drawn to open ink, still air, and quiet. They rise thickest at dusk, when the air settles and the light goes grey, which is why the [[InkKeepers]] cork every spring and seal every bottle before dark in the Evening Stopper. They swarm hardest where writing has been left unread and unattended, and they avoid moving air, strong smoke, and noise.
+InkDrinkers are drawn to open ink, still air, and quiet. They rise thickest at dusk, when the air settles and the light goes gray, which is why the [[InkKeepers]] cork every spring and seal every bottle before dark in the Evening Stopper. They swarm hardest where writing has been left unread and unattended, and they avoid moving air, strong smoke, and noise.
 
 Each season they come a little further from the Fraying, and a little deeper into [[The InkWell]].
 
@@ -90,11 +90,11 @@ The InkDrinkers most Threadlings know, and the ones already flying in the game: 
 
 ### Sploads
 
-A Spload is an InkDrinker that has drunk far too much. It hangs heavy and swollen in the air, drifting slowly towards anything with ink in it. When it gets near the StoryWeaver, it explodes in a great burst of ink, shaking the ground and throwing off the StoryWeaver's aim. *Gameplay: screen shake, and a brief wobble to the StoryWeaver's aim.*
+A Spload is an InkDrinker that has drunk far too much. It hangs heavy and swollen in the air, drifting slowly toward anything with ink in it. When it gets near the StoryWeaver, it explodes in a great burst of ink, shaking the ground and throwing off the StoryWeaver's aim. *Gameplay: screen shake, and a brief wobble to the StoryWeaver's aim.*
 
 ### Splats
 
-Small, fast InkDrinkers that dart straight at the StoryWeaver and burst on impact. A Splat leaves a splat of ink right across the traveller's eyes, partly blotting out their view until it fades. *Gameplay: a Splat flies into the screen, and an ink splat briefly covers part of the player's view.*
+Small, fast InkDrinkers that dart straight at the StoryWeaver and burst on impact. A Splat leaves a splat of ink right across the traveler's eyes, partly blotting out their view until it fades. *Gameplay: a Splat flies into the screen, and an ink splat briefly covers part of the player's view.*
 
 ## The BlotQueen
 
@@ -102,7 +102,7 @@ Small, fast InkDrinkers that dart straight at the StoryWeaver and burst on impac
 
 The **BlotQueen** is the largest InkDrinker ever woven, and the guardian of the Not Loom: a huge, bloated InkDrinker, heavy with everything the rig has drained, coiled around the InkWheel at the summit of the Blotted Spire. She has not one trunk but many, and every one of them spits ink. She can fire single drops of ink at the StoryWeaver, or fire and hold whole lines of ink right across the chamber. Wherever her ink lands it stays, in sticky puddles that slow the StoryWeaver to a crawl, so the summit grows harder to cross the longer the fight goes on. The StoryWeaver's grapple is their best friend here: swinging over the puddles and out of the path of her lines keeps them moving.
 
-She cannot be beaten by force, only diluted. Bottle by bottle, the StoryWeaver thins her, and as she thins the ink in her chamber drops and the fight changes around her: she moves from the pool to the feed channels to the nib slit, changing her tactics each time, and calling in Splugs, Sploads, Splats and Smudgers as she goes. When at last she runs clear, all the stolen ink pours out of her and back into the swamp, the coloured springs at the swamp's edge run again, and she shrinks to an ordinary InkDrinker and whines away into the mist. The InkWheel slows and stops.
+She cannot be beaten by force, only diluted. Bottle by bottle, the StoryWeaver thins her, and as she thins the ink in her chamber drops and the fight changes around her: she moves from the pool to the feed channels to the nib slit, changing her tactics each time, and calling in Splugs, Sploads, Splats and Smudgers as she goes. When at last she runs clear, all the stolen ink pours out of her and back into the swamp, the colored springs at the swamp's edge run again, and she shrinks to an ordinary InkDrinker and whines away into the mist. The InkWheel slows and stops.
 
 ---
 
