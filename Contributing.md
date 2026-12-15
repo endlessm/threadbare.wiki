@@ -25,8 +25,8 @@ be written in another language if preferred.
 Prefer US English spellings for in-game text and dialogue, as well as source
 code, comments, and pull request descriptions:
 
-- “Color”, not “colour”
-- “Traveler”, not “traveller”
+- “Color”, not “color”
+- “Traveler”, not “traveler”
 
 Use “dialogue” when referring to in-game speech (following the `DialogueManager`
 API), but “dialog” if referring to a dialog box.
@@ -111,7 +111,7 @@ Pull requests should have:
 
 - A short title describing the intent of the change. The title should be in the
   [imperative mood][] and formatted in sentence case (i.e. with a leading
-  capital letter) but no trailing full stop or other punctuation mark. If
+  capital letter) but no trailing period or other punctuation mark. If
   appropriate, prefix the title with the component being modified.
 
 - One or more paragraphs explaining the change in more detail.
@@ -142,7 +142,7 @@ Here is an example:
 Your pull request will be squashed into a single commit when it is merged, and
 the title and description of the pull request will be used as the commit
 message. If you want to make several separate changes, open a separate pull
-request for each one. This is subjective, so use your judgement!
+request for each one. This is subjective, so use your judgment!
 
 These articles and presentations give more background on how and why to craft a
 good commit message:
