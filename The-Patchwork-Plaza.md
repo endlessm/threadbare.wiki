@@ -21,7 +21,7 @@ It is a place where magic and everyday needs sit side by side on the same trestl
 
 ## Laid Out Like a Quilt
 
-The Plaza was once a scatter of odd-shaped lots in the middle of Frays End, each left empty by a different story. [[Pippa PatchWork]], who believes a city is strongest where it has been mended, stitched them together into one great square. She laid it out as a quilt. The Plaza is divided into patches, each one a square of stalls with its own trade and its own colour of awning, and from the top of [[The NeverEnding Echo]], the town's clock tower, it looks exactly like a patchwork bedspread thrown over the town. The Plaza has carried her name ever since.
+The Plaza was once a scatter of odd-shaped lots in the middle of Frays End, each left empty by a different story. [[Pippa PatchWork]], who believes a city is strongest where it has been mended, stitched them together into one great square. She laid it out as a quilt. The Plaza is divided into patches, each one a square of stalls with its own trade and its own color of awning, and from the top of [[The NeverEnding Echo]], the town's clock tower, it looks exactly like a patchwork bedspread thrown over the town. The Plaza has carried her name ever since.
 
 Every patch is joined to the next by a seam: a narrow lane of stalls that sell a little of both. Threadlings give directions by patch and seam ("two seams past the Pantry Patch, left at the cheese"), and new visitors are lost within minutes.
 
@@ -50,13 +50,13 @@ Almost every stall will also take a story. A good one will buy a cup of tea. A t
 
 ## Tam TallyTwill
 
-Tam TallyTwill is the Warden of the Plaza. He keeps the tally of every stall, every patch and every seam in one enormous ledger, settles disputes with a single glance over his spectacles, and knows every trader by name and every child by their favourite sweet. Tam rings the market bell at first light and puts out the last lantern at night. In between, he is everywhere at once.
+Tam TallyTwill is the Warden of the Plaza. He keeps the tally of every stall, every patch and every seam in one enormous ledger, settles disputes with a single glance over his spectacles, and knows every trader by name and every child by their favorite sweet. Tam rings the market bell at first light and puts out the last lantern at night. In between, he is everywhere at once.
 
 ---
 
 ## Customs
 
-- **The First Bell.** Tam rings the market bell at first light, and every awning in the Plaza goes up at once, in every colour of the patchwork.
+- **The First Bell.** Tam rings the market bell at first light, and every awning in the Plaza goes up at once, in every color of the patchwork.
 - **Ask What It's For.** As at the Full Stop, a trader of magical goods always asks what something is for before selling it. A curio bought for an unkindness will not work, and every trader knows it.
 - **The Lantern Market.** At dusk, [[Woal WickWeaver]] lights the lanterns along every seam, and the Plaza becomes the Lantern Market. The food stalls stay open late, the musicians come out, and the trading turns into talking.
 - **Lost and Found.** Anything lost in the Plaza is handed to Tam. Anything not claimed by the next full moon is given to whoever tells the best story about it.
@@ -66,7 +66,7 @@ Tam TallyTwill is the Warden of the Plaza. He keeps the tally of every stall, ev
 
 ## The Market and the Void
 
-The Plaza is crowded, noisy and full of people looking after one another, and that matters. The Void feeds on things that are forgotten, unimagined and unshared, and a market is where all three are traded every day. [[Woeverns]] cannot settle where people gather, laugh and come back tomorrow, and the Plaza has never once been empty for long enough for one to try. Travellers who reach Frays End after a long road through the Fraying often say the first thing they wanted to see was the Plaza's awnings, all their colours still bright.
+The Plaza is crowded, noisy and full of people looking after one another, and that matters. The Void feeds on things that are forgotten, unimagined and unshared, and a market is where all three are traded every day. [[Woeverns]] cannot settle where people gather, laugh and come back tomorrow, and the Plaza has never once been empty for long enough for one to try. Travelers who reach Frays End after a long road through the Fraying often say the first thing they wanted to see was the Plaza's awnings, all their colors still bright.
 
 ---
 
@@ -79,7 +79,7 @@ The Plaza is crowded, noisy and full of people looking after one another, and th
 
 ## For Contributors
 
-- **The hub of trade in Frays End.** Traders, travellers and buyers from every region pass through, which makes it a natural place to meet characters, overhear rumours, buy quest items and pick up LoreQuests.
+- **The hub of trade in Frays End.** Traders, travelers and buyers from every region pass through, which makes it a natural place to meet characters, overhear rumors, buy quest items and pick up LoreQuests.
 - **Magic and the everyday, side by side.** Ordinary goods and gentle magic are sold on the same tables. Curios are small, kind magic. They are never weapons, and they never make anyone do anything.
 - **From everywhere.** Use the Plaza to bring goods, people and news from any region of *Threadbare* into Frays End.
 - **Easy to get lost in.** Patches and seams make a good setting for a search, a chase or a scavenger hunt.
