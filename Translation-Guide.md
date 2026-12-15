@@ -2,7 +2,7 @@ The lore quests within Threadbare are not open to translations for now, as it is
 
 Translations for the in-game menu are welcome in any language we can review.
 
-The materials for developers in Dev Archipelago are translated to Spanish to support learning programmes at Endless Access. A Spanish translation guide follows (in Spanish).
+The materials for developers in Dev Archipelago are translated to Spanish to support learning programs at Endless Access. A Spanish translation guide follows (in Spanish).
 
 ## Guía de traducción al español
 
