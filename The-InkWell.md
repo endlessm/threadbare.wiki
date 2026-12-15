@@ -5,9 +5,9 @@ See also: [[ReedKin]] · [[Awlings]] · [[Inklings]] · [[InkKeepers]] · [[InkD
 
 ## A Land of Memory
 
-The InkWell is a damp, dark, and glistening region of *Threadbare*, a vast swampland where the water runs black and slow and the mist hangs low enough to write your name in. The RiffleReeds grow straight and hollow as quills, the mangrove roots knot themselves into tangles no [[KnitWitch|KnitWitches]] could unpick, and the mud shines with an oily, blue-black sheen, as though the whole land has been dipped and left to dry. Travellers say the air tastes faintly of iron and old paper. Everything here leaves a mark: on your boots, on your hands, on your memory.
+The InkWell is a damp, dark, and glistening region of *Threadbare*, a vast swampland where the water runs black and slow and the mist hangs low enough to write your name in. The RiffleReeds grow straight and hollow as quills, the mangrove roots knot themselves into tangles no [[KnitWitch|KnitWitches]] could unpick, and the mud shines with an oily, blue-black sheen, as though the whole land has been dipped and left to dry. Travelers say the air tastes faintly of iron and old paper. Everything here leaves a mark: on your boots, on your hands, on your memory.
 
-At the centre of this swamp lies the Well itself, a deep, still pool of the purest ink in all of *Threadbare*, and the place where it is said written language was born. Long before the first book, before the first letter, a quiet people called the [[ReedKin]] came to the edge of the Well and dipped their reeds in. What they drew out was not just ink. It was a way to make a thought outlast the one who thought it.
+At the center of this swamp lies the Well itself, a deep, still pool of the purest ink in all of *Threadbare*, and the place where it is said written language was born. Long before the first book, before the first letter, a quiet people called the [[ReedKin]] came to the edge of the Well and dipped their reeds in. What they drew out was not just ink. It was a way to make a thought outlast the one who thought it.
 
 Of the three [[Core Threads]], Memory runs richest through the InkWell. Imagination and Spirit thread every region of the world, and they are here too, but Memory runs here at a depth found nowhere else. Memory here is the stain that will not wash out, the word that stays put, the promise written down so that it cannot be quietly forgotten. The [[Song Sanctuaries|The Song Sanctuaries]] keep their stories in the air. The InkWell keeps them in the ink, and the ink keeps everything.
 
@@ -15,7 +15,7 @@ Of the three [[Core Threads]], Memory runs richest through the InkWell. Imaginat
 
 No one knows how deep the Well goes. [[InkKeepers]] who have lowered their longest lines into it swear the ink simply continues, cold and patient, down past where any rope can reach. Some say it has no bottom at all, and that every word ever written in *Threadbare* was drawn, one way or another, from this single pool.
 
-The ink of the Well is blue-black, but the InkKeepers will tell you that is only because it holds every colour at once. *Every colour sleeps in the black,* they say. Out at the swamp's edges, where the ink has seeped for centuries through reed-bed and moss and felted peat, the colours have begun to wake: small, hidden springs that run red, gold, violet, or green, each one guarded as closely as the Well itself.
+The ink of the Well is blue-black, but the InkKeepers will tell you that is only because it holds every color at once. *Every color sleeps in the black,* they say. Out at the swamp's edges, where the ink has seeped for centuries through reed-bed and moss and felted peat, the colors have begun to wake: small, hidden springs that run red, gold, violet, or green, each one guarded as closely as the Well itself.
 
 The ReedKin are remembered only in fragments. The most widely held theory is that they were a reed people, who settled from swamp to swamp for as long as each one's reeds lasted, raising and carving standing stones wherever they lived, and moving on when the reeds ran out. Those older stones still stand, scattered across *Threadbare*, some of them beside the waymarks of [[Rune]]. The InkWell was the last swamp the ReedKin settled, and the only one they never left, for here was a resource that would never run dry. The oldest accounts describe them as a patient people who came to the Well to make a sanctuary, not a city: a place where anyone who wished to set down a thought could come, cut a reed, dip it, and be left in peace to write. They took their name from the reeds that grew at the water's edge, which gave them their first pens, and some say their first pipes as well. That is why the Song Sanctuaries still call the InkWell their quiet sister.
 
@@ -47,7 +47,7 @@ For all that the ReedKin wrote, no one knows who wrote first.
 
 The InkKeepers will tell you the name is there on the oldest stone of the ring, in the first inked line of stitch-script, worn too faint to read. Others say the first writer never signed at all, and that this was the whole point: a thought set down so it can outlast its thinker should not need the thinker's name to do it. Some say there was no single first writer, only many hands dipping into the Well at once.
 
-Whichever telling is true, the InkKeepers honour it. When a new spring is opened, they raise a cup *"to the Unsigned,"* and the first bottle drawn from it goes out into the world unlabelled.
+Whichever telling is true, the InkKeepers honor it. When a new spring is opened, they raise a cup *"to the Unsigned,"* and the first bottle drawn from it goes out into the world unlabeled.
 
 ## The Tangled Temple
 
@@ -66,7 +66,7 @@ Chief among them are the InkKeepers, the direct descendants of the ReedKin and t
 
 The InkKeepers have a saying: *the Well is for writing, and the Keep is for telling.* Whatever cannot be said beside the stones gets said at the Keep instead, and usually twice as loud.
 
-Beneath the swamp work the [[Awlings]], small, mole-like creatures in coats of moleskin and the finest engineers in *Threadbare*. They dig down until they strike ink, then build whole works around it, tunnels and chambers threaded with RiffleReed piping, treadle pumps, brass valves and levers, that carry the ink up to spouts at the surface, where it is barrelled and collected by [[The FirstFont Ferry]], the broad ink barge skippered by Elin EverEbb, which runs from spout to Keep on the tides of the ink. They take only what a vein can spare, and the coloured springs at the swamp's edges are said to have begun as old Awling tunnels.
+Beneath the swamp work the [[Awlings]], small, mole-like creatures in coats of moleskin and the finest engineers in *Threadbare*. They dig down until they strike ink, then build whole works around it, tunnels and chambers threaded with RiffleReed piping, treadle pumps, brass valves and levers, that carry the ink up to spouts at the surface, where it is barreled and collected by [[The FirstFont Ferry]], the broad ink barge skippered by Elin EverEbb, which runs from spout to Keep on the tides of the ink. They take only what a vein can spare, and the colored springs at the swamp's edges are said to have begun as old Awling tunnels.
 
 Living within the ink itself are the [[Inklings]]: tiny, microbial creatures of magic, invisible to the naked eye, that swim in their billions through the depths of the Well. When ink is drawn, the Inklings come with it, and they stay in the words that ink becomes, living on the page for as long as the page survives. It is the Inklings, the InkKeepers say, that turn a thought into a sentence. A writer gives them an idea, and they give back the spark to finish it.
 
@@ -75,9 +75,9 @@ Living within the ink itself are the [[Inklings]]: tiny, microbial creatures of 
 > "A Drinker can empty a page in a night. It cannae empty a room full of folk who remember what the page said." <br>
 - Elspeth EbonDrop - Keepmistress of the Ferry Keep
 
-The Void does not attack the InkWell. It has no hunger and no aim. It simply spreads, the way forgetting spreads, and where it reaches the swamp, the ink begins to thin. The black water fades to grey, then to a pale and watery blue, and finally, most terribly of all, it runs clear. A clear pool in the InkWell is not a clean one. It is a pool with nothing left to remember.
+The Void does not attack the InkWell. It has no hunger and no aim. It simply spreads, the way forgetting spreads, and where it reaches the swamp, the ink begins to thin. The black water fades to gray, then to a pale and watery blue, and finally, most terribly of all, it runs clear. A clear pool in the InkWell is not a clean one. It is a pool with nothing left to remember.
 
-The Void does not come alone. Swarms of [[InkDrinkers]] rise from its edges in long, whining clouds, drawn to the Well and to anything written. Where they feed, the springs run low and the words on the old stone walls begin to fade, line by line, from the most recent backwards. Where a swarm has been roused, the swamp is left splattered with colour: bright blotches of hollow ink on the reeds, the stilts, and the black water. Across the blue-black of the open swamp, they are the brightest colours you will see, and the surest sign InkDrinkers have passed.
+The Void does not come alone. Swarms of [[InkDrinkers]] rise from its edges in long, whining clouds, drawn to the Well and to anything written. Where they feed, the springs run low and the words on the old stone walls begin to fade, line by line, from the most recent backwards. Where a swarm has been roused, the swamp is left splattered with color: bright blotches of hollow ink on the reeds, the stilts, and the black water. Across the blue-black of the open swamp, they are the brightest colors you will see, and the surest sign InkDrinkers have passed.
 
 The InkKeepers are no fighters. A swarm is always bigger than it looks, and there are always more behind it, so those who know the InkWell never go near a feeding swarm if they can help it, and every open page is covered long before dusk. They keep the Well the way a beekeeper keeps a hive, with patience, routine, and care:
 
@@ -148,7 +148,7 @@ Every night, the Keeps fill with stories told aloud: tall tales, old ballads, ha
 > So whisper by the water's edge <br>
 > An' roar amang the crowd! <br>
 > An' if the Void comes creepin' in <br>
-> Beneath its grey auld shroud, <br>
+> Beneath its gray auld shroud, <br>
 > We'll sing it back across the moss <br>
 > Till the Weave itself is proud!
 >
