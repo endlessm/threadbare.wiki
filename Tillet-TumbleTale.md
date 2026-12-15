@@ -2,13 +2,13 @@ Member of the EverAfters of HemsHollow. Tillet TumbleTale is the troupe's acroba
 
 ## Story Magic
 
-**Tumblespun.** As Tillet tumbles, the story tumbles out of her in coloured ribbons that spin up into the air and stitch themselves into scenery, a castle here, a ship's sail there, a forest blowing in the breeze. Everyone watching feels just a little bit lighter, and some swear their feet leave the ground. Nobody can look away from Tillet in mid-air, in case they miss the landing.
+**Tumblespun.** As Tillet tumbles, the story tumbles out of her in colored ribbons that spin up into the air and stitch themselves into scenery, a castle here, a ship's sail there, a forest blowing in the breeze. Everyone watching feels just a little bit lighter, and some swear their feet leave the ground. Nobody can look away from Tillet in mid-air, in case they miss the landing.
 
 ---
 
 ## Connections
 
-- [[The EverAfters]] - the travelling storytellers who stayed in HemsHollow
+- [[The EverAfters]] - the traveling storytellers who stayed in HemsHollow
 - [[HemsHollow]] - the border town they will never leave
 - [[The Battle of HemsHollow]] - the night the town outwitted the Storyvores
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
