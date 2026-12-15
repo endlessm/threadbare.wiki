@@ -14,13 +14,13 @@ The Battle of HemsHollow was the night a pack of [[Storyvores]] came for the sma
 | **Led by** | [[Peg PomPocket]], the PomPuff Collector |
 | **Defenders** | The townsfolk of HemsHollow, Hattie HardBack of the HemsHollow Lending Library, and [[The EverAfters]] |
 | **Against** | A pack of [[Storyvores]] |
-| **Outcome** | Every Storyvore unravelled in the Void. No story lost |
+| **Outcome** | Every Storyvore unraveled in the Void. No story lost |
 
 ---
 
 ## The Storyvores Come
 
-HemsHollow is a town that never stops telling stories. Day and night, the EverAfters, the travelling storytellers who settled there, tell tales from their wagon stage in the town square, because their telling is all that holds the Void back from the East Wall. But to a Storyvore, a town that never stops telling stories is a feast that never ends.
+HemsHollow is a town that never stops telling stories. Day and night, the EverAfters, the traveling storytellers who settled there, tell tales from their wagon stage in the town square, because their telling is all that holds the Void back from the East Wall. But to a Storyvore, a town that never stops telling stories is a feast that never ends.
 
 Despite its proximity to the Void, HemsHollow had never had an issue with Null's creations - Storyvores, InkDrinkers and MemoryMoths had never bothered the town before. One autumn, a pack of Storyvores came creeping in from the Fraying, drawn by the smell of all that telling. They began at the edges of town, chewing the endings off bedtime stories and the punchlines off jokes, and every night they crept a little closer to the HemsHollow Lending Library, a crooked little building stacked with every story the town has ever told. Doors were bolted and shutters were drawn, but Storyvores can smell a story through a keyhole.
 
@@ -32,7 +32,7 @@ The EverAfters could not stop to help. If their stories faltered for even a mome
 
 So Peg asked for help building a cage large enough to hold a hundred Storyvores. The Threadlings of HemsHollow worked day and night to build her one. Every household gave something - bedsteads, fireguards, birdcages, garden gates, iron railings, broom handles, and the bars from the bakery's bread racks. The town smith bound it all together in a single day, and by evening it stood in the town square.
 
-Peg collected every PomPuff she could, from her garden, and every patch she knew for miles around. She put a pile gently into the cage. She heaped it to the roof with PomPuffs of every colour. And as the sun went down, she walked backwards from the Library steps, through the town square, past the EverAfters' stage and out through the gate in the East Wall, laying a trail of PomPuffs behind her, one every few steps, all the way to the edge of the world.
+Peg collected every PomPuff she could, from her garden, and every patch she knew for miles around. She put a pile gently into the cage. She heaped it to the roof with PomPuffs of every color. And as the sun went down, she walked backwards from the Library steps, through the town square, past the EverAfters' stage and out through the gate in the East Wall, laying a trail of PomPuffs behind her, one every few steps, all the way to the edge of the world.
 
 ## The Night of the Battle
 
@@ -46,7 +46,7 @@ By midnight, the Storyvores had eaten so many PomPuffs that they could not keep 
 
 Once the last Storyvore was asleep, the whole of HemsHollow gathered in the square, carrying every rope they owned. Washing lines, skipping ropes, bell ropes, kite strings, apron strings and the bunting from the summer fair were all knotted end to end into one enormous line, and tied to the top of the cage.
 
-Then, together, with Peg at the front, the townsfolk dragged and pushed the cage through the town and out to the very edge of the fraying landscape. They lowered it, hand over hand, down into the emptiness of the Void. They lowered it until the ropes ran out and the snoring faded away to nothing. When at last they hauled the ropes back up, there was no cage on the end of them. There was only the rope itself, tattered and grey where it had touched the Void, its last few knots worn to wisps. The cage, and every Storyvore inside it, had faded into the Void, as everything in *Threadbare* does in the end. Nothing is beyond the Void's reach: not Elders, not Threadlings, not trees or towns or hills, and not the Children of Null either. Peg had known it all along, and that was the genius of her plan. That pack never troubled HemsHollow again, though others have come to its walls since.
+Then, together, with Peg at the front, the townsfolk dragged and pushed the cage through the town and out to the very edge of the fraying landscape. They lowered it, hand over hand, down into the emptiness of the Void. They lowered it until the ropes ran out and the snoring faded away to nothing. When at last they hauled the ropes back up, there was no cage on the end of them. There was only the rope itself, tattered and gray where it had touched the Void, its last few knots worn to wisps. The cage, and every Storyvore inside it, had faded into the Void, as everything in *Threadbare* does in the end. Nothing is beyond the Void's reach: not Elders, not Threadlings, not trees or towns or hills, and not the Children of Null either. Peg had known it all along, and that was the genius of her plan. That pack never troubled HemsHollow again, though others have come to its walls since.
 
 Not a single book in the Library had been lost.
 
@@ -54,7 +54,7 @@ Not a single book in the Library had been lost.
 
 HemsHollow hung the tattered rope in the town square, beside the EverAfters' stage, and it still hangs there today, with PomPuffs growing all along its knots. Hattie HardBack gave Peg the first library card ever made of gold thread, and HemsHollow made her its first, and so far only, Keeper of the Rope.
 
-Every year on the anniversary of the Battle, the people of HemsHollow gather around a large fire at the centre of the square and the EverAfters tell the story of the Battle of HemsHollow.
+Every year on the anniversary of the Battle, the people of HemsHollow gather around a large fire at the center of the square and the EverAfters tell the story of the Battle of HemsHollow.
 
 Threadlings across *Threadbare* tell the story to Patchlings who are frightened of the dark, because it is one of the few Storyvore stories in which nothing is lost at all.
 
