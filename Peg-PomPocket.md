@@ -26,7 +26,7 @@ On her back she carries the PuffSack, an enormous patchwork bag with a drawstrin
 
 ## The PomPuff Collector
 
-Peg has collected PomPuffs since she was a Patchling. She knows every colour, every pattern and every patch where they grow for a day's walk around HemsHollow, and she grows whole beds of them in her own garden, where the BobbleBleats are not allowed. She can tell, from the spots and stripes alone, what kind of story a PomPuff holds: red with yellow spots for daring rescues, blue stripes for long sea voyages, plain purple for mysteries that are solved just before teatime.
+Peg has collected PomPuffs since she was a Patchling. She knows every color, every pattern and every patch where they grow for a day's walk around HemsHollow, and she grows whole beds of them in her own garden, where the BobbleBleats are not allowed. She can tell, from the spots and stripes alone, what kind of story a PomPuff holds: red with yellow spots for daring rescues, blue stripes for long sea voyages, plain purple for mysteries that are solved just before teatime.
 
 Most of HemsHollow thought it a harmless, slightly puffy hobby. The Patchlings of the town adored her for it, because Peg always kept one PomPuff in her pocket for any Patchling who needed a quick adventure on the way to school.
 
