@@ -4,7 +4,7 @@
 
 The KnitWitches are the steady, sharp-eyed magic-workers of Threadbare. A coven of needle-and-purl practitioners who can knit a moment back into being, restitch an entire timeline, and cast on a future event where there was none. Where the Eternal Loom weaves the world's broad fabric, the KnitWitches fix its small everyday tears: mend a memory, soothe a spirit, heal a heart.
 
-Origins only guessed at, they are counted among the most ancient beings in Threadbare, said to have been practising their craft since the first thread was cast in the Great Weave. It is told that of all their magic, patience is the greatest of them.
+Origins only guessed at, they are counted among the most ancient beings in Threadbare, said to have been practicing their craft since the first thread was cast in the Great Weave. It is told that of all their magic, patience is the greatest of them.
 > "_The world is not saved with one great stitch, but by the willingness to keep stitching._" <br >
 - Pandora PinCushion - KnitWitch of the Clothborn Coven
 
@@ -31,13 +31,13 @@ Memory is the first yarn on every KnitWitch's needles, the long, steady thread a
 > "_Oh, anyone can dream up a stitch, petal. Dreaming's the easy bit. That's just the fluff off the dandelion. The trick is the twist. You take a lovely wild idea and you give it just enough turn to hold, and not a hair more, or you've wrung all the wonder out of it and knitted yourself a very sensible sock. Too little twist, mind, and it looks grand on the needles and falls to fluff the first time anyone leans on it. I've knitted bridges like that. Pretty as a promise, and about as safe to stand on. No...a good imagining is one you can put your whole weight on and still be surprised by._" <br >
 - Fliss FancyFloss - KnitWitch of the Clothborn Coven
 
-Imagination is the thread the KnitWitches cast on with. It is If's thread, spun out of nothing but the question *what if?*, and it is the only yarn that can make something where there was nothing: a future cast on where none was coming, a door knitted into a wall, a way out of a story that had closed. Where Memory holds a thing to what it was, Imagination lets it become what it might be, and no mend can be made without it, for a Mender must picture the whole before she can coax the broken back towards it. It is also the most wayward thread in the basket. Knitted without enough twist, an imagining looks splendid and holds nothing, and apprentices learn early that a mend made of pure wishing will come undone the first time it is truly needed. The eldest witches say the art is to imagine the way If spins: freely at first, then with just enough twist to hold, and knowing when to stop turning.
+Imagination is the thread the KnitWitches cast on with. It is If's thread, spun out of nothing but the question *what if?*, and it is the only yarn that can make something where there was nothing: a future cast on where none was coming, a door knitted into a wall, a way out of a story that had closed. Where Memory holds a thing to what it was, Imagination lets it become what it might be, and no mend can be made without it, for a Mender must picture the whole before she can coax the broken back toward it. It is also the most wayward thread in the basket. Knitted without enough twist, an imagining looks splendid and holds nothing, and apprentices learn early that a mend made of pure wishing will come undone the first time it is truly needed. The eldest witches say the art is to imagine the way If spins: freely at first, then with just enough twist to hold, and knowing when to stop turning.
 
 **Spirit** <br >
-> "_You can't knit Spirit on your own, child. Folk try. They sit up all night with it, pulling and pulling, and wonder why it won't come. Spirit's a weft thread. It only holds once it's passed across to somebody. Let it have its own way, mind, and it'll run off with the pattern. I once saw a warming charm grow so fond of a house it wouldn't let the family leave. So you keep a hand on it, gentle, and you let it go where it's going. Towards someone else. It always goes towards someone else._" <br >
+> "_You can't knit Spirit on your own, child. Folk try. They sit up all night with it, pulling and pulling, and wonder why it won't come. Spirit's a weft thread. It only holds once it's passed across to somebody. Let it have its own way, mind, and it'll run off with the pattern. I once saw a warming charm grow so fond of a house it wouldn't let the family leave. So you keep a hand on it, gentle, and you let it go where it's going. Toward someone else. It always goes toward someone else._" <br >
 - Elsa EverPurl - Eldest of the Clothborn Coven
 
-Spirit is the thread that binds, and the only one a KnitWitch cannot knit alone. It is Ever's thread, the weft that crosses from one life to another, and it lives not in any single stitch but in what passes between them: care given, company kept, a seat by the fire offered to someone who has come apart at the seams. The coven works it into every ward and every parting gift, which is why a KnitWitch's scarf is never only a scarf. It carries the warmth of the one who knitted it to the one who wears it. Spirit is the most alive of the three threads, and so the most wilful. Worked too hard, it takes on a will of its own: a comfort that will not let go, a loyalty that has forgotten what it was loyal to, a ward so devoted that it keeps friends out along with the cold. For this reason WeftWards and Purl Power lean on it most, and the eldest witches teach that Spirit must be held lightly, kept moving, and always passed on.
+Spirit is the thread that binds, and the only one a KnitWitch cannot knit alone. It is Ever's thread, the weft that crosses from one life to another, and it lives not in any single stitch but in what passes between them: care given, company kept, a seat by the fire offered to someone who has come apart at the seams. The coven works it into every ward and every parting gift, which is why a KnitWitch's scarf is never only a scarf. It carries the warmth of the one who knitted it to the one who wears it. Spirit is the most alive of the three threads, and so the most willful. Worked too hard, it takes on a will of its own: a comfort that will not let go, a loyalty that has forgotten what it was loyal to, a ward so devoted that it keeps friends out along with the cold. For this reason WeftWards and Purl Power lean on it most, and the eldest witches teach that Spirit must be held lightly, kept moving, and always passed on.
 
 From these three threads the coven has shaped four disciplines:
 
@@ -47,7 +47,7 @@ The first and gentlest of the arts, and the one every apprentice learns before a
 
 **Reweaving the StoryWeaver**
 
-When a StoryWeaver is unravelled, caught by the Void, unravelled by a Storyvore, or undone in any other way, it is the KnitWitches who gather up the loose thread and reweave them, so that they can try again. No StoryWeaver is ever unravelled for good while the coven's needles are moving.
+When a StoryWeaver is unraveled, caught by the Void, unraveled by a Storyvore, or undone in any other way, it is the KnitWitches who gather up the loose thread and reweave them, so that they can try again. No StoryWeaver is ever unraveled for good while the coven's needles are moving.
 
 **Purl Power**
 
@@ -55,11 +55,11 @@ The strength of the reverse side. Where the knit stitch faces the world, the pur
 
 **WeftWards**
 
-The protective art - weft crossing warp, binding across the grain to make a thing hold fast. A WeftWarden lays wards over hearth, threshold, and heart: boundaries that keep the cold and the unravelling out, and keep what matters woven in. These are the KnitWitches you call when something is coming apart faster than it can be mended, or when a place needs to be made safe enough for the mending to happen at all. Bram BackStitch wardens the coven's own circles, doubling every line so that if one ward fails, the stitch behind it takes the strain.
+The protective art - weft crossing warp, binding across the grain to make a thing hold fast. A WeftWarden lays wards over hearth, threshold, and heart: boundaries that keep the cold and the unraveling out, and keep what matters woven in. These are the KnitWitches you call when something is coming apart faster than it can be mended, or when a place needs to be made safe enough for the mending to happen at all. Bram BackStitch wardens the coven's own circles, doubling every line so that if one ward fails, the stitch behind it takes the strain.
 
 **Seam Sight**
 
-The seer's discipline, and the deepest. A seam is where two pieces are joined, and a Seam-seer learns to read those joins across the whole world - where past meets present, where one life is stitched to another, where a story is holding and where it is about to give. From this sight comes the coven's oldest charge: to bind moments, memories, and living things into the fabric of the world so that they cannot be forgotten. Of the four disciplines, Seam Sight sits closest to the Sacred Thread of Memory, and it is the most dangerous to practise, for a seer who looks too long at every seam at once may forget which one is her own. Wick WoolGather is the coven's foremost seer, and is only ever half in the present when she speaks.
+The seer's discipline, and the deepest. A seam is where two pieces are joined, and a Seam-seer learns to read those joins across the whole world - where past meets present, where one life is stitched to another, where a story is holding and where it is about to give. From this sight comes the coven's oldest charge: to bind moments, memories, and living things into the fabric of the world so that they cannot be forgotten. Of the four disciplines, Seam Sight sits closest to the Sacred Thread of Memory, and it is the most dangerous to practice, for a seer who looks too long at every seam at once may forget which one is her own. Wick WoolGather is the coven's foremost seer, and is only ever half in the present when she speaks.
 
 **Circles and the High KnitWitch**
 
@@ -92,7 +92,7 @@ The bond is not shared by every Elder. It is a special kinship, and the coven gu
 
 Echo and the KnitWitches share a quiet grief. Of all the beings in *Threadbare*, they are the only two who faced Not and could not turn them back. Echo asked Not to remember, and Not tore the pages from their book (the Second Denial, *None*). The KnitWitches told Not there was no cast-off row, and Not turned away for ever (the Third Denial, *Never*). Both tried, both failed, and both have carried it since. They do not speak of it often. They do not need to.
 
-It is the coven that reweaves every StoryWeaver who is unravelled, and every reweaving leaves a single loose end behind. Those ends belong to Echo, and they are knitted into her scarf, **[Scarf]**, where she keeps the story of every StoryWeaver who came undone and tried again.
+It is the coven that reweaves every StoryWeaver who is unraveled, and every reweaving leaves a single loose end behind. Those ends belong to Echo, and they are knitted into her scarf, **[Scarf]**, where she keeps the story of every StoryWeaver who came undone and tried again.
 
 **The Needle That Reaches**
 
