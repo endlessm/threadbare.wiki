@@ -18,7 +18,7 @@ ThimbleStools are tiny toadstools whose caps are shaped exactly like thimbles, h
 
 ## Appearance
 
-A ThimbleStool is no taller than a fingertip. Its cap is silver-grey to brass-gold, covered in neat rows of tiny holes and dents, exactly like a thimble, and it grows upside down compared with any ordinary toadstool, with the open end facing the sky. They come up in tidy little rows, as though someone had set out a whole sewing box to dry.
+A ThimbleStool is no taller than a fingertip. Its cap is silver-gray to brass-gold, covered in neat rows of tiny holes and dents, exactly like a thimble, and it grows upside down compared with any ordinary toadstool, with the open end facing the sky. They come up in tidy little rows, as though someone had set out a whole sewing box to dry.
 
 ## The Name
 
@@ -32,7 +32,7 @@ KnitWitches say that a ThimbleStool only grows where someone has sewn with care.
 
 ## ThimbleStools and the Void
 
-Near the Void, a ThimbleStool's holes and dents smooth over and its cap turns dull and grey, and it no longer holds the rain. Sewing a single careful stitch beside it is often enough to bring its shine back.
+Near the Void, a ThimbleStool's holes and dents smooth over and its cap turns dull and gray, and it no longer holds the rain. Sewing a single careful stitch beside it is often enough to bring its shine back.
 
 ---
 
