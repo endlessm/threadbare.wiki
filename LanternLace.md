@@ -19,7 +19,7 @@ LanternLace grew in tall, lacy clusters, each petal pierced with tiny open-work 
 
 ## The LoomLight Festival
 
-Before every festival, the petals of LanternLace, [[StarWeave]] and [[ShimmerStitch]] were harvested and laid on the surface of the lakes, where they drifted into ever-shifting mosaics of light and colour. In the years of [[Bobbin Blench]]'s neglect the petals went unharvested, and the mosaics grew thinner each year (see [[The Legacy of Bobbin Blench]]).
+Before every festival, the petals of LanternLace, [[StarWeave]] and [[ShimmerStitch]] were harvested and laid on the surface of the lakes, where they drifted into ever-shifting mosaics of light and color. In the years of [[Bobbin Blench]]'s neglect the petals went unharvested, and the mosaics grew thinner each year (see [[The Legacy of Bobbin Blench]]).
 
 ## Lost to the Void
 
