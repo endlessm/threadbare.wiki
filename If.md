@@ -50,7 +50,7 @@ And together they wove *Threadbare*, a long time ago. <br>
 
 If is not worshipped so much as noticed and acknowledged. Threadlings say If leans in whenever a child asks what if?, and that the quiet thrill of a new idea arriving is the brush of If's spindle passing close by.
 
-If's spinning is felt most strongly in the places where the Weave is still unsettled. The Mythical Meadows, alive the way a dream is alive, are said to be where If's spindle never quite stopped turning. The tents of the Performance Playa change shape overnight in If's honour. And the Imagine Isles, adrift and ever-changing, are called by some sailors If's Scraps: the offcuts of a world If is still deciding on.
+If's spinning is felt most strongly in the places where the Weave is still unsettled. The Mythical Meadows, alive the way a dream is alive, are said to be where If's spindle never quite stopped turning. The tents of the Performance Playa change shape overnight in If's honor. And the Imagine Isles, adrift and ever-changing, are called by some sailors If's Scraps: the offcuts of a world If is still deciding on.
 
 ## If and Null
 
