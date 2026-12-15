@@ -16,7 +16,7 @@
 
 Whim is a child of If, and one of the three LoomWardens: the Elders committed to the care of the Eternal Loom at Frays End. Where his fellow LoomWardens keep the Loom's memory and its will to endure, Whim keeps its imagination - the possibility in every thread for something no one expected.
 
-He laughs easily and often, asks more questions than he answers, and hums half-finished tunes while he works. Younger Threadlings are sometimes surprised to find a LoomWarden so light of heart. The other Elders are not quite so easy-going. Weavelings know Whim's lightness is a discipline, practised through long ages of watching the Void take more than any Elder can mend.
+He laughs easily and often, asks more questions than he answers, and hums half-finished tunes while he works. Younger Threadlings are sometimes surprised to find a LoomWarden so light of heart. The other Elders are not quite so easy-going. Weavelings know Whim's lightness is a discipline, practiced through long ages of watching the Void take more than any Elder can mend.
 
 Whim is bowed like all Elders, but less than most; he is said to stand up straighter whenever something delights him. His eyes are filled with light. He wears purples and lilacs, patched with small, bright, mismatched scraps gathered from every corner of *Threadbare*. His book is the lightest of the LoomWardens' - a slim, much-folded volume of possibilities, full of pages that some say you can jump into and visit, entirely new worlds held within. There is a certain story of a book thief who is still lost in there somewhere.
 
@@ -47,7 +47,7 @@ The Void has always found the unplanned the easiest thing to take. Where it spre
 
 This is Null's first denial, *Not*, made into a way of life: *nothing new*. And it strikes at the very heart of Whim, who was never planned at all. In places the Void has touched, his gift grows faint. His small surprises in the weft go unnoticed, his questions go unanswered, and the flowers he slips into the cloth fade before anyone sees them.
 
-Whim does not answer the Void with grand gestures. He answers it with small, stubborn, delightful ones: a door painted a colour no one expected, a tune no one has heard before, a question asked at exactly the wrong moment. Every one of them is proof that there is always something new.
+Whim does not answer the Void with grand gestures. He answers it with small, stubborn, delightful ones: a door painted a color no one expected, a tune no one has heard before, a question asked at exactly the wrong moment. Every one of them is proof that there is always something new.
 
 > *"Null says there is nothing new. I say: watch this."* <br>
 -- Whim
