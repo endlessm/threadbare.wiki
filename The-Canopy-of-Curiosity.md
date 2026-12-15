@@ -17,7 +17,7 @@
 
 ---
 
-The Canopy of Curiosity is the only circus tent in *Threadbare* that has never travelled an inch. Its audience does the travelling instead.
+The Canopy of Curiosity is the only circus tent in *Threadbare* that has never traveled an inch. Its audience does the traveling instead.
 
 It stands at the very heart of the Performance Playa: the grandest big top on the sands, a towering dome of gold and crimson crowned with pennants, ringed by fountains, and lit at night like a second sun. Every other tent on the Playa changes shape overnight. The Canopy never does. It is the fixed heart of the Playa, and every avenue, however the Playa rearranges itself, leads back to its doors.
 
@@ -46,7 +46,7 @@ The big top has been patched so many times that none of the first canvas remains
 
 The Canopy's great secret is that its stories are not watched. They are entered.
 
-When a StoryWeaver chooses an act, Rook steps into the centre of the ring, lifts his battered hat, and calls the words he has spoken before every performance for as long as anyone can remember:
+When a StoryWeaver chooses an act, Rook steps into the center of the ring, lifts his battered hat, and calls the words he has spoken before every performance for as long as anyone can remember:
 
 > *"Ever Onward!"*
 
@@ -78,7 +78,7 @@ The troupe understands the words in Ever's way. A people's story that is only ke
 
 ## The Tattered Troupe
 
-The company that calls the Canopy home is the **Tattered Troupe**, Rook's company of castoffs: performers and stagehands who were told they were too old, too odd, too slow, too loud, or simply finished. Rook took in every one of them. They wear the name as a badge of honour. In the Troupe, a tear is proof you have been through something, a mend is proof you came through it, and the name itself is painted in gold letters six feet high across the front of the Canopy. They live by his unwritten code: nobody is finished, nobody asks, nobody goes hungry, the show goes on, and the stage is lent, never the voice. See [[Rook RagRavel]].
+The company that calls the Canopy home is the **Tattered Troupe**, Rook's company of castoffs: performers and stagehands who were told they were too old, too odd, too slow, too loud, or simply finished. Rook took in every one of them. They wear the name as a badge of honor. In the Troupe, a tear is proof you have been through something, a mend is proof you came through it, and the name itself is painted in gold letters six feet high across the front of the Canopy. They live by his unwritten code: nobody is finished, nobody asks, nobody goes hungry, the show goes on, and the stage is lent, never the voice. See [[Rook RagRavel]].
 
 The Troupe is also the crew that runs the entire Performance Playa. In the Canopy, they welcome each new people's storytellers, help stitch their cloth into the canvas, paint their posters, and make sure every story is staged exactly as its tellers wish. *(Names to come.)*
 
@@ -114,7 +114,7 @@ The Canopy is an open invitation to bring the stories of your own culture, commu
 
 - **Your StoryQuest can be an act.** Every StoryQuest is kept at the EverLasting Library. A StoryQuest may also appear in the Canopy as a new curtain around the ring and a new poster on the Playbill, and stories drawn from a culture are especially at home here.
 - **Bring the stories you grew up with.** Folktales, legends, festivals, family histories, the tale a grandparent told, the way your community celebrates: the Canopy is made for exactly these. Stories drawn from your own life and heritage are its heart.
-- **Bring your cloth.** Every curtain is a people's own cloth. When designing your StoryQuest, consider the textiles, patterns and colours of the culture it comes from, and how its curtain and poster might look.
+- **Bring your cloth.** Every curtain is a people's own cloth. When designing your StoryQuest, consider the textiles, patterns and colors of the culture it comes from, and how its curtain and poster might look.
 - **Tell it from within.** Tell a culture's story with respect, and ideally from within, or with help from, that community. Avoid stereotypes and caricature, and don't mock real beliefs or religious practices. See [[Content Guidelines]].
 - **Your story keeps its own style.** A StoryQuest does not need to look or sound like the Canopy. The curtain is the frame, and your world is the show.
 - **The Playbill is the Canopy's StoryQuest menu.** Each poster credits the StoryQuest's creator by name. Include poster art with your submission, or a key image from which a poster can be made.
@@ -122,9 +122,9 @@ The Canopy is an open invitation to bring the stories of your own culture, commu
 
 ## A Note on the Name
 
-The *curiosity* in the Canopy of Curiosity belongs to the audience, never to the acts. The Canopy shares stories. It never puts people on display, and no culture, people or tradition is ever presented as a curiosity, an oddity or something exotic to be stared at. Every story in the Canopy is a guest of honour.
+The *curiosity* in the Canopy of Curiosity belongs to the audience, never to the acts. The Canopy shares stories. It never puts people on display, and no culture, people or tradition is ever presented as a curiosity, an oddity or something exotic to be stared at. Every story in the Canopy is a guest of honor.
 
-The Canopy does not travel, and it is not coded as any real-world travelling people. Avoid wagons, fortune-tellers and other stock circus tropes.
+The Canopy does not travel, and it is not coded as any real-world traveling people. Avoid wagons, fortune-tellers and other stock circus tropes.
 
 ## Connections
 
