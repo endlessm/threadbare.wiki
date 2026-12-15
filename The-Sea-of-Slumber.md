@@ -1,7 +1,7 @@
 **Name:** The Sea of Slumber <br>
 **Type:** Sea (small, inland) <br>
 **Also Known As:** The Morning Sea, the Sea of Almost <br>
-**Location:** Within the [[Drowsy Downs|The Drowsy Downs]], cradled in the lowest hollow of the hills, where every slope of the Downs gently tips towards it <br>
+**Location:** Within the [[Drowsy Downs|The Drowsy Downs]], cradled in the lowest hollow of the hills, where every slope of the Downs gently tips toward it <br>
 **Core Thread:** Imagination, with a strong vein of Memory <br>
 **Patron:** [[If]], the Spinner of What Might Be <br>
 **Notable Inhabitants:** NightMares, Snoozlings, Nightlights, visiting [[Noddlings]] <br>
@@ -34,7 +34,7 @@ Even so, some Threadlings grumble that their dreams were taken from them, and th
 The Sea of Slumber has only one tide a day, and it runs backwards to every other sea in *Threadbare*.
 
 - **The Morning Tide** comes in at dawn, when sleepers all across the world wake up and their forgotten dreams come rolling down the hills. By breakfast, the sea is brimming and bright.
-- **The Evening Ebb** goes out at dusk, when the dreams begin to drift back up towards the Waking Edge in the hope of being dreamed again. Some of them make it. That is why Threadlings sometimes have the same dream twice.
+- **The Evening Ebb** goes out at dusk, when the dreams begin to drift back up toward the Waking Edge in the hope of being dreamed again. Some of them make it. That is why Threadlings sometimes have the same dream twice.
 
 The surface is so still that the sea is said to be the only water in *Threadbare* that has never made a splash. Stones skimmed across it do not sink. They simply bounce very slowly to the far shore, and are usually found there next morning, fast asleep.
 
@@ -46,9 +46,9 @@ The surface is so still that the sea is said to be the only water in *Threadbare
 
 **The Tip of the Tongue** - A long, narrow headland that reaches out into the middle of the sea. It is the best place in the Downs to almost remember something. Standing at the very end of it, Threadlings say, you can feel a forgotten dream right there, just about to arrive.
 
-**The Forty Winks** - A scattering of exactly forty tiny islands that blink in and out of sight, each one there for no longer than a wink. No one has ever seen all forty at once, and the Noddlings' favourite game is trying to land a boat on one before it disappears.
+**The Forty Winks** - A scattering of exactly forty tiny islands that blink in and out of sight, each one there for no longer than a wink. No one has ever seen all forty at once, and the Noddlings' favorite game is trying to land a boat on one before it disappears.
 
-**The Deep End** - The dark, velvet-soft middle of the sea, where the oldest dreams in *Threadbare* settle. Some are dreams whole peoples have dreamed together, over and over, for longer than anyone can remember. The tellings say that if these dreams are dreamed often enough, they stop being dreams at all, and become myths, and walk off to live in the [[Mythical Meadows|The Mythical Meadows]]. This is why old travellers say the long way to the Meadows lies across the Sea of Slumber.
+**The Deep End** - The dark, velvet-soft middle of the sea, where the oldest dreams in *Threadbare* settle. Some are dreams whole peoples have dreamed together, over and over, for longer than anyone can remember. The tellings say that if these dreams are dreamed often enough, they stop being dreams at all, and become myths, and walk off to live in the [[Mythical Meadows|The Mythical Meadows]]. This is why old travelers say the long way to the Meadows lies across the Sea of Slumber.
 
 ---
 
