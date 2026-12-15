@@ -2,13 +2,13 @@ Member of the EverAfters of HemsHollow. Craw CrowdCaller is the troupe's caller,
 
 ## Story Magic
 
-**The Roll-Up.** Craw's call carries to every ear in HemsHollow, through shut doors and over the Wall, and everyone who hears it hears their own name somewhere inside it. No one is ever made to come. They simply find, a moment later, that their feet are already walking towards the square, and that they would very much like to know what happens next.
+**The Roll-Up.** Craw's call carries to every ear in HemsHollow, through shut doors and over the Wall, and everyone who hears it hears their own name somewhere inside it. No one is ever made to come. They simply find, a moment later, that their feet are already walking toward the square, and that they would very much like to know what happens next.
 
 ---
 
 ## Connections
 
-- [[The EverAfters]] - the travelling storytellers who stayed in HemsHollow
+- [[The EverAfters]] - the traveling storytellers who stayed in HemsHollow
 - [[HemsHollow]] - the border town they will never leave
 - [[The Battle of HemsHollow]] - the night the town outwitted the Storyvores
 - [[The World of Threadbare]] - the lore, landscape and denizens of *Threadbare*
