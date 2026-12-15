@@ -21,7 +21,7 @@ LanternLichen grows in soft, scattered clusters of glowing French knots, followi
 
 ## Lighting the Way
 
-The lanterns of the Mines burn low these days, and many travellers find their way by LanternLichen alone. The [[MemoryMoths]] keep to the dark stretches where the lichen has gone out, which makes a long, unlit tunnel the one place every sensible traveller avoids.
+The lanterns of the Mines burn low these days, and many travelers find their way by LanternLichen alone. The [[MemoryMoths]] keep to the dark stretches where the lichen has gone out, which makes a long, unlit tunnel the one place every sensible traveler avoids.
 
 Some say LanternLichen is a distant cousin of [[LanternLace]], the lost flower of the Lucent Lakes, and that its spores drifted down into the Mines long ago, carried on a memory of the LoomLight Festival.
 
