@@ -15,7 +15,7 @@
 
 Elsa EverPurl is the eldest of the KnitWitches, and the oldest witch the Clothborn Coven has ever counted. She is not its leader; that is Noria NeedleNest, the High KnitWitch, and Elsa is quite content to keep it so. Elsa has watched more High KnitWitches knit their years into the shawl above the Coven's hearth than anyone else alive, and has never once wished to add her own.
 
-She is the keeper of Purl Power, the discipline of the reverse side: untying knots that will not come loose, turning misfortune's face, and drawing quiet strength from the underside of things. Like the craft she keeps, Elsa is slow, unshowy and immovable. She is small even for a KnitWitch, bent nearly double, and wrapped in a grey shawl so often mended that no one, including Elsa, remembers its first colour.
+She is the keeper of Purl Power, the discipline of the reverse side: untying knots that will not come loose, turning misfortune's face, and drawing quiet strength from the underside of things. Like the craft she keeps, Elsa is slow, unshowy and immovable. She is small even for a KnitWitch, bent nearly double, and wrapped in a gray shawl so often mended that no one, including Elsa, remembers its first color.
 
 She is also the coven's teacher of Spirit, the thread no witch can knit alone. Every apprentice hears her lesson on it, and most remember it all their lives: Spirit must be held lightly, kept moving, and always passed on.
 
