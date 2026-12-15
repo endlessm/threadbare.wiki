@@ -1,8 +1,8 @@
 # ✍️ Founding Fabric Three - Making a StoryQuest
 
-> *"Help us rebuild a world unravelling at the seams by recovering knowledge, crafting stories, and designing characters, quests, and cultures drawn from your own life."*
+> *"Help us rebuild a world unraveling at the seams by recovering knowledge, crafting stories, and designing characters, quests, and cultures drawn from your own life."*
 
-StoryQuests are self-contained stories that live alongside Threadbare's main narrative. They are the heart of the Threadbare learning programme - a creative and technical challenge that takes learners from first ideas to a shipped, open-source contribution.
+StoryQuests are self-contained stories that live alongside Threadbare's main narrative. They are the heart of the Threadbare learning program - a creative and technical challenge that takes learners from first ideas to a shipped, open-source contribution.
 
 This Founding Fabric guides learners, mentors, and educators through the full journey of creating and contributing a StoryQuest.
 
@@ -65,7 +65,7 @@ Before you build, understand what's in and what's out.
 StoryQuests are built in Godot using the StoryQuest template. The template provides the structure - you fill it with your story, your characters, and your levels.
 
 **Style references for asset creation:**
-- [[Visual Style Guide]] - Art direction, pixel art conventions, character anatomy, colour palette
+- [[Visual Style Guide]] - Art direction, pixel art conventions, character anatomy, color palette
 - [[Audio Style Guide]] - Sound effect and music file formats
 - [[Narrative Style Guide]] - How characters speak in Threadbare
 
@@ -94,14 +94,14 @@ When your StoryQuest is ready (at any milestone), submit it as a Pull Request.
 
 ## For Mentors & Educators
 
-In the context of Endless Access learning programmes, mentors and instructors guide and accompany each team through the submission process.
+In the context of Endless Access learning programs, mentors and instructors guide and accompany each team through the submission process.
 
 - Ensure learners understand the public, open-source nature of their contributions before they begin
 - Guide learners through the PR process at each milestone
 - Use the [[Reviewing a StoryQuest submission]] guide to check submissions before they go to the maintainers
 
 ➡️ [[Reviewing a StoryQuest submission]] - Technical checklist for reviewing learner PRs
-➡️ [[Community and Governance]] - Programme-level guidance, code of conduct, and maintainer information
+➡️ [[Community and Governance]] - Program-level guidance, code of conduct, and maintainer information
 
 ---
 
