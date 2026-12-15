@@ -17,7 +17,7 @@ Initially based on artist Pixel Frog and his asset pack "Tiny Swords", further d
 
 ### Image file format
 
-Please use PNG for all image assets. The art style of Threadbare (small sprites with a limited colour palette) tends to compress well, and lossless compression preserves fine details in the images.
+Please use PNG for all image assets. The art style of Threadbare (small sprites with a limited color palette) tends to compress well, and lossless compression preserves fine details in the images.
 
 > [!TIP]
 > Godot recompresses image assets when the game is exported; by default, it uses lossless WebP. Larger images that use a more detailed art style may not compress so well. For these, we adjust the import setting so that these images are exported with lossy WebP compression.
@@ -79,35 +79,35 @@ Draw things like looking at them from above! The main character can be simplifie
 * Characters are usually drawn in a 192x192 pixels canvas to have enough space.
 * Characters and props have 2 pixels wide outline.
 
-### Colour Palette and Cel Shading
+### Color Palette and Cel Shading
 
-Colours are not taken from a limited palette like in retro games, so feel free to pick any colour. But the rendering of objects is usually done with 3 colours: the main fill colour, a light variant and a dark variant. This is called cel shading.
+Colors are not taken from a limited palette like in retro games, so feel free to pick any color. But the rendering of objects is usually done with 3 colors: the main fill color, a light variant and a dark variant. This is called cel shading.
 
 <img height="656" alt="handbook_celshading" src="https://github.com/user-attachments/assets/d6cef9ae-b6bc-405f-ab8d-838b44cfc68e" />
 
-No soft shading! Use only 3 colours
+No soft shading! Use only 3 colors
 
 <img height="222" alt="no-soft-shading" src="https://github.com/user-attachments/assets/bfbdb542-3d78-47cb-a8d4-42b2450e7828" />
 
 
-No dithering! Dithering is a method for pixel artwork with a limited palette to create blending shades with few colours. Threadbare doesn't use dithering.
+No dithering! Dithering is a method for pixel artwork with a limited palette to create blending shades with few colors. Threadbare doesn't use dithering.
 
 <img height="222" alt="no-dithering-shading" src="https://github.com/user-attachments/assets/2598e411-1f8a-490f-8c60-e612e27e8476" />
 
-Top lighting: When you do the 3-colours cel shading, imagine the sun is lighting the objects from above.
+Top lighting: When you do the 3-colors cel shading, imagine the sun is lighting the objects from above.
 
-#### Reference Colours
+#### Reference Colors
 
-The following are taken from the StoryWeaver source file. Except for the line light colour which was sent to us by PixelFrog for the townies randomizer and is part of the `CelShadingRecolor` script. Use the light variant of lines when the fill colour is close to black.
+The following are taken from the StoryWeaver source file. Except for the line light color which was sent to us by PixelFrog for the townies randomizer and is part of the `CelShadingRecolor` script. Use the light variant of lines when the fill color is close to black.
 
-- Line colour: `#161c2eff` - `RGBA(22, 28, 46, 255)`
-- Line colour light: `#364356ff` - `RGBA(54, 67, 86, 255)`
-- Shadow colour: `#161c2e45` - `RGBA(22, 28, 46, 69)`
+- Line color: `#161c2eff` - `RGBA(22, 28, 46, 255)`
+- Line color light: `#364356ff` - `RGBA(54, 67, 86, 255)`
+- Shadow color: `#161c2e45` - `RGBA(22, 28, 46, 69)`
 
 
 ### Animations
 
-Characters that move usually face towards the camera. This is unlike other RPGs where characters turn back the camera when going up. The left and right poses are usually reused by flipping the asset. The main character from the Lore quests, the StoryWeaver, has a needle in one hand and a button in the other: when flipped, it looks like it changed hands with their tools, and this is fine! It is part of the player's suspension of disbelief.
+Characters that move usually face toward the camera. This is unlike other RPGs where characters turn back the camera when going up. The left and right poses are usually reused by flipping the asset. The main character from the Lore quests, the StoryWeaver, has a needle in one hand and a button in the other: when flipped, it looks like it changed hands with their tools, and this is fine! It is part of the player's suspension of disbelief.
 
 Characters and props have frame by frame animations, also called traditional animation. It is expensive to create, so is good to have the simplifications above (always facing camera, draw only one side and flip asset for the other side)
 
