@@ -1,7 +1,7 @@
 > "We came to tell one story. Turns out this town needed them all." <br>
 -- [[Tolly TellTwice]] - The EverAfters
 
-The EverAfters are a troupe of ten travelling storytellers who came to the border town of [[HemsHollow]] for a single night, and stayed forever. Day and night, from their ramshackle wagon stage in the town square, they tell stories without ever stopping, because their telling is all that holds the [[Void|The Void]] back from HemsHollow's East Wall. They are grand performers and humble neighbours, as likely to be found ladling soup or patching a roof as taking a bow, and they have not had a single night off in all the years they have been there.
+The EverAfters are a troupe of ten traveling storytellers who came to the border town of [[HemsHollow]] for a single night, and stayed forever. Day and night, from their ramshackle wagon stage in the town square, they tell stories without ever stopping, because their telling is all that holds the [[Void|The Void]] back from HemsHollow's East Wall. They are grand performers and humble neighbors, as likely to be found ladling soup or patching a roof as taking a bow, and they have not had a single night off in all the years they have been there.
 
 ---
 
@@ -9,7 +9,7 @@ The EverAfters are a troupe of ten travelling storytellers who came to the borde
 
 | | |
 |---|---|
-| **Type** | Troupe of travelling storytellers |
+| **Type** | Troupe of traveling storytellers |
 | **Home** | [[HemsHollow]], on [[The Fraying]] |
 | **Members** | Ten |
 | **Stage** | A ramshackle wagon that folds open into a stage, in HemsHollow's town square |
@@ -20,13 +20,13 @@ The EverAfters are a troupe of ten travelling storytellers who came to the borde
 
 ## The Troupe
 
-Before HemsHollow, the EverAfters were wanderers. They rolled from town to town along the roads of *Threadbare* in one battered wagon, painted and repainted in every colour the roads had to offer, telling stories in market squares and on village greens for a hot meal and a dry place to sleep. They were never famous, and they never wanted to be. They told stories because stories needed telling, and they moved on when the telling was done.
+Before HemsHollow, the EverAfters were wanderers. They rolled from town to town along the roads of *Threadbare* in one battered wagon, painted and repainted in every color the roads had to offer, telling stories in market squares and on village greens for a hot meal and a dry place to sleep. They were never famous, and they never wanted to be. They told stories because stories needed telling, and they moved on when the telling was done.
 
 Each of the ten has their own craft. Some call the crowds, some steal the stage, some stitch brand new stories out of scraps. Some tell in whispers, some in tumbles, some in silence and some in a voice that could knock the frost off a roof. Each of them has a little story magic of their own, a way of drawing a crowd in and keeping it there until the very last word. Together, they can tell any story there is, in any way it needs to be told, and they always end it on a happy ever after.
 
 ## Coming to HemsHollow
 
-One evening, the road ran out at HemsHollow, a small and shabby town on the edge of the Fraying. The EverAfters meant to stay a single night. They unfolded the wagon in the square and began to tell, and as they told, the townsfolk saw something they had never seen before: the grey threads of Void Creep on the East Wall were drawing back, the Void Blisters beyond it were shrinking, and a little colour was creeping back into the houses by the Wall.
+One evening, the road ran out at HemsHollow, a small and shabby town on the edge of the Fraying. The EverAfters meant to stay a single night. They unfolded the wagon in the square and began to tell, and as they told, the townsfolk saw something they had never seen before: the gray threads of Void Creep on the East Wall were drawing back, the Void Blisters beyond it were shrinking, and a little color was creeping back into the houses by the Wall.
 
 In the morning, the EverAfters packed up to leave. Before they had reached the end of the street, the Creep came crawling back over the stones and the blisters swelled up fatter than ever. The troupe looked at the Wall, and at the town, and at each other. Then [[Endil EncoresEdge]] quietly turned the wagon round, and they unfolded the stage, and began again.
 
@@ -46,7 +46,7 @@ Every year on the anniversary of the battle, the EverAfters tell the story of th
 
 ## The EverAfters and the WonderWings
 
-[[WonderWings]] are seen in HemsHollow more often than almost anywhere else in *Threadbare*, which is all the more remarkable for a town on the very edge of the Fraying. They gather above the wagon stage whenever a story is being told, and the EverAfters are rumoured to be able to still them, and to speak with them. WonderWings, which never stay still for anyone, have been seen to land on the troupe's shoulders, hats and hands, fold their wings, and rest there for the length of a whole story. It happens most of all to [[Winn WellWhisper]], who is said to whisper with them, often for hours.
+[[WonderWings]] are seen in HemsHollow more often than almost anywhere else in *Threadbare*, which is all the more remarkable for a town on the very edge of the Fraying. They gather above the wagon stage whenever a story is being told, and the EverAfters are rumored to be able to still them, and to speak with them. WonderWings, which never stay still for anyone, have been seen to land on the troupe's shoulders, hats and hands, fold their wings, and rest there for the length of a whole story. It happens most of all to [[Winn WellWhisper]], who is said to whisper with them, often for hours.
 
 Nothing like it has been seen anywhere else. [[The University of the Unseen]] has sent scholar after scholar to HemsHollow to learn how it is done, and every one of them has come home with nothing to report. The EverAfters only smile and say that they are good listeners.
 
@@ -65,7 +65,7 @@ The EverAfters are ten strong:
 - [[Horis HeckleHush]] - No nonsense crowd control
 - [[Tillet TumbleTale]] - Acrobatic storyteller
 - [[Clem CurtainCall]] - The last act
-- [[Endil EncoresEdge]] - Stays to summarise and take questions
+- [[Endil EncoresEdge]] - Stays to summarize and take questions
 
 ## For Contributors
 
