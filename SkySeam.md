@@ -2,7 +2,7 @@ See also: [[KnitWitches]] · [[Clothborn Coven]] · [[The WeaveWatch Wale]]
 
 **Type:** KnitWitch coven <br>
 **Home:** The high ridges of [[The WeaveWatch Wale]] <br>
-**Known for:** Knitting on the wind, and travelling by kite <br>
+**Known for:** Knitting on the wind, and traveling by kite <br>
 **Themes:** Freedom, Weather, Height, Lightness <br>
 
 ---
@@ -31,7 +31,7 @@ When [[Wyn WoolWind]]'s great ball of wool ran loose through Frays End, the SkyS
 - [[KnitWitches]] - the needle-and-purl magic-workers of *Threadbare*
 - [[Clothborn Coven]] - the ancient house of the High KnitWitches
 - [[The WeaveWatch Wale]] - the great mountains the SkySeam call home
-- [[CloudCast Coven]] - their nearest neighbours, a little further up
+- [[CloudCast Coven]] - their nearest neighbors, a little further up
 - [[Frays End]] - where the covens gathered at the wool
 
 ---
