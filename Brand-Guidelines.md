@@ -19,7 +19,7 @@ Jump straight to a section:
 | **[Characters](#character-and-creature-colors)** | [The StoryWeaver](#the-storyweaver) · [Elders](#elders) · [KnitWitches](#knitwitches) · [Moss MothBane](#moss-mothbane) · [The Musician](#the-musician) · [Bree ButtonBoon](#bree-buttonboon) · [The Frays End cat](#the-frays-end-cat) |
 | **[Enemies](#enemies)** | [Storyvores](#storyvores) · [Storyvores - Lantern](#storyvores---lantern) · [InkDrinkers](#inkdrinkers) · [MemoryMoths](#memorymoths) |
 | **[Creatures](#wildlife)** | [SpindleHops](#spindlehops) · [WonderWings](#wonderwings) · [CapyCorn](#capycorn) · [BobbleBleats](#bobblebleats) |
-| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The Memoir Mines](#the-memoir-mines) · [The Remnant Realms](#the-remnant-realms) · [The Song Sanctuaries](#the-song-sanctuaries) · [The Forgotten Forests](#the-forgotten-forests) · [The Mythical Meadows](#the-mythical-meadows) · [Naming region tile sets](#naming-region-tile-sets) |
+| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The Memoir Mines](#the-memoir-mines) · [The Remnant Realms](#the-remnant-realms) · [The Song Sanctuaries](#the-song-sanctuaries) · [The Forgotten Forests](#the-forgotten-forests) · [The Mythical Meadows](#the-mythical-meadows) · [The Imagine Isles](#the-imagine-isles) · [Naming region tile sets](#naming-region-tile-sets) |
 | **[Structures](#buildings-and-structures)** | [Patchwork houses](#patchwork-houses) · [Wool houses](#wool-houses) · [InkKeeps](#inkkeeps) · [Towers](#towers) · [Ruined towers](#ruined-towers) · [The Sacred Sewing Machine](#the-sacred-sewing-machine) · [Temples](#temples) · [The Eternal Loom](#the-eternal-loom-1) |
 
 ## Brand essence
@@ -654,7 +654,7 @@ File names follow the pattern `sheep_<animation>_<colorway>.png`, for example `s
 
 ## Tile Sets - Regions and Biomes
 
-The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs, the Memoir Mines, the Remnant Realms, the Song Sanctuaries, the Forgotten Forests and the Mythical Meadows. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
+The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs, the Memoir Mines, the Remnant Realms, the Song Sanctuaries, the Forgotten Forests, the Mythical Meadows and the Imagine Isles. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
 
 ### The standard tile sets
 
@@ -1197,6 +1197,47 @@ Endless flowering meadows where every myth is real ([The Mythical Meadows](The-M
 
 The four variants of each grass sheet share exactly the same edges, terrains and shapes: only the flowers differ, and they never touch an outline, an edge or a tear. The five water tiles have identical edges too: the glitter never touches a tile edge, so they can be mixed at random.
 
+### The Imagine Isles
+
+If's swatches, adrift in the Sea of Sagas ([The Imagine Isles](The-Imagine-Isles)), with a Caribbean feel and a hint of imagination and magic. The standard ground tiles recoloured: lush Tropical grass and bright Lime grass with stray canary-yellow stitches and the odd tropical flower, untouched Calico beaches, soft pink Coral earth and pale Coral limestone with canary test-stitched rims. The water is a new **Sea of Sagas**: clear turquoise with little white waves that curl like handwriting and rare white sparkles, in five interchangeable tiles. Not yet in the game: tracked in [issue #3179](https://github.com/endlessm/threadbare/issues/3179). Recolouring done with AI; the Sea of Sagas tiles, the stitches and the flowers were also generated with AI.
+
+![The Imagine Isles tile sets brand card: Tropical grass, Calico beach, Lime grass, Coral earth, Coral limestone, the Sea of Sagas and foam](https://github.com/user-attachments/assets/5563bb2f-7694-484c-bb27-d805a0b300cc)
+
+![An Imagine Isles scene built from these tiles, with the Sea of Sagas sparkling](https://github.com/user-attachments/assets/36bf777d-64a7-48cc-b3f8-bacd53dd536c)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/36bf777d-64a7-48cc-b3f8-bacd53dd536c)
+
+![The Imagine Isles Tropical grass brand card](https://github.com/user-attachments/assets/17cb14f8-396a-4332-9b2b-c4432f19913f)
+
+![The Imagine Isles Calico beach brand card](https://github.com/user-attachments/assets/b4254806-e094-4161-831a-7da7d7c39720)
+
+![The Imagine Isles Lime grass brand card](https://github.com/user-attachments/assets/164a08ea-7416-4392-83ad-cb58f0d72832)
+
+![The Imagine Isles Coral earth brand card](https://github.com/user-attachments/assets/f29ef0a5-bd8f-4f06-a7a1-503be3754033)
+
+![The Imagine Isles Coral limestone brand card](https://github.com/user-attachments/assets/3ebb6348-0501-40f9-97ba-4eecf5ad2b8e)
+
+![The Imagine Isles Sea of Sagas brand card: five interchangeable tiles](https://github.com/user-attachments/assets/fda89806-bd9b-4bcc-8810-31ab9ad055db)
+
+![The Imagine Isles foam brand card](https://github.com/user-attachments/assets/32044d0d-6bb2-42d9-a0bf-e8e47b3326a3)
+
+**Files.** All in `assets/first_party/tiles/regions/imagine_isles/`.
+
+| File | Material | Recolour of | Link |
+| --- | --- | --- | --- |
+| `imagine_isles_grass_and_sand_tiles.png` | Tropical grass and Calico beach | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/db8e645a-8626-4550-8498-e200151193c5) |
+| `imagine_isles_grass_tiles_light.png` | Lime grass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/bf8597d8-5494-4416-b3c5-7045a2da1d7f) |
+| `imagine_isles_dirt_tiles.png` | Coral earth | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/b55638fb-b2ac-40ec-93f7-01ba7726b29e) |
+| `imagine_isles_cliff_tiles.png` | Coral limestone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/9907ec2d-a5ad-4caf-9691-864b9501cead) |
+| `imagine_isles_water_1.png` | The Sea of Sagas | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/6e384572-a0be-418b-8258-818a282f26ad) |
+| `imagine_isles_water_2.png` | The Sea of Sagas | Alternative of `imagine_isles_water_1.png` | [PNG](https://github.com/user-attachments/assets/692d7cf6-a557-4347-a91f-ba3ef744ac48) |
+| `imagine_isles_water_3.png` | The Sea of Sagas | Alternative of `imagine_isles_water_1.png` | [PNG](https://github.com/user-attachments/assets/81717503-d7ce-496a-b415-24e76860f38b) |
+| `imagine_isles_water_4.png` | The Sea of Sagas | Alternative of `imagine_isles_water_1.png` | [PNG](https://github.com/user-attachments/assets/906d1550-04c8-440d-bebe-fe8d59a97b24) |
+| `imagine_isles_water_5.png` | The Sea of Sagas | Alternative of `imagine_isles_water_1.png` | [PNG](https://github.com/user-attachments/assets/fe4b5351-ad68-4ba6-ab50-c906e7757c66) |
+| `imagine_isles_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/d5f6a03e-6e41-49c5-bcdb-f4f530ad3188) |
+
+The five Sea of Sagas tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+
 ### Naming region tile sets
 
 Every region tile set uses the same naming, so a region's files are easy to find and never overwrite the standard set.
@@ -1209,7 +1250,7 @@ Every region tile set uses the same naming, so a region's files are easy to find
 | Water tiles | `<region>_water_<n>.png`, numbered from 1 | `inkwell_water_1.png` to `inkwell_water_5.png` |
 | TileSet | `tiles/regions/<region>/<region>_<tileset>.tres` | `tiles/regions/inkwell/inkwell_exterior_floors.tres` |
 
-- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `memoir_mines`, `remnant_realms`, `song_sanctuaries`, `forgotten_forests`, `mythical_meadows`. Lowercase with underscores, as Godot recommends.
+- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `memoir_mines`, `remnant_realms`, `song_sanctuaries`, `forgotten_forests`, `mythical_meadows`, `imagine_isles`. Lowercase with underscores, as Godot recommends.
 - **How it works in the game:** levels paint with TileSets, not images. Each region gets its own copy of each TileSet, pointing at its own sheets. Region sheets keep the exact size and tile layout of the originals, so terrains, collisions and physics carry over unchanged. A level switches region by switching TileSet; the standard files are never touched.
 - **The standard set keeps its current names.** It is the default (Frays End), and renaming it would touch every scene that uses it.
 - **Water and foam** are recolors of the third-party Tiny Swords art: they can live in the regions folder, but keep their Tiny Swords license annotation.
