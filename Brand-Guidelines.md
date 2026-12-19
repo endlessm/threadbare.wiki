@@ -19,7 +19,7 @@ Jump straight to a section:
 | **[Characters](#character-and-creature-colors)** | [The StoryWeaver](#the-storyweaver) · [Elders](#elders) · [KnitWitches](#knitwitches) · [Moss MothBane](#moss-mothbane) · [The Musician](#the-musician) · [Bree ButtonBoon](#bree-buttonboon) · [The Frays End cat](#the-frays-end-cat) |
 | **[Enemies](#enemies)** | [Storyvores](#storyvores) · [Storyvores - Lantern](#storyvores---lantern) · [InkDrinkers](#inkdrinkers) · [MemoryMoths](#memorymoths) |
 | **[Creatures](#wildlife)** | [SpindleHops](#spindlehops) · [WonderWings](#wonderwings) · [CapyCorn](#capycorn) · [BobbleBleats](#bobblebleats) |
-| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The MemoirMines](#the-memoirmines) · [The Remnant Realms](#the-remnant-realms) · [The Song Sanctuaries](#the-song-sanctuaries) · [Naming region tile sets](#naming-region-tile-sets) |
+| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The MemoirMines](#the-memoirmines) · [The Remnant Realms](#the-remnant-realms) · [The Song Sanctuaries](#the-song-sanctuaries) · [The Forgotten Forests](#the-forgotten-forests) · [Naming region tile sets](#naming-region-tile-sets) |
 | **[Structures](#buildings-and-structures)** | [Patchwork houses](#patchwork-houses) · [Wool houses](#wool-houses) · [InkKeeps](#inkkeeps) · [Towers](#towers) · [Ruined towers](#ruined-towers) · [The Sacred Sewing Machine](#the-sacred-sewing-machine) · [Temples](#temples) · [The Eternal Loom](#the-eternal-loom-1) |
 
 ## Brand essence
@@ -654,7 +654,7 @@ File names follow the pattern `sheep_<animation>_<colorway>.png`, for example `s
 
 ## Tile Sets - Regions and Biomes
 
-The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs, the MemoirMines, the Remnant Realms and the Song Sanctuaries. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
+The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs, the MemoirMines, the Remnant Realms, the Song Sanctuaries and the Forgotten Forests. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
 
 ### The standard tile sets
 
@@ -1108,6 +1108,47 @@ The land of pure Spirit ([The Song Sanctuaries](The-Song-Sanctuaries)), where ev
 | `song_sanctuaries_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/0f898a3c-64be-4de0-88d4-9bf13fdc2b09) |
 
 The five Chorus River tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+
+### The Forgotten Forests
+
+Dark, tangled woods on the edge of the Void ([The Forgotten Forests](The-Forgotten-Forests)), where the LoreLarches hold forgotten tales sealed in their bark like sap. The standard ground tiles recoloured to shadowed, fading greens under a soft violet dusk light: MuffleMoss that muffles every footstep, half-faded SilentSand paths, faded FableFerns, DuskDirt flecked with pale CrochetCaps and dark StillStone with soft lilac light in its cracks. The water is a new **WornWave**: still, dark water where forgotten words surface softly, one at a time, and fade again, in five interchangeable tiles. The foam is **FogFoam**. Not yet in the game: tracked in [issue #3177](https://github.com/endlessm/threadbare/issues/3177). Recolouring done with AI; the WornWave tiles were also generated with AI.
+
+![The Forgotten Forests tile sets brand card: MuffleMoss, SilentSand, FableFerns, DuskDirt, StillStone, the WornWave and FogFoam](https://github.com/user-attachments/assets/5da4054b-bef0-4280-a608-56d17e734bcb)
+
+![A Forgotten Forests scene built from these tiles, with words surfacing in the WornWave](https://github.com/user-attachments/assets/09d68cff-f8c2-458b-bc8b-db0feba12637)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/09d68cff-f8c2-458b-bc8b-db0feba12637)
+
+![The Forgotten Forests MuffleMoss brand card](https://github.com/user-attachments/assets/ceed993e-05f7-4217-ae67-921c67f65841)
+
+![The Forgotten Forests SilentSand brand card](https://github.com/user-attachments/assets/6a75d89f-3740-431e-9142-f8ec549b360d)
+
+![The Forgotten Forests FableFerns brand card](https://github.com/user-attachments/assets/4e038235-7ffb-411c-be55-786e86923fa7)
+
+![The Forgotten Forests DuskDirt brand card](https://github.com/user-attachments/assets/fbff15ad-3813-41c3-b51e-385a6fb1c53b)
+
+![The Forgotten Forests StillStone brand card](https://github.com/user-attachments/assets/3847e4cd-d268-47e3-b463-058bc179b826)
+
+![The Forgotten Forests WornWave brand card: five interchangeable tiles](https://github.com/user-attachments/assets/68c36fb8-f70b-46a0-8011-6e393f6847d7)
+
+![The Forgotten Forests FogFoam brand card](https://github.com/user-attachments/assets/2918322b-b2aa-4e28-8b72-8328bd43c78f)
+
+**Files.** All in `assets/first_party/tiles/regions/forgotten_forests/`.
+
+| File | Material | Recolour of | Link |
+| --- | --- | --- | --- |
+| `forgotten_forests_grass_and_sand_tiles.png` | MuffleMoss and SilentSand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/3bd5dd34-e7e0-4178-8653-3915ce39cd91) |
+| `forgotten_forests_grass_tiles_light.png` | FableFerns | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/81da0b15-c74a-40c5-85a1-f816a5b9170e) |
+| `forgotten_forests_dirt_tiles.png` | DuskDirt | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/eb226712-7548-45fd-b829-5edeedac35bb) |
+| `forgotten_forests_cliff_tiles.png` | StillStone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/e8d219df-b344-4640-9bdf-5987ff0e6c82) |
+| `forgotten_forests_water_1.png` | The WornWave | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/cd4ad7fd-4c44-45a6-af9a-f79d1b03bfa1) |
+| `forgotten_forests_water_2.png` | The WornWave | Alternative of `forgotten_forests_water_1.png` | [PNG](https://github.com/user-attachments/assets/c82cd533-9fad-41a8-ad39-5691501693c3) |
+| `forgotten_forests_water_3.png` | The WornWave | Alternative of `forgotten_forests_water_1.png` | [PNG](https://github.com/user-attachments/assets/2efa4fbc-354d-4a60-a446-d91e00f290cf) |
+| `forgotten_forests_water_4.png` | The WornWave | Alternative of `forgotten_forests_water_1.png` | [PNG](https://github.com/user-attachments/assets/fadc4e29-9a5b-426b-9820-baeb447962b7) |
+| `forgotten_forests_water_5.png` | The WornWave | Alternative of `forgotten_forests_water_1.png` | [PNG](https://github.com/user-attachments/assets/c65366ca-f1e0-4cc3-9c88-3e6331943c3a) |
+| `forgotten_forests_foam.png` | FogFoam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/4d0b75b5-cca5-4bd2-a564-57c90947b940) |
+
+The five WornWave tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
 ### Naming region tile sets
 
