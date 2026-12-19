@@ -1070,13 +1070,13 @@ The five Spectrum Sky tiles have identical edges (the outer 3 pixels on every si
 
 ### The Song Sanctuaries
 
-The land of pure Spirit ([The Song Sanctuaries](The-Song-Sanctuaries)), where every leaf, beast and breath of wind hums with melody, and the rivers carry choruses downstream. The standard ground tiles recoloured in crimson and rose: Crimson SongGrass that trills with pink glints, soft Blush paths through the song-gardens, dusty rose-pink GatherGrass, deep maroon Sung soil and rose-plum Rose stone with pale-pink SalveSallow catkins in its cracks. The water is a new **Chorus River**: pink sound waves flowing on a soft rose current, in five interchangeable tiles. Not yet in the game: tracked in [issue #3176](https://github.com/endlessm/threadbare/issues/3176). Recolouring done with AI; the Chorus River tiles were also generated with AI.
+The land of pure Spirit ([The Song Sanctuaries](The-Song-Sanctuaries)), where every leaf, beast and breath of wind hums with melody, and the rivers carry choruses downstream. The standard ground tiles recoloured in crimson and rose: Crimson SongGrass that trills with pink glints, soft Blush paths through the song-gardens, dusty rose-pink GatherGrass, deep maroon Sung soil and rose-plum Rose stone with pale-pink SalveSallow catkins in its cracks. The water is a new **Chorus River**: pink sound waves flowing on a soft rose current, with little music notes that surface at random and fade away again, in five interchangeable tiles. Not yet in the game: tracked in [issue #3176](https://github.com/endlessm/threadbare/issues/3176). Recolouring done with AI; the Chorus River tiles were also generated with AI.
 
-![The Song Sanctuaries tile sets brand card: Crimson SongGrass, Blush paths, GatherGrass, Sung soil, Rose stone, the Chorus River and foam](https://github.com/user-attachments/assets/4e20f3c2-a8f1-4c9e-ad62-9a8035d80586)
+![The Song Sanctuaries tile sets brand card: Crimson SongGrass, Blush paths, GatherGrass, Sung soil, Rose stone, the Chorus River and foam](https://github.com/user-attachments/assets/574b2b01-53ea-452e-8cee-4dd21dac79a9)
 
-![A Song Sanctuaries scene built from these tiles, with the Chorus River flowing](https://github.com/user-attachments/assets/d3bdaf93-cdee-40bb-a336-0a966d2314fc)
+![A Song Sanctuaries scene built from these tiles, with the Chorus River flowing](https://github.com/user-attachments/assets/21e00032-d8b0-4067-9717-89e1fd0853b2)
 
-**Animation file:** [GIF](https://github.com/user-attachments/assets/d3bdaf93-cdee-40bb-a336-0a966d2314fc)
+**Animation file:** [GIF](https://github.com/user-attachments/assets/21e00032-d8b0-4067-9717-89e1fd0853b2)
 
 ![The Song Sanctuaries Crimson SongGrass brand card](https://github.com/user-attachments/assets/4cc5ebcb-3ee8-4d38-881a-162511c12a4f)
 
@@ -1088,7 +1088,7 @@ The land of pure Spirit ([The Song Sanctuaries](The-Song-Sanctuaries)), where ev
 
 ![The Song Sanctuaries Rose stone brand card](https://github.com/user-attachments/assets/ad2f5bc2-e3b2-420d-a69c-3e57442ec4e3)
 
-![The Song Sanctuaries Chorus River brand card: five interchangeable tiles](https://github.com/user-attachments/assets/303ff794-1ad7-4944-be02-17dbfb8d8670)
+![The Song Sanctuaries Chorus River brand card: five interchangeable tiles](https://github.com/user-attachments/assets/9b6c64c5-c714-4058-b4cc-c02fdb6e50b8)
 
 ![The Song Sanctuaries foam brand card](https://github.com/user-attachments/assets/ff8c5a05-3f70-4945-bd09-b4a6ff2d3532)
 
@@ -1100,11 +1100,11 @@ The land of pure Spirit ([The Song Sanctuaries](The-Song-Sanctuaries)), where ev
 | `song_sanctuaries_grass_tiles_light.png` | GatherGrass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/86003be5-f535-40ff-8043-53f1a0cb35bf) |
 | `song_sanctuaries_dirt_tiles.png` | Sung soil | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/0347612d-eaaf-41e0-ab86-4ebeab3a98df) |
 | `song_sanctuaries_cliff_tiles.png` | Rose stone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/235dd1ab-bb78-479f-9a43-4f3ec13fba2d) |
-| `song_sanctuaries_water_1.png` | The Chorus River | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/2501b034-f646-4a3f-96a2-6a3fce9e79c9) |
-| `song_sanctuaries_water_2.png` | The Chorus River | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/ec912d04-7c30-4f54-bf32-393081ff6617) |
-| `song_sanctuaries_water_3.png` | The Chorus River | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/72fd4fe6-6c57-4477-9274-eddc67fff59f) |
-| `song_sanctuaries_water_4.png` | The Chorus River | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/fa950036-bb82-450f-ab39-3035c062bdb2) |
-| `song_sanctuaries_water_5.png` | The Chorus River | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/448c96d3-b0e1-4e20-808e-12b3d7882b75) |
+| `song_sanctuaries_water_1.png` | The Chorus River | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/51bb0775-bcba-4b41-8c7e-647938094681) |
+| `song_sanctuaries_water_2.png` | The Chorus River | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/d7159d54-c356-4606-8102-83d2c82fb35d) |
+| `song_sanctuaries_water_3.png` | The Chorus River | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/11ead6af-1759-4fdc-827c-a17ea815c7b6) |
+| `song_sanctuaries_water_4.png` | The Chorus River | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/eb4cbae0-8180-426d-a8d5-84d873aee3ff) |
+| `song_sanctuaries_water_5.png` | The Chorus River | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/762ac393-095f-40f9-a552-26e8535e8c13) |
 | `song_sanctuaries_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/0f898a3c-64be-4de0-88d4-9bf13fdc2b09) |
 
 The five Chorus River tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
