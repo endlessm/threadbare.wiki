@@ -19,7 +19,7 @@ Jump straight to a section:
 | **[Characters](#character-and-creature-colors)** | [The StoryWeaver](#the-storyweaver) · [Elders](#elders) · [KnitWitches](#knitwitches) · [Moss MothBane](#moss-mothbane) · [The Musician](#the-musician) · [Bree ButtonBoon](#bree-buttonboon) · [The Frays End cat](#the-frays-end-cat) |
 | **[Enemies](#enemies)** | [Storyvores](#storyvores) · [Storyvores - Lantern](#storyvores---lantern) · [InkDrinkers](#inkdrinkers) · [MemoryMoths](#memorymoths) |
 | **[Creatures](#wildlife)** | [SpindleHops](#spindlehops) · [WonderWings](#wonderwings) · [CapyCorn](#capycorn) · [BobbleBleats](#bobblebleats) |
-| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The MemoirMines](#the-memoirmines) · [Naming region tile sets](#naming-region-tile-sets) |
+| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The MemoirMines](#the-memoirmines) · [The Remnant Realms](#the-remnant-realms) · [Naming region tile sets](#naming-region-tile-sets) |
 | **[Structures](#buildings-and-structures)** | [Patchwork houses](#patchwork-houses) · [Wool houses](#wool-houses) · [InkKeeps](#inkkeeps) · [Towers](#towers) · [Ruined towers](#ruined-towers) · [The Sacred Sewing Machine](#the-sacred-sewing-machine) · [Temples](#temples) · [The Eternal Loom](#the-eternal-loom-1) |
 
 ## Brand essence
@@ -654,7 +654,7 @@ File names follow the pattern `sheep_<animation>_<colorway>.png`, for example `s
 
 ## Tile Sets - Regions and Biomes
 
-The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs and the MemoirMines. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
+The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs, the MemoirMines and the Remnant Realms. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
 
 ### The standard tile sets
 
@@ -1027,6 +1027,47 @@ The cave system deep beneath the world ([The Memoir Mines](The-Memoir-Mines)), a
 
 The five river tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
+### The Remnant Realms
+
+A region of floating islands ([The Remnant Realms](The-Remnant-Realms)): broken chunks of a forgotten people's ruined land, adrift in a magical twilight sky, each ringed with a glittering rainbow edge. The standard ground tiles recoloured to dusty ruin browns: dry brown MovingMoss, pale ScatteredSand ruin dust, straw-brown GlidingGrass, dark umber RuinRubble and weathered brown SkyStone, with a rainbow rim, an iridescent sheen and a glittering broken underside. The ground is scattered with small rainbow glints. In this region the water is **the Spectrum Sky**, a calm twilight violet with twinkling white and rainbow stars, in five interchangeable tiles. The foam becomes an animated **rainbow fringe** round every island. Not yet in the game: tracked in [issue #3175](https://github.com/endlessm/threadbare/issues/3175). Recolouring done with AI; the Spectrum Sky tiles and the rainbow fringe were also generated with AI.
+
+![The Remnant Realms tile sets brand card: MovingMoss, ScatteredSand, GlidingGrass, RuinRubble, SkyStone, the Spectrum Sky and the rainbow fringe](https://github.com/user-attachments/assets/b9397a47-e331-48a0-b5b8-eede11059084)
+
+![Floating islands built from the Remnant Realms tiles, with the rainbow fringe animated](https://github.com/user-attachments/assets/fdb08038-9b5f-4e1d-a1a6-f88d37d390bb)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/fdb08038-9b5f-4e1d-a1a6-f88d37d390bb)
+
+![The Remnant Realms MovingMoss brand card](https://github.com/user-attachments/assets/e63b5d8b-016c-4064-a4a7-ef006a24389e)
+
+![The Remnant Realms ScatteredSand brand card](https://github.com/user-attachments/assets/a7d6309d-006c-4119-a5f5-e8ada5bec914)
+
+![The Remnant Realms GlidingGrass brand card](https://github.com/user-attachments/assets/cdd72089-451f-4bab-b047-65c683540f48)
+
+![The Remnant Realms RuinRubble brand card](https://github.com/user-attachments/assets/de69f2f5-f9c7-4ed2-8adc-78254691c0e2)
+
+![The Remnant Realms SkyStone brand card](https://github.com/user-attachments/assets/0f79810e-2d09-4966-82b7-cd320dc12d07)
+
+![The Remnant Realms Spectrum Sky brand card: five interchangeable tiles](https://github.com/user-attachments/assets/5a89c047-dbae-4ede-8bee-47d660f385a4)
+
+![The Remnant Realms rainbow fringe brand card](https://github.com/user-attachments/assets/a9ad8c77-1d13-46d7-887a-dcf5fa0c6038)
+
+**Files.** All in `assets/first_party/tiles/regions/remnant_realms/`.
+
+| File | Material | Recolour of | Link |
+| --- | --- | --- | --- |
+| `remnant_realms_grass_and_sand_tiles.png` | MovingMoss and ScatteredSand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/de14962b-0623-46f2-a7ef-47d34a682715) |
+| `remnant_realms_grass_tiles_light.png` | GlidingGrass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/9bbf867f-ed9f-4b4e-9645-caed2e1ee553) |
+| `remnant_realms_dirt_tiles.png` | RuinRubble | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/bea28a79-e8b4-43bb-8312-afc61a5fad5a) |
+| `remnant_realms_cliff_tiles.png` | SkyStone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/4bcc9573-c072-46fc-b773-dec1c7692651) |
+| `remnant_realms_water_1.png` | The Spectrum Sky | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/e4c47974-9199-4e51-8ca5-83221d636171) |
+| `remnant_realms_water_2.png` | The Spectrum Sky | Alternative of `remnant_realms_water_1.png` | [PNG](https://github.com/user-attachments/assets/8194749c-e4ae-4e13-8eec-c760c71e58cc) |
+| `remnant_realms_water_3.png` | The Spectrum Sky | Alternative of `remnant_realms_water_1.png` | [PNG](https://github.com/user-attachments/assets/0d24b77d-3fa8-4229-aeb7-c831eea3bdcc) |
+| `remnant_realms_water_4.png` | The Spectrum Sky | Alternative of `remnant_realms_water_1.png` | [PNG](https://github.com/user-attachments/assets/e5907c91-345b-43b4-8083-42c96efa4375) |
+| `remnant_realms_water_5.png` | The Spectrum Sky | Alternative of `remnant_realms_water_1.png` | [PNG](https://github.com/user-attachments/assets/88d85d1f-9e3d-4b73-b0bc-6d077c121f46) |
+| `remnant_realms_foam.png` | Rainbow fringe | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/7543514d-f912-4d39-9479-849b0087280a) |
+
+The five Spectrum Sky tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The scene above is a mock-up built only from these tiles.
+
 ### Naming region tile sets
 
 Every region tile set uses the same naming, so a region's files are easy to find and never overwrite the standard set.
@@ -1039,7 +1080,7 @@ Every region tile set uses the same naming, so a region's files are easy to find
 | Water tiles | `<region>_water_<n>.png`, numbered from 1 | `inkwell_water_1.png` to `inkwell_water_5.png` |
 | TileSet | `tiles/regions/<region>/<region>_<tileset>.tres` | `tiles/regions/inkwell/inkwell_exterior_floors.tres` |
 
-- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `memoirmines`, `song_sanctuaries`, `forgotten_forests`. Lowercase with underscores, as Godot recommends.
+- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `memoirmines`, `remnant_realms`, `song_sanctuaries`, `forgotten_forests`. Lowercase with underscores, as Godot recommends.
 - **How it works in the game:** levels paint with TileSets, not images. Each region gets its own copy of each TileSet, pointing at its own sheets. Region sheets keep the exact size and tile layout of the originals, so terrains, collisions and physics carry over unchanged. A level switches region by switching TileSet; the standard files are never touched.
 - **The standard set keeps its current names.** It is the default (Frays End), and renaming it would touch every scene that uses it.
 - **Water and foam** are recolors of the third-party Tiny Swords art: they can live in the regions folder, but keep their Tiny Swords license annotation.
