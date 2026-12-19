@@ -19,7 +19,7 @@ Jump straight to a section:
 | **[Characters](#character-and-creature-colors)** | [The StoryWeaver](#the-storyweaver) · [Elders](#elders) · [KnitWitches](#knitwitches) · [Moss MothBane](#moss-mothbane) · [The Musician](#the-musician) · [Bree ButtonBoon](#bree-buttonboon) · [The Frays End cat](#the-frays-end-cat) |
 | **[Enemies](#enemies)** | [Storyvores](#storyvores) · [Storyvores - Lantern](#storyvores---lantern) · [InkDrinkers](#inkdrinkers) · [MemoryMoths](#memorymoths) |
 | **[Creatures](#wildlife)** | [SpindleHops](#spindlehops) · [WonderWings](#wonderwings) · [CapyCorn](#capycorn) · [BobbleBleats](#bobblebleats) |
-| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The Memoir Mines](#the-memoir-mines) · [The Remnant Realms](#the-remnant-realms) · [The Song Sanctuaries](#the-song-sanctuaries) · [The Forgotten Forests](#the-forgotten-forests) · [The Mythical Meadows](#the-mythical-meadows) · [The Imagine Isles](#the-imagine-isles) · [The Parable Pass](#the-parable-pass) · [The Fraying](#the-fraying) · [Naming region tile sets](#naming-region-tile-sets) |
+| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The Memoir Mines](#the-memoir-mines) · [The Remnant Realms](#the-remnant-realms) · [The Song Sanctuaries](#the-song-sanctuaries) · [The Forgotten Forests](#the-forgotten-forests) · [The Mythical Meadows](#the-mythical-meadows) · [The Imagine Isles](#the-imagine-isles) · [The Parable Pass](#the-parable-pass) · [The Allegory Abyss](#the-allegory-abyss) · [The Fraying](#the-fraying) · [Naming region tile sets](#naming-region-tile-sets) |
 | **[Structures](#buildings-and-structures)** | [Patchwork houses](#patchwork-houses) · [Wool houses](#wool-houses) · [InkKeeps](#inkkeeps) · [Towers](#towers) · [Ruined towers](#ruined-towers) · [The Sacred Sewing Machine](#the-sacred-sewing-machine) · [Temples](#temples) · [The Eternal Loom](#the-eternal-loom-1) |
 
 ## Brand essence
@@ -654,7 +654,7 @@ File names follow the pattern `sheep_<animation>_<colorway>.png`, for example `s
 
 ## Tile Sets - Regions and Biomes
 
-The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs, the Memoir Mines, the Remnant Realms, the Song Sanctuaries, the Forgotten Forests, the Mythical Meadows, the Imagine Isles, the Parable Pass and the Fraying. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
+The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs, the Memoir Mines, the Remnant Realms, the Song Sanctuaries, the Forgotten Forests, the Mythical Meadows, the Imagine Isles, the Parable Pass, the Allegory Abyss and the Fraying. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
 
 ### The standard tile sets
 
@@ -1279,6 +1279,47 @@ A narrow mountain crossing between cliffs of old stone, where every rock is said
 
 The five Fable stream tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
+### The Allegory Abyss
+
+A tremendous gouge in the world, its walls layered with poetry that grows fainter with every pass ([The Allegory Abyss](The-Allegory-Abyss)). The standard ground tiles recoloured pale and fading: Faded grass and almost-white Pale tufts with a few faint glows along the seams, Bleached linen, Washed earth, and pale **Chalk stone** cliffs whose timbers have lost their colour too. The water is a new **Verse mist**: a pale mist where loose threads drift by and fade, like lines of a poem being forgotten, in five interchangeable tiles. Not yet in the game: tracked in [issue #3182](https://github.com/endlessm/threadbare/issues/3182). Recolouring done with AI; the Verse mist tiles and the glows were also generated with AI.
+
+![The Allegory Abyss tile sets brand card: Faded grass, Bleached linen, Pale tufts, Washed earth, Chalk stone, Verse mist and foam](https://github.com/user-attachments/assets/de83650e-df53-4d3e-b66a-cd4917e18ba0)
+
+![An Allegory Abyss scene built from these tiles, with loose threads drifting through the Verse mist](https://github.com/user-attachments/assets/b133530b-7942-4e75-9d14-88a1376ab330)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/b133530b-7942-4e75-9d14-88a1376ab330)
+
+![The Allegory Abyss Faded grass brand card](https://github.com/user-attachments/assets/5b6b2cdb-1249-4485-b315-a7dd482c9757)
+
+![The Allegory Abyss Bleached linen brand card](https://github.com/user-attachments/assets/a62729d1-1f12-46f7-9fca-1e7aae2d4ad2)
+
+![The Allegory Abyss Pale tufts brand card](https://github.com/user-attachments/assets/7c0d09af-e5f8-49a7-881b-7ee1d5ef09c1)
+
+![The Allegory Abyss Washed earth brand card](https://github.com/user-attachments/assets/ef67f630-3bf1-416c-b7c8-56066bf23b26)
+
+![The Allegory Abyss Chalk stone brand card](https://github.com/user-attachments/assets/90b6a879-35ba-4221-a949-55151957a40a)
+
+![The Allegory Abyss Verse mist brand card: five interchangeable tiles](https://github.com/user-attachments/assets/f6e0d46a-e3a6-4e9f-a048-5c7f3290cb1c)
+
+![The Allegory Abyss foam brand card](https://github.com/user-attachments/assets/e462757c-d521-427e-9c5b-852e05fbe74e)
+
+**Files.** All in `assets/first_party/tiles/regions/allegory_abyss/`.
+
+| File | Material | Recolour of | Link |
+| --- | --- | --- | --- |
+| `allegory_abyss_grass_and_sand_tiles.png` | Faded grass and Bleached linen | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/0a8f3c0c-2f17-4b2f-bf87-93146db83b93) |
+| `allegory_abyss_grass_tiles_light.png` | Pale tufts | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/19356f5c-f645-4419-95a5-37726b282b22) |
+| `allegory_abyss_dirt_tiles.png` | Washed earth | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/5ea03931-152e-4dca-9286-1d6062bb67b7) |
+| `allegory_abyss_cliff_tiles.png` | Chalk stone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/f99fb778-8270-42e2-9b1e-94cdbcc85bd8) |
+| `allegory_abyss_water_1.png` | Verse mist | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/c182f8b4-6d36-42ee-9188-317b1d8a815a) |
+| `allegory_abyss_water_2.png` | Verse mist | Alternative of `allegory_abyss_water_1.png` | [PNG](https://github.com/user-attachments/assets/73528428-1881-4602-9790-e1ba861a163e) |
+| `allegory_abyss_water_3.png` | Verse mist | Alternative of `allegory_abyss_water_1.png` | [PNG](https://github.com/user-attachments/assets/433e7c49-7d64-4957-b38f-203e348b29ce) |
+| `allegory_abyss_water_4.png` | Verse mist | Alternative of `allegory_abyss_water_1.png` | [PNG](https://github.com/user-attachments/assets/36d2e334-c453-4851-8fbb-387284aa83ca) |
+| `allegory_abyss_water_5.png` | Verse mist | Alternative of `allegory_abyss_water_1.png` | [PNG](https://github.com/user-attachments/assets/38f574d6-d3bd-4413-a94d-005e9f398229) |
+| `allegory_abyss_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/7da1da25-2602-4faa-8a8a-2fd03ae3208f) |
+
+The five Verse mist tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+
 ### The Fraying
 
 The cold, colourless borderland where the Void has crept in, and the world does not end so much as come undone ([The Fraying](The-Fraying)). The standard ground tiles recoloured in greys and iron: Ashen grass and pale Silver tufts, Cinder ash, a dark Rusted iron earth, and **Dark iron** cliffs on iron girders, with faint lines of lost stories fading on the walls. The water is a new **Void deep**: the dark of the Void, where lost lines of story surface, drift, then fade, in five interchangeable tiles. Not yet in the game: tracked in [issue #3181](https://github.com/endlessm/threadbare/issues/3181). Recolouring done with AI; the Void deep tiles and the story lines were also generated with AI.
@@ -1332,7 +1373,7 @@ Every region tile set uses the same naming, so a region's files are easy to find
 | Water tiles | `<region>_water_<n>.png`, numbered from 1 | `inkwell_water_1.png` to `inkwell_water_5.png` |
 | TileSet | `tiles/regions/<region>/<region>_<tileset>.tres` | `tiles/regions/inkwell/inkwell_exterior_floors.tres` |
 
-- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `memoir_mines`, `remnant_realms`, `song_sanctuaries`, `forgotten_forests`, `mythical_meadows`, `imagine_isles`, `parable_pass`, `fraying`. Lowercase with underscores, as Godot recommends.
+- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `memoir_mines`, `remnant_realms`, `song_sanctuaries`, `forgotten_forests`, `mythical_meadows`, `imagine_isles`, `parable_pass`, `allegory_abyss`, `fraying`. Lowercase with underscores, as Godot recommends.
 - **How it works in the game:** levels paint with TileSets, not images. Each region gets its own copy of each TileSet, pointing at its own sheets. Region sheets keep the exact size and tile layout of the originals, so terrains, collisions and physics carry over unchanged. A level switches region by switching TileSet; the standard files are never touched.
 - **The standard set keeps its current names.** It is the default (Frays End), and renaming it would touch every scene that uses it.
 - **Water and foam** are recolors of the third-party Tiny Swords art: they can live in the regions folder, but keep their Tiny Swords license annotation.
