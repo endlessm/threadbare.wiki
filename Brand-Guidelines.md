@@ -1152,13 +1152,13 @@ The five WornWave tiles have identical edges (the outer 3 pixels on every side m
 
 ### The Mythical Meadows
 
-Endless flowering meadows where every myth is real ([The Mythical Meadows](The-Mythical-Meadows)). The standard ground tiles recoloured: fresh Meadow grass peppered with wildflowers of every colour, mostly purple and yellow; a lighter Wildflowers grass with a gentle sprinkle; pale Golden trails; soft Toadstool taupe earth; and old, mossy grey-green Mossy stone with small pink flowers in its cracks. The water is plain meadow blue. Each grass sheet comes in **four random variants**, each with its own scatter of flowers, to be mixed at random so no two patches match. Not yet in the game: tracked in [issue #3178](https://github.com/endlessm/threadbare/issues/3178). Recolouring done with AI; the wildflowers were also placed with AI.
+Endless flowering meadows where every myth is real ([The Mythical Meadows](The-Mythical-Meadows)). The standard ground tiles recoloured: fresh Meadow grass peppered with wildflowers of every colour, mostly purple and yellow; a lighter Wildflowers grass with a gentle sprinkle; pale Golden trails; soft Toadstool taupe earth; and old, mossy grey-green Mossy stone with small pink flowers in its cracks. The water is clear meadow blue with a simple multicoloured glitter: tiny twinkles in the wildflower colours, in five interchangeable tiles. Each grass sheet comes in **four random variants**, each with its own scatter of flowers, to be mixed at random so no two patches match. Not yet in the game: tracked in [issue #3178](https://github.com/endlessm/threadbare/issues/3178). Recolouring done with AI; the wildflowers were also placed with AI.
 
-![The Mythical Meadows tile sets brand card: Meadow grass, Golden trails, Wildflowers, Toadstool taupe, Mossy stone, Meadow water and foam](https://github.com/user-attachments/assets/3610a922-8d3e-4f14-b340-d6b4d1e71359)
+![The Mythical Meadows tile sets brand card: Meadow grass, Golden trails, Wildflowers, Toadstool taupe, Mossy stone, Meadow water and foam](https://github.com/user-attachments/assets/98c5ea1a-ce00-4d4b-b2a4-965ee2c10d7b)
 
-![Mythical Meadows islands built from these tiles](https://github.com/user-attachments/assets/f58cb869-199c-438c-89d2-79887e64018c)
+![Mythical Meadows islands built from these tiles, with the water glittering](https://github.com/user-attachments/assets/26a0ba05-bbbe-42c3-ac4a-9187cfb41162)
 
-**Animation file:** [GIF](https://github.com/user-attachments/assets/f58cb869-199c-438c-89d2-79887e64018c)
+**Animation file:** [GIF](https://github.com/user-attachments/assets/26a0ba05-bbbe-42c3-ac4a-9187cfb41162)
 
 ![The Mythical Meadows wildflower grass variants brand card](https://github.com/user-attachments/assets/3aff234a-28f3-420e-9fff-3cbe9d8bab2e)
 
@@ -1188,10 +1188,14 @@ Endless flowering meadows where every myth is real ([The Mythical Meadows](The-M
 | `mythical_meadows_grass_tiles_light_4.png` | Wildflowers | Variant of `mythical_meadows_grass_tiles_light_1.png` | [PNG](https://github.com/user-attachments/assets/7e6701a2-ceb0-4d6d-bbcb-bdd4694f85a4) |
 | `mythical_meadows_dirt_tiles.png` | Toadstool taupe | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/5276f85a-7e37-4e5d-af62-0604608694a7) |
 | `mythical_meadows_cliff_tiles.png` | Mossy stone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/aa4d5557-11d0-4cfb-aa2b-445722df0400) |
-| `mythical_meadows_water_1.png` | Meadow water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/828d9856-cba4-41a5-8165-571cb02d7136) |
+| `mythical_meadows_water_1.png` | Meadow water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/8ef163c8-d475-4e5c-8366-80568e74fbf1) |
+| `mythical_meadows_water_2.png` | Meadow water | Alternative of `mythical_meadows_water_1.png` | [PNG](https://github.com/user-attachments/assets/790598bc-7a1d-4f4a-a604-bc65e5d1f90d) |
+| `mythical_meadows_water_3.png` | Meadow water | Alternative of `mythical_meadows_water_1.png` | [PNG](https://github.com/user-attachments/assets/61679521-d9fd-48c2-9d95-8ee80076dec9) |
+| `mythical_meadows_water_4.png` | Meadow water | Alternative of `mythical_meadows_water_1.png` | [PNG](https://github.com/user-attachments/assets/f303cada-1ff4-4ff5-8c8b-80796642afb7) |
+| `mythical_meadows_water_5.png` | Meadow water | Alternative of `mythical_meadows_water_1.png` | [PNG](https://github.com/user-attachments/assets/fe9491db-2ccf-4d92-8e03-92d7b1431b5f) |
 | `mythical_meadows_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/33a17446-3a5a-4928-a7e4-2a147ba147f8) |
 
-The four variants of each grass sheet share exactly the same edges, terrains and shapes: only the flowers differ, and they never touch an outline, an edge or a tear.
+The four variants of each grass sheet share exactly the same edges, terrains and shapes: only the flowers differ, and they never touch an outline, an edge or a tear. The five water tiles have identical edges too: the glitter never touches a tile edge, so they can be mixed at random.
 
 ### Naming region tile sets
 
