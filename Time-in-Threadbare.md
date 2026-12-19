@@ -25,3 +25,4 @@ How the KnitWitches manage the continuity of time in Threadbare
 - [[Once]] - the FirstSpun of Memory, the Weaver
 - [[The Observatory of the Unseen]] - the University's observatory, before Null took it
 - [[The Void]] - the existential threat to Threadbare
+- [[How Water Works]] - the sibling rule, for how water moves through the Great Weave
