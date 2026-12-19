@@ -19,7 +19,7 @@ Jump straight to a section:
 | **[Characters](#character-and-creature-colors)** | [The StoryWeaver](#the-storyweaver) · [Elders](#elders) · [KnitWitches](#knitwitches) · [Moss MothBane](#moss-mothbane) · [The Musician](#the-musician) · [Bree ButtonBoon](#bree-buttonboon) · [The Frays End cat](#the-frays-end-cat) |
 | **[Enemies](#enemies)** | [Storyvores](#storyvores) · [Storyvores - Lantern](#storyvores---lantern) · [InkDrinkers](#inkdrinkers) · [MemoryMoths](#memorymoths) |
 | **[Creatures](#wildlife)** | [SpindleHops](#spindlehops) · [WonderWings](#wonderwings) · [CapyCorn](#capycorn) · [BobbleBleats](#bobblebleats) |
-| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The Memoir Mines](#the-memoir-mines) · [The Remnant Realms](#the-remnant-realms) · [The Song Sanctuaries](#the-song-sanctuaries) · [The Forgotten Forests](#the-forgotten-forests) · [The Mythical Meadows](#the-mythical-meadows) · [The Imagine Isles](#the-imagine-isles) · [Naming region tile sets](#naming-region-tile-sets) |
+| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The Memoir Mines](#the-memoir-mines) · [The Remnant Realms](#the-remnant-realms) · [The Song Sanctuaries](#the-song-sanctuaries) · [The Forgotten Forests](#the-forgotten-forests) · [The Mythical Meadows](#the-mythical-meadows) · [The Imagine Isles](#the-imagine-isles) · [The Parable Pass](#the-parable-pass) · [Naming region tile sets](#naming-region-tile-sets) |
 | **[Structures](#buildings-and-structures)** | [Patchwork houses](#patchwork-houses) · [Wool houses](#wool-houses) · [InkKeeps](#inkkeeps) · [Towers](#towers) · [Ruined towers](#ruined-towers) · [The Sacred Sewing Machine](#the-sacred-sewing-machine) · [Temples](#temples) · [The Eternal Loom](#the-eternal-loom-1) |
 
 ## Brand essence
@@ -654,7 +654,7 @@ File names follow the pattern `sheep_<animation>_<colorway>.png`, for example `s
 
 ## Tile Sets - Regions and Biomes
 
-The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs, the Memoir Mines, the Remnant Realms, the Song Sanctuaries, the Forgotten Forests, the Mythical Meadows and the Imagine Isles. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
+The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs, the Memoir Mines, the Remnant Realms, the Song Sanctuaries, the Forgotten Forests, the Mythical Meadows, the Imagine Isles and the Parable Pass. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
 
 ### The standard tile sets
 
@@ -1238,6 +1238,47 @@ If's swatches, adrift in the Sea of Sagas ([The Imagine Isles](The-Imagine-Isles
 
 The five Sea of Sagas tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
+### The Parable Pass
+
+A narrow mountain crossing between cliffs of old stone, where every rock is said to hold a moral ([The Parable Pass](The-Parable-Pass)). The standard ground tiles recoloured: hardy Mountain grass and pale Windswept tufts, a dusty Worn path, warm Scree, and weathered **Old granite** cliffs with a few faint carved words, like morals cut into the stone. The water is a new **Fable stream**: a cold, slate-blue mountain stream where little white fables drift by on the current, then fade, in five interchangeable tiles. Not yet in the game: tracked in [issue #3180](https://github.com/endlessm/threadbare/issues/3180). Recolouring done with AI; the Fable stream tiles and the carvings were also generated with AI.
+
+![The Parable Pass tile sets brand card: Mountain grass, Worn path, Windswept tufts, Scree, Old granite, the Fable stream and foam](https://github.com/user-attachments/assets/7ea99158-8d7c-4442-9b5a-fe81366f9fc5)
+
+![A Parable Pass scene built from these tiles, with the Fable stream drifting](https://github.com/user-attachments/assets/3b173941-f5dd-4b5a-8f6d-e5beb0644493)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/3b173941-f5dd-4b5a-8f6d-e5beb0644493)
+
+![The Parable Pass Mountain grass brand card](https://github.com/user-attachments/assets/9c435a4a-854a-415f-9fd0-96c4af9bd011)
+
+![The Parable Pass Worn path brand card](https://github.com/user-attachments/assets/334c44e3-2c7f-4c31-917f-5b54d6eabfcf)
+
+![The Parable Pass Windswept tufts brand card](https://github.com/user-attachments/assets/2b3b0ca2-3dd7-48e9-9e95-b50c73749d22)
+
+![The Parable Pass Scree brand card](https://github.com/user-attachments/assets/ceaea156-a08b-4fca-8567-67c29c45502b)
+
+![The Parable Pass Old granite brand card](https://github.com/user-attachments/assets/67a08672-de19-45bc-bdf7-4a54c6ac1f0e)
+
+![The Parable Pass Fable stream brand card: five interchangeable tiles](https://github.com/user-attachments/assets/c9d199d4-4fb3-4451-876d-fbd5acdd7d5c)
+
+![The Parable Pass foam brand card](https://github.com/user-attachments/assets/beff4664-fce5-47c3-bcf5-8b3bfd5a1036)
+
+**Files.** All in `assets/first_party/tiles/regions/parable_pass/`.
+
+| File | Material | Recolour of | Link |
+| --- | --- | --- | --- |
+| `parable_pass_grass_and_sand_tiles.png` | Mountain grass and Worn path | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/b23a595b-d548-4c07-80b3-0a626f2c778e) |
+| `parable_pass_grass_tiles_light.png` | Windswept tufts | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/a3a8825f-34a4-40ca-9f24-61711ec72cbc) |
+| `parable_pass_dirt_tiles.png` | Scree | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/a5513929-2dcc-45c7-be0b-d2ff268e3e83) |
+| `parable_pass_cliff_tiles.png` | Old granite | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/337ef259-3e2a-4967-a137-1ffb164ef735) |
+| `parable_pass_water_1.png` | Fable stream | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/7278afc9-682b-414e-b6ac-38293f014cf2) |
+| `parable_pass_water_2.png` | Fable stream | Alternative of `parable_pass_water_1.png` | [PNG](https://github.com/user-attachments/assets/f93f45d9-efc3-41ba-9708-8e3d509328c8) |
+| `parable_pass_water_3.png` | Fable stream | Alternative of `parable_pass_water_1.png` | [PNG](https://github.com/user-attachments/assets/99cd2cc7-d7cf-49fa-9ced-148cc9a78b5e) |
+| `parable_pass_water_4.png` | Fable stream | Alternative of `parable_pass_water_1.png` | [PNG](https://github.com/user-attachments/assets/5dd2e5d1-744f-4e9e-9fce-e81600d4ca8f) |
+| `parable_pass_water_5.png` | Fable stream | Alternative of `parable_pass_water_1.png` | [PNG](https://github.com/user-attachments/assets/4c830edb-5f59-401f-b658-438ba351d118) |
+| `parable_pass_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/0bfe9b88-92f4-4c71-a283-9c6caa436ba6) |
+
+The five Fable stream tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+
 ### Naming region tile sets
 
 Every region tile set uses the same naming, so a region's files are easy to find and never overwrite the standard set.
@@ -1250,7 +1291,7 @@ Every region tile set uses the same naming, so a region's files are easy to find
 | Water tiles | `<region>_water_<n>.png`, numbered from 1 | `inkwell_water_1.png` to `inkwell_water_5.png` |
 | TileSet | `tiles/regions/<region>/<region>_<tileset>.tres` | `tiles/regions/inkwell/inkwell_exterior_floors.tres` |
 
-- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `memoir_mines`, `remnant_realms`, `song_sanctuaries`, `forgotten_forests`, `mythical_meadows`, `imagine_isles`. Lowercase with underscores, as Godot recommends.
+- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `memoir_mines`, `remnant_realms`, `song_sanctuaries`, `forgotten_forests`, `mythical_meadows`, `imagine_isles`, `parable_pass`. Lowercase with underscores, as Godot recommends.
 - **How it works in the game:** levels paint with TileSets, not images. Each region gets its own copy of each TileSet, pointing at its own sheets. Region sheets keep the exact size and tile layout of the originals, so terrains, collisions and physics carry over unchanged. A level switches region by switching TileSet; the standard files are never touched.
 - **The standard set keeps its current names.** It is the default (Frays End), and renaming it would touch every scene that uses it.
 - **Water and foam** are recolors of the third-party Tiny Swords art: they can live in the regions folder, but keep their Tiny Swords license annotation.
