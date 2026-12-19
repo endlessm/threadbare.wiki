@@ -668,13 +668,13 @@ The ten tile sets used by the main game (StoryQuest tile sets are not included).
 
 ![Exterior floors brand card: dirt, grass, sand and light grass](https://github.com/user-attachments/assets/134441b8-31bc-41be-8c7e-6cd31801259e)
 
-![Dirt brand card](https://github.com/user-attachments/assets/d60bb11a-7d00-4d44-a507-eee6ec505507)
+![Frays End Dirt brand card](https://github.com/user-attachments/assets/86618d9e-e375-4a4d-9034-209652b87b42)
 
-![Grass brand card](https://github.com/user-attachments/assets/2b9ff796-168a-483c-8427-7da14f88aefc)
+![Frays End Grass brand card](https://github.com/user-attachments/assets/1e512897-35bc-475a-9cce-1cbd62c6851f)
 
-![Sand brand card](https://github.com/user-attachments/assets/2ad44270-49df-4071-8ce9-4796ca7ae275)
+![Frays End Sand brand card](https://github.com/user-attachments/assets/4452dff3-8fcd-4942-b0ce-8349ec85ed27)
 
-![Light grass brand card](https://github.com/user-attachments/assets/e1bf71c0-b1c6-4e89-a754-a918a0e00def)
+![Frays End Light Grass brand card](https://github.com/user-attachments/assets/84289f3d-474c-4132-ad20-691fba10f8d4)
 
 | File | Link |
 | --- | --- |
@@ -823,29 +823,29 @@ Red `#FF0000` is a chromakey stand-in, not a brand color: it marks where the gam
 
 ### The InkWell
 
-The damp, dark and oily swampland around the Well ([The InkWell](The-InkWell)). The standard ground tiles recolored to an oily blue-green, with an oil-on-water sheen, and a new oily ichor water in five interchangeable tiles. Not yet in the game: tracked in [issue #3092](https://github.com/endlessm/threadbare/issues/3092). Recoloring done with AI; the ichor water tiles were also generated with AI.
+The damp, dark and oily swampland around the Well ([The InkWell](The-InkWell)). The standard ground tiles recolored to an oily blue-green, with an oil-on-water sheen, and new oily InkWell Water in five interchangeable tiles. Not yet in the game: tracked in [issue #3092](https://github.com/endlessm/threadbare/issues/3092). Recoloring done with AI; the InkWell Water tiles were also generated with AI.
 
 ![The InkWell tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/13cd1f61-b020-4b32-9bb5-299b0febea3a)
 
-![InkWell grass brand card](https://github.com/user-attachments/assets/979843f7-4337-420c-a093-9f897f8787d4)
+![InkWell Grass brand card](https://github.com/user-attachments/assets/979843f7-4337-420c-a093-9f897f8787d4)
 
-![InkWell sand brand card](https://github.com/user-attachments/assets/7273d475-dd29-4a45-b1f2-478a11644db0)
+![InkWell Sand brand card](https://github.com/user-attachments/assets/7273d475-dd29-4a45-b1f2-478a11644db0)
 
-![InkWell light grass brand card](https://github.com/user-attachments/assets/2d30becb-f049-43b0-a57d-415b9cf46aef)
+![InkWell Light Grass brand card](https://github.com/user-attachments/assets/2d30becb-f049-43b0-a57d-415b9cf46aef)
 
-![InkWell dirt brand card](https://github.com/user-attachments/assets/9c298c97-8ff8-4f70-b24d-ae299a7e0efd)
+![InkWell Dirt brand card](https://github.com/user-attachments/assets/9c298c97-8ff8-4f70-b24d-ae299a7e0efd)
 
-![InkWell cliffs brand card](https://github.com/user-attachments/assets/486b48ca-c4d5-4730-b550-8890f5efc6a3)
+![InkWell Cliffs brand card](https://github.com/user-attachments/assets/486b48ca-c4d5-4730-b550-8890f5efc6a3)
 
-![InkWell ichor water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/f992b7b5-f520-404b-af0f-90712ef2f3fb)
+![InkWell Water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/f992b7b5-f520-404b-af0f-90712ef2f3fb)
 
-![The five interchangeable ichor water tiles, and a random mix of them](https://github.com/user-attachments/assets/ada92361-6141-4268-89dd-ef4999247411)
+![The five interchangeable InkWell Water tiles, and a random mix of them](https://github.com/user-attachments/assets/ada92361-6141-4268-89dd-ef4999247411)
 
-![The ichor water tiles mixed at random and animated](https://github.com/user-attachments/assets/b0531947-5909-4250-abff-d072cd3297d7)
+![The InkWell Water tiles mixed at random and animated](https://github.com/user-attachments/assets/b0531947-5909-4250-abff-d072cd3297d7)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/b0531947-5909-4250-abff-d072cd3297d7)
 
-![InkWell foam brand card](https://github.com/user-attachments/assets/75dc3814-e139-428a-823f-7d742683d2f9)
+![InkWell Foam brand card](https://github.com/user-attachments/assets/75dc3814-e139-428a-823f-7d742683d2f9)
 
 **Files.** All in `assets/first_party/tiles/regions/inkwell/`.
 
@@ -855,7 +855,7 @@ The damp, dark and oily swampland around the Well ([The InkWell](The-InkWell)). 
 | `inkwell_grass_tiles_light.png` | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/e32e0bf6-20b0-475c-9a6a-874eb6360d3c) |
 | `inkwell_dirt_tiles.png` | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/d65a92ee-f062-46ef-af2c-f841ea7c4348) |
 | `inkwell_cliff_tiles.png` | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/a13212c5-4f12-4125-a6cc-1c6fbdfb22b5) |
-| `inkwell_water_1.png` | `tiny-swords/Terrain/Water/Water.png` (new ichor tile) | [PNG](https://github.com/user-attachments/assets/767c575f-35ad-4c8c-8ad0-ad375c5751db) |
+| `inkwell_water_1.png` | `tiny-swords/Terrain/Water/Water.png` (new tile) | [PNG](https://github.com/user-attachments/assets/767c575f-35ad-4c8c-8ad0-ad375c5751db) |
 | `inkwell_water_2.png` | Alternative of `inkwell_water_1.png` | [PNG](https://github.com/user-attachments/assets/0aa7a536-f725-446c-ab44-8c9aa46046e5) |
 | `inkwell_water_3.png` | Alternative of `inkwell_water_1.png` | [PNG](https://github.com/user-attachments/assets/0d212e58-27b1-42e3-9062-c9790b90b8f9) |
 | `inkwell_water_4.png` | Alternative of `inkwell_water_1.png` | [PNG](https://github.com/user-attachments/assets/05793a80-d45a-4f7c-ae50-e77486d07562) |
@@ -870,9 +870,9 @@ The endless desert in eternal sunshine to the East ([The SunSpun Sands](The-SunS
 
 ![The SunSpun Sands tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/654e703e-42fd-4970-8af1-9a050ab4473c)
 
-![SunSpun Sands grass brand card](https://github.com/user-attachments/assets/db3c54de-9c21-4f6c-ab68-8652d79225a1)
+![SunSpun Sands Grass brand card](https://github.com/user-attachments/assets/db3c54de-9c21-4f6c-ab68-8652d79225a1)
 
-![SunSpun Sands: six sands brand card, plain on the top row and sparkling on the bottom row](https://github.com/user-attachments/assets/42eaf02c-e35f-45ca-a97d-ec2ea1ba0736)
+![SunSpun Sands Sand brand card: six sands, plain on the top row and sparkling on the bottom row](https://github.com/user-attachments/assets/42eaf02c-e35f-45ca-a97d-ec2ea1ba0736)
 
 | Tone | Color ramp (dark, mid, light) |
 | --- | --- |
@@ -886,15 +886,15 @@ The sparkle is a light, subtle scatter of glints tinted from each sand's own lig
 | --- | --- | --- |
 | ![Pale sand twinkling](https://github.com/user-attachments/assets/17c3b597-50ad-4280-87be-602bb335617f) | ![Golden sand twinkling](https://github.com/user-attachments/assets/30f17a3a-4ed2-48d8-aef4-4922f2b53575) | ![Amber sand twinkling](https://github.com/user-attachments/assets/7c3bb1ee-51cc-4e61-9049-6037f7e17129) |
 
-![SunSpun Sands light grass brand card](https://github.com/user-attachments/assets/33dc1807-b335-4f0a-a568-d6009ec173e7)
+![SunSpun Sands Light Grass brand card](https://github.com/user-attachments/assets/33dc1807-b335-4f0a-a568-d6009ec173e7)
 
-![SunSpun Sands dirt brand card](https://github.com/user-attachments/assets/334bdfa5-830a-4c9f-995e-c796b8301640)
+![SunSpun Sands Dirt brand card](https://github.com/user-attachments/assets/334bdfa5-830a-4c9f-995e-c796b8301640)
 
-![SunSpun Sands cliffs brand card](https://github.com/user-attachments/assets/20b4a78e-2776-4191-91b0-87a9ef13966c)
+![SunSpun Sands Cliffs brand card](https://github.com/user-attachments/assets/20b4a78e-2776-4191-91b0-87a9ef13966c)
 
-![SunSpun Sands water brand card](https://github.com/user-attachments/assets/9239f7d9-ec83-490d-8f93-f4aed06adfdc)
+![SunSpun Sands Water brand card](https://github.com/user-attachments/assets/9239f7d9-ec83-490d-8f93-f4aed06adfdc)
 
-![SunSpun Sands foam brand card](https://github.com/user-attachments/assets/07ffbca0-76e2-4d12-af0c-44eef1d990f4)
+![SunSpun Sands Foam brand card](https://github.com/user-attachments/assets/07ffbca0-76e2-4d12-af0c-44eef1d990f4)
 
 **Files.** All in `assets/first_party/tiles/regions/sunspun_sands/`.
 
@@ -918,19 +918,19 @@ The vast, cold mountain range crowning the very top of the Great Weave ([The Wea
 
 ![The WeaveWatch Wale tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/d8f5bcd2-4ec2-47f2-8537-217bd0d7a4bb)
 
-![The WeaveWatch Wale grass (snow) brand card](https://github.com/user-attachments/assets/18bac988-66c2-44ef-883d-47417d62a77c)
+![WeaveWatch Wale Grass brand card](https://github.com/user-attachments/assets/18bac988-66c2-44ef-883d-47417d62a77c)
 
-![The WeaveWatch Wale sand (ice) brand card](https://github.com/user-attachments/assets/7db6b334-7096-45a1-94fd-b572f1a80aff)
+![WeaveWatch Wale Sand brand card](https://github.com/user-attachments/assets/7db6b334-7096-45a1-94fd-b572f1a80aff)
 
-![The WeaveWatch Wale light grass brand card](https://github.com/user-attachments/assets/7df25177-a1b9-4782-a08b-f94e02be6307)
+![WeaveWatch Wale Light Grass brand card](https://github.com/user-attachments/assets/7df25177-a1b9-4782-a08b-f94e02be6307)
 
-![The WeaveWatch Wale dirt brand card](https://github.com/user-attachments/assets/6bcd077a-6956-4712-97d1-27c429f86ce7)
+![WeaveWatch Wale Dirt brand card](https://github.com/user-attachments/assets/6bcd077a-6956-4712-97d1-27c429f86ce7)
 
-![The WeaveWatch Wale cliffs brand card](https://github.com/user-attachments/assets/c6397619-e0f7-44ad-a751-779a2c0cd5fc)
+![WeaveWatch Wale Cliffs brand card](https://github.com/user-attachments/assets/c6397619-e0f7-44ad-a751-779a2c0cd5fc)
 
-![The WeaveWatch Wale water brand card](https://github.com/user-attachments/assets/b46ccd59-2f33-4669-bb72-f35df811cfb9)
+![WeaveWatch Wale Water brand card](https://github.com/user-attachments/assets/b46ccd59-2f33-4669-bb72-f35df811cfb9)
 
-![The WeaveWatch Wale foam brand card](https://github.com/user-attachments/assets/34ec31c0-ce02-46c1-95e1-ca92800b6b14)
+![WeaveWatch Wale Foam brand card](https://github.com/user-attachments/assets/34ec31c0-ce02-46c1-95e1-ca92800b6b14)
 
 **Files.** All in `assets/first_party/tiles/regions/weavewatch_wale/`.
 
@@ -947,27 +947,27 @@ The leaf-litter tears and the wooden cliff scaffolding keep their original outli
 
 ### The Drowsy Downs
 
-Soft, rolling hills where dusk lingers longest ([The Drowsy Downs](The-Drowsy-Downs)). The standard ground tiles recolored to periwinkle grass, lilac sand, violet light grass, dusky plum dirt and slate-blue cliffs. The water is new **dreamwater** for [The Sea of Slumber](The-Sea-of-Slumber): warm, deep indigo, smooth as satin, with a slow lilac sheen, in five interchangeable tiles. The tears in the grass and sand show a deeper blue and lilac fabric. Not yet in the game: tracked in [issue #3097](https://github.com/endlessm/threadbare/issues/3097). Recoloring done with AI; the dreamwater tiles were also generated with AI.
+Soft, rolling hills where dusk lingers longest ([The Drowsy Downs](The-Drowsy-Downs)). The standard ground tiles recolored to periwinkle grass, lilac sand, violet light grass, dusky plum dirt and slate-blue cliffs. The water is new Drowsy Downs Water for [The Sea of Slumber](The-Sea-of-Slumber): warm, deep indigo, smooth as satin, with a slow lilac sheen, in five interchangeable tiles. The tears in the grass and sand show a deeper blue and lilac fabric. Not yet in the game: tracked in [issue #3097](https://github.com/endlessm/threadbare/issues/3097). Recoloring done with AI; the Drowsy Downs Water tiles were also generated with AI.
 
 ![The Drowsy Downs tile sets brand card: grass, sand, light grass, dirt, cliffs, water and foam](https://github.com/user-attachments/assets/fae30063-d9dd-439d-88dd-c2d295683427)
 
-![The Drowsy Downs grass brand card](https://github.com/user-attachments/assets/2901f46a-52ba-4fa5-8abe-a4ba577ef580)
+![Drowsy Downs Grass brand card](https://github.com/user-attachments/assets/2901f46a-52ba-4fa5-8abe-a4ba577ef580)
 
-![The Drowsy Downs sand brand card](https://github.com/user-attachments/assets/b9408d02-ff06-49f3-9c63-6a0d6946b96d)
+![Drowsy Downs Sand brand card](https://github.com/user-attachments/assets/b9408d02-ff06-49f3-9c63-6a0d6946b96d)
 
-![The Drowsy Downs light grass brand card](https://github.com/user-attachments/assets/389553f5-36f2-4812-af84-d7b95a55ea0c)
+![Drowsy Downs Light Grass brand card](https://github.com/user-attachments/assets/389553f5-36f2-4812-af84-d7b95a55ea0c)
 
-![The Drowsy Downs dirt brand card](https://github.com/user-attachments/assets/ba7a950c-84ca-4604-9a7a-b3fb0242ad48)
+![Drowsy Downs Dirt brand card](https://github.com/user-attachments/assets/ba7a950c-84ca-4604-9a7a-b3fb0242ad48)
 
-![The Drowsy Downs cliffs brand card](https://github.com/user-attachments/assets/f07d28db-7f60-4bd3-851a-f1056d8901c9)
+![Drowsy Downs Cliffs brand card](https://github.com/user-attachments/assets/f07d28db-7f60-4bd3-851a-f1056d8901c9)
 
-![The Drowsy Downs dreamwater brand card: five interchangeable tiles](https://github.com/user-attachments/assets/e905b204-f445-49f4-b578-c7a9dc9023d8)
+![Drowsy Downs Water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/e905b204-f445-49f4-b578-c7a9dc9023d8)
 
-![The five dreamwater tiles, and a random mix of them](https://github.com/user-attachments/assets/425e45b3-c858-4453-82f3-b62a7f84b7fb)
+![The five Drowsy Downs Water tiles, and a random mix of them](https://github.com/user-attachments/assets/425e45b3-c858-4453-82f3-b62a7f84b7fb)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/27a0b5a4-7dc6-4a8f-9f3e-f326f2fadb49)
 
-![The Drowsy Downs foam brand card](https://github.com/user-attachments/assets/b9cbca70-927c-47be-a55a-d7f82a842839)
+![Drowsy Downs Foam brand card](https://github.com/user-attachments/assets/b9cbca70-927c-47be-a55a-d7f82a842839)
 
 **Files.** All in `assets/first_party/tiles/regions/drowsy_downs/`.
 
@@ -977,389 +977,391 @@ Soft, rolling hills where dusk lingers longest ([The Drowsy Downs](The-Drowsy-Do
 | `drowsy_downs_grass_tiles_light.png` | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/fd34fe61-0150-477a-8b10-aee645c636d5) |
 | `drowsy_downs_dirt_tiles.png` | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/764879c7-aa00-45d8-8e09-b644287efb62) |
 | `drowsy_downs_cliff_tiles.png` | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/3cc5bc72-26c7-4b0d-8590-06675062f0c7) |
-| `drowsy_downs_water_1.png` | `tiny-swords/Terrain/Water/Water.png` (new dreamwater tile) | [PNG](https://github.com/user-attachments/assets/3244c75d-abdd-42ec-9c59-d63755135133) |
+| `drowsy_downs_water_1.png` | `tiny-swords/Terrain/Water/Water.png` (new tile) | [PNG](https://github.com/user-attachments/assets/3244c75d-abdd-42ec-9c59-d63755135133) |
 | `drowsy_downs_water_2.png` | Alternative of `drowsy_downs_water_1.png` | [PNG](https://github.com/user-attachments/assets/8766c8e6-beef-44cb-a751-c63b58622bc4) |
 | `drowsy_downs_water_3.png` | Alternative of `drowsy_downs_water_1.png` | [PNG](https://github.com/user-attachments/assets/c1e77bef-88df-4796-892e-027ad5152ba0) |
 | `drowsy_downs_water_4.png` | Alternative of `drowsy_downs_water_1.png` | [PNG](https://github.com/user-attachments/assets/9de878f6-c8c9-4141-ab48-437f8a7a11ee) |
 | `drowsy_downs_water_5.png` | Alternative of `drowsy_downs_water_1.png` | [PNG](https://github.com/user-attachments/assets/49945085-f391-4acc-8a56-9eaf92754de6) |
 | `drowsy_downs_foam.png` | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/e9135dc4-2e64-4621-b5c7-ece466f255b3) |
 
-The five dreamwater tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+The five Drowsy Downs Water tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
 ### The Memoir Mines
 
-The cave system deep beneath the world ([The Memoir Mines](The-Memoir-Mines)), an ethereal place filled with the memories of the lost and unwoven, where the great river of memory flows. The standard ground tiles recoloured to pale, ghostly tones: cool ghost-slate cave floor, mist-white memory dust, pale wisp-light LanternLichen, grey misty mine soil and pale ghost-grey cave rock, with the Delvers' wooden timbers kept on the cliffs. The water is a new **river of memory**: a deep, cold current carrying pale, ghostly ribbons of memory, in five interchangeable tiles. Not yet in the game: tracked in [issue #3174](https://github.com/endlessm/threadbare/issues/3174). Recolouring done with AI; the river of memory tiles were also generated with AI.
+The cave system deep beneath the world ([The Memoir Mines](The-Memoir-Mines)), an ethereal place filled with the memories of the lost and unwoven, where the great river of memory flows. The standard ground tiles recoloured to pale, ghostly tones: cool ghost-slate grass, mist-white sand, pale wisp-light light grass with LanternLichen, grey misty dirt and pale ghost-grey cliffs, with the Delvers' wooden timbers kept. The water is a deep, cold current carrying pale, ghostly ribbons of memory, in five interchangeable tiles. Not yet in the game: tracked in [issue #3174](https://github.com/endlessm/threadbare/issues/3174). Recolouring done with AI; the water tiles were also generated with AI.
 
-![The Memoir Mines tile sets brand card: cave floor, memory dust, LanternLichen, mine soil, cave rock, river of memory and foam](https://github.com/user-attachments/assets/f26b265d-89f7-4393-b419-12158981325a)
+![The Memoir Mines tile sets brand card: Memoir Mines Grass, Memoir Mines Sand, Memoir Mines Light Grass, Memoir Mines Dirt, Memoir Mines Cliffs, Memoir Mines Water and Memoir Mines Foam](https://github.com/user-attachments/assets/7e18e7f5-348a-41a9-aadf-2e49ea75d7ce)
 
-![The Memoir Mines cave floor brand card](https://github.com/user-attachments/assets/fb4b1ab2-72a9-42b1-a359-603e7749d950)
-
-![The Memoir Mines memory dust brand card](https://github.com/user-attachments/assets/7398ba22-c842-43cf-b9d2-a3bb5ce8f9bd)
-
-![The Memoir Mines LanternLichen brand card](https://github.com/user-attachments/assets/b6dae5b2-57c9-4913-ae14-a98961745fe4)
-
-![The Memoir Mines mine soil brand card](https://github.com/user-attachments/assets/f70be703-5c64-47c5-a1f4-cf629bac1dbf)
-
-![The Memoir Mines cave rock brand card](https://github.com/user-attachments/assets/989b80f2-738e-42eb-8347-7f870b579301)
-
-![The Memoir Mines river of memory brand card: five interchangeable tiles](https://github.com/user-attachments/assets/965e42d4-2700-4d65-aa10-28ddf783316a)
-
-![The river of memory, five tiles mixed at random and flowing](https://github.com/user-attachments/assets/b99b21d7-71ff-41cb-a509-19acb5291013)
+![A Memoir Mines scene built from these tiles, with the water flowing](https://github.com/user-attachments/assets/fb4b1ab2-72a9-42b1-a359-603e7749d950)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/b99b21d7-71ff-41cb-a509-19acb5291013)
 
-![The Memoir Mines foam brand card](https://github.com/user-attachments/assets/3c3d787b-b1e0-476a-b042-43025cf60fdb)
+![Memoir Mines Grass brand card](https://github.com/user-attachments/assets/2e2e0b8e-fc65-4287-a124-9d8370d29f3c)
+
+![Memoir Mines Sand brand card](https://github.com/user-attachments/assets/4a106088-4c32-48f4-a97a-4a7fdf872a91)
+
+![Memoir Mines Light Grass brand card](https://github.com/user-attachments/assets/68086642-e723-474f-ae7d-3e3be14bc357)
+
+![Memoir Mines Dirt brand card](https://github.com/user-attachments/assets/33db8c52-9650-4ada-8d71-b3fd645874ca)
+
+![Memoir Mines Cliffs brand card](https://github.com/user-attachments/assets/4d3ea550-d185-40fb-8707-99253478f134)
+
+![Memoir Mines Water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/a93cdaa0-9b05-4c6b-b80f-066d11e037f9)
+
+![Memoir Mines Foam brand card](https://github.com/user-attachments/assets/a17c3b96-1238-47c9-817d-62d02b32812b)
 
 **Files.** All in `assets/first_party/tiles/regions/memoir_mines/`.
 
 | File | Material | Recolour of | Link |
 | --- | --- | --- | --- |
-| `memoir_mines_grass_and_sand_tiles.png` | Cave floor and memory dust | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/2dfe85fb-6e8e-4a8d-a837-6194132c3f18) |
-| `memoir_mines_grass_tiles_light.png` | LanternLichen | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/ff22adb3-21c4-4478-a674-8e000e9431f4) |
-| `memoir_mines_dirt_tiles.png` | Mine soil | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/dd11016c-7860-46b0-8931-924197cc5a46) |
-| `memoir_mines_cliff_tiles.png` | Cave rock | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/23a518d5-9da3-451a-bd56-e2a22e8f93d0) |
-| `memoir_mines_water_1.png` | River of memory | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/e92739bc-d4ba-446a-86d0-e9a91b414632) |
-| `memoir_mines_water_2.png` | River of memory | Alternative of `memoir_mines_water_1.png` | [PNG](https://github.com/user-attachments/assets/4e7ce64c-8103-4f49-b9ce-5e7c74062db7) |
-| `memoir_mines_water_3.png` | River of memory | Alternative of `memoir_mines_water_1.png` | [PNG](https://github.com/user-attachments/assets/4f427669-2758-4dee-b2e9-9a4777ca299d) |
-| `memoir_mines_water_4.png` | River of memory | Alternative of `memoir_mines_water_1.png` | [PNG](https://github.com/user-attachments/assets/29a8e0d1-16af-4f50-a72e-0b9f3ab2b169) |
-| `memoir_mines_water_5.png` | River of memory | Alternative of `memoir_mines_water_1.png` | [PNG](https://github.com/user-attachments/assets/1b3011e7-f4f9-48b0-ac99-81e9ffaca1cc) |
-| `memoir_mines_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/ae3442fb-a0b2-4158-b5ac-1e31f11e2e2b) |
+| `memoir_mines_grass_and_sand_tiles.png` | Memoir Mines Grass and Memoir Mines Sand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/2dfe85fb-6e8e-4a8d-a837-6194132c3f18) |
+| `memoir_mines_grass_tiles_light.png` | Memoir Mines Light Grass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/ff22adb3-21c4-4478-a674-8e000e9431f4) |
+| `memoir_mines_dirt_tiles.png` | Memoir Mines Dirt | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/dd11016c-7860-46b0-8931-924197cc5a46) |
+| `memoir_mines_cliff_tiles.png` | Memoir Mines Cliffs | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/23a518d5-9da3-451a-bd56-e2a22e8f93d0) |
+| `memoir_mines_water_1.png` | Memoir Mines Water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/e92739bc-d4ba-446a-86d0-e9a91b414632) |
+| `memoir_mines_water_2.png` | Memoir Mines Water | Alternative of `memoir_mines_water_1.png` | [PNG](https://github.com/user-attachments/assets/4e7ce64c-8103-4f49-b9ce-5e7c74062db7) |
+| `memoir_mines_water_3.png` | Memoir Mines Water | Alternative of `memoir_mines_water_1.png` | [PNG](https://github.com/user-attachments/assets/4f427669-2758-4dee-b2e9-9a4777ca299d) |
+| `memoir_mines_water_4.png` | Memoir Mines Water | Alternative of `memoir_mines_water_1.png` | [PNG](https://github.com/user-attachments/assets/29a8e0d1-16af-4f50-a72e-0b9f3ab2b169) |
+| `memoir_mines_water_5.png` | Memoir Mines Water | Alternative of `memoir_mines_water_1.png` | [PNG](https://github.com/user-attachments/assets/1b3011e7-f4f9-48b0-ac99-81e9ffaca1cc) |
+| `memoir_mines_foam.png` | Memoir Mines Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/ae3442fb-a0b2-4158-b5ac-1e31f11e2e2b) |
 
-The five river tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+The five Memoir Mines Water tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
 ### The Remnant Realms
 
-A region of floating islands ([The Remnant Realms](The-Remnant-Realms)): broken chunks of a forgotten people's ruined land, adrift in a magical twilight sky, each ringed with a glittering rainbow edge. The standard ground tiles recoloured to dusty ruin browns: dry brown MovingMoss, pale ScatteredSand ruin dust, straw-brown GlidingGrass, dark umber RuinRubble and weathered brown SkyStone, with a rainbow rim, an iridescent sheen and a glittering broken underside. The ground is scattered with small rainbow glints. In this region the water is **the Spectrum Sky**, a calm twilight violet with twinkling white and rainbow stars, in five interchangeable tiles. The foam becomes an animated **rainbow fringe** round every island. Not yet in the game: tracked in [issue #3175](https://github.com/endlessm/threadbare/issues/3175). Recolouring done with AI; the Spectrum Sky tiles and the rainbow fringe were also generated with AI.
+A region of floating islands ([The Remnant Realms](The-Remnant-Realms)): broken chunks of a forgotten people's ruined land, adrift in a magical twilight sky, each ringed with a glittering rainbow edge. The standard ground tiles recoloured to dusty ruin browns: dry brown grass, pale ruin-dust sand, straw-brown light grass, dark umber dirt and weathered brown cliffs, with a rainbow rim, an iridescent sheen and a glittering broken underside. The ground is scattered with small rainbow glints. In this region the water is a calm twilight violet sky with twinkling white and rainbow stars, in five interchangeable tiles, and the foam is an animated rainbow halo round every island. Not yet in the game: tracked in [issue #3175](https://github.com/endlessm/threadbare/issues/3175). Recolouring done with AI; the water tiles and the rainbow foam were also generated with AI.
 
-![The Remnant Realms tile sets brand card: MovingMoss, ScatteredSand, GlidingGrass, RuinRubble, SkyStone, the Spectrum Sky and the rainbow fringe](https://github.com/user-attachments/assets/b9397a47-e331-48a0-b5b8-eede11059084)
+![The Remnant Realms tile sets brand card: Remnant Realms Grass, Remnant Realms Sand, Remnant Realms Light Grass, Remnant Realms Dirt, Remnant Realms Cliffs, Remnant Realms Water and Remnant Realms Foam](https://github.com/user-attachments/assets/b3000123-317f-44e7-841a-71da4ee427d6)
 
-![Floating islands built from the Remnant Realms tiles, with the rainbow fringe animated](https://github.com/user-attachments/assets/fdb08038-9b5f-4e1d-a1a6-f88d37d390bb)
+![Floating islands built from the Remnant Realms tiles, with the rainbow foam animated](https://github.com/user-attachments/assets/fdb08038-9b5f-4e1d-a1a6-f88d37d390bb)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/fdb08038-9b5f-4e1d-a1a6-f88d37d390bb)
 
-![The Remnant Realms MovingMoss brand card](https://github.com/user-attachments/assets/e63b5d8b-016c-4064-a4a7-ef006a24389e)
+![Remnant Realms Grass brand card](https://github.com/user-attachments/assets/932ea5b0-263c-4734-a6cd-7929e432034a)
 
-![The Remnant Realms ScatteredSand brand card](https://github.com/user-attachments/assets/a7d6309d-006c-4119-a5f5-e8ada5bec914)
+![Remnant Realms Sand brand card](https://github.com/user-attachments/assets/ad1e695c-7eb7-470e-b25f-a88b55e35c58)
 
-![The Remnant Realms GlidingGrass brand card](https://github.com/user-attachments/assets/cdd72089-451f-4bab-b047-65c683540f48)
+![Remnant Realms Light Grass brand card](https://github.com/user-attachments/assets/71686ae8-483a-4c42-9846-113f101520ef)
 
-![The Remnant Realms RuinRubble brand card](https://github.com/user-attachments/assets/de69f2f5-f9c7-4ed2-8adc-78254691c0e2)
+![Remnant Realms Dirt brand card](https://github.com/user-attachments/assets/b4ced400-a5f9-4952-b906-8d295cdc6980)
 
-![The Remnant Realms SkyStone brand card](https://github.com/user-attachments/assets/0f79810e-2d09-4966-82b7-cd320dc12d07)
+![Remnant Realms Cliffs brand card](https://github.com/user-attachments/assets/689d943f-1996-474f-a86f-1f54702e41c1)
 
-![The Remnant Realms Spectrum Sky brand card: five interchangeable tiles](https://github.com/user-attachments/assets/5a89c047-dbae-4ede-8bee-47d660f385a4)
+![Remnant Realms Water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/85a40c56-8a95-491b-abf0-7fecf9cf479c)
 
-![The Remnant Realms rainbow fringe brand card](https://github.com/user-attachments/assets/a9ad8c77-1d13-46d7-887a-dcf5fa0c6038)
+![Remnant Realms Foam brand card](https://github.com/user-attachments/assets/76914cd5-b3f7-4d55-a25f-a5f6336da185)
 
 **Files.** All in `assets/first_party/tiles/regions/remnant_realms/`.
 
 | File | Material | Recolour of | Link |
 | --- | --- | --- | --- |
-| `remnant_realms_grass_and_sand_tiles.png` | MovingMoss and ScatteredSand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/de14962b-0623-46f2-a7ef-47d34a682715) |
-| `remnant_realms_grass_tiles_light.png` | GlidingGrass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/9bbf867f-ed9f-4b4e-9645-caed2e1ee553) |
-| `remnant_realms_dirt_tiles.png` | RuinRubble | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/bea28a79-e8b4-43bb-8312-afc61a5fad5a) |
-| `remnant_realms_cliff_tiles.png` | SkyStone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/4bcc9573-c072-46fc-b773-dec1c7692651) |
-| `remnant_realms_water_1.png` | The Spectrum Sky | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/e4c47974-9199-4e51-8ca5-83221d636171) |
-| `remnant_realms_water_2.png` | The Spectrum Sky | Alternative of `remnant_realms_water_1.png` | [PNG](https://github.com/user-attachments/assets/8194749c-e4ae-4e13-8eec-c760c71e58cc) |
-| `remnant_realms_water_3.png` | The Spectrum Sky | Alternative of `remnant_realms_water_1.png` | [PNG](https://github.com/user-attachments/assets/0d24b77d-3fa8-4229-aeb7-c831eea3bdcc) |
-| `remnant_realms_water_4.png` | The Spectrum Sky | Alternative of `remnant_realms_water_1.png` | [PNG](https://github.com/user-attachments/assets/e5907c91-345b-43b4-8083-42c96efa4375) |
-| `remnant_realms_water_5.png` | The Spectrum Sky | Alternative of `remnant_realms_water_1.png` | [PNG](https://github.com/user-attachments/assets/88d85d1f-9e3d-4b73-b0bc-6d077c121f46) |
-| `remnant_realms_foam.png` | Rainbow fringe | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/7543514d-f912-4d39-9479-849b0087280a) |
+| `remnant_realms_grass_and_sand_tiles.png` | Remnant Realms Grass and Remnant Realms Sand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/de14962b-0623-46f2-a7ef-47d34a682715) |
+| `remnant_realms_grass_tiles_light.png` | Remnant Realms Light Grass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/9bbf867f-ed9f-4b4e-9645-caed2e1ee553) |
+| `remnant_realms_dirt_tiles.png` | Remnant Realms Dirt | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/bea28a79-e8b4-43bb-8312-afc61a5fad5a) |
+| `remnant_realms_cliff_tiles.png` | Remnant Realms Cliffs | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/4bcc9573-c072-46fc-b773-dec1c7692651) |
+| `remnant_realms_water_1.png` | Remnant Realms Water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/e4c47974-9199-4e51-8ca5-83221d636171) |
+| `remnant_realms_water_2.png` | Remnant Realms Water | Alternative of `remnant_realms_water_1.png` | [PNG](https://github.com/user-attachments/assets/8194749c-e4ae-4e13-8eec-c760c71e58cc) |
+| `remnant_realms_water_3.png` | Remnant Realms Water | Alternative of `remnant_realms_water_1.png` | [PNG](https://github.com/user-attachments/assets/0d24b77d-3fa8-4229-aeb7-c831eea3bdcc) |
+| `remnant_realms_water_4.png` | Remnant Realms Water | Alternative of `remnant_realms_water_1.png` | [PNG](https://github.com/user-attachments/assets/e5907c91-345b-43b4-8083-42c96efa4375) |
+| `remnant_realms_water_5.png` | Remnant Realms Water | Alternative of `remnant_realms_water_1.png` | [PNG](https://github.com/user-attachments/assets/88d85d1f-9e3d-4b73-b0bc-6d077c121f46) |
+| `remnant_realms_foam.png` | Remnant Realms Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/7543514d-f912-4d39-9479-849b0087280a) |
 
-The five Spectrum Sky tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The scene above is a mock-up built only from these tiles.
+The five Remnant Realms Water tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
 ### The Song Sanctuaries
 
-The land of pure Spirit ([The Song Sanctuaries](The-Song-Sanctuaries)), where every leaf, beast and breath of wind hums with melody, and the rivers carry choruses downstream. The standard ground tiles recoloured in crimson and rose: Crimson SongGrass that trills with pink glints, soft Blush paths through the song-gardens, dusty rose-pink GatherGrass, deep maroon Sung soil and rose-plum Rose stone with pale-pink SalveSallow catkins in its cracks. The water is a new **Chorus River**: pink sound waves flowing on a soft rose current, with little music notes that surface at random and fade away again, in five interchangeable tiles. Not yet in the game: tracked in [issue #3176](https://github.com/endlessm/threadbare/issues/3176). Recolouring done with AI; the Chorus River tiles were also generated with AI.
+The land of pure Spirit ([The Song Sanctuaries](The-Song-Sanctuaries)), where every leaf, beast and breath of wind hums with melody, and the rivers carry choruses downstream. The standard ground tiles recoloured in crimson and rose: crimson grass that trills with pink glints, soft blush sand, dusty rose-pink light grass, deep maroon dirt and rose-plum cliffs with pale-pink SalveSallow catkins in their cracks. The water carries pink sound waves on a soft rose current, with little music notes that surface at random and fade away again, in five interchangeable tiles. Not yet in the game: tracked in [issue #3176](https://github.com/endlessm/threadbare/issues/3176). Recolouring done with AI; the water tiles were also generated with AI.
 
-![The Song Sanctuaries tile sets brand card: Crimson SongGrass, Blush paths, GatherGrass, Sung soil, Rose stone, the Chorus River and foam](https://github.com/user-attachments/assets/574b2b01-53ea-452e-8cee-4dd21dac79a9)
+![The Song Sanctuaries tile sets brand card: Song Sanctuaries Grass, Song Sanctuaries Sand, Song Sanctuaries Light Grass, Song Sanctuaries Dirt, Song Sanctuaries Cliffs, Song Sanctuaries Water and Song Sanctuaries Foam](https://github.com/user-attachments/assets/9fa237c5-f6db-4b95-999d-95666e50b721)
 
-![A Song Sanctuaries scene built from these tiles, with the Chorus River flowing](https://github.com/user-attachments/assets/21e00032-d8b0-4067-9717-89e1fd0853b2)
+![A Song Sanctuaries scene built from these tiles, with the water flowing](https://github.com/user-attachments/assets/21e00032-d8b0-4067-9717-89e1fd0853b2)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/21e00032-d8b0-4067-9717-89e1fd0853b2)
 
-![The Song Sanctuaries Crimson SongGrass brand card](https://github.com/user-attachments/assets/4cc5ebcb-3ee8-4d38-881a-162511c12a4f)
+![Song Sanctuaries Grass brand card](https://github.com/user-attachments/assets/3ee93a62-27de-4906-af65-253ce144e109)
 
-![The Song Sanctuaries Blush paths brand card](https://github.com/user-attachments/assets/8059c996-7414-4c82-a499-ad6eef4ad786)
+![Song Sanctuaries Sand brand card](https://github.com/user-attachments/assets/c363eaca-5735-4a44-a275-169688d78a38)
 
-![The Song Sanctuaries GatherGrass brand card](https://github.com/user-attachments/assets/81b04f75-6485-4bfc-9eef-99589e1487c9)
+![Song Sanctuaries Light Grass brand card](https://github.com/user-attachments/assets/2a557d02-7a16-48bd-8c69-6ebb29be9cab)
 
-![The Song Sanctuaries Sung soil brand card](https://github.com/user-attachments/assets/cac0799f-70f7-4039-9c58-7f27c3250673)
+![Song Sanctuaries Dirt brand card](https://github.com/user-attachments/assets/461f2fcb-d1f4-4dbe-81e3-8dc1ea1f6722)
 
-![The Song Sanctuaries Rose stone brand card](https://github.com/user-attachments/assets/ad2f5bc2-e3b2-420d-a69c-3e57442ec4e3)
+![Song Sanctuaries Cliffs brand card](https://github.com/user-attachments/assets/7bd5d035-8f4a-43d7-8cb0-351538141793)
 
-![The Song Sanctuaries Chorus River brand card: five interchangeable tiles](https://github.com/user-attachments/assets/9b6c64c5-c714-4058-b4cc-c02fdb6e50b8)
+![Song Sanctuaries Water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/83673b4f-5893-465c-886c-6bd04a1693db)
 
-![The Song Sanctuaries foam brand card](https://github.com/user-attachments/assets/ff8c5a05-3f70-4945-bd09-b4a6ff2d3532)
+![Song Sanctuaries Foam brand card](https://github.com/user-attachments/assets/379613c1-033c-4f23-b8cc-a55ccb23aab5)
 
 **Files.** All in `assets/first_party/tiles/regions/song_sanctuaries/`.
 
 | File | Material | Recolour of | Link |
 | --- | --- | --- | --- |
-| `song_sanctuaries_grass_and_sand_tiles.png` | Crimson SongGrass and Blush paths | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/fd4f2829-a1a9-4df1-ba18-4d576c2da148) |
-| `song_sanctuaries_grass_tiles_light.png` | GatherGrass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/86003be5-f535-40ff-8043-53f1a0cb35bf) |
-| `song_sanctuaries_dirt_tiles.png` | Sung soil | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/0347612d-eaaf-41e0-ab86-4ebeab3a98df) |
-| `song_sanctuaries_cliff_tiles.png` | Rose stone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/235dd1ab-bb78-479f-9a43-4f3ec13fba2d) |
-| `song_sanctuaries_water_1.png` | The Chorus River | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/51bb0775-bcba-4b41-8c7e-647938094681) |
-| `song_sanctuaries_water_2.png` | The Chorus River | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/d7159d54-c356-4606-8102-83d2c82fb35d) |
-| `song_sanctuaries_water_3.png` | The Chorus River | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/11ead6af-1759-4fdc-827c-a17ea815c7b6) |
-| `song_sanctuaries_water_4.png` | The Chorus River | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/eb4cbae0-8180-426d-a8d5-84d873aee3ff) |
-| `song_sanctuaries_water_5.png` | The Chorus River | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/762ac393-095f-40f9-a552-26e8535e8c13) |
-| `song_sanctuaries_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/0f898a3c-64be-4de0-88d4-9bf13fdc2b09) |
+| `song_sanctuaries_grass_and_sand_tiles.png` | Song Sanctuaries Grass and Song Sanctuaries Sand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/fd4f2829-a1a9-4df1-ba18-4d576c2da148) |
+| `song_sanctuaries_grass_tiles_light.png` | Song Sanctuaries Light Grass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/86003be5-f535-40ff-8043-53f1a0cb35bf) |
+| `song_sanctuaries_dirt_tiles.png` | Song Sanctuaries Dirt | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/0347612d-eaaf-41e0-ab86-4ebeab3a98df) |
+| `song_sanctuaries_cliff_tiles.png` | Song Sanctuaries Cliffs | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/235dd1ab-bb78-479f-9a43-4f3ec13fba2d) |
+| `song_sanctuaries_water_1.png` | Song Sanctuaries Water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/51bb0775-bcba-4b41-8c7e-647938094681) |
+| `song_sanctuaries_water_2.png` | Song Sanctuaries Water | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/d7159d54-c356-4606-8102-83d2c82fb35d) |
+| `song_sanctuaries_water_3.png` | Song Sanctuaries Water | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/11ead6af-1759-4fdc-827c-a17ea815c7b6) |
+| `song_sanctuaries_water_4.png` | Song Sanctuaries Water | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/eb4cbae0-8180-426d-a8d5-84d873aee3ff) |
+| `song_sanctuaries_water_5.png` | Song Sanctuaries Water | Alternative of `song_sanctuaries_water_1.png` | [PNG](https://github.com/user-attachments/assets/762ac393-095f-40f9-a552-26e8535e8c13) |
+| `song_sanctuaries_foam.png` | Song Sanctuaries Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/0f898a3c-64be-4de0-88d4-9bf13fdc2b09) |
 
-The five Chorus River tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+The five Song Sanctuaries Water tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
 ### The Forgotten Forests
 
-Dark, tangled woods on the edge of the Void ([The Forgotten Forests](The-Forgotten-Forests)), where the LoreLarches hold forgotten tales sealed in their bark like sap. The standard ground tiles recoloured to shadowed, fading greens under a soft violet dusk light: MuffleMoss that muffles every footstep, half-faded SilentSand paths, faded FableFerns, DuskDirt flecked with pale CrochetCaps and dark StillStone with soft lilac light in its cracks. The water is a new **WornWave**: still, dark water where forgotten words surface softly, one at a time, and fade again, in five interchangeable tiles. The foam is **FogFoam**. Not yet in the game: tracked in [issue #3177](https://github.com/endlessm/threadbare/issues/3177). Recolouring done with AI; the WornWave tiles were also generated with AI.
+Dark, tangled woods on the edge of the Void ([The Forgotten Forests](The-Forgotten-Forests)), where the LoreLarches hold forgotten tales sealed in their bark like sap. The standard ground tiles recoloured to shadowed, fading greens under a soft violet dusk light: deep moss-green grass that muffles every footstep, half-faded grey-green sand, faded fern-green light grass, dark dirt flecked with pale CrochetCaps and dark cliffs with soft lilac light in their cracks. The water is still and dark, with forgotten words that surface softly, one at a time, and fade again, in five interchangeable tiles. The foam is a cool grey fog. Not yet in the game: tracked in [issue #3177](https://github.com/endlessm/threadbare/issues/3177). Recolouring done with AI; the water tiles were also generated with AI.
 
-![The Forgotten Forests tile sets brand card: MuffleMoss, SilentSand, FableFerns, DuskDirt, StillStone, the WornWave and FogFoam](https://github.com/user-attachments/assets/5da4054b-bef0-4280-a608-56d17e734bcb)
+![The Forgotten Forests tile sets brand card: Forgotten Forests Grass, Forgotten Forests Sand, Forgotten Forests Light Grass, Forgotten Forests Dirt, Forgotten Forests Cliffs, Forgotten Forests Water and Forgotten Forests Foam](https://github.com/user-attachments/assets/5a90f2ad-5bcd-48f2-9975-22de98b740d0)
 
-![A Forgotten Forests scene built from these tiles, with words surfacing in the WornWave](https://github.com/user-attachments/assets/09d68cff-f8c2-458b-bc8b-db0feba12637)
+![A Forgotten Forests scene built from these tiles, with words surfacing in the water](https://github.com/user-attachments/assets/09d68cff-f8c2-458b-bc8b-db0feba12637)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/09d68cff-f8c2-458b-bc8b-db0feba12637)
 
-![The Forgotten Forests MuffleMoss brand card](https://github.com/user-attachments/assets/ceed993e-05f7-4217-ae67-921c67f65841)
+![Forgotten Forests Grass brand card](https://github.com/user-attachments/assets/e85f60fe-1841-4956-b9f0-a383c9378270)
 
-![The Forgotten Forests SilentSand brand card](https://github.com/user-attachments/assets/6a75d89f-3740-431e-9142-f8ec549b360d)
+![Forgotten Forests Sand brand card](https://github.com/user-attachments/assets/07c76230-c23d-4cd2-a51d-c0991ea9d27d)
 
-![The Forgotten Forests FableFerns brand card](https://github.com/user-attachments/assets/4e038235-7ffb-411c-be55-786e86923fa7)
+![Forgotten Forests Light Grass brand card](https://github.com/user-attachments/assets/e48bbb4e-d6d7-495d-891f-cb466ff13ec2)
 
-![The Forgotten Forests DuskDirt brand card](https://github.com/user-attachments/assets/fbff15ad-3813-41c3-b51e-385a6fb1c53b)
+![Forgotten Forests Dirt brand card](https://github.com/user-attachments/assets/baa4cbb6-890b-4533-adb1-e8c2f1714885)
 
-![The Forgotten Forests StillStone brand card](https://github.com/user-attachments/assets/3847e4cd-d268-47e3-b463-058bc179b826)
+![Forgotten Forests Cliffs brand card](https://github.com/user-attachments/assets/c2f03011-c49a-4b4b-a8d5-5314a720e9f4)
 
-![The Forgotten Forests WornWave brand card: five interchangeable tiles](https://github.com/user-attachments/assets/68c36fb8-f70b-46a0-8011-6e393f6847d7)
+![Forgotten Forests Water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/ae205a79-75ad-4fd6-9238-8f243385767a)
 
-![The Forgotten Forests FogFoam brand card](https://github.com/user-attachments/assets/2918322b-b2aa-4e28-8b72-8328bd43c78f)
+![Forgotten Forests Foam brand card](https://github.com/user-attachments/assets/59136a04-ba6b-4631-a52e-5ab21d5dc406)
 
 **Files.** All in `assets/first_party/tiles/regions/forgotten_forests/`.
 
 | File | Material | Recolour of | Link |
 | --- | --- | --- | --- |
-| `forgotten_forests_grass_and_sand_tiles.png` | MuffleMoss and SilentSand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/3bd5dd34-e7e0-4178-8653-3915ce39cd91) |
-| `forgotten_forests_grass_tiles_light.png` | FableFerns | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/81da0b15-c74a-40c5-85a1-f816a5b9170e) |
-| `forgotten_forests_dirt_tiles.png` | DuskDirt | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/eb226712-7548-45fd-b829-5edeedac35bb) |
-| `forgotten_forests_cliff_tiles.png` | StillStone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/e8d219df-b344-4640-9bdf-5987ff0e6c82) |
-| `forgotten_forests_water_1.png` | The WornWave | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/cd4ad7fd-4c44-45a6-af9a-f79d1b03bfa1) |
-| `forgotten_forests_water_2.png` | The WornWave | Alternative of `forgotten_forests_water_1.png` | [PNG](https://github.com/user-attachments/assets/c82cd533-9fad-41a8-ad39-5691501693c3) |
-| `forgotten_forests_water_3.png` | The WornWave | Alternative of `forgotten_forests_water_1.png` | [PNG](https://github.com/user-attachments/assets/2efa4fbc-354d-4a60-a446-d91e00f290cf) |
-| `forgotten_forests_water_4.png` | The WornWave | Alternative of `forgotten_forests_water_1.png` | [PNG](https://github.com/user-attachments/assets/fadc4e29-9a5b-426b-9820-baeb447962b7) |
-| `forgotten_forests_water_5.png` | The WornWave | Alternative of `forgotten_forests_water_1.png` | [PNG](https://github.com/user-attachments/assets/c65366ca-f1e0-4cc3-9c88-3e6331943c3a) |
-| `forgotten_forests_foam.png` | FogFoam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/4d0b75b5-cca5-4bd2-a564-57c90947b940) |
+| `forgotten_forests_grass_and_sand_tiles.png` | Forgotten Forests Grass and Forgotten Forests Sand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/3bd5dd34-e7e0-4178-8653-3915ce39cd91) |
+| `forgotten_forests_grass_tiles_light.png` | Forgotten Forests Light Grass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/81da0b15-c74a-40c5-85a1-f816a5b9170e) |
+| `forgotten_forests_dirt_tiles.png` | Forgotten Forests Dirt | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/eb226712-7548-45fd-b829-5edeedac35bb) |
+| `forgotten_forests_cliff_tiles.png` | Forgotten Forests Cliffs | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/e8d219df-b344-4640-9bdf-5987ff0e6c82) |
+| `forgotten_forests_water_1.png` | Forgotten Forests Water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/cd4ad7fd-4c44-45a6-af9a-f79d1b03bfa1) |
+| `forgotten_forests_water_2.png` | Forgotten Forests Water | Alternative of `forgotten_forests_water_1.png` | [PNG](https://github.com/user-attachments/assets/c82cd533-9fad-41a8-ad39-5691501693c3) |
+| `forgotten_forests_water_3.png` | Forgotten Forests Water | Alternative of `forgotten_forests_water_1.png` | [PNG](https://github.com/user-attachments/assets/2efa4fbc-354d-4a60-a446-d91e00f290cf) |
+| `forgotten_forests_water_4.png` | Forgotten Forests Water | Alternative of `forgotten_forests_water_1.png` | [PNG](https://github.com/user-attachments/assets/fadc4e29-9a5b-426b-9820-baeb447962b7) |
+| `forgotten_forests_water_5.png` | Forgotten Forests Water | Alternative of `forgotten_forests_water_1.png` | [PNG](https://github.com/user-attachments/assets/c65366ca-f1e0-4cc3-9c88-3e6331943c3a) |
+| `forgotten_forests_foam.png` | Forgotten Forests Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/4d0b75b5-cca5-4bd2-a564-57c90947b940) |
 
-The five WornWave tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+The five Forgotten Forests Water tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
 ### The Mythical Meadows
 
-Endless flowering meadows where every myth is real ([The Mythical Meadows](The-Mythical-Meadows)). The standard ground tiles recoloured: fresh Meadow grass peppered with wildflowers of every colour, mostly purple and yellow; a lighter Wildflowers grass with a gentle sprinkle; pale Golden trails; soft Toadstool taupe earth; and old, mossy grey-green Mossy stone with small pink flowers in its cracks. The water is clear meadow blue with a simple multicoloured glitter: tiny twinkles in the wildflower colours, in five interchangeable tiles. Each grass sheet comes in **four random variants**, each with its own scatter of flowers, to be mixed at random so no two patches match. Not yet in the game: tracked in [issue #3178](https://github.com/endlessm/threadbare/issues/3178). Recolouring done with AI; the wildflowers were also placed with AI.
+Endless flowering meadows where every myth is real ([The Mythical Meadows](The-Mythical-Meadows)). The standard ground tiles recoloured: fresh meadow-green grass peppered with wildflowers of every colour, mostly purple and yellow; a lighter light grass with a gentle sprinkle; pale golden sand; soft mushroom-brown dirt; and old, mossy grey-green cliffs with small pink flowers in their cracks. The water is clear meadow blue with a simple multicoloured glitter: tiny twinkles in the wildflower colours, in five interchangeable tiles. Each grass sheet comes in **four random variants**, each with its own scatter of flowers, to be mixed at random so no two patches match. Not yet in the game: tracked in [issue #3178](https://github.com/endlessm/threadbare/issues/3178). Recolouring done with AI; the wildflowers were also placed with AI.
 
-![The Mythical Meadows tile sets brand card: Meadow grass, Golden trails, Wildflowers, Toadstool taupe, Mossy stone, Meadow water and foam](https://github.com/user-attachments/assets/98c5ea1a-ce00-4d4b-b2a4-965ee2c10d7b)
+![The Mythical Meadows tile sets brand card: Mythical Meadows Grass, Mythical Meadows Sand, Mythical Meadows Light Grass, Mythical Meadows Dirt, Mythical Meadows Cliffs, Mythical Meadows Water and Mythical Meadows Foam](https://github.com/user-attachments/assets/291e0b5d-9189-411e-a929-18e2f10a0e3a)
 
 ![Mythical Meadows islands built from these tiles, with the water glittering](https://github.com/user-attachments/assets/26a0ba05-bbbe-42c3-ac4a-9187cfb41162)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/26a0ba05-bbbe-42c3-ac4a-9187cfb41162)
 
-![The Mythical Meadows wildflower grass variants brand card](https://github.com/user-attachments/assets/3aff234a-28f3-420e-9fff-3cbe9d8bab2e)
+![Mythical Meadows Grass and Light Grass variants brand card](https://github.com/user-attachments/assets/f6d42a08-045f-48f2-8cc5-aead739eb3d7)
 
-![The Mythical Meadows Meadow grass brand card](https://github.com/user-attachments/assets/ace192ee-0c30-4852-a753-5acde28e495c)
+![Mythical Meadows Grass brand card](https://github.com/user-attachments/assets/1366b133-ecda-4929-a7c8-0afe4c15e30c)
 
-![The Mythical Meadows Golden trails brand card](https://github.com/user-attachments/assets/9d653a6a-bfd4-4d31-adf5-9e07cc90fb89)
+![Mythical Meadows Sand brand card](https://github.com/user-attachments/assets/22e535f6-619a-4758-8580-67150c4018df)
 
-![The Mythical Meadows Wildflowers brand card](https://github.com/user-attachments/assets/9fe703d2-d10a-429a-b590-c745579c0828)
+![Mythical Meadows Light Grass brand card](https://github.com/user-attachments/assets/d0c3bbf0-f66b-49c7-ac90-8373b69c0af9)
 
-![The Mythical Meadows Toadstool taupe brand card](https://github.com/user-attachments/assets/e684e956-da91-4d2e-b9a0-4f9df19241c1)
+![Mythical Meadows Dirt brand card](https://github.com/user-attachments/assets/5d86d11f-d312-4426-a381-928ab2409b64)
 
-![The Mythical Meadows Mossy stone brand card](https://github.com/user-attachments/assets/aac4283c-b246-49ea-8eef-ea2899ddd307)
+![Mythical Meadows Cliffs brand card](https://github.com/user-attachments/assets/4ef87905-8e17-4ecb-886e-2943b1757b52)
 
-![The Mythical Meadows foam brand card](https://github.com/user-attachments/assets/d18fe3a5-68bf-419d-b292-ab766912f0ca)
+![Mythical Meadows Water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/a852b920-5361-41f2-91f9-187993316685)
+
+![Mythical Meadows Foam brand card](https://github.com/user-attachments/assets/006df3db-4f6d-4698-b24c-75365dbb44af)
 
 **Files.** All in `assets/first_party/tiles/regions/mythical_meadows/`.
 
 | File | Material | Recolour of | Link |
 | --- | --- | --- | --- |
-| `mythical_meadows_grass_and_sand_tiles_1.png` | Meadow grass and Golden trails | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/f8e02b3b-5921-4f9b-927b-6776c69f22ed) |
-| `mythical_meadows_grass_and_sand_tiles_2.png` | Meadow grass and Golden trails | Variant of `mythical_meadows_grass_and_sand_tiles_1.png` | [PNG](https://github.com/user-attachments/assets/cf9d3da3-1e7e-4c61-ae2b-b230a250735f) |
-| `mythical_meadows_grass_and_sand_tiles_3.png` | Meadow grass and Golden trails | Variant of `mythical_meadows_grass_and_sand_tiles_1.png` | [PNG](https://github.com/user-attachments/assets/9d8a60df-1f6e-4dce-9345-b64cde47db29) |
-| `mythical_meadows_grass_and_sand_tiles_4.png` | Meadow grass and Golden trails | Variant of `mythical_meadows_grass_and_sand_tiles_1.png` | [PNG](https://github.com/user-attachments/assets/cbca124a-01b5-4c08-9beb-a379aebb47d5) |
-| `mythical_meadows_grass_tiles_light_1.png` | Wildflowers | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/de41ef00-0792-4386-aa76-eca012d75a0a) |
-| `mythical_meadows_grass_tiles_light_2.png` | Wildflowers | Variant of `mythical_meadows_grass_tiles_light_1.png` | [PNG](https://github.com/user-attachments/assets/e211fd3a-fe5a-41ef-bc3a-30fad1e63f74) |
-| `mythical_meadows_grass_tiles_light_3.png` | Wildflowers | Variant of `mythical_meadows_grass_tiles_light_1.png` | [PNG](https://github.com/user-attachments/assets/a0cc805d-da10-4b32-ad42-3195df9c4351) |
-| `mythical_meadows_grass_tiles_light_4.png` | Wildflowers | Variant of `mythical_meadows_grass_tiles_light_1.png` | [PNG](https://github.com/user-attachments/assets/7e6701a2-ceb0-4d6d-bbcb-bdd4694f85a4) |
-| `mythical_meadows_dirt_tiles.png` | Toadstool taupe | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/5276f85a-7e37-4e5d-af62-0604608694a7) |
-| `mythical_meadows_cliff_tiles.png` | Mossy stone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/aa4d5557-11d0-4cfb-aa2b-445722df0400) |
-| `mythical_meadows_water_1.png` | Meadow water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/8ef163c8-d475-4e5c-8366-80568e74fbf1) |
-| `mythical_meadows_water_2.png` | Meadow water | Alternative of `mythical_meadows_water_1.png` | [PNG](https://github.com/user-attachments/assets/790598bc-7a1d-4f4a-a604-bc65e5d1f90d) |
-| `mythical_meadows_water_3.png` | Meadow water | Alternative of `mythical_meadows_water_1.png` | [PNG](https://github.com/user-attachments/assets/61679521-d9fd-48c2-9d95-8ee80076dec9) |
-| `mythical_meadows_water_4.png` | Meadow water | Alternative of `mythical_meadows_water_1.png` | [PNG](https://github.com/user-attachments/assets/f303cada-1ff4-4ff5-8c8b-80796642afb7) |
-| `mythical_meadows_water_5.png` | Meadow water | Alternative of `mythical_meadows_water_1.png` | [PNG](https://github.com/user-attachments/assets/fe9491db-2ccf-4d92-8e03-92d7b1431b5f) |
-| `mythical_meadows_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/33a17446-3a5a-4928-a7e4-2a147ba147f8) |
+| `mythical_meadows_grass_and_sand_tiles_1.png` | Mythical Meadows Grass and Mythical Meadows Sand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/f8e02b3b-5921-4f9b-927b-6776c69f22ed) |
+| `mythical_meadows_grass_and_sand_tiles_2.png` | Mythical Meadows Grass and Mythical Meadows Sand | Variant of `mythical_meadows_grass_and_sand_tiles_1.png` | [PNG](https://github.com/user-attachments/assets/cf9d3da3-1e7e-4c61-ae2b-b230a250735f) |
+| `mythical_meadows_grass_and_sand_tiles_3.png` | Mythical Meadows Grass and Mythical Meadows Sand | Variant of `mythical_meadows_grass_and_sand_tiles_1.png` | [PNG](https://github.com/user-attachments/assets/9d8a60df-1f6e-4dce-9345-b64cde47db29) |
+| `mythical_meadows_grass_and_sand_tiles_4.png` | Mythical Meadows Grass and Mythical Meadows Sand | Variant of `mythical_meadows_grass_and_sand_tiles_1.png` | [PNG](https://github.com/user-attachments/assets/cbca124a-01b5-4c08-9beb-a379aebb47d5) |
+| `mythical_meadows_grass_tiles_light_1.png` | Mythical Meadows Light Grass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/de41ef00-0792-4386-aa76-eca012d75a0a) |
+| `mythical_meadows_grass_tiles_light_2.png` | Mythical Meadows Light Grass | Variant of `mythical_meadows_grass_tiles_light_1.png` | [PNG](https://github.com/user-attachments/assets/e211fd3a-fe5a-41ef-bc3a-30fad1e63f74) |
+| `mythical_meadows_grass_tiles_light_3.png` | Mythical Meadows Light Grass | Variant of `mythical_meadows_grass_tiles_light_1.png` | [PNG](https://github.com/user-attachments/assets/a0cc805d-da10-4b32-ad42-3195df9c4351) |
+| `mythical_meadows_grass_tiles_light_4.png` | Mythical Meadows Light Grass | Variant of `mythical_meadows_grass_tiles_light_1.png` | [PNG](https://github.com/user-attachments/assets/7e6701a2-ceb0-4d6d-bbcb-bdd4694f85a4) |
+| `mythical_meadows_dirt_tiles.png` | Mythical Meadows Dirt | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/5276f85a-7e37-4e5d-af62-0604608694a7) |
+| `mythical_meadows_cliff_tiles.png` | Mythical Meadows Cliffs | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/aa4d5557-11d0-4cfb-aa2b-445722df0400) |
+| `mythical_meadows_water_1.png` | Mythical Meadows Water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/8ef163c8-d475-4e5c-8366-80568e74fbf1) |
+| `mythical_meadows_water_2.png` | Mythical Meadows Water | Alternative of `mythical_meadows_water_1.png` | [PNG](https://github.com/user-attachments/assets/790598bc-7a1d-4f4a-a604-bc65e5d1f90d) |
+| `mythical_meadows_water_3.png` | Mythical Meadows Water | Alternative of `mythical_meadows_water_1.png` | [PNG](https://github.com/user-attachments/assets/61679521-d9fd-48c2-9d95-8ee80076dec9) |
+| `mythical_meadows_water_4.png` | Mythical Meadows Water | Alternative of `mythical_meadows_water_1.png` | [PNG](https://github.com/user-attachments/assets/f303cada-1ff4-4ff5-8c8b-80796642afb7) |
+| `mythical_meadows_water_5.png` | Mythical Meadows Water | Alternative of `mythical_meadows_water_1.png` | [PNG](https://github.com/user-attachments/assets/fe9491db-2ccf-4d92-8e03-92d7b1431b5f) |
+| `mythical_meadows_foam.png` | Mythical Meadows Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/33a17446-3a5a-4928-a7e4-2a147ba147f8) |
 
 The four variants of each grass sheet share exactly the same edges, terrains and shapes: only the flowers differ, and they never touch an outline, an edge or a tear. The five water tiles have identical edges too: the glitter never touches a tile edge, so they can be mixed at random.
 
 ### The Imagine Isles
 
-If's swatches, adrift in the Sea of Sagas ([The Imagine Isles](The-Imagine-Isles)), with a Caribbean feel and a hint of imagination and magic. The standard ground tiles recoloured: lush Tropical grass and bright Lime grass with stray canary-yellow stitches and the odd tropical flower, untouched Calico beaches, soft pink Coral earth and pale Coral limestone with canary test-stitched rims. The water is a new **Sea of Sagas**: clear turquoise with little white waves that curl like handwriting and rare white sparkles, in five interchangeable tiles. Not yet in the game: tracked in [issue #3179](https://github.com/endlessm/threadbare/issues/3179). Recolouring done with AI; the Sea of Sagas tiles, the stitches and the flowers were also generated with AI.
+If's swatches, adrift in the Sea of Sagas ([The Imagine Isles](The-Imagine-Isles)), with a Caribbean feel and a hint of imagination and magic. The standard ground tiles recoloured: lush tropical-green grass and bright lime light grass with stray canary-yellow stitches and the odd tropical flower, untouched calico-white sand, soft coral-pink dirt and pale limestone cliffs with canary test-stitched rims. The water is clear turquoise with little white waves that curl like handwriting and rare white sparkles, in five interchangeable tiles. Not yet in the game: tracked in [issue #3179](https://github.com/endlessm/threadbare/issues/3179). Recolouring done with AI; the water tiles, the stitches and the flowers were also generated with AI.
 
-![The Imagine Isles tile sets brand card: Tropical grass, Calico beach, Lime grass, Coral earth, Coral limestone, the Sea of Sagas and foam](https://github.com/user-attachments/assets/5563bb2f-7694-484c-bb27-d805a0b300cc)
+![The Imagine Isles tile sets brand card: Imagine Isles Grass, Imagine Isles Sand, Imagine Isles Light Grass, Imagine Isles Dirt, Imagine Isles Cliffs, Imagine Isles Water and Imagine Isles Foam](https://github.com/user-attachments/assets/6c717f76-24e6-471b-90a7-d656afa0aee8)
 
-![An Imagine Isles scene built from these tiles, with the Sea of Sagas sparkling](https://github.com/user-attachments/assets/36bf777d-64a7-48cc-b3f8-bacd53dd536c)
+![An Imagine Isles scene built from these tiles, with the water sparkling](https://github.com/user-attachments/assets/36bf777d-64a7-48cc-b3f8-bacd53dd536c)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/36bf777d-64a7-48cc-b3f8-bacd53dd536c)
 
-![The Imagine Isles Tropical grass brand card](https://github.com/user-attachments/assets/17cb14f8-396a-4332-9b2b-c4432f19913f)
+![Imagine Isles Grass brand card](https://github.com/user-attachments/assets/7a1aad97-0087-4087-8bb9-49381a9a516e)
 
-![The Imagine Isles Calico beach brand card](https://github.com/user-attachments/assets/b4254806-e094-4161-831a-7da7d7c39720)
+![Imagine Isles Sand brand card](https://github.com/user-attachments/assets/43f38129-6253-47f4-be43-0ab94206fb8a)
 
-![The Imagine Isles Lime grass brand card](https://github.com/user-attachments/assets/164a08ea-7416-4392-83ad-cb58f0d72832)
+![Imagine Isles Light Grass brand card](https://github.com/user-attachments/assets/89a36fa0-308e-4b85-8474-9d21069716c2)
 
-![The Imagine Isles Coral earth brand card](https://github.com/user-attachments/assets/f29ef0a5-bd8f-4f06-a7a1-503be3754033)
+![Imagine Isles Dirt brand card](https://github.com/user-attachments/assets/ceea2f21-11d8-4e5e-b2b0-da4d912ffb32)
 
-![The Imagine Isles Coral limestone brand card](https://github.com/user-attachments/assets/3ebb6348-0501-40f9-97ba-4eecf5ad2b8e)
+![Imagine Isles Cliffs brand card](https://github.com/user-attachments/assets/f8e02833-2001-4b7c-bb6c-341addace8ab)
 
-![The Imagine Isles Sea of Sagas brand card: five interchangeable tiles](https://github.com/user-attachments/assets/fda89806-bd9b-4bcc-8810-31ab9ad055db)
+![Imagine Isles Water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/e636b419-329f-4b22-a352-119ae530df1e)
 
-![The Imagine Isles foam brand card](https://github.com/user-attachments/assets/32044d0d-6bb2-42d9-a0bf-e8e47b3326a3)
+![Imagine Isles Foam brand card](https://github.com/user-attachments/assets/800f3b11-fda6-4e83-8edf-ba60451d5b8a)
 
 **Files.** All in `assets/first_party/tiles/regions/imagine_isles/`.
 
 | File | Material | Recolour of | Link |
 | --- | --- | --- | --- |
-| `imagine_isles_grass_and_sand_tiles.png` | Tropical grass and Calico beach | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/db8e645a-8626-4550-8498-e200151193c5) |
-| `imagine_isles_grass_tiles_light.png` | Lime grass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/bf8597d8-5494-4416-b3c5-7045a2da1d7f) |
-| `imagine_isles_dirt_tiles.png` | Coral earth | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/b55638fb-b2ac-40ec-93f7-01ba7726b29e) |
-| `imagine_isles_cliff_tiles.png` | Coral limestone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/9907ec2d-a5ad-4caf-9691-864b9501cead) |
-| `imagine_isles_water_1.png` | The Sea of Sagas | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/6e384572-a0be-418b-8258-818a282f26ad) |
-| `imagine_isles_water_2.png` | The Sea of Sagas | Alternative of `imagine_isles_water_1.png` | [PNG](https://github.com/user-attachments/assets/692d7cf6-a557-4347-a91f-ba3ef744ac48) |
-| `imagine_isles_water_3.png` | The Sea of Sagas | Alternative of `imagine_isles_water_1.png` | [PNG](https://github.com/user-attachments/assets/81717503-d7ce-496a-b415-24e76860f38b) |
-| `imagine_isles_water_4.png` | The Sea of Sagas | Alternative of `imagine_isles_water_1.png` | [PNG](https://github.com/user-attachments/assets/906d1550-04c8-440d-bebe-fe8d59a97b24) |
-| `imagine_isles_water_5.png` | The Sea of Sagas | Alternative of `imagine_isles_water_1.png` | [PNG](https://github.com/user-attachments/assets/fe4b5351-ad68-4ba6-ab50-c906e7757c66) |
-| `imagine_isles_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/d5f6a03e-6e41-49c5-bcdb-f4f530ad3188) |
+| `imagine_isles_grass_and_sand_tiles.png` | Imagine Isles Grass and Imagine Isles Sand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/db8e645a-8626-4550-8498-e200151193c5) |
+| `imagine_isles_grass_tiles_light.png` | Imagine Isles Light Grass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/bf8597d8-5494-4416-b3c5-7045a2da1d7f) |
+| `imagine_isles_dirt_tiles.png` | Imagine Isles Dirt | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/b55638fb-b2ac-40ec-93f7-01ba7726b29e) |
+| `imagine_isles_cliff_tiles.png` | Imagine Isles Cliffs | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/9907ec2d-a5ad-4caf-9691-864b9501cead) |
+| `imagine_isles_water_1.png` | Imagine Isles Water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/6e384572-a0be-418b-8258-818a282f26ad) |
+| `imagine_isles_water_2.png` | Imagine Isles Water | Alternative of `imagine_isles_water_1.png` | [PNG](https://github.com/user-attachments/assets/692d7cf6-a557-4347-a91f-ba3ef744ac48) |
+| `imagine_isles_water_3.png` | Imagine Isles Water | Alternative of `imagine_isles_water_1.png` | [PNG](https://github.com/user-attachments/assets/81717503-d7ce-496a-b415-24e76860f38b) |
+| `imagine_isles_water_4.png` | Imagine Isles Water | Alternative of `imagine_isles_water_1.png` | [PNG](https://github.com/user-attachments/assets/906d1550-04c8-440d-bebe-fe8d59a97b24) |
+| `imagine_isles_water_5.png` | Imagine Isles Water | Alternative of `imagine_isles_water_1.png` | [PNG](https://github.com/user-attachments/assets/fe4b5351-ad68-4ba6-ab50-c906e7757c66) |
+| `imagine_isles_foam.png` | Imagine Isles Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/d5f6a03e-6e41-49c5-bcdb-f4f530ad3188) |
 
-The five Sea of Sagas tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+The five Imagine Isles Water tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
 ### The Parable Pass
 
-A narrow mountain crossing between cliffs of old stone, where every rock is said to hold a moral ([The Parable Pass](The-Parable-Pass)). The standard ground tiles recoloured: hardy Mountain grass and pale Windswept tufts, a dusty Worn path, warm Scree, and weathered **Old granite** cliffs with a few faint carved words, like morals cut into the stone. The water is a new **Fable stream**: a cold, slate-blue mountain stream where little white fables drift by on the current, then fade, in five interchangeable tiles. Not yet in the game: tracked in [issue #3180](https://github.com/endlessm/threadbare/issues/3180). Recolouring done with AI; the Fable stream tiles and the carvings were also generated with AI.
+A narrow mountain crossing between cliffs of old stone, where every rock is said to hold a moral ([The Parable Pass](The-Parable-Pass)). The standard ground tiles recoloured: hardy mountain-green grass and pale, wind-bleached light grass, a dusty sand path, warm scree-brown dirt, and weathered grey granite cliffs with a few faint carved words, like morals cut into the stone. The water is a cold, slate-blue mountain stream where little white fables drift by on the current, then fade, in five interchangeable tiles. Not yet in the game: tracked in [issue #3180](https://github.com/endlessm/threadbare/issues/3180). Recolouring done with AI; the water tiles and the carvings were also generated with AI.
 
-![The Parable Pass tile sets brand card: Mountain grass, Worn path, Windswept tufts, Scree, Old granite, the Fable stream and foam](https://github.com/user-attachments/assets/7ea99158-8d7c-4442-9b5a-fe81366f9fc5)
+![The Parable Pass tile sets brand card: Parable Pass Grass, Parable Pass Sand, Parable Pass Light Grass, Parable Pass Dirt, Parable Pass Cliffs, Parable Pass Water and Parable Pass Foam](https://github.com/user-attachments/assets/4c49431f-fe3f-42d9-8860-dfdc88402c7c)
 
-![A Parable Pass scene built from these tiles, with the Fable stream drifting](https://github.com/user-attachments/assets/3b173941-f5dd-4b5a-8f6d-e5beb0644493)
+![A Parable Pass scene built from these tiles, with the water drifting](https://github.com/user-attachments/assets/3b173941-f5dd-4b5a-8f6d-e5beb0644493)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/3b173941-f5dd-4b5a-8f6d-e5beb0644493)
 
-![The Parable Pass Mountain grass brand card](https://github.com/user-attachments/assets/9c435a4a-854a-415f-9fd0-96c4af9bd011)
+![Parable Pass Grass brand card](https://github.com/user-attachments/assets/47a1f064-45ff-4c57-934f-e29f4c25b0a5)
 
-![The Parable Pass Worn path brand card](https://github.com/user-attachments/assets/334c44e3-2c7f-4c31-917f-5b54d6eabfcf)
+![Parable Pass Sand brand card](https://github.com/user-attachments/assets/1e29709c-9db9-498f-bd60-25c9031b48c9)
 
-![The Parable Pass Windswept tufts brand card](https://github.com/user-attachments/assets/2b3b0ca2-3dd7-48e9-9e95-b50c73749d22)
+![Parable Pass Light Grass brand card](https://github.com/user-attachments/assets/f715fa03-cd65-4fca-ba1a-ffb5fa1e64a1)
 
-![The Parable Pass Scree brand card](https://github.com/user-attachments/assets/ceaea156-a08b-4fca-8567-67c29c45502b)
+![Parable Pass Dirt brand card](https://github.com/user-attachments/assets/505e3fef-7f1e-44f4-96a5-5add8a5f6542)
 
-![The Parable Pass Old granite brand card](https://github.com/user-attachments/assets/67a08672-de19-45bc-bdf7-4a54c6ac1f0e)
+![Parable Pass Cliffs brand card](https://github.com/user-attachments/assets/e65df65b-36f7-4196-b464-4786353f7d1b)
 
-![The Parable Pass Fable stream brand card: five interchangeable tiles](https://github.com/user-attachments/assets/c9d199d4-4fb3-4451-876d-fbd5acdd7d5c)
+![Parable Pass Water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/a2a80085-c8ae-431a-b19f-b51a2bd9912f)
 
-![The Parable Pass foam brand card](https://github.com/user-attachments/assets/beff4664-fce5-47c3-bcf5-8b3bfd5a1036)
+![Parable Pass Foam brand card](https://github.com/user-attachments/assets/e2375535-1c47-4686-8a8e-9e9c7b3c91d5)
 
 **Files.** All in `assets/first_party/tiles/regions/parable_pass/`.
 
 | File | Material | Recolour of | Link |
 | --- | --- | --- | --- |
-| `parable_pass_grass_and_sand_tiles.png` | Mountain grass and Worn path | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/b23a595b-d548-4c07-80b3-0a626f2c778e) |
-| `parable_pass_grass_tiles_light.png` | Windswept tufts | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/a3a8825f-34a4-40ca-9f24-61711ec72cbc) |
-| `parable_pass_dirt_tiles.png` | Scree | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/a5513929-2dcc-45c7-be0b-d2ff268e3e83) |
-| `parable_pass_cliff_tiles.png` | Old granite | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/337ef259-3e2a-4967-a137-1ffb164ef735) |
-| `parable_pass_water_1.png` | Fable stream | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/7278afc9-682b-414e-b6ac-38293f014cf2) |
-| `parable_pass_water_2.png` | Fable stream | Alternative of `parable_pass_water_1.png` | [PNG](https://github.com/user-attachments/assets/f93f45d9-efc3-41ba-9708-8e3d509328c8) |
-| `parable_pass_water_3.png` | Fable stream | Alternative of `parable_pass_water_1.png` | [PNG](https://github.com/user-attachments/assets/99cd2cc7-d7cf-49fa-9ced-148cc9a78b5e) |
-| `parable_pass_water_4.png` | Fable stream | Alternative of `parable_pass_water_1.png` | [PNG](https://github.com/user-attachments/assets/5dd2e5d1-744f-4e9e-9fce-e81600d4ca8f) |
-| `parable_pass_water_5.png` | Fable stream | Alternative of `parable_pass_water_1.png` | [PNG](https://github.com/user-attachments/assets/4c830edb-5f59-401f-b658-438ba351d118) |
-| `parable_pass_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/0bfe9b88-92f4-4c71-a283-9c6caa436ba6) |
+| `parable_pass_grass_and_sand_tiles.png` | Parable Pass Grass and Parable Pass Sand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/b23a595b-d548-4c07-80b3-0a626f2c778e) |
+| `parable_pass_grass_tiles_light.png` | Parable Pass Light Grass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/a3a8825f-34a4-40ca-9f24-61711ec72cbc) |
+| `parable_pass_dirt_tiles.png` | Parable Pass Dirt | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/a5513929-2dcc-45c7-be0b-d2ff268e3e83) |
+| `parable_pass_cliff_tiles.png` | Parable Pass Cliffs | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/337ef259-3e2a-4967-a137-1ffb164ef735) |
+| `parable_pass_water_1.png` | Parable Pass Water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/7278afc9-682b-414e-b6ac-38293f014cf2) |
+| `parable_pass_water_2.png` | Parable Pass Water | Alternative of `parable_pass_water_1.png` | [PNG](https://github.com/user-attachments/assets/f93f45d9-efc3-41ba-9708-8e3d509328c8) |
+| `parable_pass_water_3.png` | Parable Pass Water | Alternative of `parable_pass_water_1.png` | [PNG](https://github.com/user-attachments/assets/99cd2cc7-d7cf-49fa-9ced-148cc9a78b5e) |
+| `parable_pass_water_4.png` | Parable Pass Water | Alternative of `parable_pass_water_1.png` | [PNG](https://github.com/user-attachments/assets/5dd2e5d1-744f-4e9e-9fce-e81600d4ca8f) |
+| `parable_pass_water_5.png` | Parable Pass Water | Alternative of `parable_pass_water_1.png` | [PNG](https://github.com/user-attachments/assets/4c830edb-5f59-401f-b658-438ba351d118) |
+| `parable_pass_foam.png` | Parable Pass Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/0bfe9b88-92f4-4c71-a283-9c6caa436ba6) |
 
-The five Fable stream tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+The five Parable Pass Water tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
 ### The Allegory Abyss
 
-A tremendous gouge in the world, its walls layered with poetry that grows fainter with every pass ([The Allegory Abyss](The-Allegory-Abyss)). The standard ground tiles recoloured pale and fading: Faded grass and almost-white Pale tufts with a few faint glows along the seams, Bleached linen, Washed earth, and pale **Chalk stone** cliffs whose timbers have lost their colour too. The water is a new **Verse mist**: a pale mist where loose threads drift by and fade, like lines of a poem being forgotten, in five interchangeable tiles. Not yet in the game: tracked in [issue #3182](https://github.com/endlessm/threadbare/issues/3182). Recolouring done with AI; the Verse mist tiles and the glows were also generated with AI.
+A tremendous gouge in the world, its walls layered with poetry that grows fainter with every pass ([The Allegory Abyss](The-Allegory-Abyss)). The standard ground tiles recoloured pale and fading: faded grass and almost-white light grass with a few faint glows along the seams, bleached linen-cream sand, washed-out dirt, and pale chalky cliffs whose timbers have lost their colour too. The water is a pale mist where loose threads drift by and fade, like lines of a poem being forgotten, in five interchangeable tiles. Not yet in the game: tracked in [issue #3182](https://github.com/endlessm/threadbare/issues/3182). Recolouring done with AI; the water tiles and the glows were also generated with AI.
 
-![The Allegory Abyss tile sets brand card: Faded grass, Bleached linen, Pale tufts, Washed earth, Chalk stone, Verse mist and foam](https://github.com/user-attachments/assets/de83650e-df53-4d3e-b66a-cd4917e18ba0)
+![The Allegory Abyss tile sets brand card: Allegory Abyss Grass, Allegory Abyss Sand, Allegory Abyss Light Grass, Allegory Abyss Dirt, Allegory Abyss Cliffs, Allegory Abyss Water and Allegory Abyss Foam](https://github.com/user-attachments/assets/f8bca3b8-b867-4909-b1ad-610d15bf25ef)
 
-![An Allegory Abyss scene built from these tiles, with loose threads drifting through the Verse mist](https://github.com/user-attachments/assets/b133530b-7942-4e75-9d14-88a1376ab330)
+![An Allegory Abyss scene built from these tiles, with loose threads drifting through the water](https://github.com/user-attachments/assets/b133530b-7942-4e75-9d14-88a1376ab330)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/b133530b-7942-4e75-9d14-88a1376ab330)
 
-![The Allegory Abyss Faded grass brand card](https://github.com/user-attachments/assets/5b6b2cdb-1249-4485-b315-a7dd482c9757)
+![Allegory Abyss Grass brand card](https://github.com/user-attachments/assets/444dcb3b-8024-47f3-aefd-7a40feb0b80b)
 
-![The Allegory Abyss Bleached linen brand card](https://github.com/user-attachments/assets/a62729d1-1f12-46f7-9fca-1e7aae2d4ad2)
+![Allegory Abyss Sand brand card](https://github.com/user-attachments/assets/6c04caca-75b5-4b06-a23e-ff258b2d80e1)
 
-![The Allegory Abyss Pale tufts brand card](https://github.com/user-attachments/assets/7c0d09af-e5f8-49a7-881b-7ee1d5ef09c1)
+![Allegory Abyss Light Grass brand card](https://github.com/user-attachments/assets/a9d6440d-3eb6-4595-9ff4-b291e98d5df8)
 
-![The Allegory Abyss Washed earth brand card](https://github.com/user-attachments/assets/ef67f630-3bf1-416c-b7c8-56066bf23b26)
+![Allegory Abyss Dirt brand card](https://github.com/user-attachments/assets/37822bbd-5a50-4550-a610-0b9dce0f6e6b)
 
-![The Allegory Abyss Chalk stone brand card](https://github.com/user-attachments/assets/90b6a879-35ba-4221-a949-55151957a40a)
+![Allegory Abyss Cliffs brand card](https://github.com/user-attachments/assets/8c795555-73da-4632-b7fb-aa1d355aa118)
 
-![The Allegory Abyss Verse mist brand card: five interchangeable tiles](https://github.com/user-attachments/assets/f6e0d46a-e3a6-4e9f-a048-5c7f3290cb1c)
+![Allegory Abyss Water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/31c710b4-dbf6-43e5-bb2d-449e499fc8b6)
 
-![The Allegory Abyss foam brand card](https://github.com/user-attachments/assets/e462757c-d521-427e-9c5b-852e05fbe74e)
+![Allegory Abyss Foam brand card](https://github.com/user-attachments/assets/3e333aa2-683f-4bff-95b0-ce97962997b2)
 
 **Files.** All in `assets/first_party/tiles/regions/allegory_abyss/`.
 
 | File | Material | Recolour of | Link |
 | --- | --- | --- | --- |
-| `allegory_abyss_grass_and_sand_tiles.png` | Faded grass and Bleached linen | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/0a8f3c0c-2f17-4b2f-bf87-93146db83b93) |
-| `allegory_abyss_grass_tiles_light.png` | Pale tufts | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/19356f5c-f645-4419-95a5-37726b282b22) |
-| `allegory_abyss_dirt_tiles.png` | Washed earth | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/5ea03931-152e-4dca-9286-1d6062bb67b7) |
-| `allegory_abyss_cliff_tiles.png` | Chalk stone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/f99fb778-8270-42e2-9b1e-94cdbcc85bd8) |
-| `allegory_abyss_water_1.png` | Verse mist | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/c182f8b4-6d36-42ee-9188-317b1d8a815a) |
-| `allegory_abyss_water_2.png` | Verse mist | Alternative of `allegory_abyss_water_1.png` | [PNG](https://github.com/user-attachments/assets/73528428-1881-4602-9790-e1ba861a163e) |
-| `allegory_abyss_water_3.png` | Verse mist | Alternative of `allegory_abyss_water_1.png` | [PNG](https://github.com/user-attachments/assets/433e7c49-7d64-4957-b38f-203e348b29ce) |
-| `allegory_abyss_water_4.png` | Verse mist | Alternative of `allegory_abyss_water_1.png` | [PNG](https://github.com/user-attachments/assets/36d2e334-c453-4851-8fbb-387284aa83ca) |
-| `allegory_abyss_water_5.png` | Verse mist | Alternative of `allegory_abyss_water_1.png` | [PNG](https://github.com/user-attachments/assets/38f574d6-d3bd-4413-a94d-005e9f398229) |
-| `allegory_abyss_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/7da1da25-2602-4faa-8a8a-2fd03ae3208f) |
+| `allegory_abyss_grass_and_sand_tiles.png` | Allegory Abyss Grass and Allegory Abyss Sand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/0a8f3c0c-2f17-4b2f-bf87-93146db83b93) |
+| `allegory_abyss_grass_tiles_light.png` | Allegory Abyss Light Grass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/19356f5c-f645-4419-95a5-37726b282b22) |
+| `allegory_abyss_dirt_tiles.png` | Allegory Abyss Dirt | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/5ea03931-152e-4dca-9286-1d6062bb67b7) |
+| `allegory_abyss_cliff_tiles.png` | Allegory Abyss Cliffs | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/f99fb778-8270-42e2-9b1e-94cdbcc85bd8) |
+| `allegory_abyss_water_1.png` | Allegory Abyss Water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/c182f8b4-6d36-42ee-9188-317b1d8a815a) |
+| `allegory_abyss_water_2.png` | Allegory Abyss Water | Alternative of `allegory_abyss_water_1.png` | [PNG](https://github.com/user-attachments/assets/73528428-1881-4602-9790-e1ba861a163e) |
+| `allegory_abyss_water_3.png` | Allegory Abyss Water | Alternative of `allegory_abyss_water_1.png` | [PNG](https://github.com/user-attachments/assets/433e7c49-7d64-4957-b38f-203e348b29ce) |
+| `allegory_abyss_water_4.png` | Allegory Abyss Water | Alternative of `allegory_abyss_water_1.png` | [PNG](https://github.com/user-attachments/assets/36d2e334-c453-4851-8fbb-387284aa83ca) |
+| `allegory_abyss_water_5.png` | Allegory Abyss Water | Alternative of `allegory_abyss_water_1.png` | [PNG](https://github.com/user-attachments/assets/38f574d6-d3bd-4413-a94d-005e9f398229) |
+| `allegory_abyss_foam.png` | Allegory Abyss Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/7da1da25-2602-4faa-8a8a-2fd03ae3208f) |
 
-The five Verse mist tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+The five Allegory Abyss Water tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
 ### The Fraying
 
-The cold, colourless borderland where the Void has crept in, and the world does not end so much as come undone ([The Fraying](The-Fraying)). The standard ground tiles recoloured in greys and iron: Ashen grass and pale Silver tufts, Cinder ash, a dark Rusted iron earth, and **Dark iron** cliffs on iron girders, with faint lines of lost stories fading on the walls. The water is a new **Void deep**: the dark of the Void, where lost lines of story surface, drift, then fade, in five interchangeable tiles. Not yet in the game: tracked in [issue #3181](https://github.com/endlessm/threadbare/issues/3181). Recolouring done with AI; the Void deep tiles and the story lines were also generated with AI.
+The cold, colourless borderland where the Void has crept in, and the world does not end so much as come undone ([The Fraying](The-Fraying)). The standard ground tiles recoloured in greys and iron: ashen grass and pale silver light grass, ash-grey sand, dark iron-brown dirt, and dark iron cliffs on iron girders, with faint lines of lost stories fading on the walls. The water is the dark of the Void, where lost lines of story surface, drift, then fade, in five interchangeable tiles. Not yet in the game: tracked in [issue #3181](https://github.com/endlessm/threadbare/issues/3181). Recolouring done with AI; the water tiles and the story lines were also generated with AI.
 
-![The Fraying tile sets brand card: Ashen grass, Cinder ash, Silver tufts, Rusted iron, Dark iron, Void deep and foam](https://github.com/user-attachments/assets/1a3197e3-53ed-4118-8c2b-dd5860508876)
+![The Fraying tile sets brand card: Fraying Grass, Fraying Sand, Fraying Light Grass, Fraying Dirt, Fraying Cliffs, Fraying Water and Fraying Foam](https://github.com/user-attachments/assets/20007444-677a-443b-bf81-7c5cde4906ab)
 
-![A Fraying scene built from these tiles, with lost stories surfacing from the Void](https://github.com/user-attachments/assets/10274fda-05d5-4b8d-a0b0-f22db66c5af4)
+![A Fraying scene built from these tiles, with lost stories surfacing from the water](https://github.com/user-attachments/assets/10274fda-05d5-4b8d-a0b0-f22db66c5af4)
 
 **Animation file:** [GIF](https://github.com/user-attachments/assets/10274fda-05d5-4b8d-a0b0-f22db66c5af4)
 
-![The Fraying Ashen grass brand card](https://github.com/user-attachments/assets/9891037f-780f-4cd6-ac11-390adde6648a)
+![Fraying Grass brand card](https://github.com/user-attachments/assets/f8a32a15-80ee-49f6-91b9-152783e4d41c)
 
-![The Fraying Cinder ash brand card](https://github.com/user-attachments/assets/0f477635-49d6-48d6-8568-bf55039c55ef)
+![Fraying Sand brand card](https://github.com/user-attachments/assets/4bd92899-8bde-4141-957d-477a3b4aa5b3)
 
-![The Fraying Silver tufts brand card](https://github.com/user-attachments/assets/7f6028cc-adf9-4638-9103-1ea4abe4e3f8)
+![Fraying Light Grass brand card](https://github.com/user-attachments/assets/92fe17b5-b994-4285-9d0e-b46bff31d79b)
 
-![The Fraying Rusted iron brand card](https://github.com/user-attachments/assets/abf641c6-1dfc-47cd-8871-977b53e8a7cd)
+![Fraying Dirt brand card](https://github.com/user-attachments/assets/ec00360c-61e5-495a-b02b-5de930fec2b7)
 
-![The Fraying Dark iron brand card](https://github.com/user-attachments/assets/f35d8c01-5f96-4e64-9455-5b5dec5e143f)
+![Fraying Cliffs brand card](https://github.com/user-attachments/assets/e58ecd3d-a0c8-4a29-9c25-fb4a60ea3bc6)
 
-![The Fraying Void deep brand card: five interchangeable tiles](https://github.com/user-attachments/assets/1ba0fee8-ee99-4b7c-b95a-55dd72104ef2)
+![Fraying Water brand card: five interchangeable tiles](https://github.com/user-attachments/assets/58273bf5-9b98-4053-9f50-9770ed8f8299)
 
-![The Fraying foam brand card](https://github.com/user-attachments/assets/863aac81-8da5-46c1-8a59-116e37e5589d)
+![Fraying Foam brand card](https://github.com/user-attachments/assets/94d3c33b-da43-4b11-9194-2133f9d3970c)
 
 **Files.** All in `assets/first_party/tiles/regions/fraying/`.
 
 | File | Material | Recolour of | Link |
 | --- | --- | --- | --- |
-| `fraying_grass_and_sand_tiles.png` | Ashen grass and Cinder ash | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/af124649-aa48-4322-a066-96730ff860c6) |
-| `fraying_grass_tiles_light.png` | Silver tufts | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/bdf7b20d-4787-439d-b5bc-04be041020c5) |
-| `fraying_dirt_tiles.png` | Rusted iron | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/4ce855d9-783f-4d33-966d-3baffffcc40e) |
-| `fraying_cliff_tiles.png` | Dark iron | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/75534df2-3168-4a93-bd38-82d3f8ce6492) |
-| `fraying_water_1.png` | Void deep | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/c98a5e56-d214-4273-a6c8-66fcf42b5c16) |
-| `fraying_water_2.png` | Void deep | Alternative of `fraying_water_1.png` | [PNG](https://github.com/user-attachments/assets/6fbcf54b-0281-4e8a-bdac-d9ac4d3f737f) |
-| `fraying_water_3.png` | Void deep | Alternative of `fraying_water_1.png` | [PNG](https://github.com/user-attachments/assets/fde8821b-1185-4a19-90c1-a780625630e5) |
-| `fraying_water_4.png` | Void deep | Alternative of `fraying_water_1.png` | [PNG](https://github.com/user-attachments/assets/8b85a6c5-27ed-47a7-a539-2b22a9a09fe3) |
-| `fraying_water_5.png` | Void deep | Alternative of `fraying_water_1.png` | [PNG](https://github.com/user-attachments/assets/d957636a-68bd-428c-9d37-d3cfc78b3583) |
-| `fraying_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/1eff0210-1032-4296-9576-c990caaf2719) |
+| `fraying_grass_and_sand_tiles.png` | Fraying Grass and Fraying Sand | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/af124649-aa48-4322-a066-96730ff860c6) |
+| `fraying_grass_tiles_light.png` | Fraying Light Grass | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/bdf7b20d-4787-439d-b5bc-04be041020c5) |
+| `fraying_dirt_tiles.png` | Fraying Dirt | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/4ce855d9-783f-4d33-966d-3baffffcc40e) |
+| `fraying_cliff_tiles.png` | Fraying Cliffs | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/75534df2-3168-4a93-bd38-82d3f8ce6492) |
+| `fraying_water_1.png` | Fraying Water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/c98a5e56-d214-4273-a6c8-66fcf42b5c16) |
+| `fraying_water_2.png` | Fraying Water | Alternative of `fraying_water_1.png` | [PNG](https://github.com/user-attachments/assets/6fbcf54b-0281-4e8a-bdac-d9ac4d3f737f) |
+| `fraying_water_3.png` | Fraying Water | Alternative of `fraying_water_1.png` | [PNG](https://github.com/user-attachments/assets/fde8821b-1185-4a19-90c1-a780625630e5) |
+| `fraying_water_4.png` | Fraying Water | Alternative of `fraying_water_1.png` | [PNG](https://github.com/user-attachments/assets/8b85a6c5-27ed-47a7-a539-2b22a9a09fe3) |
+| `fraying_water_5.png` | Fraying Water | Alternative of `fraying_water_1.png` | [PNG](https://github.com/user-attachments/assets/d957636a-68bd-428c-9d37-d3cfc78b3583) |
+| `fraying_foam.png` | Fraying Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/1eff0210-1032-4296-9576-c990caaf2719) |
 
-The five Void deep tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+The five Fraying Water tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
 ### Naming region tile sets
 
