@@ -176,6 +176,7 @@ The Sea of Sagas is a playful, open setting for StoryQuests and LoreQuests alike
 - [[Venture]] - Elder of the Imagine Isles, and the sea's most frequent Elder traveler
 - [[The Fraying]] - whose tattered hem runs out to sea as the Tattered Hem
 - [[The Void]] - whose deep currents lie beyond the Tattered Hem, and which brings the Slack
+- [[How Water Works]] - the wider rule behind the tide, the currents, and the Slack
 - [[The Mythical Meadows]] - which lie far beyond the Last Lighthouse
 - [[Bree ButtonBoon]] - the only trader known to deal fairly with ThimbleCrabs
 - [[The University of the Unseen]] - whose Observists study tidal retelling
