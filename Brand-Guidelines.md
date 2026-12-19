@@ -19,7 +19,7 @@ Jump straight to a section:
 | **[Characters](#character-and-creature-colors)** | [The StoryWeaver](#the-storyweaver) · [Elders](#elders) · [KnitWitches](#knitwitches) · [Moss MothBane](#moss-mothbane) · [The Musician](#the-musician) · [Bree ButtonBoon](#bree-buttonboon) · [The Frays End cat](#the-frays-end-cat) |
 | **[Enemies](#enemies)** | [Storyvores](#storyvores) · [Storyvores - Lantern](#storyvores---lantern) · [InkDrinkers](#inkdrinkers) · [MemoryMoths](#memorymoths) |
 | **[Creatures](#wildlife)** | [SpindleHops](#spindlehops) · [WonderWings](#wonderwings) · [CapyCorn](#capycorn) · [BobbleBleats](#bobblebleats) |
-| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [Naming region tile sets](#naming-region-tile-sets) |
+| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The MemoirMines](#the-memoirmines) · [Naming region tile sets](#naming-region-tile-sets) |
 | **[Structures](#buildings-and-structures)** | [Patchwork houses](#patchwork-houses) · [Wool houses](#wool-houses) · [InkKeeps](#inkkeeps) · [Towers](#towers) · [Ruined towers](#ruined-towers) · [The Sacred Sewing Machine](#the-sacred-sewing-machine) · [Temples](#temples) · [The Eternal Loom](#the-eternal-loom-1) |
 
 ## Brand essence
@@ -654,7 +654,7 @@ File names follow the pattern `sheep_<animation>_<colorway>.png`, for example `s
 
 ## Tile Sets - Regions and Biomes
 
-The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale and the Drowsy Downs. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
+The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs and the MemoirMines. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
 
 ### The standard tile sets
 
@@ -986,6 +986,47 @@ Soft, rolling hills where dusk lingers longest ([The Drowsy Downs](The-Drowsy-Do
 
 The five dreamwater tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
+### The MemoirMines
+
+The cave system deep beneath the world ([The Memoir Mines](The-Memoir-Mines)), an ethereal place filled with the memories of the lost and unwoven, where the great river of memory flows. The standard ground tiles recoloured to pale, ghostly tones: cool ghost-slate cave floor, mist-white memory dust, pale wisp-light LanternLichen, grey misty mine soil and pale ghost-grey cave rock, with the Delvers' wooden timbers kept on the cliffs. The water is a new **river of memory**: a deep, cold current carrying pale, ghostly ribbons of memory, in five interchangeable tiles. Not yet in the game: tracked in [issue #3174](https://github.com/endlessm/threadbare/issues/3174). Recolouring done with AI; the river of memory tiles were also generated with AI.
+
+![The MemoirMines tile sets brand card: cave floor, memory dust, LanternLichen, mine soil, cave rock, river of memory and foam](https://github.com/user-attachments/assets/3b29b691-8160-47ea-8f93-5689f34d830e)
+
+![The MemoirMines cave floor brand card](https://github.com/user-attachments/assets/7d3d7075-3d8c-4ab0-9333-9494518a172c)
+
+![The MemoirMines memory dust brand card](https://github.com/user-attachments/assets/75b33231-5909-4143-b5f6-16eb09c5e122)
+
+![The MemoirMines LanternLichen brand card](https://github.com/user-attachments/assets/7f93b866-c2c5-4679-9e12-33d378929f17)
+
+![The MemoirMines mine soil brand card](https://github.com/user-attachments/assets/3a61cf4f-2988-4d9f-8968-0c1f680c7bfc)
+
+![The MemoirMines cave rock brand card](https://github.com/user-attachments/assets/08310e26-5599-474d-97e8-9ff9a7c579f4)
+
+![The MemoirMines river of memory brand card: five interchangeable tiles](https://github.com/user-attachments/assets/c3512685-5076-4cf0-a945-a15e87515f50)
+
+![The river of memory, five tiles mixed at random and flowing](https://github.com/user-attachments/assets/b7876f73-b4b7-40ca-a942-62caa056856a)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/b7876f73-b4b7-40ca-a942-62caa056856a)
+
+![The MemoirMines foam brand card](https://github.com/user-attachments/assets/f6895b87-d2bd-43f7-a765-7cf9bdeaf855)
+
+**Files.** All in `assets/first_party/tiles/regions/memoirmines/`.
+
+| File | Material | Recolour of | Link |
+| --- | --- | --- | --- |
+| `memoirmines_grass_and_sand_tiles.png` | Cave floor and memory dust | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/a270bf29-1743-4eee-97a2-64cf4ed22f4a) |
+| `memoirmines_grass_tiles_light.png` | LanternLichen | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/c9502490-d002-4df6-ae39-0b5591beba20) |
+| `memoirmines_dirt_tiles.png` | Mine soil | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/c442a883-7780-4559-996d-e1cd0d7c1640) |
+| `memoirmines_cliff_tiles.png` | Cave rock | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/973bcc77-4fe0-474d-9d52-69bcb836f521) |
+| `memoirmines_water_1.png` | River of memory | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/e5825de1-fbb1-45be-963f-dd8683bde28b) |
+| `memoirmines_water_2.png` | River of memory | Alternative of `memoirmines_water_1.png` | [PNG](https://github.com/user-attachments/assets/554c3cb6-7a5d-4ea7-aff6-42b352a419ee) |
+| `memoirmines_water_3.png` | River of memory | Alternative of `memoirmines_water_1.png` | [PNG](https://github.com/user-attachments/assets/d1792c02-5523-4dd4-a107-6ef3aaf1fba0) |
+| `memoirmines_water_4.png` | River of memory | Alternative of `memoirmines_water_1.png` | [PNG](https://github.com/user-attachments/assets/25a8417d-c115-4505-b53e-433895a24f57) |
+| `memoirmines_water_5.png` | River of memory | Alternative of `memoirmines_water_1.png` | [PNG](https://github.com/user-attachments/assets/e660ce31-9e63-45ce-8d65-34cd6fd3ecb9) |
+| `memoirmines_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/ce6f8e7b-d12b-45d9-955a-e9a305d654c0) |
+
+The five river tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
+
 ### Naming region tile sets
 
 Every region tile set uses the same naming, so a region's files are easy to find and never overwrite the standard set.
@@ -998,7 +1039,7 @@ Every region tile set uses the same naming, so a region's files are easy to find
 | Water tiles | `<region>_water_<n>.png`, numbered from 1 | `inkwell_water_1.png` to `inkwell_water_5.png` |
 | TileSet | `tiles/regions/<region>/<region>_<tileset>.tres` | `tiles/regions/inkwell/inkwell_exterior_floors.tres` |
 
-- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `song_sanctuaries`, `forgotten_forests`. Lowercase with underscores, as Godot recommends.
+- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `memoirmines`, `song_sanctuaries`, `forgotten_forests`. Lowercase with underscores, as Godot recommends.
 - **How it works in the game:** levels paint with TileSets, not images. Each region gets its own copy of each TileSet, pointing at its own sheets. Region sheets keep the exact size and tile layout of the originals, so terrains, collisions and physics carry over unchanged. A level switches region by switching TileSet; the standard files are never touched.
 - **The standard set keeps its current names.** It is the default (Frays End), and renaming it would touch every scene that uses it.
 - **Water and foam** are recolors of the third-party Tiny Swords art: they can live in the regions folder, but keep their Tiny Swords license annotation.
