@@ -19,7 +19,7 @@ Jump straight to a section:
 | **[Characters](#character-and-creature-colors)** | [The StoryWeaver](#the-storyweaver) · [Elders](#elders) · [KnitWitches](#knitwitches) · [Moss MothBane](#moss-mothbane) · [The Musician](#the-musician) · [Bree ButtonBoon](#bree-buttonboon) · [The Frays End cat](#the-frays-end-cat) |
 | **[Enemies](#enemies)** | [Storyvores](#storyvores) · [Storyvores - Lantern](#storyvores---lantern) · [InkDrinkers](#inkdrinkers) · [MemoryMoths](#memorymoths) |
 | **[Creatures](#wildlife)** | [SpindleHops](#spindlehops) · [WonderWings](#wonderwings) · [CapyCorn](#capycorn) · [BobbleBleats](#bobblebleats) |
-| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The Memoir Mines](#the-memoir-mines) · [The Remnant Realms](#the-remnant-realms) · [The Song Sanctuaries](#the-song-sanctuaries) · [The Forgotten Forests](#the-forgotten-forests) · [Naming region tile sets](#naming-region-tile-sets) |
+| **[Tile sets](#tile-sets---regions-and-biomes)** | [The standard tile sets](#the-standard-tile-sets) · [The Void](#the-void) · [The Eternal Loom tiles](#the-eternal-loom) · [The InkWell](#the-inkwell) · [The SunSpun Sands](#the-sunspun-sands) · [The WeaveWatch Wale](#the-weavewatch-wale) · [The Drowsy Downs](#the-drowsy-downs) · [The Memoir Mines](#the-memoir-mines) · [The Remnant Realms](#the-remnant-realms) · [The Song Sanctuaries](#the-song-sanctuaries) · [The Forgotten Forests](#the-forgotten-forests) · [The Mythical Meadows](#the-mythical-meadows) · [Naming region tile sets](#naming-region-tile-sets) |
 | **[Structures](#buildings-and-structures)** | [Patchwork houses](#patchwork-houses) · [Wool houses](#wool-houses) · [InkKeeps](#inkkeeps) · [Towers](#towers) · [Ruined towers](#ruined-towers) · [The Sacred Sewing Machine](#the-sacred-sewing-machine) · [Temples](#temples) · [The Eternal Loom](#the-eternal-loom-1) |
 
 ## Brand essence
@@ -654,7 +654,7 @@ File names follow the pattern `sheep_<animation>_<colorway>.png`, for example `s
 
 ## Tile Sets - Regions and Biomes
 
-The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs, the Memoir Mines, the Remnant Realms, the Song Sanctuaries and the Forgotten Forests. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
+The tile sets that build the ground of *Threadbare*: first the standard set the main game uses today (the look of Frays End and the overworld), then the recolored sets for individual regions: the InkWell, the SunSpun Sands, the WeaveWatch Wale, the Drowsy Downs, the Memoir Mines, the Remnant Realms, the Song Sanctuaries, the Forgotten Forests and the Mythical Meadows. Each tile set has a full card, followed by a card for each of its parts. Tiles are 64 px; every card shows the sheets whole on a checkerboard so transparent areas are visible, with the colors and their share of the sheet.
 
 ### The standard tile sets
 
@@ -1150,6 +1150,49 @@ Dark, tangled woods on the edge of the Void ([The Forgotten Forests](The-Forgott
 
 The five WornWave tiles have identical edges (the outer 3 pixels on every side match exactly), so any tile can sit beside any other in any order, and scattering them at random breaks up the repeat. The animation is a preview only; the game's water is static today.
 
+### The Mythical Meadows
+
+Endless flowering meadows where every myth is real ([The Mythical Meadows](The-Mythical-Meadows)). The standard ground tiles recoloured: fresh Meadow grass peppered with wildflowers of every colour, mostly purple and yellow; a lighter Wildflowers grass with a gentle sprinkle; pale Golden trails; soft Toadstool taupe earth; and old, mossy grey-green Mossy stone with small pink flowers in its cracks. The water is plain meadow blue. Each grass sheet comes in **four random variants**, each with its own scatter of flowers, to be mixed at random so no two patches match. Not yet in the game: tracked in [issue #3178](https://github.com/endlessm/threadbare/issues/3178). Recolouring done with AI; the wildflowers were also placed with AI.
+
+![The Mythical Meadows tile sets brand card: Meadow grass, Golden trails, Wildflowers, Toadstool taupe, Mossy stone, Meadow water and foam](https://github.com/user-attachments/assets/3610a922-8d3e-4f14-b340-d6b4d1e71359)
+
+![Mythical Meadows islands built from these tiles](https://github.com/user-attachments/assets/f58cb869-199c-438c-89d2-79887e64018c)
+
+**Animation file:** [GIF](https://github.com/user-attachments/assets/f58cb869-199c-438c-89d2-79887e64018c)
+
+![The Mythical Meadows wildflower grass variants brand card](https://github.com/user-attachments/assets/3aff234a-28f3-420e-9fff-3cbe9d8bab2e)
+
+![The Mythical Meadows Meadow grass brand card](https://github.com/user-attachments/assets/ace192ee-0c30-4852-a753-5acde28e495c)
+
+![The Mythical Meadows Golden trails brand card](https://github.com/user-attachments/assets/9d653a6a-bfd4-4d31-adf5-9e07cc90fb89)
+
+![The Mythical Meadows Wildflowers brand card](https://github.com/user-attachments/assets/9fe703d2-d10a-429a-b590-c745579c0828)
+
+![The Mythical Meadows Toadstool taupe brand card](https://github.com/user-attachments/assets/e684e956-da91-4d2e-b9a0-4f9df19241c1)
+
+![The Mythical Meadows Mossy stone brand card](https://github.com/user-attachments/assets/aac4283c-b246-49ea-8eef-ea2899ddd307)
+
+![The Mythical Meadows foam brand card](https://github.com/user-attachments/assets/d18fe3a5-68bf-419d-b292-ab766912f0ca)
+
+**Files.** All in `assets/first_party/tiles/regions/mythical_meadows/`.
+
+| File | Material | Recolour of | Link |
+| --- | --- | --- | --- |
+| `mythical_meadows_grass_and_sand_tiles_1.png` | Meadow grass and Golden trails | `assets/first_party/tiles/Grass_And_Sand_Tiles.png` | [PNG](https://github.com/user-attachments/assets/f8e02b3b-5921-4f9b-927b-6776c69f22ed) |
+| `mythical_meadows_grass_and_sand_tiles_2.png` | Meadow grass and Golden trails | Variant of `mythical_meadows_grass_and_sand_tiles_1.png` | [PNG](https://github.com/user-attachments/assets/cf9d3da3-1e7e-4c61-ae2b-b230a250735f) |
+| `mythical_meadows_grass_and_sand_tiles_3.png` | Meadow grass and Golden trails | Variant of `mythical_meadows_grass_and_sand_tiles_1.png` | [PNG](https://github.com/user-attachments/assets/9d8a60df-1f6e-4dce-9345-b64cde47db29) |
+| `mythical_meadows_grass_and_sand_tiles_4.png` | Meadow grass and Golden trails | Variant of `mythical_meadows_grass_and_sand_tiles_1.png` | [PNG](https://github.com/user-attachments/assets/cbca124a-01b5-4c08-9beb-a379aebb47d5) |
+| `mythical_meadows_grass_tiles_light_1.png` | Wildflowers | `assets/first_party/tiles/Grass_Tiles_Light.png` | [PNG](https://github.com/user-attachments/assets/de41ef00-0792-4386-aa76-eca012d75a0a) |
+| `mythical_meadows_grass_tiles_light_2.png` | Wildflowers | Variant of `mythical_meadows_grass_tiles_light_1.png` | [PNG](https://github.com/user-attachments/assets/e211fd3a-fe5a-41ef-bc3a-30fad1e63f74) |
+| `mythical_meadows_grass_tiles_light_3.png` | Wildflowers | Variant of `mythical_meadows_grass_tiles_light_1.png` | [PNG](https://github.com/user-attachments/assets/a0cc805d-da10-4b32-ad42-3195df9c4351) |
+| `mythical_meadows_grass_tiles_light_4.png` | Wildflowers | Variant of `mythical_meadows_grass_tiles_light_1.png` | [PNG](https://github.com/user-attachments/assets/7e6701a2-ceb0-4d6d-bbcb-bdd4694f85a4) |
+| `mythical_meadows_dirt_tiles.png` | Toadstool taupe | `assets/first_party/tiles/Dirt_Tiles.png` | [PNG](https://github.com/user-attachments/assets/5276f85a-7e37-4e5d-af62-0604608694a7) |
+| `mythical_meadows_cliff_tiles.png` | Mossy stone | `assets/first_party/tiles/Cliff_Tiles.png` | [PNG](https://github.com/user-attachments/assets/aa4d5557-11d0-4cfb-aa2b-445722df0400) |
+| `mythical_meadows_water_1.png` | Meadow water | `tiny-swords/Terrain/Water/Water.png` | [PNG](https://github.com/user-attachments/assets/828d9856-cba4-41a5-8165-571cb02d7136) |
+| `mythical_meadows_foam.png` | Foam | `tiny-swords/Terrain/Water/Foam/Foam.png` | [PNG](https://github.com/user-attachments/assets/33a17446-3a5a-4928-a7e4-2a147ba147f8) |
+
+The four variants of each grass sheet share exactly the same edges, terrains and shapes: only the flowers differ, and they never touch an outline, an edge or a tear.
+
 ### Naming region tile sets
 
 Every region tile set uses the same naming, so a region's files are easy to find and never overwrite the standard set.
@@ -1162,7 +1205,7 @@ Every region tile set uses the same naming, so a region's files are easy to find
 | Water tiles | `<region>_water_<n>.png`, numbered from 1 | `inkwell_water_1.png` to `inkwell_water_5.png` |
 | TileSet | `tiles/regions/<region>/<region>_<tileset>.tres` | `tiles/regions/inkwell/inkwell_exterior_floors.tres` |
 
-- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `memoir_mines`, `remnant_realms`, `song_sanctuaries`, `forgotten_forests`. Lowercase with underscores, as Godot recommends.
+- **Region identifiers:** `inkwell`, `sunspun_sands`, `drowsy_downs`, `weavewatch_wale`, `memoir_mines`, `remnant_realms`, `song_sanctuaries`, `forgotten_forests`, `mythical_meadows`. Lowercase with underscores, as Godot recommends.
 - **How it works in the game:** levels paint with TileSets, not images. Each region gets its own copy of each TileSet, pointing at its own sheets. Region sheets keep the exact size and tile layout of the originals, so terrains, collisions and physics carry over unchanged. A level switches region by switching TileSet; the standard files are never touched.
 - **The standard set keeps its current names.** It is the default (Frays End), and renaming it would touch every scene that uses it.
 - **Water and foam** are recolors of the third-party Tiny Swords art: they can live in the regions folder, but keep their Tiny Swords license annotation.
