@@ -20,7 +20,11 @@ Threadbare uses **Git Large File Storage (LFS)** to store large assets such as m
 
 ### Running the Game
 
-Download and install [Godot Engine](https://godotengine.org/), then open the project from your local clone.
+Download and install [Godot Engine 4.7.2](https://godotengine.org/download/archive/4.7.2-stable/), then open the project from your local clone.
+
+Note: Threadbare runs on Godot 4.7.2. Please don't open it with
+Godot 4.8 yet. The move to 4.8 is tracked in
+[#3073](https://github.com/endlessm/threadbare/issues/3073).
 
 - To play development builds, see the [Releases page](https://github.com/endlessm/threadbare/releases)
 - To record a gameplay session for testing, see [[Record a playthrough]]
