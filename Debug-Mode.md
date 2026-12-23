@@ -9,6 +9,8 @@ So you can test any scene with your own progress, and try things freely. Your sa
 
 To know if you are in Debug Mode, pause the game. A "Debug Mode!" warning appears next to the version, in the bottom right corner.
 
+<img width="50%" alt="Debug Mode warning shown next to the version, in the bottom right corner" src="https://github.com/user-attachments/assets/e6579a41-d996-4c08-9ea5-b6abdd7c56b0" />
+
 ## Entering Debug Mode
 
 - In the Godot editor, use Run Current Scene or Run Specific Scene.
