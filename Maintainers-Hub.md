@@ -2,6 +2,7 @@
 
 Before releasing:
 
+- Update the Spanish translation.
 - Add a commit that updates `linux/org.endlessaccess.threadbare.releases.xml`
 - Update the credits (see below). Not necessary for every release.
 - Draft a release.
