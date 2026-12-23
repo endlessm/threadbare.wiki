@@ -1,4 +1,4 @@
-In the web build, you will notice as you play [the last release](https://github.com/endlessm/threadbare) or any of the [development versions](https://play.threadbare.game/branches/) that the URL changes as you play. It represents the current scene. So sharing that URL will send directly to the current scene in "dev mode": the game progress won't be persisted.
+In the web build, you will notice as you play [the last release](https://github.com/endlessm/threadbare) or any of the [development versions](https://play.threadbare.game/branches/) that the URL changes as you play. It represents the current scene. So sharing that URL will send directly to the current scene in [[Debug Mode]]: the last save is loaded, but progress is not saved.
 
 You can build such URLs yourself if you know the scene path. For example for the latest development build the base URL is:
 
